@@ -275,6 +275,7 @@ document.addEventListener("click",ev=>{
 const PLAT_LABEL={youtube:"YouTube",facebook:"Facebook",instagram:"Instagram",linkedin:"LinkedIn",tiktok:"TikTok"};
 function sourceThumb(e,src){
   const id=src&&ytId(src.url);
+  if(id&&/youtube\.com\/shorts\//.test(src.url))return `<img loading="lazy" alt="תמונה מייצגת: ${esc(e.title_he)}" src="https://i.ytimg.com/vi/${id}/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${id}/hqdefault.jpg'">`;
   if(id)return `<img loading="lazy" alt="תמונה מייצגת: ${esc(e.title_he)}" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg">`;
   return thumb(e);
 }
@@ -313,6 +314,7 @@ document.addEventListener("click",ev=>{
 function srcAspect(src){
   if(!src)return "wide";
   if(/youtube\.com\/shorts\//.test(src.url))return "tall";
+  if(/facebook\.com\/reel\//.test(src.url))return "tall";
   if(src.platform==="tiktok"||src.platform==="instagram")return "tall";
   return "wide";
 }
