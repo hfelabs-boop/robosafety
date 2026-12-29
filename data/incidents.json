@@ -2,8 +2,8 @@
   "meta": {
     "name": "Robot Safety Video Atlas",
     "version": "0.8.0",
-    "generated_at": "2026-12-29T05:10:40+00:00",
-    "event_count": 509,
+    "generated_at": "2026-12-29T05:18:21+00:00",
+    "event_count": 503,
     "video_count": 830,
     "batches": [
       "fb-humanoid-service.json",
@@ -13430,45 +13430,7 @@
           "url": "https://www.youtube.com/watch?v=qjA__5-Bybs",
           "publisher": null,
           "title": "39C3 - Skynet Starter Kit: Remote Takeover of Humanoid Robots"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "רובוט מחובר הוא מערכת סייבר־פיזית: עדכונים חתומים, בידוד רשת ועצירת חירום מקומית הם תנאי פריסה.",
-      "confidence": "high",
-      "notes": null,
-      "autonomy_level": "teleoperated",
-      "autonomy_evidence": "documented",
-      "autonomy_basis_he": "מופעל/נשלט מרחוק במפורש בתיאור",
-      "hog_failure_classes": [
-        "technical_software_communication",
-        "technical_software_processing",
-        "interaction_human_error"
-      ],
-      "hog_primary_class": "technical_software_communication",
-      "hog_functional_severity": "non_critical",
-      "hog_social_severity": "non_critical",
-      "hedonomic_level": "usability",
-      "perf_relevance": "medium"
-    },
-    {
-      "id": "g1-remote-takeover-camera-speaker-2025",
-      "title_he": "השתלטות על מצלמה ורמקול של G1 בהדגמת אבטחה",
-      "summary_he": "בהרצאת 39C3 בדצמבר 2025 הודגם שידור מצלמה חי והפעלת רמקול של Unitree G1 מרחוק כחלק מהשתלטות מלאה על הרובוט.",
-      "robot_type": "humanoid",
-      "robot_model": "G1",
-      "manufacturer": "Unitree",
-      "failure_modes": [
-        "communication_failure",
-        "supervision_failure"
-      ],
-      "severity": "near_miss",
-      "authenticity": "demo_staged",
-      "verification": "reported",
-      "environment": "stage_demo",
-      "country": null,
-      "incident_date": "2025-12-28",
-      "upload_date": null,
-      "sources": [
+        },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=4nvLH2Q2cvA",
@@ -13477,14 +13439,15 @@
         }
       ],
       "corroboration_urls": [],
-      "lesson_he": "מצלמה ורמקול שנחטפים בבית הם פגיעת פרטיות חמורה גם בלי תנועה פיזית.",
-      "confidence": "low",
-      "notes": "מקור משני המסכם את הדגמת 39C3; ייתכן חפיפה עם רשומת ההשתלטות המלאה.",
+      "lesson_he": "רובוט מחובר הוא מערכת סייבר־פיזית: עדכונים חתומים, בידוד רשת ועצירת חירום מקומית הם תנאי פריסה.",
+      "confidence": "high",
+      "notes": "merged duplicate record: מקור משני המסכם את הדגמת 39C3; ייתכן חפיפה עם רשומת ההשתלטות המלאה.",
       "autonomy_level": "teleoperated",
       "autonomy_evidence": "documented",
-      "autonomy_basis_he": "הדגמת השתלטות מרחוק על מצלמה ורמקול",
+      "autonomy_basis_he": "מופעל/נשלט מרחוק במפורש בתיאור",
       "hog_failure_classes": [
         "technical_software_communication",
+        "technical_software_processing",
         "interaction_human_error"
       ],
       "hog_primary_class": "technical_software_communication",
@@ -14862,48 +14825,6 @@
       "perf_relevance": "medium"
     },
     {
-      "id": "tiktok-delivery-robot-broken-sidewalk",
-      "title_he": "רובוט משלוחים נאבק במדרכה שבורה",
-      "summary_he": "סרטון לא ערוך של רובוט משלוחים מתקשה לעבור מדרכה שבורה.",
-      "robot_type": "delivery_robot",
-      "robot_model": null,
-      "manufacturer": null,
-      "failure_modes": [
-        "navigation_failure",
-        "localization_failure"
-      ],
-      "severity": "disruption",
-      "authenticity": "real_unverified",
-      "verification": "unverified",
-      "environment": "street",
-      "country": null,
-      "incident_date": null,
-      "upload_date": null,
-      "sources": [
-        {
-          "platform": "tiktok",
-          "url": "https://www.tiktok.com/@dank_dame/video/7633606775576612127",
-          "publisher": "Ms Dank Dame Nina",
-          "title": "Funny Delivery Robot Fail: Broken Sidewalk"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "תשתית מדרכה היא גורם בטיחות מרכזי לרובוטי מדרכה.",
-      "confidence": "medium",
-      "notes": "New.",
-      "hog_failure_classes": [
-        "technical_software_processing"
-      ],
-      "hog_primary_class": "technical_software_processing",
-      "hog_functional_severity": "recoverable",
-      "hog_social_severity": "non_critical",
-      "autonomy_level": "supervised_autonomy",
-      "autonomy_evidence": "inferred",
-      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
-      "hedonomic_level": "functionality",
-      "perf_relevance": "medium"
-    },
-    {
       "id": "tiktok-ubereats-robot-jersey-city-fail",
       "title_he": "רובוט Uber Eats נכשל בג'רזי סיטי",
       "summary_he": "קליפ של רובוט משלוחים בג'רזי סיטי מוצג ככשל/בידור; פרטי כשל לא ברורים מהתוצאה.",
@@ -15093,12 +15014,18 @@
           "url": "https://www.tiktok.com/@dank_dame/video/7633606775576612127?_d=secCgYIASAHKAESPgo8x%2F98WeDWnCd8GuOl4S6%2B3Mab6Vcfl3816zLKCJl5FCDhaEy8p1A%2B15y4coWXi51f1MjivPe0ptCXQezJGgA%3D&_r=1&_svg=3&biz_cover_on=1&checksum=8df18317eb201b8ba486042a219a60d4eb1ea8767af888d3fe1ee2fd649fc59f&og_size_on=1&preview_pb=0",
           "publisher": "dank_dame",
           "title": "Funny Delivery Robot Fail broken sidewalk"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@dank_dame/video/7633606775576612127",
+          "publisher": "Ms Dank Dame Nina",
+          "title": "Funny Delivery Robot Fail: Broken Sidewalk"
         }
       ],
       "corroboration_urls": [],
       "lesson_he": "מיפוי מסלולים חייב לכלול מצב מדרכה, לא רק מרחק.",
       "confidence": "medium",
-      "notes": "",
+      "notes": "merged duplicate record: New.",
       "hog_failure_classes": [
         "technical_software_processing",
         "technical_hardware"
@@ -17744,12 +17671,18 @@
           "url": "https://www.facebook.com/reel/999293299797084/",
           "publisher": "Hikvision",
           "title": "Robot arm anti-collision detection"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/27990568507244126/",
+          "publisher": "Hikvision",
+          "title": "Collision Prevention Camera for Robotic Arms"
         }
       ],
       "corroboration_urls": [],
       "lesson_he": "חישת אדם סביב זרוע יכולה להשלים גידור, לא להחליף אותו בלי אימות בטיחות.",
       "confidence": "high",
-      "notes": "Polished 3D corporate advertisement.",
+      "notes": "Polished 3D corporate advertisement. | merged duplicate record: אנימציית מוצר DS-2DV6805JXB/PLD-RSG לפי התקציר.",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "הדגמה/סימולציה/שחזור מבוים לפי סיווג האותנטיות",
@@ -19039,47 +18972,6 @@
       "perf_relevance": "low"
     },
     {
-      "id": "ig-hikvision-lidar-agv-demo",
-      "title_he": "הדגמת LiDAR של Hikvision ל־AGV/AMR",
-      "summary_he": "סרטון שיווקי עם אנימציות AGV וטענת 'אין סיכון התנגשות'; כולל גילוי על סצנות AI.",
-      "robot_type": "amr_agv",
-      "robot_model": null,
-      "manufacturer": "Hikvision",
-      "failure_modes": [
-        "perception_failure"
-      ],
-      "severity": "no_harm",
-      "authenticity": "simulation_ai",
-      "verification": "unverified",
-      "environment": "warehouse",
-      "country": null,
-      "incident_date": null,
-      "upload_date": "2026-12-04",
-      "sources": [
-        {
-          "platform": "instagram",
-          "url": "https://www.instagram.com/reel/DghHkPEvoRp/",
-          "publisher": "hikvision",
-          "title": "Hikvision 2D LiDAR AGV"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "טענת 'אפס סיכון' בחיישן היא דגל אדום מקצועי.",
-      "confidence": "high",
-      "notes": null,
-      "autonomy_level": "scripted_demo",
-      "autonomy_evidence": "documented",
-      "autonomy_basis_he": "אנימציה/סימולציה מתוסרטת, לא מערכת אמיתית",
-      "hog_failure_classes": [
-        "technical_software_processing"
-      ],
-      "hog_primary_class": "technical_software_processing",
-      "hog_functional_severity": "non_critical",
-      "hog_social_severity": "non_critical",
-      "hedonomic_level": "pleasurable_experience",
-      "perf_relevance": "low"
-    },
-    {
       "id": "ig-agv-safety-promo-shenzhen",
       "title_he": "פרומו AGV/AMR: 'רובוטים שומרים על בני אדם' (שנג'ן)",
       "summary_he": "סרטוני יצרנים משנג'ן משווים עבודת דחיפה ידנית ל־AGV עם הימנעות מהתנגשות ועגינה לטעינה.",
@@ -19498,47 +19390,6 @@
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "הדגמה/סימולציה/שחזור מבוים לפי סיווג האותנטיות",
-      "hog_failure_classes": [
-        "technical_software_design"
-      ],
-      "hog_primary_class": "technical_software_design",
-      "hog_functional_severity": "non_critical",
-      "hog_social_severity": "non_critical",
-      "hedonomic_level": "safety",
-      "perf_relevance": "low"
-    },
-    {
-      "id": "ig-lnc-robot-collision-detection",
-      "title_he": "זיהוי התנגשות ברובוט תעשייתי אמיתי של LNC",
-      "summary_he": "סרטון חינוכי/שיווקי על זיהוי התנגשות ברובוט LNC אמיתי.",
-      "robot_type": "industrial_arm",
-      "robot_model": null,
-      "manufacturer": "LNC",
-      "failure_modes": [
-        "failure_to_stop"
-      ],
-      "severity": "no_harm",
-      "authenticity": "demo_staged",
-      "verification": "unverified",
-      "environment": "factory",
-      "country": null,
-      "incident_date": null,
-      "upload_date": "2026-12-22",
-      "sources": [
-        {
-          "platform": "instagram",
-          "url": "https://www.instagram.com/reel/DhPo7gbuOJ7/",
-          "publisher": "lncmac.kunol",
-          "title": "LNC collision detection"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "זיהוי התנגשות בזרוע חזקה מפחית נזק, לא מחליף גידור.",
-      "confidence": "medium",
-      "notes": null,
-      "autonomy_level": "scripted_demo",
-      "autonomy_evidence": "inferred",
-      "autonomy_basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית.",
       "hog_failure_classes": [
         "technical_software_design"
       ],
@@ -21924,6 +21775,12 @@
           "url": "https://www.facebook.com/reel/1956480825332448/",
           "publisher": "Hikvision",
           "title": "Warehouse chaos? Not anymore"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DghHkPEvoRp/",
+          "publisher": "hikvision",
+          "title": "Hikvision 2D LiDAR AGV"
         }
       ],
       "corroboration_urls": [],
@@ -22051,6 +21908,12 @@
           "url": "https://www.facebook.com/groups/2355840171906275/permalink/2393680144788944/",
           "publisher": "LNC Philippines",
           "title": "Collision detection on a real LNC robot"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DhPo7gbuOJ7/",
+          "publisher": "lncmac.kunol",
+          "title": "LNC collision detection"
         }
       ],
       "corroboration_urls": [],
@@ -22359,49 +22222,6 @@
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
       "hedonomic_level": "pleasurable_experience",
-      "perf_relevance": "low"
-    },
-    {
-      "id": "hikvision-arm-collision-camera-animation-fb",
-      "title_he": "אנימציית Hikvision: מצלמת מניעת התנגשות לזרוע רובוט",
-      "summary_he": "אנימציית 3D של Hikvision מדגימה זיהוי עובדים, אזורי הגנה מדורגים, האטה ועצירת STOP כשעובד נכנס לאזור פנימי.",
-      "robot_type": "industrial_arm",
-      "robot_model": null,
-      "manufacturer": "Hikvision",
-      "failure_modes": [
-        "perception_failure",
-        "failure_to_stop"
-      ],
-      "severity": "no_harm",
-      "authenticity": "simulation_ai",
-      "verification": "unverified",
-      "environment": "factory",
-      "country": null,
-      "incident_date": null,
-      "upload_date": "2026-07-31",
-      "sources": [
-        {
-          "platform": "facebook",
-          "url": "https://www.facebook.com/reel/27990568507244126/",
-          "publisher": "Hikvision",
-          "title": "Collision Prevention Camera for Robotic Arms"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "אזורי הגנה מדורגים (האטה ואז עצירה) טובים מעצירת חירום בלבד, אם אומתו באתר.",
-      "confidence": "medium",
-      "notes": "אנימציית מוצר DS-2DV6805JXB/PLD-RSG לפי התקציר.",
-      "autonomy_level": "preprogrammed",
-      "autonomy_evidence": "inferred",
-      "autonomy_basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע.",
-      "hog_failure_classes": [
-        "technical_software_processing",
-        "technical_software_design"
-      ],
-      "hog_primary_class": "technical_software_processing",
-      "hog_functional_severity": "non_critical",
-      "hog_social_severity": "non_critical",
-      "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
     {
@@ -24819,12 +24639,18 @@
           "url": "https://www.facebook.com/reel/914982254229991/",
           "publisher": "Md Alamgir Kabir",
           "title": "Worker struck by robotic arm near conveyor"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1492921059467876/",
+          "publisher": "Susmita",
+          "title": "Robot Machine Safety: Never Work Too Close"
         }
       ],
       "corroboration_urls": [],
       "lesson_he": "עבודה ליד מסוע אינה מוציאה את העובד מטווח הזרוע; נדרש גידור פיזי או עצירה מדורגת לפי מרחק.",
       "confidence": "low",
-      "notes": "Split-screen PSA; no place, date, model or medical outcome in evidence.",
+      "notes": "Split-screen PSA; no place, date, model or medical outcome in evidence. | merged duplicate record: חומרת פגיעה לא ידועה מהתקציר.",
       "autonomy_level": "preprogrammed",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "זרוע/קובוט תעשייתי במחזור עבודה מתוכנת",
@@ -26205,51 +26031,6 @@
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
       "hedonomic_level": "functionality",
-      "perf_relevance": "low"
-    },
-    {
-      "id": "susmita-bw-arm-strikes-worker-fb",
-      "title_he": "זרוע מפילה עובד בצילום אבטחה שחור־לבן",
-      "summary_he": "סרטון הסברה מפוצל מראה CCTV שחור־לבן שבו עובד מתקרב לזרוע גדולה, נפגע ומתמוטט לרצפה.",
-      "robot_type": "industrial_arm",
-      "robot_model": null,
-      "manufacturer": null,
-      "failure_modes": [
-        "human_entry_hazard_zone",
-        "failure_to_stop",
-        "safeguarding_failure"
-      ],
-      "severity": "unknown",
-      "authenticity": "real_unverified",
-      "verification": "unverified",
-      "environment": "factory",
-      "country": null,
-      "incident_date": null,
-      "upload_date": "2026-12-12",
-      "sources": [
-        {
-          "platform": "facebook",
-          "url": "https://www.facebook.com/reel/1492921059467876/",
-          "publisher": "Susmita",
-          "title": "Robot Machine Safety: Never Work Too Close"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "רובוט לא 'רואה' עובד שנכנס למסלולו אלא אם תוכנן לכך; צריך גידור/חיישני נוכחות.",
-      "confidence": "low",
-      "notes": "חומרת פגיעה לא ידועה מהתקציר.",
-      "autonomy_level": "preprogrammed",
-      "autonomy_evidence": "inferred",
-      "autonomy_basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע.",
-      "hog_failure_classes": [
-        "interaction_human_error",
-        "technical_software_design",
-        "interaction_environment"
-      ],
-      "hog_primary_class": "interaction_human_error",
-      "hog_functional_severity": "non_critical",
-      "hog_social_severity": "non_critical",
-      "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
     {

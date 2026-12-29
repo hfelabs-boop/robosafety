@@ -53,6 +53,12 @@ ALIASES = {
  "fb-white-arm-yellow-fence-worker-collapse": ["ig-white-arm-cell-worker-enters-irm","thai-white-arm-restricted-entry-2024-fb"],
  "china-factory-humanoid-crane-flail": ["tj-clark-black-arm-technicians-fb"],
  "haiti-armed-robot-dog-disputed": ["haiti-armed-dogs-news-reaction"],
+ "tt-delivery-robot-broken-sidewalk": ["tiktok-delivery-robot-broken-sidewalk"],
+ "fb-hikvision-robot-arm-anti-collision-animation": ["hikvision-arm-collision-camera-animation-fb"],
+ "hikvision-agv-lidar-navigation-demo-fb": ["ig-hikvision-lidar-agv-demo"],
+ "lnc-robot-collision-detection-retreat-demo-fb": ["ig-lnc-robot-collision-detection"],
+ "unitree-g1-remote-takeover-39c3": ["g1-remote-takeover-camera-speaker-2025"],
+ "fb-conveyor-arm-throws-worker-bw": ["susmita-bw-arm-strikes-worker-fb"],
  "humanoid-slap-boy-shaanxi": ["shaanxi-unitree-dance-slap-child","unitree-dance-slap-child-china-2026"],
 }
 
