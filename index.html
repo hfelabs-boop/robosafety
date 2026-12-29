@@ -70,8 +70,12 @@
   <p id="generated"></p>
 </footer>
 
-<nav class="bottomnav" aria-label="ניווט מובייל">
-  <a href="#top">בית</a><a href="#controls">חיפוש</a><button id="bottom-filter-btn" type="button">סינון</button><a href="#grid">אירועים</a><a href="#top" id="to-top">למעלה ↑</a>
+<nav class="bottomnav appbar" aria-label="ניווט אפליקציה">
+  <a href="#top" data-nav="top"><span>בית</span></a>
+  <a href="#grid" data-nav="grid"><span>אירועים</span></a>
+  <button id="bottom-filter-btn" type="button" data-nav="controls" class="appbar-main"><span>סינון</span></button>
+  <a href="#charts" data-nav="charts"><span>נתונים</span></a>
+  <a href="#controls" data-nav="search"><span>חיפוש</span></a>
 </nav>
 <dialog id="detail"></dialog>
 <script src="assets/app.js"></script>

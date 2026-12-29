@@ -219,14 +219,24 @@ document.querySelectorAll("#nav-filter-btn,#bottom-filter-btn").forEach(b=>b.add
 
 (function(){
   const navIcon=(sel,name)=>{const el=document.querySelector(sel);if(el)el.insertAdjacentHTML("afterbegin",icon(name,"ic nav-ic"));};
-  navIcon('.bottomnav a[href="#top"]',"home");
-  navIcon('.bottomnav a[href="#controls"]',"search");
+  navIcon('[data-nav="top"]',"home");
+  navIcon('[data-nav="grid"]',"grid");
   navIcon('#bottom-filter-btn',"filter");
-  navIcon('.bottomnav a[href="#grid"]',"grid");
-  navIcon('#to-top',"up");
+  navIcon('[data-nav="charts"]',"autonomy");
+  navIcon('[data-nav="search"]',"search");
   navIcon('#nav-filter-btn',"filter");
   const quickIcons={real:"real",harm:"harm",humanoid:"humanoid",amr:"amr_agv",reset:"up"};
   document.querySelectorAll("[data-quick]").forEach(b=>b.insertAdjacentHTML("afterbegin",icon(quickIcons[b.dataset.quick]||"filter")));
   const labelIcons={"f-robot":"humanoid","f-failure":"warn","f-auth":"real","f-severity":"fatal","f-verification":"check","f-autonomy":"autonomy","f-hfe":"grid","f-platform":"play","f-sort":"filter"};
   for(const [id,name] of Object.entries(labelIcons)){const sel=document.getElementById(id);const lab=sel&&sel.closest("label");if(lab)lab.insertAdjacentHTML("afterbegin",icon(name,"ic label-ic"));}
+})();
+
+// app-bar active state
+(function(){
+  const items=[...document.querySelectorAll(".appbar [data-nav]")];
+  const setActive=id=>items.forEach(el=>el.classList.toggle("active",el.dataset.nav===id||(id==="controls"&&el.dataset.nav==="search")));
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)setActive(e.target.id);});},{rootMargin:"-30% 0px -60% 0px"});
+  ["top","controls","charts","grid"].forEach(id=>{const el=document.getElementById(id);if(el)obs.observe(el);});
+  items.forEach(el=>el.addEventListener("click",()=>setActive(el.dataset.nav)));
+  setActive("top");
 })();

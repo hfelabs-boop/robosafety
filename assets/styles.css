@@ -128,3 +128,14 @@ html{scroll-behavior:smooth;scroll-padding-top:64px}
 #nav-filter-btn .nav-ic{display:inline-block;margin:0 0 0 4px;vertical-align:-4px}
 .play-ic{width:24px;height:24px;margin:0}
 .thumb .play{padding:0}
+
+/* app-style bottom bar */
+@media(max-width:760px){
+  .bottomnav.appbar{display:flex;align-items:stretch;gap:2px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:rgba(18,23,31,.97);border-top:1px solid var(--border);box-shadow:0 -8px 28px rgba(0,0,0,.45)}
+  .appbar a,.appbar button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:var(--muted);text-decoration:none;background:none;border:0;border-radius:12px;font-size:.74rem;font-weight:600;padding:7px 2px;min-height:52px;cursor:pointer;font-family:inherit}
+  .appbar .nav-ic{width:22px;height:22px;margin:0}
+  .appbar a.active,.appbar button.active{color:var(--accent);background:rgba(240,136,62,.12)}
+  .appbar .appbar-main{color:#111;background:var(--accent);border-radius:16px;margin:-14px 4px 0;min-height:58px;box-shadow:0 8px 20px rgba(240,136,62,.35)}
+  .appbar .appbar-main.active{color:#111;background:var(--accent)}
+  main{padding-bottom:110px}
+}
