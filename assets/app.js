@@ -87,6 +87,9 @@ function renderCharts(){
     return `<div class="chart"><h3>${title}</h3>${rows.map(([v,n])=>`<button type="button" class="bar-row bar-btn" data-chart-group="${group}" data-value="${esc(v)}" title="סנן לפי ${esc(label(group,v))}"><span>${esc(label(group,v))}</span><div class="bar"><i style="width:${Math.round(n/max*100)}%"></i></div><span>${n}</span></button>`).join("")}</div>`;
   }).join("");
 }
+
+const SYN={"ילד":["ילד","פעוט","child","kid","toddler"],"פעוט":["פעוט","ילד","toddler"],"אש":["אש","שריפה","fire","burn"],"שריפה":["שריפה","אש","fire"],"נפל":["נפל","נפילה","קרס","fall","collapse"],"נפילה":["נפילה","נפל","fall"],"התנגש":["התנגש","פגע","collision","hit","crash"],"פגע":["פגע","התנגש","hit"],"מת":["מת","נהרג","קטלני","fatal","death","killed"],"נהרג":["נהרג","מת","קטלני","fatal"],"מחסן":["מחסן","warehouse"],"מפעל":["מפעל","factory","industrial"],"זרוע":["זרוע","arm"],"כלב":["כלב","quadruped","dog"],"משלוח":["משלוח","delivery"],"אבטחה":["אבטחה","security","patrol"],"צבא":["צבא","military","צבאי"],"רחפן":["רחפן","drone","uav"],"סוללה":["סוללה","battery"],"עצירה":["עצירה","stop"],"כיסא":["כיסא גלגלים","wheelchair"],"גלגלים":["כיסא גלגלים","wheelchair"]};
+function expandQ(q){const terms=q.toLowerCase().split(/\s+/).filter(Boolean);return terms.map(t=>SYN[t]||[t]);}
 function filtered(){
   const q=$("#q").value.trim().toLowerCase();
   const f={robot:$("#f-robot").value,failure:$("#f-failure").value,auth:$("#f-auth").value,sev:$("#f-severity").value,ver:$("#f-verification").value,plat:$("#f-platform").value,hfe:$("#f-hfe").value,aut:$("#f-autonomy").value,hog:$("#f-hog").value,hed:$("#f-hedonomic").value,perf:$("#f-perf").value};
@@ -103,7 +106,7 @@ function filtered(){
     if(f.hog&&!(e.hog_failure_classes||[]).includes(f.hog))return false;
     if(f.hed&&e.hedonomic_level!==f.hed)return false;
     if(f.perf&&e.perf_relevance!==f.perf)return false;
-    if(q){const hay=[e.title_he,e.summary_he,e.robot_model,e.manufacturer,e.country,e.lesson_he,label("robot_type",e.robot_type),...(e.failure_modes||[]).map(v=>label("failure_modes",v)),...(e.sources||[]).map(s=>s.publisher+" "+s.title)].join(" ").toLowerCase();if(!hay.includes(q))return false;}
+    if(q){const hay=[e.title_he,e.summary_he,e.robot_model,e.manufacturer,e.country,e.lesson_he,label("robot_type",e.robot_type),...(e.failure_modes||[]).map(v=>label("failure_modes",v)),...(e.sources||[]).map(s=>s.publisher+" "+s.title)].join(" ").toLowerCase();if(!expandQ(q).every(alts=>alts.some(t=>hay.includes(t.toLowerCase()))))return false;}
     return true;
   });
   const sort=$("#f-sort").value;
@@ -184,7 +187,7 @@ function openDetail(id){
    ["סביבה",label("environment",e.environment)],["מדינה",e.country||"לא ידועה"],["תאריך אירוע",e.incident_date||"לא ידוע"],
    ["ביטחון בסיווג",e.confidence||"—"],["רמת אוטונומיה",(AUTONOMY_LABELS[e.autonomy_level]||e.autonomy_level||"—")+(e.autonomy_evidence?` (${e.autonomy_evidence})`:"")]];
   $("#detail").innerHTML=`<div class="detail-body">
-    <button class="close" onclick="document.querySelector('#detail').close()" aria-label="סגירה">✕</button>
+    <button class="close" onclick="document.querySelector('#detail').close();history.replaceState(null,'',location.pathname)" aria-label="סגירה">✕</button><button class="share-btn" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='הקישור הועתק ✓'">העתק קישור לאירוע</button>
     <div class="badges"><button type="button" class="badge sev-${esc(e.severity)}" data-filter="f-severity" data-value="${esc(e.severity)}" title="סנן לפי חומרה זו">${icon(SEV_ICON[e.severity]||"warn")}${esc(label("severity",e.severity))}</button><button type="button" class="badge auth-${esc(e.authenticity)}" data-filter="f-auth" data-value="${esc(e.authenticity)}" title="סנן לפי אותנטיות זו">${icon(AUTH_ICON[e.authenticity]||"real")}${esc(label("authenticity",e.authenticity))}</button></div>
     <h2>${esc(e.title_he)}</h2><p>${esc(e.summary_he)}</p>
     ${embedHtml(e)}
@@ -197,7 +200,7 @@ function openDetail(id){
     <ul class="src-list">${(e.sources||[]).map(s=>`<li>[${esc(s.platform)}] <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.publisher||s.url)}</a>${s.publisher?` — ${esc(s.publisher)}`:""}</li>`).join("")}</ul>
     ${(e.corroboration_urls||[]).length?`<h3>מקורות מאמתים</h3><ul class="src-list">${e.corroboration_urls.map(u=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join("")}</ul>`:""}
   </div>`;
-  $("#detail").showModal();wirePlayer(e);
+  history.replaceState(null,"","#event="+encodeURIComponent(e.id));$("#detail").showModal();wirePlayer(e);
 }
 async function init(){
   const res=await fetch("data/incidents.json");const doc=await res.json();
@@ -319,3 +322,5 @@ function srcAspect(src){
   if(src.platform==="tiktok"||src.platform==="instagram")return "tall";
   return "wide";
 }
+
+window.addEventListener("load",()=>{const m=location.hash.match(/#event=([^&]+)/);if(m)setTimeout(()=>openDetail(decodeURIComponent(m[1])),600);});
