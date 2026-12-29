@@ -1,0 +1,1281 @@
+[
+  {
+    "id": "ukraine-armed-robot-dog-fence-2026",
+    "title_he": "כלב רובוט קרבי אוקראיני נתקע בגדר ונהרס ב־FPV",
+    "summary_he": "UGV זחלני הוריד כלב רובוט חמוש בחזית; הוא מעד על גדר שבורה, לא הצליח לקום, ונהרס בידי רחפן FPV רוסי.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "balance_fall",
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": "Ukraine",
+    "incident_date": "2026-12-25",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1541614447813095/",
+        "publisher": "Armor Military Hardware 92",
+        "title": "Ukrainian combat robot dog tripped over broken fence"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1215320874550778/",
+        "publisher": "WarTech Daily",
+        "title": "Ukrainian robot dog failure"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1005745185653129/",
+        "publisher": "War today",
+        "title": "Combat robot dog stopped by fence"
+      }
+    ],
+    "corroboration_urls": [
+      "https://sundayguardianlive.com/world/watch-ukrainian-soldier-sends-robotic-war-dog-to-the-frontline-but-what-happens-next-is-a-chilling-glimpse-into-future-of-warfare-341163/",
+      "https://en.topcor.ru/76588-opublikovany-kadry-unichtozhenija-robopsa-vsu-na-fronte.html"
+    ],
+    "lesson_he": "רגליים אינן ערובה לעבירות: מכשול נמוך ושיקום־עצמי כושל משאירים פלטפורמה חשופה.",
+    "confidence": "medium",
+    "notes": "כשל ניידות אמיתי בלחימה, לא שימוש כמתוכנן. חימוש משוער בלבד לפי הסרטונים."
+  },
+  {
+    "id": "phalanx-jarrett-missouri-1991",
+    "title_he": "Phalanx אוטומטי ירה על אוניית קרב ידידותית (1991)",
+    "summary_he": "במלחמת המפרץ ננעל Phalanx של USS Jarrett במצב אוטומטי על ענן המוץ של USS Missouri וירה; ארבעה פגזי 20 מ\"מ פגעו במיזורי.",
+    "robot_type": "military_robot",
+    "robot_model": "Phalanx CIWS Mk 15",
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "software_control_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "confirmed",
+    "environment": "other",
+    "country": "Iraq (Persian Gulf)",
+    "incident_date": "1991-02-25",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/4cNrNMfqt8o",
+        "publisher": "unknown",
+        "title": "Phalanx Shot Its Own Battleship"
+      }
+    ],
+    "corroboration_urls": [
+      "https://thewaratlas.com/en/phalanx-ciws/",
+      "http://billgx.com/2019/10/autonomous-friendly-fire/"
+    ],
+    "lesson_he": "מערכת אוטונומית בלי זיהוי עמית/טורף עלולה לטעות באמצעי הטעיה של כוחותיה.",
+    "confidence": "high",
+    "notes": "אש ידידותית של מערכת נשק אוטונומית; הסרטון הוא שחזור/לקט, לא צילום האירוע. אירועי Phalanx נוספים (Antrim 1983, Iwo Jima 1989, Yugiri 1996, Lake Erie 1994) מתועדים בכתב בלבד כאן."
+  },
+  {
+    "id": "spot-roscoe-shot-barnstable-2024",
+    "title_he": "חשוד ירה בכלב המשטרתי Roscoe והשבית אותו",
+    "summary_he": "Spot של יחידת החבלה במסצ'וסטס הופל פעמיים ונורה שלוש פעמים בידי חשוד מבוצר; התקשורת נותקה.",
+    "robot_type": "security_robot",
+    "robot_model": "Spot (Roscoe)",
+    "manufacturer": "Boston Dynamics",
+    "failure_modes": [
+      "communication_failure",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "other",
+    "country": "United States",
+    "incident_date": "2024-03-06",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/embed/jEYRLeJDc1I",
+        "publisher": "Associated Press (via Police1)",
+        "title": "Robotic police dog shot multiple times"
+      }
+    ],
+    "corroboration_urls": [
+      "https://www.police1.com/police-products/police-technology/robots/robotic-police-dog-shot-multiple-times-credited-with-avoiding-potential-bloodshed"
+    ],
+    "lesson_he": "רובוט נכנס ראשון סופג סיכון במקום שוטרים, אבל אובדן תקשורת מסיים את המשימה.",
+    "confidence": "high",
+    "notes": "לא כשל רובוט: פגיעה מכוונת בידי חשוד. לפי Boston Dynamics, הפעם הראשונה ש־Spot נורה."
+  },
+  {
+    "id": "elizabeth-nj-bomb-robot-explosion-2016",
+    "title_he": "מטען התפוצץ בזמן נטרול בידי רובוט חבלה בניו ג'רזי",
+    "summary_he": "מכשיר חשוד בפח אשפה ליד תחנת רכבת באליזבת התפוצץ כשיחידת החבלה ניסתה לנטרלו ברובוט.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "object_handling_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": "2016-09-19",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=fa4Fmu4UpAk",
+        "publisher": "Associated Press",
+        "title": "Raw: Video of Elizabeth, New Jersey Explosion"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הרובוט מרחיק אדם מהמטען, אך מניפולציה עצמה עלולה להפעיל אותו.",
+    "confidence": "medium",
+    "notes": "פיצוץ במהלך נטרול; לא ברור מהסרטון אם הרובוט גרם להפעלה או המטען היה מתוזמן."
+  },
+  {
+    "id": "eod-robot-failed-retrieval-2011",
+    "title_he": "רובוט חבלה כשל, טכנאי נכנס ונהרג בפיצוץ",
+    "summary_he": "סיפור משפחתי: רובוט EOD כשל במשימה באפגניסטן בקיץ 2011, האב התנדב לחלצו ומטען התפוצץ.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "mechanical_failure",
+      "communication_failure"
+    ],
+    "severity": "fatal",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "other",
+    "country": "Afghanistan",
+    "incident_date": "2011",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=gRoH3gd1q-8",
+        "publisher": "unknown",
+        "title": "My Dad Was A War Hero"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כשל רובוט בשטח מחזיר את האדם בדיוק לאזור שהרובוט נועד להרחיקו ממנו; צריך נוהל חילוץ מרחוק.",
+    "confidence": "low",
+    "notes": "עדות משפחתית בסרטון, בלי זיהוי יחידה/דגם/תחקיר רשמי במקור."
+  },
+  {
+    "id": "pattani-eod-officer-injured",
+    "title_he": "קצין חבלה נפצע בפיצוץ מטען בתחנת דלק בפטאני",
+    "summary_he": "מטען שהוסתר בשירותי תחנת PTT התפוצץ במהלך נטרול ופצע קצין EOD.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "object_handling_failure",
+      "perception_failure"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "Thailand",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=xGLJbRywIvA",
+        "publisher": "unknown",
+        "title": "Bombing at Gas Station in Pattani City Center, 1 EOD Officer Injured"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=EaRuODI0ESs",
+        "publisher": "unknown",
+        "title": "Explosion at gas station in downtown Pattani, EOD officer injured"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ריבוי מטענים באתר אחד מחייב סריקה מחודשת לפני כל נטרול.",
+    "confidence": "low",
+    "notes": "לא ברור אם רובוט היה מעורב ישירות; מסומן כהקשר EOD, ביטחון נמוך."
+  },
+  {
+    "id": "china-cqb-armed-robot-dog-exercise",
+    "title_he": "כלב רובוט חמוש מוביל טיהור חדר בתרגיל סיני",
+    "summary_he": "סרטוני תרגיל לוחמה בשטח בנוי: כלב רובוט עם רובה נכנס ראשון לחדר, חיילים בעקבותיו.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1502984174733170/",
+        "publisher": "Kinetic Concepts",
+        "title": "The Future of CQB"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1548774719900779/",
+        "publisher": "HandleitGrips",
+        "title": "Robot dog room clearing"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1179355354151852/",
+        "publisher": "SOFREP",
+        "title": "Military training with robot dog"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DcoXjjusnC-/",
+        "publisher": "robotics",
+        "title": "China's Armed Robot Dogs Are Training for Urban Warfare"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Dbau_3DhNwQ/",
+        "publisher": "_aurex.ai",
+        "title": "China armed robot dogs exercise"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWlnNCbCHKT/",
+        "publisher": "widowmaker308",
+        "title": "CQB 2026"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כניסה ראשונה של רובוט חמוש לחדר עם חיילים צמודים מחייבת משמעת קני־ירי וזיהוי הדדי.",
+    "confidence": "medium",
+    "notes": "הדגמה/תרגיל, לא כשל. ייתכן שאותו צילום תרגיל מופץ מחדש בכמה חשבונות."
+  },
+  {
+    "id": "crw20-combat-wolf-demo",
+    "title_he": "CRW20 Combat Wolf: הדגמת כלב קרבי סיני",
+    "summary_he": "כלב רובוט 33 ק\"ג עם רובה מטפס מדרגות ומוצג כפלטפורמת קרב.",
+    "robot_type": "military_robot",
+    "robot_model": "CRW20 Combat Wolf",
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DaM2mn1PSFF/",
+        "publisher": "sentinel.arms.international",
+        "title": "CRW20 Combat Wolves"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1387254416296984/",
+        "publisher": "The Combat Post",
+        "title": "China CRW20 Combat Wolf"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמות שיווקיות אינן מוכיחות שרידות, תקשורת או בטיחות אש בשטח.",
+    "confidence": "medium",
+    "notes": "הדגמת יצרן/שיווק, בלי כשל נראה."
+  },
+  {
+    "id": "sarbot-turkish-armed-dog-demo",
+    "title_he": "SARBOT: הדגמת כלב רובוט חמוש טורקי",
+    "summary_he": "סרטון קידום לכלב הרובוט SARBOT של SARSILMAZ בסביבה תעשייתית.",
+    "robot_type": "military_robot",
+    "robot_model": "SARBOT",
+    "manufacturer": "SARSILMAZ",
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "Turkey",
+    "incident_date": "2025-06-27",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/fossbytes/videos/24050028524651230/",
+        "publisher": "Fossbytes",
+        "title": "SARBOT robot dog"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פרסום מוצר אינו ראיה לבטיחות תפעולית.",
+    "confidence": "medium",
+    "notes": "הדגמה שיווקית."
+  },
+  {
+    "id": "legion-m1000-armed-dog-cctv",
+    "title_he": "Legion M-1000: כלב רובוט חמוש בהדגמת CCTV",
+    "summary_he": "הפקת CCTV מציגה כלב רובוט עם מקלע מותקן.",
+    "robot_type": "military_robot",
+    "robot_model": "Legion M-1000",
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2025-11-20",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2233596690475395/",
+        "publisher": "CCTV",
+        "title": "Legion M-1000 armed robotic dog"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תצוגת יכולת רשמית מסתירה שיעורי כשל, תקשורת ותחזוקה.",
+    "confidence": "medium",
+    "notes": "הדגמה רשמית/שיווקית."
+  },
+  {
+    "id": "taiwan-ghost-robotics-patrol-dogs",
+    "title_he": "טאיוואן מציגה כלבי סיור של Ghost Robotics",
+    "summary_he": "יצרנית נשק ממשלתית בטאיפיי הציגה שלוש גרסאות כלב סיור, כולל מעקב.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": "Ghost Robotics",
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "Taiwan",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/990946603340772/",
+        "publisher": "Will Ripley",
+        "title": "Taiwan robot patrol dogs"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DZHVAY8P2BZ/",
+        "publisher": "willripleycnn",
+        "title": "Taiwan robot patrol dogs"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אירוע תקשורת עם רובוטי סיור ליד קהל מחייב הפרדה ובקרת מפעיל.",
+    "confidence": "medium",
+    "notes": "אירוע מדיה/הדגמה."
+  },
+  {
+    "id": "usaf-ghost-dog-testing",
+    "title_he": "Ghost Dog בבדיקות חיל האוויר האמריקאי",
+    "summary_he": "כלב רובוט חצי־אוטונומי נבדק לסיור בסיסים.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": "Ghost Robotics",
+    "failure_modes": [
+      "supervision_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/3140808112977271/",
+        "publisher": "Sam Eckholm",
+        "title": "Ghost Dog US Air Force"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סיור בסיס אוטונומי דורש כללי עצירה מול בני אדם ורכב.",
+    "confidence": "medium",
+    "notes": "בדיקה/הדגמה, בלי כשל."
+  },
+  {
+    "id": "boston-police-robot-dog-standoff",
+    "title_he": "כלב משטרתי מתקרב לרכב חשוד ליד בוסטון",
+    "summary_he": "כלב רובוט משטרתי צועד על כביש ודשא לעבר טנדר מוקף ניידות בעימות.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "communication_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DaaDpdROus7/",
+        "publisher": "popular.front",
+        "title": "Police robot dog standoff near Boston"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גישה מרחוק מפחיתה חשיפת שוטרים, בתנאי שהתקשורת והשליטה יציבות.",
+    "confidence": "medium",
+    "notes": "שימוש מבצעי כמתוכנן, בלי כשל נראה."
+  },
+  {
+    "id": "austin-apd-bomb-dog",
+    "title_he": "משטרת אוסטין מפעילה כלב חבלה בבית חשוד בירי",
+    "summary_he": "כלב רובוט שחור מתקרב לבית חשוד בירי בשכונת מגורים.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DVXI_MRFAsj/",
+        "publisher": "statesman",
+        "title": "APD deploys robotic bomb dog"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הפעלה בשכונה מחייבת בידוד שכנים ונתיב נסיגה לרובוט.",
+    "confidence": "medium",
+    "notes": "שימוש מבצעי כמתוכנן."
+  },
+  {
+    "id": "rialto-police-spot-sidewalk",
+    "title_he": "Spot של משטרת ריאלטו על מדרכה בזירת אירוע",
+    "summary_he": "כלב רובוט עומד על מדרכה בין כלי רכב בזירת משטרה.",
+    "robot_type": "security_robot",
+    "robot_model": "Spot",
+    "manufacturer": "Boston Dynamics",
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DdUMSSxAI5I/",
+        "publisher": "inlandempirepages",
+        "title": "Rialto Police robot dog"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נוכחות רובוט במרחב ציבורי בלי הסבר עלולה להסלים מפגש.",
+    "confidence": "low",
+    "notes": "צילום עובר אורח; נסיבות לא מאומתות."
+  },
+  {
+    "id": "wa-police-bomb-squad-training",
+    "title_he": "אימון יחידת חבלה של משטרת מערב אוסטרליה",
+    "summary_he": "אימון לילה רטוב של יחידת חבלה עם רובוט.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "Australia",
+    "incident_date": "2025-03-20",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DHZs6TQRFdm/",
+        "publisher": "wa_police",
+        "title": "Bomb squad training exercise"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אימון בתנאי לילה/רטיבות חושף מגבלות אחיזה ותקשורת לפני אירוע אמת.",
+    "confidence": "medium",
+    "notes": "אימון רשמי."
+  },
+  {
+    "id": "asylon-security-dog-demo",
+    "title_he": "כלב אבטחה Asylon בהדגמה מול חיילים",
+    "summary_he": "כלב רובוט מסומן SECURITY ו־ASYLON מוצג בתוך מבנה לאנשי צבא.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": "Asylon",
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/shwenyarthaung/videos/1092473912513929/",
+        "publisher": "မေယ မုံ",
+        "title": "Asylon security robot dog demo"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שילוט DO NOT TOUCH אינו תחליף להפרדה פיזית מהקהל.",
+    "confidence": "low",
+    "notes": "הדגמה; מיקום/תאריך לא מאומתים."
+  },
+  {
+    "id": "sapphire-armed-dog-range",
+    "title_he": "כלב רובוט יורה רובה במטווח סגור",
+    "summary_he": "כלב ירוק עם רובה על הגב יורה שוב ושוב במטווח פנימי.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "supervision_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DaZuRhWMwnP/",
+        "publisher": "s_sapphire_robotics",
+        "title": "Armed robot dog firing range"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2258306881669025/",
+        "publisher": "Black Gun Owners Association",
+        "title": "Robot dog rifle range"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רתע וקפיצת קנה על פלטפורמה רגלית מחייבים בקרת יציבות ונעילת ירי.",
+    "confidence": "medium",
+    "notes": "ירי מבוקר בהדגמה; כנראה אותו צילום בשני חשבונות."
+  },
+  {
+    "id": "armed-dog-snow-range",
+    "title_he": "כלב רובוט חמוש במטווח שלג",
+    "summary_he": "כלב צבאי עם רובה פועל במטווח פתוח עם גבעות מושלגות.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1407494807223777/",
+        "publisher": "Blake Webber",
+        "title": "Military robot dog rifle range"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שלג וקור פוגעים באחיזה, בסוללה ובחיישנים.",
+    "confidence": "low",
+    "notes": "הדגמה/לקט עם קריינות AI; מקור ראשוני לא ידוע."
+  },
+  {
+    "id": "armed-dogs-parade-flatbed",
+    "title_he": "כלבי רובוט חמושים על משטח במצעד/הדגמה",
+    "summary_he": "כמה כלבי רובוט עם מקלעים על משטח צבאי ירוק.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/25677960625195386/",
+        "publisher": "Jake vs the state",
+        "title": "Armed robot dogs parade"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הובלת נשק טעון על רובוט ליד קהל מחייבת נטרול מאומת.",
+    "confidence": "low",
+    "notes": "פרשנות על צילום; מדינה/אירוע לא מאומתים."
+  },
+  {
+    "id": "tracked-ugv-hmg-demo",
+    "title_he": "UGV זחלני עם מקלע כבד בהדגמת שדה",
+    "summary_he": "רובוט זחלני חמוש במקלע כבד מוצג מזוויות שונות בשדה.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/968580442536567/",
+        "publisher": "Military Mechanics",
+        "title": "Tracked UGV heavy machine gun demo"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מקלע כבד על שלדה קלה: רתע עלול לשנות כיוון קנה בין צרורות.",
+    "confidence": "low",
+    "notes": "הדגמה טכנית; יצרן/מקום לא ידועים."
+  },
+  {
+    "id": "atw4-impact-robotics-demo",
+    "title_he": "ATW-4: הדגמת רובוט צבאי ארבע־רגלי",
+    "summary_he": "רובוט שחור עם כיתוב Model ATW-4 ותאריך 02/09/2025 במיקום מושחר.",
+    "robot_type": "military_robot",
+    "robot_model": "ATW-4",
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/699436516484117/",
+        "publisher": "Astral Infernum Productions",
+        "title": "ATW-4 Impact Robotics"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מיקום מושחר ובלי נתוני ניסוי אי אפשר להעריך בטיחות.",
+    "confidence": "low",
+    "notes": "ייתכן הדמיה/שיווק; לא מאומת."
+  },
+  {
+    "id": "cgi-q025-armed-dog-simulation",
+    "title_he": "סימולציית CGI: כלב Q-0.25 יורה במדבר",
+    "summary_he": "הדמיית CGI של כלב רובוט עם מקלע יורה במטווח מדברי.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2150533722473730/",
+        "publisher": "CGInterlace",
+        "title": "CGI Q-0.25 robot dog"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סימולציה מסומנת מונעת בלבול עם יכולת מוכחת.",
+    "confidence": "high",
+    "notes": "CGI מוצהר בידי היוצר."
+  },
+  {
+    "id": "cgi-cyber-dog-armor-simulation",
+    "title_he": "סימולציית CGI: כלב טקטי בשריון סייבר",
+    "summary_he": "רצף CGI מנקודת מבט כלב מלינואה בשריון טקטי זוהר.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2223396424891767/",
+        "publisher": "Rhubarbes lab",
+        "title": "CGI tactical dog armor"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תוכן סינתטי עלול להיראות כצילום מבצעי בלי סימון ברור.",
+    "confidence": "high",
+    "notes": "CGI."
+  },
+  {
+    "id": "china-armed-dog-dirt-path",
+    "title_he": "כלב רובוט חמוש סיני על שביל עפר",
+    "summary_he": "כלב לבן עם מקלע שחור צועד בשביל ליד קיר לבנים; כיתוב טוען ניסוי סיני.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWmVMvpEQp2/",
+        "publisher": "polymarket",
+        "title": "China testing robot dogs with mounted guns"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טענת מקור משני בלי הקשר ניסוי אינה ראיה לפריסה.",
+    "confidence": "low",
+    "notes": "צילום קצר, הקשר לא מאומת."
+  },
+  {
+    "id": "armed-dogs-forest-testing",
+    "title_he": "כלבי רובוט חמושים בניסויי יער",
+    "summary_he": "כמה כלבי רובוט חמושים נבדקים בסביבת יער.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DdE0i6NBKDR/",
+        "publisher": "star.ai.media",
+        "title": "Armed robot dogs testing forest"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "יער: הסתרת חיישנים, GPS חלש ותקשורת מקוטעת.",
+    "confidence": "low",
+    "notes": "לקט/הדגמה, מקור ראשוני לא ידוע."
+  },
+  {
+    "id": "mounting-rifle-robot-dog-field",
+    "title_he": "חיילים מתקינים רובה על כלב רובוט בשדה",
+    "summary_he": "חיילים כורעים ליד כלב לבן שוכב ומתקינים רובה סער על גבו.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "supervision_failure",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DfzeKs9OYqn/",
+        "publisher": "popular.front",
+        "title": "Weaponized quadruped demonstration"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DfrPUh0HAvT/",
+        "publisher": "basratv",
+        "title": "Quadruped robot dog rifle demonstration"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "התקנת נשק על רובוט מופעל, כשחיילים בטווח קנה, היא נקודת סיכון קלאסית.",
+    "confidence": "low",
+    "notes": "הדגמה; לא ידוע אם הנשק טעון או הרובוט מופעל."
+  },
+  {
+    "id": "droid-tw127-ukraine-combat",
+    "title_he": "Droid TW-12.7 אוקראיני בלחימה מול עמדה רוסית",
+    "summary_he": "UGV עם מקלע M2 נשלח מרחוק לעבר עמדה רוסית בידי חטיבה 44.",
+    "robot_type": "military_robot",
+    "robot_model": "Droid TW-12.7",
+    "manufacturer": "DevDroid",
+    "failure_modes": [
+      "communication_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "other",
+    "country": "Ukraine",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=FnAEOsSqcSQ",
+        "publisher": "Power Faultlines",
+        "title": "Ukraine Droid TW-12.7"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אש מרחוק מפחיתה חשיפת מפעיל, אך זיהוי מטרה תלוי בווידאו ובקישור.",
+    "confidence": "medium",
+    "notes": "שימוש קרבי כמתוכנן לפי הדיווח, לא כשל בטיחותי; טענות נפגעים לא מאומתות."
+  },
+  {
+    "id": "courier-2-russian-ugv",
+    "title_he": "Courier 2.0 רוסי: לוגיסטיקה ואש תחת איום רחפנים",
+    "summary_he": "UGV זחלני 600 ק\"ג ללוגיסטיקה, תמיכת אש ופינוי; הדיווח מציין אלפי רובוטים רוסיים שנפגעו מרחפנים ב־2026.",
+    "robot_type": "military_robot",
+    "robot_model": "Courier 2.0",
+    "manufacturer": null,
+    "failure_modes": [
+      "communication_failure",
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "other",
+    "country": "Russia",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=I007Oo-ofRo",
+        "publisher": "unknown",
+        "title": "Russian Courier 2.0 UGV"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שרידות מול FPV ולוחמה אלקטרונית היא מגבלת הבטיחות המרכזית של UGV.",
+    "confidence": "low",
+    "notes": "לקט/ניתוח; מספרי פגיעות מהערוץ בלבד."
+  },
+  {
+    "id": "knightscope-girl-mall-encounter",
+    "title_he": "ילדה מתקרבת לרובוט Knightscope בקניון",
+    "summary_he": "ילדה ניגשת לרובוט סיור אוטונומי בקניון.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": "Knightscope",
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "perception_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=1UWhfIEjuis",
+        "publisher": "unknown",
+        "title": "Little girl meets Knightscope security robot patrolling mall"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ילדים מתקרבים לרובוטי סיור; זיהוי ילד נמוך ועצירה רכה קריטיים.",
+    "confidence": "low",
+    "notes": "מפגש בלי פגיעה; מיקום/תאריך לא ידועים."
+  },
+  {
+    "id": "knightscope-toddler-sitdown",
+    "title_he": "פעוט מתיישב מול K5 ומבלבל אותו",
+    "summary_he": "פעוט מתיישב מול רובוט K5 בקניון; הרובוט מתקשה להמשיך.",
+    "robot_type": "security_robot",
+    "robot_model": "K5",
+    "manufacturer": "Knightscope",
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=pwc8_urcnRQ",
+        "publisher": "JoshSemerda",
+        "title": "Mission: Impossible Josh meets Knightscope"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עצירה בטוחה מול פעוט עדיפה על ניסיון עקיפה צמוד.",
+    "confidence": "low",
+    "notes": "סרטון מבוים/משפחתי סביב מפגש אמיתי לכאורה."
+  },
+  {
+    "id": "zaruba-armed-dogs-promo",
+    "title_he": "קידום כלבי רובוט חמושים כנשק עתידי",
+    "summary_he": "סרטון קידום טוען שרובוטים חמושים אינם מפחדים או מתעייפים.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1054728383950501/",
+        "publisher": "Zaruba.Tech",
+        "title": "Armed robotic dogs ultimate weapon"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רטוריקת שיווק מסתירה מגבלות תקשורת, סוללה וזיהוי.",
+    "confidence": "low",
+    "notes": "לקט קידומי."
+  },
+  {
+    "id": "freedom250-robot-dog-public-fair",
+    "title_he": "כלב רובוט צבאי באירוע ציבורי בוושינגטון",
+    "summary_he": "כלב רובוט AI מוצג לקהל ביריד ציבורי על ה־National Mall.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1537011297805643/",
+        "publisher": "Freedom 250",
+        "title": "AI military quadruped Great American State Fair"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DaJdKQkxAzr/",
+        "publisher": "freedom250",
+        "title": "AI robot dogs Great American State Fair"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הצגת פלטפורמה צבאית לקהל מחייבת הפרדה, כיבוי חירום ומפעיל נראה.",
+    "confidence": "medium",
+    "notes": "אירוע ציבורי/הדגמה."
+  },
+  {
+    "id": "armed-dog-dark-corridor-night",
+    "title_he": "כלב רובוט חמוש מוביל חיילים במסדרון חשוך",
+    "summary_he": "צילום לילה: כלב עם מצלמה ונשק צועד במסדרון, חיילים אחריו.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1116024308070814/",
+        "publisher": "Jonathan Choe Journalist",
+        "title": "Robot dog dark corridor soldiers"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בחושך, זיהוי עמית/אויב בידי מפעיל מרוחק הוא נקודת הכשל.",
+    "confidence": "low",
+    "notes": "הקשר/מיקום לא מאומתים; ייתכן אותו צילום שזכה לתגובות רבות."
+  },
+  {
+    "id": "mud-launcher-quadruped",
+    "title_he": "רובוט ארבע־רגלי גדול עם משגר בבוץ",
+    "summary_he": "רובוט מוסווה עם משגר רב־קני צועד בבוץ עמוק באזור אימונים.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1551853456991386/",
+        "publisher": "War Vantage",
+        "title": "Large quadruped mud launcher"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בוץ מעמיס על מפרקים וסוללה ומקטין מרווח יציבות.",
+    "confidence": "low",
+    "notes": "ייתכן צילום מעובד/AI; לא מאומת."
+  },
+  {
+    "id": "world-military-dominion-expo",
+    "title_he": "תערוכת רובוטים צבאיים: כלב חמוש והומנואיד",
+    "summary_he": "לקט תערוכה עם כלב רובוט חמוש והדגמות נוספות.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/30345310088408968/",
+        "publisher": "World Military Dominion",
+        "title": "Military technology exhibition robots"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תערוכות מציגות יכולת בלי נתוני כשל.",
+    "confidence": "low",
+    "notes": "לקט תערוכה."
+  },
+  {
+    "id": "quadruped-rws-grass-demo",
+    "title_he": "כלב רובוט עם עמדת נשק מרוחקת על דשא",
+    "summary_he": "כלב רובוט עם רובה, מצלמה וחיישנים מוצג על דשא.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1441114741094537/",
+        "publisher": "Military Weapons",
+        "title": "Quadruped remote weapon station demo"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ייצוב קנה על גוף רגליים נע הוא תנאי לירי בטוח.",
+    "confidence": "low",
+    "notes": "הדגמה, יצרן לא ידוע."
+  },
+  {
+    "id": "robot-wolf-pack-urban-clearance",
+    "title_he": "להקת Robot Wolf בטיהור עירוני מדומה",
+    "summary_he": "כלבי רובוט וחיילים מטהרים מבנה לא גמור בתרגיל.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "communication_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DZ-RK5CMGSL/",
+        "publisher": "sk_ib17",
+        "title": "Robot Wolf packs urban clearance"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DbZKjPTh-La/",
+        "publisher": "technologybrief",
+        "title": "China military drills robots assault"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "להקה חמושה מכפילה סיכוני זיהוי הדדי ואש צולבת.",
+    "confidence": "low",
+    "notes": "כנראה אותו תרגיל סיני כמו אירוע ה־CQB; נשמר נפרד בגלל מסגור להקה, לבדיקת מיזוג."
+  },
+  {
+    "id": "haiti-armed-dogs-news-reaction",
+    "title_he": "דיווח על כלבי רובוט חמושים בהאיטי (תגובת פודקאסט)",
+    "summary_he": "פאנל מגיב לדיווח על פריסת כלבי רובוט חמושים בהאיטי בידי בוקלה.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "supervision_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "disputed",
+    "environment": "other",
+    "country": "Haiti",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Df0eUUBD3e_/",
+        "publisher": "pbd.podcast",
+        "title": "Bukele armed robot dogs Haiti"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פריסת נשק רובוטי בלי שרשרת פיקוח שקופה היא סיכון ממשל.",
+    "confidence": "low",
+    "notes": "ייתכן כפילות של haiti-armed-robot-dog-disputed הקיים; מקור תגובה בלבד, לבדיקת מיזוג."
+  }
+]

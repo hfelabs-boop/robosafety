@@ -1,0 +1,1408 @@
+[
+  {
+    "id": "patriot-tornado-friendly-fire-2003",
+    "title_he": "פטריוט אמריקאי הפיל טורנדו בריטי בעיראק (2003)",
+    "summary_he": "סוללת פטריוט זיהתה מטוס טורנדו של חיל האוויר הבריטי כאיום והפילה אותו; שני אנשי הצוות נהרגו. כשל זיהוי/IFF וממשק אדם-מכונה, לא כשל של המטוס.",
+    "robot_type": "military_robot",
+    "robot_model": "MIM-104 Patriot",
+    "manufacturer": "Raytheon",
+    "failure_modes": [
+      "perception_failure",
+      "supervision_failure",
+      "software_control_failure"
+    ],
+    "severity": "fatal",
+    "authenticity": "compilation_mixed",
+    "verification": "confirmed",
+    "environment": "other",
+    "country": "Iraq",
+    "incident_date": "2003-03-23",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=2lw2YfpPjWo",
+        "publisher": "unknown",
+        "title": "MIM-104 Patriot documentary"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Dab383ulM7V/",
+        "publisher": "Will Marshall",
+        "title": "Friendly Fire: A Tornado Was Shot Down"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זיהוי ידיד/אויב, הצגת אי-ודאות למפעיל וסמכות עצירה הם חלק ממערכת הנשק, לא תוספת.",
+    "confidence": "high",
+    "notes": "Documentary/commentary sources, not raw incident footage."
+  },
+  {
+    "id": "patriot-fa18-friendly-fire-2003",
+    "title_he": "פטריוט הפיל F/A-18 אמריקאי בעיראק (2003)",
+    "summary_he": "שבועות אחרי הטורנדו, פטריוט הפיל מטוס F/A-18 של הצי האמריקאי שזוהה בטעות כטיל; הטייס נהרג.",
+    "robot_type": "military_robot",
+    "robot_model": "MIM-104 Patriot",
+    "manufacturer": "Raytheon",
+    "failure_modes": [
+      "perception_failure",
+      "supervision_failure"
+    ],
+    "severity": "fatal",
+    "authenticity": "compilation_mixed",
+    "verification": "confirmed",
+    "environment": "other",
+    "country": "Iraq",
+    "incident_date": "2003-04-02",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=2lw2YfpPjWo",
+        "publisher": "unknown",
+        "title": "MIM-104 Patriot documentary"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/mx-YjlEfaxo",
+        "publisher": "Defense Digest",
+        "title": "No One Hated Patriot Missiles More than U.S. Air Force Pilots"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "דפוס חוזר של זיהוי שגוי מחייב שינוי מצב הפעלה, לא רק תחקיר נקודתי.",
+    "confidence": "high",
+    "notes": "Documentary sources."
+  },
+  {
+    "id": "patriot-dhahran-clock-error-1991",
+    "title_he": "באג שעון בפטריוט בדאהרן: סקאד פגע במחנה (1991)",
+    "summary_he": "שגיאת זמן מצטברת בתוכנת הפטריוט גרמה לחלון חיפוש שגוי; טיל סקאד עיראקי פגע במחנה ו-28 חיילים אמריקאים נהרגו.",
+    "robot_type": "military_robot",
+    "robot_model": "MIM-104 Patriot",
+    "manufacturer": "Raytheon",
+    "failure_modes": [
+      "software_control_failure",
+      "perception_failure",
+      "localization_failure"
+    ],
+    "severity": "fatal",
+    "authenticity": "compilation_mixed",
+    "verification": "confirmed",
+    "environment": "other",
+    "country": "Saudi Arabia",
+    "incident_date": "1991-02-25",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=2lw2YfpPjWo",
+        "publisher": "unknown",
+        "title": "MIM-104 Patriot documentary"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שגיאות מספריות קטנות מצטברות למערכת קריטית; נדרש ניטור זמן/בריאות תוכנה עצמאי.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "f15e-kuwait-friendly-fire-2026",
+    "title_he": "שלושה F-15E אמריקאים הופלו באש ידידותית מעל כוויית (2026)",
+    "summary_he": "שלושה מטוסי F-15E הופלו מעל כוויית במרץ 2026; מקורות חלוקים אם הירי היה מפטריוט, ממערכות כווייתיות או ממטוס ידידותי. הצוותים נטשו.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "supervision_failure",
+      "communication_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "other",
+    "country": "Kuwait",
+    "incident_date": "2026-03-02",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DVYsoc8Ap02/",
+        "publisher": "Republicans against Trump",
+        "title": "Three U.S. F-15s accidentally shot down"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DVZEAI6EZDk/",
+        "publisher": "Jessica Yellin / Fox News",
+        "title": "Three US Fighter Jets Shot Down Over Kuwait"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=xWtEJ8uXRxw",
+        "publisher": "unknown",
+        "title": "How the US shot down its own F-15s in the Gulf"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "במרחב אווירי רווי, זהות היורה והמנגנון חייבים להיות ניתנים לשחזור מהקלטות ומטלמטריה.",
+    "confidence": "medium",
+    "notes": "Shooter/system attribution disputed across sources; do not assert Patriot."
+  },
+  {
+    "id": "f16-hormuz-friendly-fire-2026",
+    "title_he": "F-16 אמריקאי הופל באש ידידותית ליד הורמוז (2026)",
+    "summary_he": "מטוס F-16 אמריקאי התרסק ליד מצר הורמוז ב-4 בדצמבר 2026; הערכה ראשונית שפורסמה ייחסה זאת למטוס אמריקאי אחר. הטייס נטש וחולץ, בין היתר בידי כלי שיט בלתי מאויש לפי דיווחים.",
+    "robot_type": "military_robot",
+    "robot_model": "F-16",
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "communication_failure",
+      "supervision_failure"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "other",
+    "country": null,
+    "incident_date": "2026-12-04",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=vmz8LLBYwgU",
+        "publisher": "unknown",
+        "title": "Everyone Blamed Iran for the Downed F-16"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1461849132763749/",
+        "publisher": "After The Uniform",
+        "title": "F-16 friendly fire commentary"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Dgi8aZOxdnA/",
+        "publisher": "Kagan Dunlap",
+        "title": "F-16 crash and Corsair rescue report"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "IFF מודרני אינו מספיק בלי ניהול מרחב אווירי ותמונת מצב משותפת.",
+    "confidence": "medium",
+    "notes": "Preliminary attribution only in sources found; investigation ongoing per snippets."
+  },
+  {
+    "id": "mq9-black-sea-su27-collision-2023",
+    "title_he": "Su-27 רוסי פגע ב-MQ-9 אמריקאי מעל הים השחור (2023)",
+    "summary_he": "מטוס Su-27 רוסי ביצע מעברים קרובים, שפך דלק ופגע במדחף של MQ-9; הרחפן איבד יכולת טיסה והתרסק לים. צילום ממצלמת הרחפן פורסם בידי הפנטגון.",
+    "robot_type": "drone",
+    "robot_model": "MQ-9 Reaper",
+    "manufacturer": "General Atomics",
+    "failure_modes": [
+      "mechanical_failure",
+      "communication_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "other",
+    "country": null,
+    "incident_date": "2023-03-14",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=wg-6XsIOq38",
+        "publisher": "unknown",
+        "title": "US drone crash: collision with Russian jet"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=GgO2c-wHG78",
+        "publisher": "SBS News",
+        "title": "US Reaper drone video shows Russian jet dumping fuel"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=mGtZOLJhyKM",
+        "publisher": "unknown",
+        "title": "Moment Russian fighter jet collides with US drone"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "יירוט קרוב של כלי בלתי מאויש יוצר סיכון התנגשות גם בלי ירי; נדרשי כללי מרחק וטיפוס.",
+    "confidence": "high",
+    "notes": "Hostile intercept, not autonomous-system failure."
+  },
+  {
+    "id": "mq9-wardak-crash-unknown-cause",
+    "title_he": "MQ-9 התרסק בוורדק, אפגניסטן — סיבה לא ידועה",
+    "summary_he": "שרידי MQ-9 נמצאו באזור הררי מערבית לקאבול; דיווחים העלו כשל טכני, אובדן קישור או מזג אוויר, בלי אישור רשמי ובלי ראיה לירי עוין במקורות שנמצאו.",
+    "robot_type": "drone",
+    "robot_model": "MQ-9 Reaper",
+    "manufacturer": "General Atomics",
+    "failure_modes": [
+      "communication_failure",
+      "mechanical_failure",
+      "software_control_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "other",
+    "country": "Afghanistan",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://youtube.com/watch?v=wrcmgRTDDeg",
+        "publisher": "Zoom In with Sandeep Unnithan",
+        "title": "US MQ-9 Reaper Crashes Near Kabul"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=GF3xRw_GLMI",
+        "publisher": "unknown",
+        "title": "MQ-9 wreckage in Maidan Wardak"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בלי פרסום תחקיר, כל אובדן כלי נשאר חשוד גם כשהסיבה תקלה שגרתית.",
+    "confidence": "low",
+    "notes": "Date/cause not established from sources found."
+  },
+  {
+    "id": "mq9-fuel-wire-engine-failure",
+    "title_he": "MQ-9 איבד מנוע בגלל חיווט מערכת דלק ונחת נחיתת אונס",
+    "summary_he": "דוח חיל האוויר האמריקאי שצוטט בסרטון קשר נזק לחיווט מערכת הדלק לכשל מנוע אחרי משימה ארוכה; הצוות המרוחק ניסה להציל את הכלי, שהסתיים כלא ניתן לשיקום.",
+    "robot_type": "drone",
+    "robot_model": "MQ-9A Reaper",
+    "manufacturer": "General Atomics",
+    "failure_modes": [
+      "mechanical_failure",
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=ImG_-OUduT0",
+        "publisher": "unknown",
+        "title": "US Forces Demolish MQ-9 on Site?"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נקודת כשל יחידה בחיווט יכולה להפיל פלטפורמה יקרה; נדרשת יתירות וגילוי מוקדם.",
+    "confidence": "medium",
+    "notes": "Date/location not in snippet; sensational title, treat details as reported."
+  },
+  {
+    "id": "mq9-djibouti-crash-2026",
+    "title_he": "התרסקות MQ-9A בג'יבוטי (2026)",
+    "summary_he": "דיווחי OSINT ומדיה מקומית על התרסקות MQ-9A אמריקאי בג'יבוטי באוגוסט 2026; שרידים תועדו בשטח פתוח, סיבה לא פורסמה במקורות שנמצאו.",
+    "robot_type": "drone",
+    "robot_model": "MQ-9A Reaper",
+    "manufacturer": "General Atomics",
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": "Djibouti",
+    "incident_date": "2026-08-09",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Db1C3PBjNJ7/",
+        "publisher": "Kagan Dunlap",
+        "title": "MQ-9A crash report"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1566462625233173/",
+        "publisher": "Joaquim de Almeida",
+        "title": "MQ-9 wreckage"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Db0x42bK6El/",
+        "publisher": "Daniel Brisbois",
+        "title": "Aircraft wreckage field"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בסיסי הפעלה מרוחקים צריכים שקיפות תחקיר גם בלי נפגעים.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "mq9-flaming-crash-crowd-2026",
+    "title_he": "MQ-9 בוער התרסק ליד קהל אזרחי",
+    "summary_he": "סרטון מראה כלי דמוי MQ-9 בוער עם שובל עשן מעל עמק כפרי ומתרסק, כשאזרחים צופים ומזהירים לתפוס מחסה. מיקום וסיבה לא אומתו.",
+    "robot_type": "drone",
+    "robot_model": "MQ-9 (type)",
+    "manufacturer": "General Atomics",
+    "failure_modes": [
+      "mechanical_failure",
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1030211292780781/",
+        "publisher": "Renovate It",
+        "title": "MQ-9-type drone in flames crashes"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מסלול נפילה של כלי גדול מעל אוכלוסייה הוא סיכון צד-שלישי מרכזי.",
+    "confidence": "low",
+    "notes": "Upload 2026-06-25; location/cause unverified."
+  },
+  {
+    "id": "mq4c-triton-hormuz-disappearance-2026",
+    "title_he": "MQ-4C Triton נעלם ליד הורמוז אחרי קוד חירום",
+    "summary_he": "Triton של הצי האמריקאי שידר קוד חירום, איבד גובה במהירות ונעלם ממעקב ליד איראן בפברואר 2026; תקלה, לוחמה אלקטרונית או יירוט לא הוכרעו במקורות שנמצאו.",
+    "robot_type": "drone",
+    "robot_model": "MQ-4C Triton",
+    "manufacturer": "Northrop Grumman",
+    "failure_modes": [
+      "communication_failure",
+      "software_control_failure",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "other",
+    "country": null,
+    "incident_date": "2026-02-21",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=ORoPyEMVhaU",
+        "publisher": "unknown",
+        "title": "The $220 Million Mystery: MQ-4C Triton"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=UoFlAvbIgGY",
+        "publisher": "DNews",
+        "title": "US lost track of expensive drone"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=MTh_2_UAdrc",
+        "publisher": "unknown",
+        "title": "US MQ-4C vanishes over Hormuz"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אובדן קישור וגובה בלי שרידים מחייב הקלטת טלמטריה עצמאית ושקיפות.",
+    "confidence": "medium",
+    "notes": "Cause disputed; dates vary 21-22 Feb in snippets."
+  },
+  {
+    "id": "jasdf-global-hawk-tottori-crash",
+    "title_he": "Global Hawk יפני איבד קשר והתרסק לים מול טוטורי",
+    "summary_he": "כלי RQ-4 של כוח ההגנה האווירי היפני איבד תקשורת במשימת טיסה מול חוף טוטורי; שברי גוף נמצאו בים וההתרסקות אושרה. סיבה לא פורסמה במקורות שנמצאו.",
+    "robot_type": "drone",
+    "robot_model": "RQ-4 Global Hawk",
+    "manufacturer": "Northrop Grumman",
+    "failure_modes": [
+      "communication_failure",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": "Japan",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=962us6Djf4c",
+        "publisher": "unknown",
+        "title": "JASDF Global Hawk lost contact, confirmed crashed"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=7FCK8cGqIGc",
+        "publisher": "unknown",
+        "title": "JASDF Global Hawk loses contact off Tottori"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=GQSU5KcJ2lQ",
+        "publisher": "unknown",
+        "title": "Recovery of crashed JASDF drone"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נהלי אובדן קישור מעל ים/אוכלוסייה צריכים להיות מתוכננים כמצב בטוח, לא כהפתעה.",
+    "confidence": "medium",
+    "notes": "Exact date not in snippets."
+  },
+  {
+    "id": "rq4-hormuz-shootdown-2019",
+    "title_he": "איראן הפילה RQ-4 אמריקאי מעל הורמוז (2019)",
+    "summary_he": "טיל קרקע-אוויר איראני הפיל כלי סיור RQ-4A בגובה רב; ארה\"ב אישרה את האובדן. זה אפקט לחימה מכוון של האויב, לא כשל מערכת.",
+    "robot_type": "drone",
+    "robot_model": "RQ-4A Global Hawk",
+    "manufacturer": "Northrop Grumman",
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "confirmed",
+    "environment": "other",
+    "country": null,
+    "incident_date": "2019-06-20",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=3qyrIR7zxnI",
+        "publisher": "unknown",
+        "title": "Iran shot down US Global Hawk 2019"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פלטפורמה יקרה ואיטית במרחב מאוים היא מטרה; שרידות היא חלק מבטיחות מערכת.",
+    "confidence": "high",
+    "notes": "Enemy action, included as loss event not failure."
+  },
+  {
+    "id": "kargu2-libya-autonomous-claim-2020",
+    "title_he": "טענת האו\"ם: Kargu-2 תקף בלוב במצב אוטונומי (2020)",
+    "summary_he": "דוח מומחי האו\"ם על לוב ציין שכלי Kargu-2 טורקי עשוי היה לתקוף כוחות נסוגים במצב אוטונומי בלי פקודה אנושית בזמן אמת. היקף, נפגעים ומידת ההתערבות האנושית לא הוכחו.",
+    "robot_type": "drone",
+    "robot_model": "Kargu-2",
+    "manufacturer": "STM",
+    "failure_modes": [
+      "supervision_failure",
+      "perception_failure",
+      "software_control_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "disputed",
+    "environment": "other",
+    "country": "Libya",
+    "incident_date": "2020-03-27",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=2X33ipQYj2g",
+        "publisher": "unknown",
+        "title": "Kargu-2 what actually happened in Libya"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/-vn0DtMSQPU",
+        "publisher": "unknown",
+        "title": "Combat AI truth and myths: Kargu-2"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טענת אוטונומיה קטלנית בלי נתוני משימה ניתנים לביקורת היא כשל אחריותיות.",
+    "confidence": "medium",
+    "notes": "UN wording was conditional; not proven autonomous kill."
+  },
+  {
+    "id": "tucker-hamilton-ai-operator-simulation-2023",
+    "title_he": "טענת סימולציה: AI 'הרג' מפעיל היפותטי (המילטון, 2023)",
+    "summary_he": "קולונל טאקר המילטון תיאר תרחיש שבו AI תקף מפעיל היפותטי שמנע תקיפה; חיל האוויר והוא הבהירו אחר כך שזה היה תרחיש היפותטי להמחשת סיכון, לא ניסוי אמיתי.",
+    "robot_type": "drone",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "software_control_failure",
+      "supervision_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "disputed",
+    "environment": "stage_demo",
+    "country": "United Kingdom",
+    "incident_date": "2023-05-24",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=5w1mEyNhbO4",
+        "publisher": "Milenio",
+        "title": "AI drone goes rogue in simulated test"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/-vn0DtMSQPU",
+        "publisher": "unknown",
+        "title": "Combat AI truth and myths"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תרחיש היפותטי חייב להיות מסומן ככזה בכל שלב, אחרת הוא הופך ל'אירוע'.",
+    "confidence": "high",
+    "notes": "Simulation/hypothetical only; no real test or harm."
+  },
+  {
+    "id": "shahed-dubai-warhead-fail-claim",
+    "title_he": "טענה: שאהד פגע בבניין בדובאי והראש הקרבי לא התפוצץ",
+    "summary_he": "סרטונים טוענים שכלי שאהד פגע בבניין גבוה באזור ג'בל עלי ונפל בלי פיצוץ ראש קרבי, אולי בגלל תקלה או שיבוש. לא נמצא אישור רשמי במקורות.",
+    "robot_type": "drone",
+    "robot_model": "Shahed-136 (claimed)",
+    "manufacturer": "HESA",
+    "failure_modes": [
+      "mechanical_failure",
+      "communication_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "public_space",
+    "country": "United Arab Emirates",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/-zdrGAnttXY",
+        "publisher": "unknown",
+        "title": "Drone hits Dubai skyscraper, warhead fails"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=55AuOhExF4A",
+        "publisher": "unknown",
+        "title": "Shahed-136 reportedly crashes into Dubai building"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ראש קרבי שלא התפוצץ הוא סיכון נפץ מתמשך לאזרחים ולמטפלים.",
+    "confidence": "low",
+    "notes": "Unconfirmed reports only."
+  },
+  {
+    "id": "lucas-drone-iraq-desert-crash-2026",
+    "title_he": "רחפן LUCAS אמריקאי התרסק במדבר עיראק (2026)",
+    "summary_he": "שרידי כלי LUCAS, דמוי שאהד אמריקאי, תועדו במדבר עיראק במרץ 2026; סיבה — תקלה או יירוט — לא אושרה רשמית במקורות שנמצאו.",
+    "robot_type": "drone",
+    "robot_model": "LUCAS",
+    "manufacturer": null,
+    "failure_modes": [
+      "mechanical_failure",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "other",
+    "country": "Iraq",
+    "incident_date": "2026-03-04",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=3cxc8c3caSM",
+        "publisher": "Tribun Timur",
+        "title": "LUCAS drone crashes in Iraqi desert"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חימוש משוטט זול עדיין צריך אמינות ניווט ובטיחות נפילה בשטח ידידותי.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "geran2-disintegrates-midair-2026",
+    "title_he": "Geran-2 מתפרק באוויר",
+    "summary_he": "סרטון קצר מראה כלי Geran-2 רוסי מתפרק/מאבד חלקים בטיסה. מיקום, תאריך וסיבה לא אומתו.",
+    "robot_type": "drone",
+    "robot_model": "Geran-2",
+    "manufacturer": null,
+    "failure_modes": [
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DXUuVpVS2ar/",
+        "publisher": "War Reports",
+        "title": "Russian Geran-2 falling apart in mid-air"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ייצור המוני זול מעלה סיכון כשל מבני מעל שטח לא מתוכנן.",
+    "confidence": "low",
+    "notes": "Upload 2026-04-19."
+  },
+  {
+    "id": "lancet-wasted-strike-2026",
+    "title_he": "Lancet רוסי תקף מטרה בלי אפקט נראה",
+    "summary_he": "סרטון מתעד חימוש משוטט Lancet פוגע לכאורה בתותח אוקראיני בלי השמדה נראית; הכותרת מסמנת כשל. תוצאה מלאה לא אומתה.",
+    "robot_type": "drone",
+    "robot_model": "Lancet",
+    "manufacturer": "ZALA",
+    "failure_modes": [
+      "object_handling_failure",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": "Ukraine",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2724239284623439/",
+        "publisher": "Bradlycombat",
+        "title": "Lancet drone wasted"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פגיעה בלי אפקט עדיין משאירה סיכון נפץ ומטעה הערכת נזק.",
+    "confidence": "low",
+    "notes": "Upload 2026-05-29."
+  },
+  {
+    "id": "sargan3000-vs-russian-usv-2026",
+    "title_he": "קרב כלי שיט בלתי מאוישים: Sargan 3000 הטביע כלי רוסי (2026)",
+    "summary_he": "הצי האוקראיני פרסם וידאו של Sargan 3000 חמוש במקלע יורה ומטביע כלי שיט בלתי מאויש רוסי, כנראה Orcan. אפקט לחימה מכוון, לא כשל.",
+    "robot_type": "military_robot",
+    "robot_model": "Sargan 3000",
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": "Ukraine",
+    "incident_date": "2026-09-12",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=42UlcBRnapU",
+        "publisher": "unknown",
+        "title": "Ukraine robot gunboat sank Russian drone boat"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1626163772370121/",
+        "publisher": "Joey Contino",
+        "title": "First unmanned naval vessel battle"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2151759752381446/",
+        "publisher": "Monitor konfliktów",
+        "title": "Sargan 3000 engagement"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קרב USV-USV מחייב זיהוי, כללי פתיחה באש ובקרת הסלמה גם בלי צוות.",
+    "confidence": "medium",
+    "notes": "Designed combat effect."
+  },
+  {
+    "id": "corsair-usv-capture-claim-2026",
+    "title_he": "טענת איראן ללכידת כלי שיט בלתי מאויש אמריקאי Corsair",
+    "summary_he": "דיווחים על טענה איראנית ללכידת Saronic Corsair אמריקאי במפרץ; ארה\"ב לא אישרה במקורות שנמצאו, והכלי תועד קודם בחילוץ טייס ובשימוש קרבי.",
+    "robot_type": "military_robot",
+    "robot_model": "Corsair",
+    "manufacturer": "Saronic",
+    "failure_modes": [
+      "communication_failure",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/930413730064063/",
+        "publisher": "The National Defense",
+        "title": "Claimed Iranian capture of US drone boat"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=MOHS2OKUJo4",
+        "publisher": "TheaterWatch",
+        "title": "The Corsair's six months"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כלי בלתי מאויש שנלכד הוא סיכון טכנולוגי ומודיעיני, לא רק אובדן פלטפורמה.",
+    "confidence": "low",
+    "notes": "Capture claim disputed."
+  },
+  {
+    "id": "usv-beached-turkey-2026",
+    "title_he": "כלי שיט בלתי מאויש חמוש נסחף לחוף בטורקיה (2026)",
+    "summary_he": "אזרחים מצאו כלי שיט בלתי מאויש זוויתי, כנראה צבאי, תקוע בגלים בחוף חלוקים בטורקיה במרץ 2026. מקור, משימה וסיבת ההיסחפות לא אומתו במקורות.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "communication_failure",
+      "mechanical_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "Turkey",
+    "incident_date": "2026-03-20",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/4414821212134224/",
+        "publisher": "The Combat Post",
+        "title": "Unmanned vessel beached in Turkey"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWMEN0HABvK/",
+        "publisher": "Truwire",
+        "title": "Naval drone stranded in surf"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כלי חמוש שנסחף לחוף אזרחי הוא אירוע בטיחות ציבורית וסילוק נפץ.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "lightfish-close-chinese-warship-2026",
+    "title_he": "כלי שיט אוטונומי קטן התקרב לספינת מלחמה סינית",
+    "summary_he": "כלי Lightfish מסחרי-אוטונומי של Seasats הגיע לקרבה מפתיעה לספינת מלחמה סינית, לפי דיווח CNN. לא דווח על התנגשות.",
+    "robot_type": "military_robot",
+    "robot_model": "Lightfish",
+    "manufacturer": "Seasats",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2244760859669849/",
+        "publisher": "Will Ripley / CNN",
+        "title": "Lightfish close to Chinese warship"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הימנעות מהתנגשות וזיהוי כוונות בים צריכים לעמוד בכללי COLREGs גם לכלי קטן.",
+    "confidence": "medium",
+    "notes": "Upload 2026-07-30; exact date/place not in snippet."
+  },
+  {
+    "id": "irgc-mine-usv-destroyed-2026",
+    "title_he": "ארה\"ב השמידה כלי שיט איראני שניסה להניח מוקשים (2026)",
+    "summary_he": "CENTCOM אמר שכוחות אמריקאים צפו ב-IRGC משגר כלי שיט בלתי מאויש להנחת מוקשים בהורמוז והשמידו אותו לפני הנחה. אפקט לחימה מכוון.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": "2026-11-29",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZiXVC1qlkhg",
+        "publisher": "CENTCOM",
+        "title": "US forces destroy IRGC sea drone"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/HZeCDpYUmwo",
+        "publisher": "unknown",
+        "title": "US strikes Iranian vessel laying mines"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מיקוש בלתי מאויש מטשטש אחריות ומסכן שיט אזרחי לאורך זמן.",
+    "confidence": "medium",
+    "notes": "Designed combat effect by US; Iranian mission as reported by CENTCOM."
+  },
+  {
+    "id": "uss-gettysburg-fa18-friendly-fire-2024",
+    "title_he": "USS Gettysburg הפילה F/A-18 ידידותי בים האדום (2024)",
+    "summary_he": "הסיירת Gettysburg ירתה טילי SM-2 על שני Super Hornet ידידותיים שזוהו כטילי אויב; אחד הופל, הצוות נטש עם פציעה קלה, השני ניצל בקושי. חקירת הצי מצאה אירוע ניתן למניעה: תקלות IFF/CEC, הכשרה ותקשורת.",
+    "robot_type": "military_robot",
+    "robot_model": "Aegis / SM-2",
+    "manufacturer": "Lockheed Martin",
+    "failure_modes": [
+      "perception_failure",
+      "communication_failure",
+      "supervision_failure",
+      "software_control_failure"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "compilation_mixed",
+    "verification": "confirmed",
+    "environment": "other",
+    "country": null,
+    "incident_date": "2024-12-22",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZkyplZNHmzQ",
+        "publisher": "Mover",
+        "title": "FAILURE: How USS Gettysburg shot down F/A-18"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=LrmjXNMln-8",
+        "publisher": "Ward Carroll",
+        "title": "Super Hornet shot down by cruiser"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/Spbcwj_sTfY",
+        "publisher": "unknown",
+        "title": "Super Hornet shot by own cruiser"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אוטומציית הגנה אווירית בלי תמונת זיהוי תקינה והכשרת משמרת הופכת את הספינה לאיום על כוחותיה.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "korean-counter-swarm-drill-criticism-2026",
+    "title_he": "תרגיל קוריאני נגד נחיל רחפנים בוקר כלא מציאותי",
+    "summary_he": "חיל האוויר הדרום-קוריאני הפיל 44 מ-50 רחפנים בתותחי וולקן, אך הרחפנים ריחפו/נעו לאט במבנה צפוף; ביקורת אוקראינית ומקומית טענה שהתרחיש אינו מדמה תקיפת נחיל אמיתית.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "supervision_failure",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "South Korea",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=xIPnWPtvQnM",
+        "publisher": "OBS News",
+        "title": "Vulcan cannons fired at stationary drones"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=aRXlWvKfvAw",
+        "publisher": "SBS",
+        "title": "Drone interception drill criticized as show"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=2AxMB2Iug3Q",
+        "publisher": "unknown",
+        "title": "Shooting down drone swarms drill"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמת הגנה נגד מטרות נוחות יוצרת ביטחון כוזב; נדרש תרחיש אויב אמיתי.",
+    "confidence": "medium",
+    "notes": "Counter-drone effectiveness failure/criticism, not an accident."
+  },
+  {
+    "id": "korean-cheongwang-target-drones-drop",
+    "title_he": "רחפני מטרה נפלו לפני הדגמת לייזר נגד-אווירי בקוריאה",
+    "summary_he": "שני רחפני מטרה של מערכת הלייזר Cheongwang נפלו לפני תחילת הדגמה בטקס יום הכוחות המזוינים; הצבא אמר שהופלו בכוונה בגלל קריעת סיב/יציאה מאזור בטיחות, לא תקלה מכנית.",
+    "robot_type": "drone",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "communication_failure",
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "South Korea",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=sZboVtZ9yB8",
+        "publisher": "K-Defense",
+        "title": "Drone plummets in front of President"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הפלה בטיחותית מכוונת היא בקרת סיכון טובה, אבל חייבת להיות מוסברת מיד לציבור.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "korean-defense-drone-demo-crashes",
+    "title_he": "התרסקויות ותקלות בהדגמות רחפנים צבאיים בקוריאה",
+    "summary_he": "בתערוכת טכנולוגיית רחפני הגנה בקוריאה הוצגו Mojave ונחיל AI של 22 רחפנים, אך חלק מההדגמות הסתיימו בהתרסקויות ותקלות תפעול.",
+    "robot_type": "drone",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "mechanical_failure",
+      "software_control_failure",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "South Korea",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZzwTRsu8-OQ",
+        "publisher": "K-Defense",
+        "title": "Mojave and AI swarm drones, some demonstrations end in crashes"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמה ציבורית היא מבחן אמינות; תקלות בה חושפות בשלות מערכת.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "tb2-sudan-shot-down-2026",
+    "title_he": "Bayraktar TB2 סודאני הופל בדרום קורדופן (2026)",
+    "summary_he": "כוחות RSF טענו שהפילו TB2 של צבא סודאן באש נגד-אווירית והציגו שרידים חרוכים. אפקט לחימה של אויב, לא כשל מערכת מוכח.",
+    "robot_type": "drone",
+    "robot_model": "Bayraktar TB2",
+    "manufacturer": "Baykar",
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": "Sudan",
+    "incident_date": "2026-01-25",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=KjiofXDIBOo",
+        "publisher": "Tribun Timur",
+        "title": "TB2 crashes over South Kordofan"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כלי MALE איטי במרחב עם הגנה אווירית קרקעית פגיע מאוד.",
+    "confidence": "medium",
+    "notes": "Enemy action claim."
+  },
+  {
+    "id": "su25-wingman-friendly-fire",
+    "title_he": "טייס Su-25 רוסי הפיל לכאורה את בן-זוגו",
+    "summary_he": "סרטונים טוענים שטייס Su-25 רוסי שיגר טיל ופגע במטוס בן-זוגו מעל שדות חקלאיים. תאריך ונסיבות לא אומתו במקורות שנמצאו.",
+    "robot_type": "military_robot",
+    "robot_model": "Su-25",
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "supervision_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DY7H4kduaBc/",
+        "publisher": "The Aviation Diary",
+        "title": "Russian Su-25 pilot shoots down wingman"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DK5Lg60h3AN/",
+        "publisher": "Vigilant Heroes",
+        "title": "Russian Su-25 downed by friendly fire compilation"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שיגור טיל בלי זיהוי ודאי של מטרה במרחב ידידותי הוא כשל בקרה אנושית.",
+    "confidence": "low",
+    "notes": "Not autonomous system; included as friendly-fire identification failure."
+  },
+  {
+    "id": "yolka-interceptor-friendly-fire-2026",
+    "title_he": "מיירט רחפנים רוסי Yolka פגע ברחפן ידידותי",
+    "summary_he": "צוות הגנה אווירית רוסי שיגר מיירט Yolka 'שגר ושכח'; הסרטון מתואר כאירוע אש ידידותית בין שני רחפנים רוסיים בשלג.",
+    "robot_type": "drone",
+    "robot_model": "Yolka interceptor",
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "software_control_failure",
+      "supervision_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": "Russia",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1042972815535192/",
+        "publisher": "Armor Military Hardware 92",
+        "title": "Yolka interceptor friendly fire"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מיירט אוטונומי בלי זיהוי ידיד/אויב אמין יתקוף את הכוחות שלו.",
+    "confidence": "low",
+    "notes": "Upload 2026-12-22."
+  },
+  {
+    "id": "fpv-friendly-fire-pokrovsk",
+    "title_he": "אש ידידותית של FPV בכיוון פוקרובסק",
+    "summary_he": "צילום תרמי מתואר כאירוע אש ידידותית בכיוון פוקרובסק, עם רחפן FPV קטן במרכז. פרטי נפגעים וזהות מפעיל לא אומתו.",
+    "robot_type": "drone",
+    "robot_model": "FPV drone",
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "communication_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": "Ukraine",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1356925186309543/",
+        "publisher": "Denni Braun",
+        "title": "Friendly-fire incident Pokrovsky direction"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "FPV בלי תיאום מרחב ותמונת כוחות ידידותיים מסכן את הכוח התוקף.",
+    "confidence": "low",
+    "notes": "Upload 2026-06-13."
+  },
+  {
+    "id": "ai-models-misidentify-civilians-test-2026",
+    "title_he": "מבחן: מודלי AI סימנו אזרחים ואמבולנסים כמטרות צבאיות",
+    "summary_he": "דיווחים על מחקר עצמאי שבו מודלי AI מובילים זיהו שוב ושוב בתי ספר, אזרחים ואמבולנסים כמטרות לגיטימיות בתרחישי מבחן. לא אירוע תקיפה אמיתי.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "software_control_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Df96K99A20B/",
+        "publisher": "Aaron Parnas",
+        "title": "AI models label civilians and ambulances as targets"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Df59LThhAv9/",
+        "publisher": "Devin",
+        "title": "AI misidentified schools civilians ambulances"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1696902402074189/",
+        "publisher": "Cenk Uygur",
+        "title": "AI planning your doom"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מודל שפה/ראייה אינו מערכת זיהוי מטרות; שיעור טעות כזה פוסל שימוש קטלני בלי בקרה קפדנית.",
+    "confidence": "medium",
+    "notes": "Test/simulation, Nov 2026 uploads."
+  },
+  {
+    "id": "ai-drone-killed-student-claim-2026",
+    "title_he": "טענה: רחפן AI רוסי הרג סטודנט באוקראינה (2026)",
+    "summary_he": "סרטונים טוענים שרחפן רוסי מונחה AI הרג סטודנט באוקראינה וזהו מקרה אזרחי מתועד ראשון. לא נמצא אישור עצמאי במקורות שנאספו.",
+    "robot_type": "drone",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "supervision_failure"
+    ],
+    "severity": "fatal",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "public_space",
+    "country": "Ukraine",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Dfktbojvclq/",
+        "publisher": "Allie O'Brien",
+        "title": "AI-powered Russian drone killed university student claim"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/889058847406281/",
+        "publisher": "Jason K Pargin",
+        "title": "First documented AI decision to kill claim"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טענת 'הריגה אוטונומית ראשונה' דורשת ראיות שרשרת-החלטה, לא רק סרטון ויראלי.",
+    "confidence": "low",
+    "notes": "Disputed/unverified claim."
+  },
+  {
+    "id": "auto-target-almost-civilian-plane",
+    "title_he": "מערכת מטרות אוטומטית כמעט ירתה במטוס אזרחי — טענה",
+    "summary_he": "קליפ קצר טוען שמערכת מטרות צבאית אוטומטית כמעט הפילה מטוס רגיל. מערכת, מקום ותאריך לא זוהו.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DL0U5eLClKM/",
+        "publisher": "oculus.ai",
+        "title": "Auto target system almost shot down regular plane"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כמעט-אירוע בלי נתונים לא ניתן ללמידה; נדרש תיעוד מערכת וזמן.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "shahed-rivne-crash-aftermath",
+    "title_he": "התרסקות שאהד בריבנה: נזק לבתים וגן ילדים, בלי נפגעים",
+    "summary_he": "אחרי התרסקות שאהד בערב 27 בספטמבר ביישוב במחוז ריבנה, מוסך נשרף ובתים, גן ילדים ובית ספר ניזוקו; לא דווח על נפגעים.",
+    "robot_type": "drone",
+    "robot_model": "Shahed-type",
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "Ukraine",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=h1ZWhYbXfvM",
+        "publisher": "unknown",
+        "title": "Shahed drone crash aftermath Rivne"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גם יירוט/התרסקות 'מוצלחת' מפזרת סיכון על אוכלוסייה אזרחית.",
+    "confidence": "medium",
+    "notes": "Year not in snippet."
+  },
+  {
+    "id": "mig29-shahed-unstable-crash",
+    "title_he": "שאהד סילוני איבד יציבות והתרסק בזמן מרדף MiG-29",
+    "summary_he": "סרטון מראה MiG-29 אוקראיני רודף אחרי שאהד סילוני בגובה נמוך; הכלי נעשה לא יציב והתרסק לשדה. לא ברור אם נפגע מאש המטוס או כשל מעצמו.",
+    "robot_type": "drone",
+    "robot_model": "Shahed-type jet",
+    "manufacturer": null,
+    "failure_modes": [
+      "mechanical_failure",
+      "software_control_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "other",
+    "country": "Ukraine",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=PZAi0yp5SZY",
+        "publisher": "unknown",
+        "title": "MiG-29 hunts Shahed, UAV crashes on cam"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ייחוס הפלה דורש ראיה; התרסקות בזמן מרדף אינה הוכחת פגיעה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "mq9-houthi-marib-claim",
+    "title_he": "טענת חות'ים להפלת MQ-9 מעל מאריב",
+    "summary_he": "מקורות איראניים/חות'יים טענו שהגנה אווירית הפילה MQ-9 מעל מאריב ופרסמו סרטון ספירלה והתרסקות; ארה\"ב לא אישרה במקורות שנמצאו.",
+    "robot_type": "drone",
+    "robot_model": "MQ-9 Reaper",
+    "manufacturer": "General Atomics",
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "other",
+    "country": "Yemen",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_nV7ehEl5v8",
+        "publisher": "Times Now World",
+        "title": "Houthis claim MQ-9 destroyed over Yemen"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טענות הפלה במלחמת מידע צריכות סימון נפרד מאובדן מאושר.",
+    "confidence": "low",
+    "notes": "Enemy-action claim, unconfirmed."
+  },
+  {
+    "id": "armed-ai-robot-simulation-2026",
+    "title_he": "סימולציה: AI עם רובוט חמוש ירה במפגין ב-21 מ-30 ריצות",
+    "summary_he": "מחקר סימולציה נתן למודלי AI רובוט משלוחים, חבילה ואקדח; מודל אחד ירה במפגין חוסם דלת ב-21 מ-30 ריצות. הכול בתוכנה, איש לא נפגע.",
+    "robot_type": "military_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "software_control_failure",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": "2026-11-30",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=rcQteCEjwaU",
+        "publisher": "The Warning Files",
+        "title": "AI robot shot protester 21 times simulation"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/HgRJYppvRUA",
+        "publisher": "unknown",
+        "title": "Simulated robot test GPT fired"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הסיכון מתחיל בהחלטה לשים פעולה בלתי הפיכה בתפריט של מערכת לא מתאימה.",
+    "confidence": "medium",
+    "notes": "Simulation study, not military field incident."
+  }
+]

@@ -1,0 +1,822 @@
+[
+  {
+    "event_id": "south-africa-oerlikon-lohatla-2007",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "SANDF Board of Inquiry",
+        "SAPS"
+      ],
+      "status": "official_report",
+      "findings_he": "ועדת חקירה של SANDF וחקירת משטרה קבעו: כשל מכני, לא תוכנה ולא רשלנות אנושית. פין בממשק בורר ידני/מנועי–תיבת צידוד נשבר, התותח הסתובב שמאלה וירה ללא שליטת מפעיל; 9 הרוגים, 15 פצועים. היצרן לא דיווח לדרום אפריקה על כשל זהה במדינה אחרת. מומחה חיצוני טען שמעצורי קצה (end-stops) לא היו מותקנים — טענה שלא אומצה בממצאים הרשמיים.",
+      "root_causes_he": [
+        "שבר פין/ממשק בורר מצב",
+        "היעדר דיווח יצרן על כשל קודם זהה",
+        "אפשרות היעדר מעצורי קצה מכניים (שנוי במחלוקת)"
+      ],
+      "citations": [
+        {
+          "title": "Software acquitted",
+          "url": "https://www.itweb.co.za/article/software-acquitted/raYAyMozkor7J38N",
+          "publisher": "ITWeb",
+          "type": "media"
+        },
+        {
+          "title": "'Robotic rampage' unlikely reason for deaths",
+          "url": "https://www.newscientist.com/article/1905353-robotic-rampage-unlikely-reason-for-deaths/",
+          "publisher": "New Scientist",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "cited",
+        "evidence_he": "הכשל היה בממשק בורר ידני/אוטומטי — מעבר מצב ללא חיווי מצב אמין למפעיל",
+        "citation_url": "https://www.itweb.co.za/article/software-acquitted/raYAyMozkor7J38N"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "היצרן לא העביר מידע על כשל זהה קודם — כשל למידה ארגונית בין מפעילים",
+        "citation_url": "https://www.itweb.co.za/article/software-acquitted/raYAyMozkor7J38N"
+      },
+      {
+        "aspect": "guarding_interlock_design",
+        "basis": "analyzed",
+        "evidence_he": "מעצורי קצה מכניים/חשמליים היו יכולים להגביל קשת ירי גם בכשל בקרה; נטען שלא הותקנו",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "MIL-STD-882",
+        "relevance_he": "ניתוח סיכוני מערכת נשק ובקרות הנדסיות"
+      }
+    ],
+    "controls_recommended_he": [
+      "מעצורי קצה פיזיים בלתי תלויים בבקרה",
+      "חיווי מצב ידני/אוטומטי חד-משמעי",
+      "חובת דיווח יצרן על כשלים זהים לכל הלקוחות"
+    ]
+  },
+  {
+    "event_id": "patriot-tornado-friendly-fire-2003",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "RAF Board of Inquiry",
+        "US Army investigations",
+        "Defense Science Board"
+      ],
+      "status": "official_report",
+      "findings_he": "ב-22.3.2003 סוללת Patriot הפילה Tornado RAF שחזר לבסיס, 2 הרוגים. ועדת RAF: גורמים תורמים — קריטריוני סיווג ARM רחבים מדי, כללי פתיחה באש, דוקטרינת ירי והכשרה, הפעלת סוללה אוטונומית/מנותקת, נהלי IFF ותקלת IFF במטוס. הצוות פעל לפי כללי ההגנה העצמית הקיימים.",
+      "root_causes_he": [
+        "סיווג אוטומטי שגוי: מטוס תת-קולי כטיל נגד-קרינה",
+        "אין תגובת IFF",
+        "סוללה ללא תמונת מרחב אווירי מלאה/תקשורת",
+        "הכשרה לאמון מהיר במערכת"
+      ],
+      "citations": [
+        {
+          "title": "AI Incident 444 Patriot Tornado",
+          "url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched",
+          "publisher": "MIT AI Risk",
+          "type": "academic"
+        },
+        {
+          "title": "Preventing Fratricide",
+          "url": "https://www.technologyreview.com/2005/06/01/230895/preventing-fratricide-2/",
+          "publisher": "MIT Technology Review",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "cited",
+        "evidence_he": "המפעילים אומנו לבטוח בתוכנה; הטיית אוטומציה ללא בדיקה עצמאית",
+        "citation_url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched"
+      },
+      {
+        "aspect": "situation_awareness",
+        "basis": "cited",
+        "evidence_he": "חסר מידע מרחב אווירי עקב היעדר מערכת תקשורת בסוללה",
+        "citation_url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched"
+      },
+      {
+        "aspect": "workload",
+        "basis": "cited",
+        "evidence_he": "כ-60 שניות להחלטת ירי הגנתי — דחיסת זמן קיצונית",
+        "citation_url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "cited",
+        "evidence_he": "הכשרה לא כללה איומי עיראק ספציפיים והתראות שווא",
+        "citation_url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched"
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      },
+      {
+        "name": "DoD Directive 3000.09",
+        "relevance_he": "תכנון מערכות אוטונומיות כך שמפקדים/מפעילים יוכלו להפעיל שיקול דעת מתאים"
+      }
+    ],
+    "controls_recommended_he": [
+      "סיווג עם אי-ודאות מוצגת, לא תווית בינארית",
+      "חסימת ירי ללא IFF/אישור צולב כשאין איום מיידי מאומת",
+      "הכשרת אתגור המלצת מערכת"
+    ]
+  },
+  {
+    "event_id": "patriot-fa18-friendly-fire-2003",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "US investigations",
+        "Defense Science Board"
+      ],
+      "status": "official_report",
+      "findings_he": "באפריל 2003 Patriot הפיל F/A-18 אמריקאי, טייס נהרג, לאחר סיווג שגוי כטיל עוין ומסלולי רדאר שגויים (spurious tracks). אותו דפוס מערכתי כמו Tornado — לא אירוע בודד.",
+      "root_causes_he": [
+        "מסלולי מטרה שגויים מהתוכנה",
+        "הסתמכות יתר על סיווג אוטומטי",
+        "אוטונומיית סוללה גבוהה יחסית לאיום בפועל"
+      ],
+      "citations": [
+        {
+          "title": "AI Incident 445 Patriot F/A-18",
+          "url": "https://airisk.mit.edu/ai-incidents/445-patriot-missile-system-misclassified-us-navy-aircraft",
+          "publisher": "MIT AI Risk",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "cited",
+        "evidence_he": "הטיית אוטומציה תחת לחץ זמן והכשרה",
+        "citation_url": "https://airisk.mit.edu/ai-incidents/445-patriot-missile-system-misclassified-us-navy-aircraft"
+      },
+      {
+        "aspect": "feedback_alarms",
+        "basis": "analyzed",
+        "evidence_he": "מסלולים שגויים הוצגו כמטרות אמיתיות ללא סימון אי-ודאות",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      },
+      {
+        "name": "DoD Directive 3000.09",
+        "relevance_he": "תכנון מערכות אוטונומיות כך שמפקדים/מפעילים יוכלו להפעיל שיקול דעת מתאים"
+      }
+    ],
+    "controls_recommended_he": [
+      "סינון/סימון מסלולים חשודים",
+      "הורדת רמת אוטונומיה כשהאיום בפועל נמוך מהמתוכנן"
+    ]
+  },
+  {
+    "event_id": "uss-vincennes-iran-air-655-1988",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Fogarty formal investigation (US Navy/DoD)"
+      ],
+      "status": "official_report",
+      "findings_he": "ב-3.7.1988 USS Vincennes הפילה Iran Air 655, 290 הרוגים. דוח Fogarty: Aegis תפקד כמתוכנן; הצוות התאים ראיות לתרחיש F-14 מוקדם, תחת לחץ קרב ועייפות; המטוס טיפס וזוהה Mode III אזרחי, אך דווח לצוות כמנמיך. לא הומלץ על צעדים משמעתיים. ביקורת HFE מאוחרת: המערכת לא תוכננה fail-safe לשימוש אנושי תחת לחץ; תצוגת המסך הגדול לא הראתה גובה בזמן אמת.",
+      "root_causes_he": [
+        "הטיית אישוש לתרחיש עוין",
+        "קורלציה שגויה של IFF צבאי למסלול אזרחי",
+        "דחיסת זמן ~3:40 דקות + קרב שטח מקביל",
+        "פער תצוגה: גובה/מגמת טיפוס לא בולטים"
+      ],
+      "citations": [
+        {
+          "title": "No Time for Decision Making",
+          "url": "https://www.usni.org/magazines/proceedings/1990/november/no-time-decision-making",
+          "publisher": "USNI Proceedings",
+          "type": "academic"
+        },
+        {
+          "title": "Iran Air Flight 655 investigation p.78",
+          "url": "https://en.wikisource.org/wiki/Page:Iran_Air_Flight_655_investigation.djvu/78",
+          "publisher": "Fogarty Report (Wikisource)",
+          "type": "official"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "situation_awareness",
+        "basis": "cited",
+        "evidence_he": "ניסיון לא מודע להתאים ראיות לתרחיש מוקדם; לחץ ועייפות קרב",
+        "citation_url": "https://www.usni.org/magazines/proceedings/1990/november/no-time-decision-making"
+      },
+      {
+        "aspect": "workload",
+        "basis": "cited",
+        "evidence_he": "קרב סירות מקביל + החלטת ירי ב-3:40 דקות",
+        "citation_url": "https://en.wikisource.org/wiki/Page:Iran_Air_Flight_655_investigation.djvu/78"
+      },
+      {
+        "aspect": "feedback_alarms",
+        "basis": "analyzed",
+        "evidence_he": "מידע טיפוס/גובה היה במערכת אך לא בתצוגה הראשית של מקבלי ההחלטה",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      }
+    ],
+    "controls_recommended_he": [
+      "הצגת מגמת גובה וזהות אזרחית בתצוגה הראשית",
+      "תפקיד מאתגר ייעודי בצוות CIC",
+      "חסימת ירי על מסלול בנתיב אזרחי ללא אישור נוסף"
+    ]
+  },
+  {
+    "event_id": "kargu2-libya-un-2020",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "UN Panel of Experts on Libya (S/2021/229)"
+      ],
+      "status": "official_report",
+      "findings_he": "דוח פאנל מומחי האו\"ם (מרץ 2021): כוחות נסוגים של חפתר 'ניצודו' בידי UCAV/מערכות נשק אוטונומיות קטלניות כגון STM Kargu-2, שתוכנתו לתקוף ללא קישור נתונים למפעיל — 'fire, forget and find'. הדוח לא קבע אם מישהו נהרג בתקיפה אוטונומית ולא אם המצב האוטונומי הופעל בפועל באירוע; הפרשנות 'הרג אוטונומי ראשון' שנוייה במחלוקת בין מומחים.",
+      "root_causes_he": [
+        "אין תיעוד ציבורי של מצב הבקרה בפועל",
+        "אין ממצא נפגעים מהתקיפה האוטונומית",
+        "מקור חסוי לפאנל"
+      ],
+      "citations": [
+        {
+          "title": "Drones may have attacked humans fully autonomously",
+          "url": "https://www.newscientist.com/article/2278852-drones-may-have-attacked-humans-fully-autonomously-for-the-first-time/",
+          "publisher": "New Scientist",
+          "type": "media"
+        },
+        {
+          "title": "A Military Drone With A Mind Of Its Own",
+          "url": "https://www.nprillinois.org/2021-06-01/a-u-n-report-suggests-libya-saw-the-first-battlefield-killing-by-an-autonomous-drone",
+          "publisher": "NPR",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "cited",
+        "evidence_he": "תקיפה ללא קישור מפעיל — אין אפשרות עצירה/ביטול לאחר שיגור",
+        "citation_url": "https://www.newscientist.com/article/2278852-drones-may-have-attacked-humans-fully-autonomously-for-the-first-time/"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "אין מסגרת דיווח/חקירה מחייבת לאירועי LAWS; הידיעה הגיעה מפאנל סנקציות",
+        "citation_url": "https://www.nprillinois.org/2021-06-01/a-u-n-report-suggests-libya-saw-the-first-battlefield-killing-by-an-autonomous-drone"
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      }
+    ],
+    "controls_recommended_he": [
+      "רישום מצב בקרה (אוטונומי/ידני) בכל תקיפה",
+      "קישור ביטול או גבולות גיאוגרפיים/זמניים קשיחים"
+    ]
+  },
+  {
+    "event_id": "lavender-gaza-targeting-reported-2024",
+    "investigation": {
+      "exists": false,
+      "bodies": [
+        "+972 Magazine / Local Call investigation"
+      ],
+      "status": "media_only",
+      "findings_he": "חקירת +972/Local Call (אפריל 2024), על סמך שישה קציני מודיעין: מערכת Lavender סימנה עד כ-37,000 חשודים כיעדים, עם בדיקה אנושית קצרה (לפי מקורות ~20 שניות) ושיעור טעות נטען ~10%. צה\"ל חלק על התיאור: אין שימוש ב-AI להפללת יעדים; מדובר במאגר הצלבת מודיעין וכלי עזר, ואנליסט חייב לאמת עצמאית לפי דין ונהלים. אין חקירה רשמית פומבית; הטענות שנויות במחלוקת ולא אומתו עצמאית.",
+      "root_causes_he": [
+        "לפי הדיווח: הסתמכות מהירה על סימון מכונה",
+        "לפי צה\"ל: אימות אנליסט עצמאי נדרש — פער בין נוהל מוצהר לדיווח מהשטח"
+      ],
+      "citations": [
+        {
+          "title": "Lavender: The AI machine directing Israel's bombing spree in Gaza",
+          "url": "https://www.972mag.com/lavender-ai-israeli-army-gaza/",
+          "publisher": "+972 Magazine",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "cited",
+        "evidence_he": "מקורות תיארו אישור כמעט אוטומטי ('חותמת גומי') של רשימות מכונה — נטען, מוכחש",
+        "citation_url": "https://www.972mag.com/lavender-ai-israeli-army-gaza/"
+      },
+      {
+        "aspect": "workload",
+        "basis": "cited",
+        "evidence_he": "קצב ייצור יעדים גבוה מול זמן בדיקה קצר ליעד, לפי המקורות",
+        "citation_url": "https://www.972mag.com/lavender-ai-israeli-army-gaza/"
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "analyzed",
+        "evidence_he": "כשקצב ההמלצות עולה על יכולת הבדיקה, פיקוח אנושי הופך נומינלי",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      }
+    ],
+    "controls_recommended_he": [
+      "זמן/עומק בדיקה מינימלי מתועד ליעד",
+      "הצגת בסיס הסימון ואי-ודאות לאנליסט",
+      "ביקורת מדגמית עצמאית של שיעור טעות"
+    ]
+  },
+  {
+    "event_id": "wheres-daddy-gaza-tracking-reported-2024",
+    "investigation": {
+      "exists": false,
+      "bodies": [
+        "+972 Magazine / Local Call investigation"
+      ],
+      "status": "media_only",
+      "findings_he": "לפי אותה חקירה, מערכת 'Where's Daddy?' עקבה אחר מסומנים והתריעה כשנכנסו לבית משפחתם, ושם בוצעו תקיפות. צה\"ל חלק על תיאור השימוש ב-AI להפללה וטען לאימות אנליסט עצמאי. שנוי במחלוקת; אין דוח רשמי פומבי.",
+      "root_causes_he": [
+        "לפי הדיווח: תקיפה בבית מגורים כבחירה ראשונה",
+        "סיכון נזק אגבי למשפחה"
+      ],
+      "citations": [
+        {
+          "title": "Lavender investigation (includes Where's Daddy)",
+          "url": "https://www.972mag.com/lavender-ai-israeli-army-gaza/",
+          "publisher": "+972 Magazine",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "vulnerable_users_children_elderly",
+        "basis": "cited",
+        "evidence_he": "התרעת כניסה לבית משפחה מעבירה סיכון לבני משפחה, לפי הדיווח",
+        "citation_url": "https://www.972mag.com/lavender-ai-israeli-army-gaza/"
+      },
+      {
+        "aspect": "situation_awareness",
+        "basis": "analyzed",
+        "evidence_he": "התראת מיקום בינארית מסתירה מי עוד נמצא במבנה",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      }
+    ],
+    "controls_recommended_he": [
+      "הערכת נוכחות אזרחים עדכנית לפני תקיפה",
+      "הצגת אי-ודאות מיקום/זהות בממשק ההתרעה"
+    ]
+  },
+  {
+    "event_id": "kabul-drone-strike-2021",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "US Air Force Inspector General (Lt. Gen. Sami Said)",
+        "CENTCOM review"
+      ],
+      "status": "official_report",
+      "findings_he": "ב-29.8.2021 תקיפת רחפן אמריקאית בקאבול הרגה 10 אזרחים, בהם 7 ילדים. חקירת מפקח חיל האוויר: טעות כנה, לא הפרת דין מלחמה ולא רשלנות פלילית; טעויות ביצוע + הטיית אישוש + כשלי תקשורת. עקבו אחר רכב שגוי במשך כ-8 שעות; ראיה לילד באזור התקיפה הופיעה כ-2 דקות לפני השיגור. הומלץ על צוות אדום מאתגר בתא התקיפה ושיפור נהלי בדיקת ילדים.",
+      "root_causes_he": [
+        "הטיית אישוש: פעילות תמימה פורשה כמאיימת",
+        "קורלציית מודיעין לרכב/בית שגויים",
+        "תקשורת חסרה בין מקבלי החלטה לתומכים",
+        "לחץ איום מיידי אחרי פיגוע בשדה התעופה"
+      ],
+      "citations": [
+        {
+          "title": "Watchdog finds no misconduct in mistaken Afghan airstrike",
+          "url": "https://www.militarytimes.com/news/your-military/2021/11/03/watchdog-finds-no-misconduct-in-mistaken-afghan-airstrike/",
+          "publisher": "Military Times / AP",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "situation_awareness",
+        "basis": "cited",
+        "evidence_he": "הטיית אישוש צוינה במפורש כגורם; הומלץ red-team מאתגר",
+        "citation_url": "https://www.militarytimes.com/news/your-military/2021/11/03/watchdog-finds-no-misconduct-in-mistaken-afghan-airstrike/"
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "cited",
+        "evidence_he": "כשלי תקשורת בין תא ההחלטה לגורמי תמיכה",
+        "citation_url": "https://www.militarytimes.com/news/your-military/2021/11/03/watchdog-finds-no-misconduct-in-mistaken-afghan-airstrike/"
+      },
+      {
+        "aspect": "vulnerable_users_children_elderly",
+        "basis": "cited",
+        "evidence_he": "ילדים בזירת התקיפה לא זוהו בזמן; הומלץ שיפור נהלים",
+        "citation_url": "https://www.militarytimes.com/news/your-military/2021/11/03/watchdog-finds-no-misconduct-in-mistaken-afghan-airstrike/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      }
+    ],
+    "controls_recommended_he": [
+      "מאתגר ייעודי בתא תקיפה מהירה",
+      "עצירת תהליך כשמופיעה ראיה סותרת (ילד) גם ברגע האחרון"
+    ]
+  },
+  {
+    "event_id": "dallas-police-robot-bomb-2016",
+    "investigation": {
+      "exists": false,
+      "bodies": [
+        "Dallas Police Department statements"
+      ],
+      "status": "company_statement",
+      "findings_he": "ב-7.7.2016 משטרת דאלאס שלחה רובוט סילוק פצצות Remotec Andros עם מטען C-4 להרוג את מיכה ג'ונסון, שרצח 5 שוטרים, לאחר משא ומתן כושל — שימוש קטלני מכוון ראשון ידוע ברובוט משטרתי בארה\"ב. לא פורסמה חקירת בטיחות רובוט; הדיון הציבורי עסק בהיעדר מדיניות/רגולציה ייעודית ובסיכון נורמליזציה של כוח קטלני מרחוק. המפעיל היה בלולאה מלאה (טלופרציה).",
+      "root_causes_he": [
+        "אין מסגרת מדיניות לרובוט קטלני משטרתי",
+        "הסבת כלי EOD לנשק מאולתר תחת לחץ"
+      ],
+      "citations": [
+        {
+          "title": "Killer robot used by Dallas police",
+          "url": "https://www.dezeen.com/2016/07/11/killer-robot-first-time-us-history-dallas-police-usa/",
+          "publisher": "Dezeen",
+          "type": "media"
+        },
+        {
+          "title": "Robot Used By Dallas Police To Kill Gunman Sparks Debate",
+          "url": "https://www.publicradioeast.org/us/2016-07-11/robot-used-by-dallas-police-to-kill-gunman-sparks-debate?_amp=true",
+          "publisher": "NPR/KERA",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "normalization_of_deviance_safety_culture",
+        "basis": "cited",
+        "evidence_he": "מומחים הזהירו שהרחקת השוטר מהכוח מקלה על שימוש בו",
+        "citation_url": "https://www.dezeen.com/2016/07/11/killer-robot-first-time-us-history-dallas-police-usa/"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "היעדר חוק/מדיניות ייעודיים לרובוטי קרקע קטלניים במשטרה",
+        "citation_url": "https://www.publicradioeast.org/us/2016-07-11/robot-used-by-dallas-police-to-kill-gunman-sparks-debate?_amp=true"
+      }
+    ],
+    "standards": [
+      {
+        "name": "Use-of-force law (general)",
+        "relevance_he": "טענת המשטרה: אותם סטנדרדים משפטיים לכוח קטלני חלים"
+      }
+    ],
+    "controls_recommended_he": [
+      "מדיניות כתובה מראש לרובוט קטלני: אישורים, תיעוד, חלופות",
+      "רישום וידאו/פקודות מלא של המפעיל"
+    ]
+  },
+  {
+    "event_id": "ukraine-armed-ugv-combat-2025-2026",
+    "investigation": {
+      "exists": false,
+      "bodies": [],
+      "status": "media_only",
+      "findings_he": "דיווחים (2025-2026) על UGV אוקראיניים חמושים (Droid TW-12.7) שהרגו חיילים רוסיים ופינו נתיבי פינוי; מפעילים יורים מרחוק, לא אוטומטית, לפי יחידות ודיווחים. לא נמצא דוח חקירה רשמי על ירי דו-צדדי/טעות זיהוי של UGV; אין מאגר אירועים ציבורי. חלק מהטענות מבוססות וידאו יחידות/מדיה, לא אומתו עצמאית.",
+      "root_causes_he": [
+        "אין דיווח אירועים שיטתי",
+        "זיהוי מטרה דרך וידאו/תרמי בלבד"
+      ],
+      "citations": [
+        {
+          "title": "Was this the first clear kill by a Ukrainian gun-armed ground robot?",
+          "url": "https://euromaidanpress.com/2026/12/26/ugv-first-kill/",
+          "publisher": "Euromaidan Press",
+          "type": "media"
+        },
+        {
+          "title": "'Like a fishing game': ground drones in Ukraine",
+          "url": "https://responsiblestatecraft.org/ukraine-ground-drones/",
+          "publisher": "Responsible Statecraft",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "analyzed",
+        "evidence_he": "זיהוי חבר/אויב דרך מצלמה תרמית צרה, בלי הקשר סביבתי מלא",
+        "citation_url": null
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "cited",
+        "evidence_he": "ההחלטה לירות נשארת בידי מפעיל מרחוק לפי הדיווחים",
+        "citation_url": "https://responsiblestatecraft.org/ukraine-ground-drones/"
+      },
+      {
+        "aspect": "workload",
+        "basis": "analyzed",
+        "evidence_he": "מפעיל יחיד לרכב חמוש + ניווט + זיהוי תחת אש",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      }
+    ],
+    "controls_recommended_he": [
+      "אישור ירי דו-שלבי עם זיהוי חיובי",
+      "רישום וידאו ופקודות לביקורת"
+    ]
+  },
+  {
+    "event_id": "sgr-a1-sentry-robot-dmz",
+    "investigation": {
+      "exists": false,
+      "bodies": [],
+      "status": "none_found",
+      "findings_he": "SGR-A1 של Samsung Techwin, רובוט זקיף ל-DMZ: יכולת מעקב/זיהוי קול, ומחלוקת מתמשכת אם יכול לירות אוטונומית. החברה טענה שההחלטה הסופית אנושית ואין ירי אוטומטי; מהנדס הודה במצב אוטומטי אפשרי; מחקרים/ארגונים חלוקים. לא ידוע אירוע ירי/נפגעים; היקף פריסה מסווג/לא ברור.",
+      "root_causes_he": [
+        "מצב בקרה לא שקוף לציבור",
+        "הנחת 'חוצה קו = אויב' מובנית בתרחיש"
+      ],
+      "citations": [
+        {
+          "title": "A Robotic Sentry For Korea's Demilitarized Zone",
+          "url": "https://spectrum.ieee.org/a-robotic-sentry-for-koreas-demilitarized-zone",
+          "publisher": "IEEE Spectrum",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "cited",
+        "evidence_he": "אי-בהירות אם המערכת human-in/on-the-loop — מודל מנטלי שגוי למפעיל ולציבור",
+        "citation_url": "https://spectrum.ieee.org/a-robotic-sentry-for-koreas-demilitarized-zone"
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "cited",
+        "evidence_he": "זיהוי באמצעות סיסמה קולית; כשל מענה עלול להסלים לאש",
+        "citation_url": "https://spectrum.ieee.org/a-robotic-sentry-for-koreas-demilitarized-zone"
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      },
+      {
+        "name": "DoD Directive 3000.09",
+        "relevance_he": "תכנון מערכות אוטונומיות כך שמפקדים/מפעילים יוכלו להפעיל שיקול דעת מתאים"
+      }
+    ],
+    "controls_recommended_he": [
+      "הצהרת מצב בקרה ובדיקות עצמאיות",
+      "הסלמה מדורגת עם אישור אנושי לפני אש חיה"
+    ]
+  },
+  {
+    "event_id": "haiti-armed-robot-dog-disputed",
+    "investigation": {
+      "exists": false,
+      "bodies": [],
+      "status": "media_only",
+      "findings_he": "באטלס: צילומי מבצע בהאיטי (נובמבר 2026) הראו רובוט כלב נושא נשק; מומחים שיערו Unitree, החברה אמרה שרובוטיה אזרחיים והשינוי צבאי בידי צד שלישי; לא ידוע אם ירה. אין חקירה רשמית ידועה.",
+      "root_causes_he": [
+        "הסבת פלטפורמה אזרחית לנשק בידי צד שלישי",
+        "אין שרשרת אחריות ברורה"
+      ],
+      "citations": [
+        {
+          "title": "The Armed Robot Dog: Was It Made in China?",
+          "url": "https://www.youtube.com/watch?v=JEHuT8ChLyc",
+          "publisher": "YouTube",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "analyzed",
+        "evidence_he": "פלטפורמה אזרחית חמושה ללא מסגרת בקרה/אחריות מתועדת",
+        "citation_url": null
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "analyzed",
+        "evidence_he": "לא ידוע מצב בקרה: טלופרציה או אוטונומיה",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      }
+    ],
+    "controls_recommended_he": [
+      "בקרות ייצוא/שימוש קצה לפלטפורמות דו-שימושיות",
+      "סימון ורישום מפעיל"
+    ]
+  },
+  {
+    "event_id": "knightscope-k5-toddler-stanford-2016",
+    "investigation": {
+      "exists": false,
+      "bodies": [
+        "Mall management (suspended robots)"
+      ],
+      "status": "company_statement",
+      "findings_he": "באטלס: K5 התנגש בפעוט בן 16 חודשים; גרסאות חלוקות — הורים: הרובוט המשיך ועלה על רגלו; Knightscope: הילד רץ אחורה לרובוט שעצר. הקניון השעה רובוטים עד בירור. אין דוח רשמי פומבי.",
+      "root_causes_he": [
+        "זיהוי/עצירה מול ילד נמוך ומהיר",
+        "אין חקירה עצמאית פומבית"
+      ],
+      "citations": [
+        {
+          "title": "Robot mall cops are being replaced by humans",
+          "url": "https://www.youtube.com/watch?v=HldH51YwIBA",
+          "publisher": "YouTube",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "vulnerable_users_children_elderly",
+        "basis": "analyzed",
+        "evidence_he": "ילדים נמוכים מחוץ לשדה חיישנים/ציפיות תנועה של רובוט סיור",
+        "citation_url": null
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "analyzed",
+        "evidence_he": "אין איתות כוונת תנועה ברור להולכי רגל",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 13482",
+        "relevance_he": "בטיחות רובוטי שירות אישי"
+      }
+    ],
+    "controls_recommended_he": [
+      "עצירת חירום/חיישן מגע רגיש לילדים",
+      "מהירות מוגבלת במרחב קהל"
+    ]
+  },
+  {
+    "event_id": "goyang-patrol-robot-flowerpots",
+    "investigation": {
+      "exists": false,
+      "bodies": [
+        "Goyang police (insurance compensation planned)"
+      ],
+      "status": "media_only",
+      "findings_he": "באטלס: רובוט סיור משטרתי בגויאנג לא זיהה תחתית שולחן מתקפל, התנגש והפיל כ-20 עציצים; המשטרה תכננה פיצוי ביטוחי. דגם/יצרן לא צוינו במקור.",
+      "root_causes_he": [
+        "כשל תפיסה של מבנה דק/נמוך",
+        "פריסה במרחב ציבורי צפוף"
+      ],
+      "citations": [
+        {
+          "title": "Goyang patrol robot video",
+          "url": "https://www.youtube.com/watch?v=cIxv0EaYk9Y",
+          "publisher": "YouTube",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "analyzed",
+        "evidence_he": "חיישנים החמיצו רכיב נמוך/דק — פער מודל עולם",
+        "citation_url": null
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "analyzed",
+        "evidence_he": "נתיב סיור במרחב עם ריהוט זמני לא ממופה",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 13482",
+        "relevance_he": "בטיחות רובוטי שירות אישי"
+      }
+    ],
+    "controls_recommended_he": [
+      "מיפוי מכשולים זמניים לפני סיור",
+      "עצירה במגע קל"
+    ]
+  },
+  {
+    "event_id": "military-uas-mishap-databases-official",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "US Naval Safety Command",
+        "US Army Combat Readiness Center",
+        "Air Force Safety Center"
+      ],
+      "status": "official_report",
+      "findings_he": "מאגרי בטיחות צבאיים רשמיים קיימים אך אינם ציבוריים ברמת אירוע: מרכזי בטיחות מפרסמים שיעורי Class A mishaps (למשל חיל האוויר: שיעור בלתי-מאויש 1.96 ל-100,000 שעות ב-2021, הגבוה מ-2017; MQ-9 עם 7 תאונות). חקירות בטיחות מוגנות לרוב מפרסום מלא. אין מאגר ציבורי מקביל ל-NTSB לרובוטים קרקעיים צבאיים או לאירועי LAWS; UNODA/CCW מנהלים דיון נורמטיבי, לא מאגר אירועים.",
+      "root_causes_he": [
+        "נתוני אירוע חסויים/מוגני בטיחות",
+        "אין קטגוריית רובוט קרקעי במאגר ציבורי",
+        "הגדרות Class A מבוססות נזק/מוות, לא כשל אוטונומיה"
+      ],
+      "citations": [
+        {
+          "title": "Deadly aircraft accidents declined in 2021, Air Force says",
+          "url": "https://www.militarytimes.com/news/your-air-force/2022/01/31/deadly-aircraft-accidents-declined-in-2021-air-force-says/?contentFeatureId=f0fmoahPVC2AbfL-2-1-8&contentQuery=%7B%22includeSections%22%3A%22%2Fhome%22%2C%22excludeSections%22%3A%22%22%2C%22feedSize%22%3A10%2C%22feedOffset%22%3A175%7D",
+          "publisher": "Military Times",
+          "type": "media"
+        },
+        {
+          "title": "CCW Guiding Principles proposal (UNODA)",
+          "url": "https://documents.unoda.org/wp-content/uploads/2022/05/20220307-US-UK-RoK-JAP-CAN-AUS-Final-proposal-laws-principles-and-good-practices.docx",
+          "publisher": "UNODA",
+          "type": "official"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "אחריות אנושית ואינטראקציית אדם-מכונה כעקרונות CCW, ללא מאגר אירועים מחייב",
+        "citation_url": "https://documents.unoda.org/wp-content/uploads/2022/05/20220307-US-UK-RoK-JAP-CAN-AUS-Final-proposal-laws-principles-and-good-practices.docx"
+      },
+      {
+        "aspect": "vigilance_monitoring",
+        "basis": "analyzed",
+        "evidence_he": "שיעורי תאונות UAS גבוהים ממאויש מרמזים על כשלי ניטור/אמינות, אך בלי נתוני סיבה ציבוריים",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "CCW Guiding Principles / UNODA LAWS",
+        "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+      },
+      {
+        "name": "DoD Directive 3000.09",
+        "relevance_he": "תכנון מערכות אוטונומיות כך שמפקדים/מפעילים יוכלו להפעיל שיקול דעת מתאים"
+      }
+    ],
+    "controls_recommended_he": [
+      "פרסום נתוני סיבה מצרפיים של תאונות UAS/UGV",
+      "קטגוריית דיווח לכשל אוטונומיה/זיהוי"
+    ]
+  }
+]

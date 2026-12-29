@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 ENUMS = {
-    "robot_type": {"amr_agv","industrial_arm","cobot","humanoid","quadruped","delivery_robot","service_robot","security_robot","surgical_robot","agricultural_robot","consumer_robot","drone","other_robot"},
+    "robot_type": {"amr_agv","industrial_arm","cobot","humanoid","quadruped","delivery_robot","service_robot","security_robot","military_robot","surgical_robot","agricultural_robot","consumer_robot","drone","other_robot"},
     "authenticity": {"real_verified","real_unverified","demo_staged","reenactment_cgi","simulation_ai","compilation_mixed"},
     "severity": {"fatal","serious_injury","minor_injury","property_damage","near_miss","disruption","no_harm","unknown"},
     "verification": {"confirmed","reported","unverified","disputed"},
@@ -52,6 +52,7 @@ ALIASES = {
  "ocado-erith-robot-collision-fire-2021": ["yt-ocado-erith-warehouse-fire"],
  "fb-white-arm-yellow-fence-worker-collapse": ["ig-white-arm-cell-worker-enters-irm","thai-white-arm-restricted-entry-2024-fb"],
  "china-factory-humanoid-crane-flail": ["tj-clark-black-arm-technicians-fb"],
+ "haiti-armed-robot-dog-disputed": ["haiti-armed-dogs-news-reaction"],
 }
 
 def norm_url(u):
@@ -183,7 +184,7 @@ def main():
     events.sort(key=lambda e: (-sev.get(e["severity"],0), e.get("incident_date") or ""))
     doc = {"meta": {
         "name": "Robot Safety Video Atlas",
-        "version": "0.4.0",
+        "version": "0.5.0",
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "event_count": len(events),
         "video_count": sum(len(e["sources"]) for e in events),

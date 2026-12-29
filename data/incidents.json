@@ -1,16 +1,18 @@
 {
   "meta": {
     "name": "Robot Safety Video Atlas",
-    "version": "0.4.0",
-    "generated_at": "2026-12-29T04:12:05+00:00",
-    "event_count": 379,
-    "video_count": 610,
+    "version": "0.5.0",
+    "generated_at": "2026-12-29T04:30:33+00:00",
+    "event_count": 453,
+    "video_count": 731,
     "batches": [
       "fb-humanoid-service.json",
       "fb-industrial.json",
       "fb-round2-gaps.json",
       "ig-humanoid-service.json",
       "ig-industrial.json",
+      "military-air-sea.json",
+      "military-ground.json",
       "round2-humanoid.json",
       "round2-industrial.json",
       "yt-humanoid-service.json",
@@ -345,6 +347,43 @@
       "lesson_he": "עצירת חירום חייבת לעצור גם מחזור הידראולי, לא להשלים אותו.",
       "confidence": "low",
       "notes": "Fictionalized/unsourced case-file animations."
+    },
+    {
+      "id": "ai-drone-killed-student-claim-2026",
+      "title_he": "טענה: רחפן AI רוסי הרג סטודנט באוקראינה (2026)",
+      "summary_he": "סרטונים טוענים שרחפן רוסי מונחה AI הרג סטודנט באוקראינה וזהו מקרה אזרחי מתועד ראשון. לא נמצא אישור עצמאי במקורות שנאספו.",
+      "robot_type": "drone",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "supervision_failure"
+      ],
+      "severity": "fatal",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "public_space",
+      "country": "Ukraine",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/Dfktbojvclq/",
+          "publisher": "Allie O'Brien",
+          "title": "AI-powered Russian drone killed university student claim"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/889058847406281/",
+          "publisher": "Jason K Pargin",
+          "title": "First documented AI decision to kill claim"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "טענת 'הריגה אוטונומית ראשונה' דורשת ראיות שרשרת-החלטה, לא רק סרטון ויראלי.",
+      "confidence": "low",
+      "notes": "Disputed/unverified claim."
     },
     {
       "id": "volkswagen-baunatal-contractor-2015",
@@ -844,6 +883,152 @@
           "discrepancies_he": "האירוע לפני חלון הטבלה (1999-); בעקבותיו נוספו תקנות רובוט וגידור בגובה אדם."
         }
       ]
+    },
+    {
+      "id": "patriot-tornado-friendly-fire-2003",
+      "title_he": "פטריוט אמריקאי הפיל טורנדו בריטי בעיראק (2003)",
+      "summary_he": "סוללת פטריוט זיהתה מטוס טורנדו של חיל האוויר הבריטי כאיום והפילה אותו; שני אנשי הצוות נהרגו. כשל זיהוי/IFF וממשק אדם-מכונה, לא כשל של המטוס.",
+      "robot_type": "military_robot",
+      "robot_model": "MIM-104 Patriot",
+      "manufacturer": "Raytheon",
+      "failure_modes": [
+        "perception_failure",
+        "supervision_failure",
+        "software_control_failure"
+      ],
+      "severity": "fatal",
+      "authenticity": "compilation_mixed",
+      "verification": "confirmed",
+      "environment": "other",
+      "country": "Iraq",
+      "incident_date": "2003-03-23",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2lw2YfpPjWo",
+          "publisher": "unknown",
+          "title": "MIM-104 Patriot documentary"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/Dab383ulM7V/",
+          "publisher": "Will Marshall",
+          "title": "Friendly Fire: A Tornado Was Shot Down"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/mx-YjlEfaxo",
+          "publisher": "Defense Digest",
+          "title": "No One Hated Patriot Missiles More than U.S. Air Force Pilots"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "זיהוי ידיד/אויב, הצגת אי-ודאות למפעיל וסמכות עצירה הם חלק ממערכת הנשק, לא תוספת.",
+      "confidence": "high",
+      "notes": "Documentary/commentary sources, not raw incident footage.",
+      "investigation": {
+        "exists": true,
+        "bodies": [
+          "RAF Board of Inquiry",
+          "US Army investigations",
+          "Defense Science Board"
+        ],
+        "status": "official_report",
+        "findings_he": "ב-22.3.2003 סוללת Patriot הפילה Tornado RAF שחזר לבסיס, 2 הרוגים. ועדת RAF: גורמים תורמים — קריטריוני סיווג ARM רחבים מדי, כללי פתיחה באש, דוקטרינת ירי והכשרה, הפעלת סוללה אוטונומית/מנותקת, נהלי IFF ותקלת IFF במטוס. הצוות פעל לפי כללי ההגנה העצמית הקיימים.",
+        "root_causes_he": [
+          "סיווג אוטומטי שגוי: מטוס תת-קולי כטיל נגד-קרינה",
+          "אין תגובת IFF",
+          "סוללה ללא תמונת מרחב אווירי מלאה/תקשורת",
+          "הכשרה לאמון מהיר במערכת"
+        ],
+        "citations": [
+          {
+            "title": "AI Incident 444 Patriot Tornado",
+            "url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched",
+            "publisher": "MIT AI Risk",
+            "type": "academic"
+          },
+          {
+            "title": "Preventing Fratricide",
+            "url": "https://www.technologyreview.com/2005/06/01/230895/preventing-fratricide-2/",
+            "publisher": "MIT Technology Review",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "trust_reliance_calibration",
+          "basis": "cited",
+          "evidence_he": "המפעילים אומנו לבטוח בתוכנה; הטיית אוטומציה ללא בדיקה עצמאית",
+          "citation_url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched"
+        },
+        {
+          "aspect": "situation_awareness",
+          "basis": "cited",
+          "evidence_he": "חסר מידע מרחב אווירי עקב היעדר מערכת תקשורת בסוללה",
+          "citation_url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched"
+        },
+        {
+          "aspect": "workload",
+          "basis": "cited",
+          "evidence_he": "כ-60 שניות להחלטת ירי הגנתי — דחיסת זמן קיצונית",
+          "citation_url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched"
+        },
+        {
+          "aspect": "procedure_training",
+          "basis": "cited",
+          "evidence_he": "הכשרה לא כללה איומי עיראק ספציפיים והתראות שווא",
+          "citation_url": "https://airisk.mit.edu/ai-incidents/444-us-air-force-s-patriot-missile-mistakenly-launched"
+        }
+      ],
+      "standards": [
+        {
+          "name": "CCW Guiding Principles / UNODA LAWS",
+          "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+        },
+        {
+          "name": "DoD Directive 3000.09",
+          "relevance_he": "תכנון מערכות אוטונומיות כך שמפקדים/מפעילים יוכלו להפעיל שיקול דעת מתאים"
+        }
+      ],
+      "controls_recommended_he": [
+        "סיווג עם אי-ודאות מוצגת, לא תווית בינארית",
+        "חסימת ירי ללא IFF/אישור צולב כשאין איום מיידי מאומת",
+        "הכשרת אתגור המלצת מערכת"
+      ]
+    },
+    {
+      "id": "eod-robot-failed-retrieval-2011",
+      "title_he": "רובוט חבלה כשל, טכנאי נכנס ונהרג בפיצוץ",
+      "summary_he": "סיפור משפחתי: רובוט EOD כשל במשימה באפגניסטן בקיץ 2011, האב התנדב לחלצו ומטען התפוצץ.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "mechanical_failure",
+        "communication_failure"
+      ],
+      "severity": "fatal",
+      "authenticity": "compilation_mixed",
+      "verification": "reported",
+      "environment": "other",
+      "country": "Afghanistan",
+      "incident_date": "2011",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gRoH3gd1q-8",
+          "publisher": "unknown",
+          "title": "My Dad Was A War Hero"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כשל רובוט בשטח מחזיר את האדם בדיוק לאזור שהרובוט נועד להרחיקו ממנו; צריך נוהל חילוץ מרחוק.",
+      "confidence": "low",
+      "notes": "עדות משפחתית בסרטון, בלי זיהוי יחידה/דגם/תחקיר רשמי במקור."
     },
     {
       "id": "bacardi-day-davis-palletizer-2012",
@@ -2400,6 +2585,43 @@
       "notes": "Staged advertisement."
     },
     {
+      "id": "pattani-eod-officer-injured",
+      "title_he": "קצין חבלה נפצע בפיצוץ מטען בתחנת דלק בפטאני",
+      "summary_he": "מטען שהוסתר בשירותי תחנת PTT התפוצץ במהלך נטרול ופצע קצין EOD.",
+      "robot_type": "security_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "object_handling_failure",
+        "perception_failure"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "public_space",
+      "country": "Thailand",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xGLJbRywIvA",
+          "publisher": "unknown",
+          "title": "Bombing at Gas Station in Pattani City Center, 1 EOD Officer Injured"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EaRuODI0ESs",
+          "publisher": "unknown",
+          "title": "Explosion at gas station in downtown Pattani, EOD officer injured"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "ריבוי מטענים באתר אחד מחייב סריקה מחודשת לפני כל נטרול.",
+      "confidence": "low",
+      "notes": "לא ברור אם רובוט היה מעורב ישירות; מסומן כהקשר EOD, ביטחון נמוך."
+    },
+    {
       "id": "knightscope-k5-toddler-stanford-2016",
       "title_he": "רובוט אבטחה Knightscope K5 פגע בפעוט במרכז קניות (2016)",
       "summary_he": "רובוט אבטחה אוטונומי K5 במרכז הקניות סטנפורד בפאלו אלטו התנגש בפעוט בן 16 חודשים, שהושאר עם שפשוף ונפיחות ברגל. ההורים טענו שהרובוט המשיך לנוע ועלה על רגלו; Knightscope טענה שהילד רץ אחורה לתוך הרובוט שעצר.",
@@ -2778,6 +3000,51 @@
       ]
     },
     {
+      "id": "uss-gettysburg-fa18-friendly-fire-2024",
+      "title_he": "USS Gettysburg הפילה F/A-18 ידידותי בים האדום (2024)",
+      "summary_he": "הסיירת Gettysburg ירתה טילי SM-2 על שני Super Hornet ידידותיים שזוהו כטילי אויב; אחד הופל, הצוות נטש עם פציעה קלה, השני ניצל בקושי. חקירת הצי מצאה אירוע ניתן למניעה: תקלות IFF/CEC, הכשרה ותקשורת.",
+      "robot_type": "military_robot",
+      "robot_model": "Aegis / SM-2",
+      "manufacturer": "Lockheed Martin",
+      "failure_modes": [
+        "perception_failure",
+        "communication_failure",
+        "supervision_failure",
+        "software_control_failure"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "compilation_mixed",
+      "verification": "confirmed",
+      "environment": "other",
+      "country": null,
+      "incident_date": "2024-12-22",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZkyplZNHmzQ",
+          "publisher": "Mover",
+          "title": "FAILURE: How USS Gettysburg shot down F/A-18"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LrmjXNMln-8",
+          "publisher": "Ward Carroll",
+          "title": "Super Hornet shot down by cruiser"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/Spbcwj_sTfY",
+          "publisher": "unknown",
+          "title": "Super Hornet shot by own cruiser"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אוטומציית הגנה אווירית בלי תמונת זיהוי תקינה והכשרת משמרת הופכת את הספינה לאיום על כוחותיה.",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
       "id": "starship-bus-collision-tallinn-2026",
       "title_he": "רובוט Starship נכנס למעבר חצייה באדום ואוטובוס בולם בחדות בטאלין",
       "summary_he": "רילס אינסטגרם של התנגשות האוטובוס ורובוט המשלוחים בטאלין, 26 באוקטובר 2026.",
@@ -2922,6 +3189,50 @@
           "discrepancies_he": "אין פער מהותי: תאריך וחומרה (פציעה קלה) זהים."
         }
       ]
+    },
+    {
+      "id": "f16-hormuz-friendly-fire-2026",
+      "title_he": "F-16 אמריקאי הופל באש ידידותית ליד הורמוז (2026)",
+      "summary_he": "מטוס F-16 אמריקאי התרסק ליד מצר הורמוז ב-4 בדצמבר 2026; הערכה ראשונית שפורסמה ייחסה זאת למטוס אמריקאי אחר. הטייס נטש וחולץ, בין היתר בידי כלי שיט בלתי מאויש לפי דיווחים.",
+      "robot_type": "military_robot",
+      "robot_model": "F-16",
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "communication_failure",
+        "supervision_failure"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "other",
+      "country": null,
+      "incident_date": "2026-12-04",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vmz8LLBYwgU",
+          "publisher": "unknown",
+          "title": "Everyone Blamed Iran for the Downed F-16"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1461849132763749/",
+          "publisher": "After The Uniform",
+          "title": "F-16 friendly fire commentary"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/Dgi8aZOxdnA/",
+          "publisher": "Kagan Dunlap",
+          "title": "F-16 crash and Corsair rescue report"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "IFF מודרני אינו מספיק בלי ניהול מרחב אווירי ותמונת מצב משותפת.",
+      "confidence": "medium",
+      "notes": "Preliminary attribution only in sources found; investigation ongoing per snippets."
     },
     {
       "id": "engineai-t800-lab-fall",
@@ -4251,6 +4562,440 @@
       "notes": null
     },
     {
+      "id": "mq9-wardak-crash-unknown-cause",
+      "title_he": "MQ-9 התרסק בוורדק, אפגניסטן — סיבה לא ידועה",
+      "summary_he": "שרידי MQ-9 נמצאו באזור הררי מערבית לקאבול; דיווחים העלו כשל טכני, אובדן קישור או מזג אוויר, בלי אישור רשמי ובלי ראיה לירי עוין במקורות שנמצאו.",
+      "robot_type": "drone",
+      "robot_model": "MQ-9 Reaper",
+      "manufacturer": "General Atomics",
+      "failure_modes": [
+        "communication_failure",
+        "mechanical_failure",
+        "software_control_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "other",
+      "country": "Afghanistan",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://youtube.com/watch?v=wrcmgRTDDeg",
+          "publisher": "Zoom In with Sandeep Unnithan",
+          "title": "US MQ-9 Reaper Crashes Near Kabul"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GF3xRw_GLMI",
+          "publisher": "unknown",
+          "title": "MQ-9 wreckage in Maidan Wardak"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "בלי פרסום תחקיר, כל אובדן כלי נשאר חשוד גם כשהסיבה תקלה שגרתית.",
+      "confidence": "low",
+      "notes": "Date/cause not established from sources found."
+    },
+    {
+      "id": "mq9-fuel-wire-engine-failure",
+      "title_he": "MQ-9 איבד מנוע בגלל חיווט מערכת דלק ונחת נחיתת אונס",
+      "summary_he": "דוח חיל האוויר האמריקאי שצוטט בסרטון קשר נזק לחיווט מערכת הדלק לכשל מנוע אחרי משימה ארוכה; הצוות המרוחק ניסה להציל את הכלי, שהסתיים כלא ניתן לשיקום.",
+      "robot_type": "drone",
+      "robot_model": "MQ-9A Reaper",
+      "manufacturer": "General Atomics",
+      "failure_modes": [
+        "mechanical_failure",
+        "power_battery_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "compilation_mixed",
+      "verification": "reported",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ImG_-OUduT0",
+          "publisher": "unknown",
+          "title": "US Forces Demolish MQ-9 on Site?"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "נקודת כשל יחידה בחיווט יכולה להפיל פלטפורמה יקרה; נדרשת יתירות וגילוי מוקדם.",
+      "confidence": "medium",
+      "notes": "Date/location not in snippet; sensational title, treat details as reported."
+    },
+    {
+      "id": "mq9-flaming-crash-crowd-2026",
+      "title_he": "MQ-9 בוער התרסק ליד קהל אזרחי",
+      "summary_he": "סרטון מראה כלי דמוי MQ-9 בוער עם שובל עשן מעל עמק כפרי ומתרסק, כשאזרחים צופים ומזהירים לתפוס מחסה. מיקום וסיבה לא אומתו.",
+      "robot_type": "drone",
+      "robot_model": "MQ-9 (type)",
+      "manufacturer": "General Atomics",
+      "failure_modes": [
+        "mechanical_failure",
+        "power_battery_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "public_space",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1030211292780781/",
+          "publisher": "Renovate It",
+          "title": "MQ-9-type drone in flames crashes"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מסלול נפילה של כלי גדול מעל אוכלוסייה הוא סיכון צד-שלישי מרכזי.",
+      "confidence": "low",
+      "notes": "Upload 2026-06-25; location/cause unverified."
+    },
+    {
+      "id": "jasdf-global-hawk-tottori-crash",
+      "title_he": "Global Hawk יפני איבד קשר והתרסק לים מול טוטורי",
+      "summary_he": "כלי RQ-4 של כוח ההגנה האווירי היפני איבד תקשורת במשימת טיסה מול חוף טוטורי; שברי גוף נמצאו בים וההתרסקות אושרה. סיבה לא פורסמה במקורות שנמצאו.",
+      "robot_type": "drone",
+      "robot_model": "RQ-4 Global Hawk",
+      "manufacturer": "Northrop Grumman",
+      "failure_modes": [
+        "communication_failure",
+        "navigation_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "other",
+      "country": "Japan",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=962us6Djf4c",
+          "publisher": "unknown",
+          "title": "JASDF Global Hawk lost contact, confirmed crashed"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=7FCK8cGqIGc",
+          "publisher": "unknown",
+          "title": "JASDF Global Hawk loses contact off Tottori"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GQSU5KcJ2lQ",
+          "publisher": "unknown",
+          "title": "Recovery of crashed JASDF drone"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "נהלי אובדן קישור מעל ים/אוכלוסייה צריכים להיות מתוכננים כמצב בטוח, לא כהפתעה.",
+      "confidence": "medium",
+      "notes": "Exact date not in snippets."
+    },
+    {
+      "id": "shahed-dubai-warhead-fail-claim",
+      "title_he": "טענה: שאהד פגע בבניין בדובאי והראש הקרבי לא התפוצץ",
+      "summary_he": "סרטונים טוענים שכלי שאהד פגע בבניין גבוה באזור ג'בל עלי ונפל בלי פיצוץ ראש קרבי, אולי בגלל תקלה או שיבוש. לא נמצא אישור רשמי במקורות.",
+      "robot_type": "drone",
+      "robot_model": "Shahed-136 (claimed)",
+      "manufacturer": "HESA",
+      "failure_modes": [
+        "mechanical_failure",
+        "communication_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "public_space",
+      "country": "United Arab Emirates",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/-zdrGAnttXY",
+          "publisher": "unknown",
+          "title": "Drone hits Dubai skyscraper, warhead fails"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=55AuOhExF4A",
+          "publisher": "unknown",
+          "title": "Shahed-136 reportedly crashes into Dubai building"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "ראש קרבי שלא התפוצץ הוא סיכון נפץ מתמשך לאזרחים ולמטפלים.",
+      "confidence": "low",
+      "notes": "Unconfirmed reports only."
+    },
+    {
+      "id": "geran2-disintegrates-midair-2026",
+      "title_he": "Geran-2 מתפרק באוויר",
+      "summary_he": "סרטון קצר מראה כלי Geran-2 רוסי מתפרק/מאבד חלקים בטיסה. מיקום, תאריך וסיבה לא אומתו.",
+      "robot_type": "drone",
+      "robot_model": "Geran-2",
+      "manufacturer": null,
+      "failure_modes": [
+        "mechanical_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DXUuVpVS2ar/",
+          "publisher": "War Reports",
+          "title": "Russian Geran-2 falling apart in mid-air"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "ייצור המוני זול מעלה סיכון כשל מבני מעל שטח לא מתוכנן.",
+      "confidence": "low",
+      "notes": "Upload 2026-04-19."
+    },
+    {
+      "id": "corsair-usv-capture-claim-2026",
+      "title_he": "טענת איראן ללכידת כלי שיט בלתי מאויש אמריקאי Corsair",
+      "summary_he": "דיווחים על טענה איראנית ללכידת Saronic Corsair אמריקאי במפרץ; ארה\"ב לא אישרה במקורות שנמצאו, והכלי תועד קודם בחילוץ טייס ובשימוש קרבי.",
+      "robot_type": "military_robot",
+      "robot_model": "Corsair",
+      "manufacturer": "Saronic",
+      "failure_modes": [
+        "communication_failure",
+        "navigation_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/930413730064063/",
+          "publisher": "The National Defense",
+          "title": "Claimed Iranian capture of US drone boat"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=MOHS2OKUJo4",
+          "publisher": "TheaterWatch",
+          "title": "The Corsair's six months"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כלי בלתי מאויש שנלכד הוא סיכון טכנולוגי ומודיעיני, לא רק אובדן פלטפורמה.",
+      "confidence": "low",
+      "notes": "Capture claim disputed."
+    },
+    {
+      "id": "korean-defense-drone-demo-crashes",
+      "title_he": "התרסקויות ותקלות בהדגמות רחפנים צבאיים בקוריאה",
+      "summary_he": "בתערוכת טכנולוגיית רחפני הגנה בקוריאה הוצגו Mojave ונחיל AI של 22 רחפנים, אך חלק מההדגמות הסתיימו בהתרסקויות ותקלות תפעול.",
+      "robot_type": "drone",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "mechanical_failure",
+        "software_control_failure",
+        "navigation_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "South Korea",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZzwTRsu8-OQ",
+          "publisher": "K-Defense",
+          "title": "Mojave and AI swarm drones, some demonstrations end in crashes"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הדגמה ציבורית היא מבחן אמינות; תקלות בה חושפות בשלות מערכת.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "yolka-interceptor-friendly-fire-2026",
+      "title_he": "מיירט רחפנים רוסי Yolka פגע ברחפן ידידותי",
+      "summary_he": "צוות הגנה אווירית רוסי שיגר מיירט Yolka 'שגר ושכח'; הסרטון מתואר כאירוע אש ידידותית בין שני רחפנים רוסיים בשלג.",
+      "robot_type": "drone",
+      "robot_model": "Yolka interceptor",
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "software_control_failure",
+        "supervision_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "other",
+      "country": "Russia",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1042972815535192/",
+          "publisher": "Armor Military Hardware 92",
+          "title": "Yolka interceptor friendly fire"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מיירט אוטונומי בלי זיהוי ידיד/אויב אמין יתקוף את הכוחות שלו.",
+      "confidence": "low",
+      "notes": "Upload 2026-12-22."
+    },
+    {
+      "id": "shahed-rivne-crash-aftermath",
+      "title_he": "התרסקות שאהד בריבנה: נזק לבתים וגן ילדים, בלי נפגעים",
+      "summary_he": "אחרי התרסקות שאהד בערב 27 בספטמבר ביישוב במחוז ריבנה, מוסך נשרף ובתים, גן ילדים ובית ספר ניזוקו; לא דווח על נפגעים.",
+      "robot_type": "drone",
+      "robot_model": "Shahed-type",
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "mechanical_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "public_space",
+      "country": "Ukraine",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=h1ZWhYbXfvM",
+          "publisher": "unknown",
+          "title": "Shahed drone crash aftermath Rivne"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "גם יירוט/התרסקות 'מוצלחת' מפזרת סיכון על אוכלוסייה אזרחית.",
+      "confidence": "medium",
+      "notes": "Year not in snippet."
+    },
+    {
+      "id": "mig29-shahed-unstable-crash",
+      "title_he": "שאהד סילוני איבד יציבות והתרסק בזמן מרדף MiG-29",
+      "summary_he": "סרטון מראה MiG-29 אוקראיני רודף אחרי שאהד סילוני בגובה נמוך; הכלי נעשה לא יציב והתרסק לשדה. לא ברור אם נפגע מאש המטוס או כשל מעצמו.",
+      "robot_type": "drone",
+      "robot_model": "Shahed-type jet",
+      "manufacturer": null,
+      "failure_modes": [
+        "mechanical_failure",
+        "software_control_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "other",
+      "country": "Ukraine",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PZAi0yp5SZY",
+          "publisher": "unknown",
+          "title": "MiG-29 hunts Shahed, UAV crashes on cam"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "ייחוס הפלה דורש ראיה; התרסקות בזמן מרדף אינה הוכחת פגיעה.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "mq9-houthi-marib-claim",
+      "title_he": "טענת חות'ים להפלת MQ-9 מעל מאריב",
+      "summary_he": "מקורות איראניים/חות'יים טענו שהגנה אווירית הפילה MQ-9 מעל מאריב ופרסמו סרטון ספירלה והתרסקות; ארה\"ב לא אישרה במקורות שנמצאו.",
+      "robot_type": "drone",
+      "robot_model": "MQ-9 Reaper",
+      "manufacturer": "General Atomics",
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "other",
+      "country": "Yemen",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_nV7ehEl5v8",
+          "publisher": "Times Now World",
+          "title": "Houthis claim MQ-9 destroyed over Yemen"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "טענות הפלה במלחמת מידע צריכות סימון נפרד מאובדן מאושר.",
+      "confidence": "low",
+      "notes": "Enemy-action claim, unconfirmed."
+    },
+    {
+      "id": "courier-2-russian-ugv",
+      "title_he": "Courier 2.0 רוסי: לוגיסטיקה ואש תחת איום רחפנים",
+      "summary_he": "UGV זחלני 600 ק\"ג ללוגיסטיקה, תמיכת אש ופינוי; הדיווח מציין אלפי רובוטים רוסיים שנפגעו מרחפנים ב־2026.",
+      "robot_type": "military_robot",
+      "robot_model": "Courier 2.0",
+      "manufacturer": null,
+      "failure_modes": [
+        "communication_failure",
+        "perception_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "compilation_mixed",
+      "verification": "reported",
+      "environment": "other",
+      "country": "Russia",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=I007Oo-ofRo",
+          "publisher": "unknown",
+          "title": "Russian Courier 2.0 UGV"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "שרידות מול FPV ולוחמה אלקטרונית היא מגבלת הבטיחות המרכזית של UGV.",
+      "confidence": "low",
+      "notes": "לקט/ניתוח; מספרי פגיעות מהערוץ בלבד."
+    },
+    {
       "id": "rek-g1-t800-battery-ejected",
       "title_he": "סוללת רובוט הועפה החוצה באמצע קרב G1 מול T800",
       "summary_he": "בקרב REK בין Unitree G1 ל־EngineAI T800 סוללת אחד הרובוטים הועפה החוצה באמצע הקרב, מה שהעלה שאלות על קיבוע סוללות בעומסי פגיעה.",
@@ -4438,7 +5183,51 @@
       "corroboration_urls": [],
       "lesson_he": "מכשולים דקים וגבוהים מעל גובה החיישן הם נקודת עיוורון קלאסית לרובוטי סיור נמוכים.",
       "confidence": "medium",
-      "notes": "הדגם והיצרן לא צוינו במקור שנבדק; התאריך צוין יחסית בלבד."
+      "notes": "הדגם והיצרן לא צוינו במקור שנבדק; התאריך צוין יחסית בלבד.",
+      "investigation": {
+        "exists": false,
+        "bodies": [
+          "Goyang police (insurance compensation planned)"
+        ],
+        "status": "media_only",
+        "findings_he": "באטלס: רובוט סיור משטרתי בגויאנג לא זיהה תחתית שולחן מתקפל, התנגש והפיל כ-20 עציצים; המשטרה תכננה פיצוי ביטוחי. דגם/יצרן לא צוינו במקור.",
+        "root_causes_he": [
+          "כשל תפיסה של מבנה דק/נמוך",
+          "פריסה במרחב ציבורי צפוף"
+        ],
+        "citations": [
+          {
+            "title": "Goyang patrol robot video",
+            "url": "https://www.youtube.com/watch?v=cIxv0EaYk9Y",
+            "publisher": "YouTube",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "visibility_occlusion",
+          "basis": "analyzed",
+          "evidence_he": "חיישנים החמיצו רכיב נמוך/דק — פער מודל עולם",
+          "citation_url": null
+        },
+        {
+          "aspect": "shared_workspace_design",
+          "basis": "analyzed",
+          "evidence_he": "נתיב סיור במרחב עם ריהוט זמני לא ממופה",
+          "citation_url": null
+        }
+      ],
+      "standards": [
+        {
+          "name": "ISO 13482",
+          "relevance_he": "בטיחות רובוטי שירות אישי"
+        }
+      ],
+      "controls_recommended_he": [
+        "מיפוי מכשולים זמניים לפני סיור",
+        "עצירה במגע קל"
+      ]
     },
     {
       "id": "coupang-incheon-warehouse-fire-robot-batteries",
@@ -4874,6 +5663,70 @@
       "notes": "מאי 2014 לפי התיאור."
     },
     {
+      "id": "phalanx-jarrett-missouri-1991",
+      "title_he": "Phalanx אוטומטי ירה על אוניית קרב ידידותית (1991)",
+      "summary_he": "במלחמת המפרץ ננעל Phalanx של USS Jarrett במצב אוטומטי על ענן המוץ של USS Missouri וירה; ארבעה פגזי 20 מ\"מ פגעו במיזורי.",
+      "robot_type": "military_robot",
+      "robot_model": "Phalanx CIWS Mk 15",
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "software_control_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "compilation_mixed",
+      "verification": "confirmed",
+      "environment": "other",
+      "country": "Iraq (Persian Gulf)",
+      "incident_date": "1991-02-25",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/4cNrNMfqt8o",
+          "publisher": "unknown",
+          "title": "Phalanx Shot Its Own Battleship"
+        }
+      ],
+      "corroboration_urls": [
+        "https://thewaratlas.com/en/phalanx-ciws/",
+        "http://billgx.com/2019/10/autonomous-friendly-fire/"
+      ],
+      "lesson_he": "מערכת אוטונומית בלי זיהוי עמית/טורף עלולה לטעות באמצעי הטעיה של כוחותיה.",
+      "confidence": "high",
+      "notes": "אש ידידותית של מערכת נשק אוטונומית; הסרטון הוא שחזור/לקט, לא צילום האירוע. אירועי Phalanx נוספים (Antrim 1983, Iwo Jima 1989, Yugiri 1996, Lake Erie 1994) מתועדים בכתב בלבד כאן."
+    },
+    {
+      "id": "elizabeth-nj-bomb-robot-explosion-2016",
+      "title_he": "מטען התפוצץ בזמן נטרול בידי רובוט חבלה בניו ג'רזי",
+      "summary_he": "מכשיר חשוד בפח אשפה ליד תחנת רכבת באליזבת התפוצץ כשיחידת החבלה ניסתה לנטרלו ברובוט.",
+      "robot_type": "security_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "object_handling_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "United States",
+      "incident_date": "2016-09-19",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=fa4Fmu4UpAk",
+          "publisher": "Associated Press",
+          "title": "Raw: Video of Elizabeth, New Jersey Explosion"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הרובוט מרחיק אדם מהמטען, אך מניפולציה עצמה עלולה להפעיל אותו.",
+      "confidence": "medium",
+      "notes": "פיצוץ במהלך נטרול; לא ברור מהסרטון אם הרובוט גרם להפעלה או המטען היה מתוזמן."
+    },
+    {
       "id": "knightscope-k5-fountain-2017",
       "title_he": "רובוט האבטחה Knightscope K5 נופל למזרקה",
       "summary_he": "רובוט אבטחה אוטונומי K5 של Knightscope סיים בתוך מזרקת מים במתחם משרדים/קניון ב-2017. לא דווח על נפגעים.",
@@ -4937,6 +5790,36 @@
           "discrepancies_he": "חומרה זהה; תאריך: 2017-07-17 במאגר מול 2017-07-19 באטלס (אחד ממקורות האטלס עצמו נושא 17 ביולי)."
         }
       ]
+    },
+    {
+      "id": "rq4-hormuz-shootdown-2019",
+      "title_he": "איראן הפילה RQ-4 אמריקאי מעל הורמוז (2019)",
+      "summary_he": "טיל קרקע-אוויר איראני הפיל כלי סיור RQ-4A בגובה רב; ארה\"ב אישרה את האובדן. זה אפקט לחימה מכוון של האויב, לא כשל מערכת.",
+      "robot_type": "drone",
+      "robot_model": "RQ-4A Global Hawk",
+      "manufacturer": "Northrop Grumman",
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "property_damage",
+      "authenticity": "compilation_mixed",
+      "verification": "confirmed",
+      "environment": "other",
+      "country": null,
+      "incident_date": "2019-06-20",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3qyrIR7zxnI",
+          "publisher": "unknown",
+          "title": "Iran shot down US Global Hawk 2019"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "פלטפורמה יקרה ואיטית במרחב מאוים היא מטרה; שרידות היא חלק מבטיחות מערכת.",
+      "confidence": "high",
+      "notes": "Enemy action, included as loss event not failure."
     },
     {
       "id": "ocado-erith-robot-collision-fire-2021",
@@ -5049,6 +5932,82 @@
           "discrepancies_he": "אין פער מהותי: תאריך וחומרה (נזק לרכוש) זהים."
         }
       ]
+    },
+    {
+      "id": "mq9-black-sea-su27-collision-2023",
+      "title_he": "Su-27 רוסי פגע ב-MQ-9 אמריקאי מעל הים השחור (2023)",
+      "summary_he": "מטוס Su-27 רוסי ביצע מעברים קרובים, שפך דלק ופגע במדחף של MQ-9; הרחפן איבד יכולת טיסה והתרסק לים. צילום ממצלמת הרחפן פורסם בידי הפנטגון.",
+      "robot_type": "drone",
+      "robot_model": "MQ-9 Reaper",
+      "manufacturer": "General Atomics",
+      "failure_modes": [
+        "mechanical_failure",
+        "communication_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_verified",
+      "verification": "confirmed",
+      "environment": "other",
+      "country": null,
+      "incident_date": "2023-03-14",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wg-6XsIOq38",
+          "publisher": "unknown",
+          "title": "US drone crash: collision with Russian jet"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GgO2c-wHG78",
+          "publisher": "SBS News",
+          "title": "US Reaper drone video shows Russian jet dumping fuel"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=mGtZOLJhyKM",
+          "publisher": "unknown",
+          "title": "Moment Russian fighter jet collides with US drone"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "יירוט קרוב של כלי בלתי מאויש יוצר סיכון התנגשות גם בלי ירי; נדרשי כללי מרחק וטיפוס.",
+      "confidence": "high",
+      "notes": "Hostile intercept, not autonomous-system failure."
+    },
+    {
+      "id": "spot-roscoe-shot-barnstable-2024",
+      "title_he": "חשוד ירה בכלב המשטרתי Roscoe והשבית אותו",
+      "summary_he": "Spot של יחידת החבלה במסצ'וסטס הופל פעמיים ונורה שלוש פעמים בידי חשוד מבוצר; התקשורת נותקה.",
+      "robot_type": "security_robot",
+      "robot_model": "Spot (Roscoe)",
+      "manufacturer": "Boston Dynamics",
+      "failure_modes": [
+        "communication_failure",
+        "mechanical_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_verified",
+      "verification": "confirmed",
+      "environment": "other",
+      "country": "United States",
+      "incident_date": "2024-03-06",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/embed/jEYRLeJDc1I",
+          "publisher": "Associated Press (via Police1)",
+          "title": "Robotic police dog shot multiple times"
+        }
+      ],
+      "corroboration_urls": [
+        "https://www.police1.com/police-products/police-technology/robots/robotic-police-dog-shot-multiple-times-credited-with-avoiding-potential-bloodshed"
+      ],
+      "lesson_he": "רובוט נכנס ראשון סופג סיכון במקום שוטרים, אבל אובדן תקשורת מסיים את המשימה.",
+      "confidence": "high",
+      "notes": "לא כשל רובוט: פגיעה מכוונת בידי חשוד. לפי Boston Dynamics, הפעם הראשונה ש־Spot נורה."
     },
     {
       "id": "atlas-hydraulic-farewell-falls-2024",
@@ -5202,6 +6161,80 @@
       "notes": "אוסף ערוך, לא צילום רציף של אירוע יחיד; דגמים לא אומתו."
     },
     {
+      "id": "tb2-sudan-shot-down-2026",
+      "title_he": "Bayraktar TB2 סודאני הופל בדרום קורדופן (2026)",
+      "summary_he": "כוחות RSF טענו שהפילו TB2 של צבא סודאן באש נגד-אווירית והציגו שרידים חרוכים. אפקט לחימה של אויב, לא כשל מערכת מוכח.",
+      "robot_type": "drone",
+      "robot_model": "Bayraktar TB2",
+      "manufacturer": "Baykar",
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "other",
+      "country": "Sudan",
+      "incident_date": "2026-01-25",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=KjiofXDIBOo",
+          "publisher": "Tribun Timur",
+          "title": "TB2 crashes over South Kordofan"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כלי MALE איטי במרחב עם הגנה אווירית קרקעית פגיע מאוד.",
+      "confidence": "medium",
+      "notes": "Enemy action claim."
+    },
+    {
+      "id": "mq4c-triton-hormuz-disappearance-2026",
+      "title_he": "MQ-4C Triton נעלם ליד הורמוז אחרי קוד חירום",
+      "summary_he": "Triton של הצי האמריקאי שידר קוד חירום, איבד גובה במהירות ונעלם ממעקב ליד איראן בפברואר 2026; תקלה, לוחמה אלקטרונית או יירוט לא הוכרעו במקורות שנמצאו.",
+      "robot_type": "drone",
+      "robot_model": "MQ-4C Triton",
+      "manufacturer": "Northrop Grumman",
+      "failure_modes": [
+        "communication_failure",
+        "software_control_failure",
+        "mechanical_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "other",
+      "country": null,
+      "incident_date": "2026-02-21",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ORoPyEMVhaU",
+          "publisher": "unknown",
+          "title": "The $220 Million Mystery: MQ-4C Triton"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=UoFlAvbIgGY",
+          "publisher": "DNews",
+          "title": "US lost track of expensive drone"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=MTh_2_UAdrc",
+          "publisher": "unknown",
+          "title": "US MQ-4C vanishes over Hormuz"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אובדן קישור וגובה בלי שרידים מחייב הקלטת טלמטריה עצמאית ושקיפות.",
+      "confidence": "medium",
+      "notes": "Cause disputed; dates vary 21-22 Feb in snippets."
+    },
+    {
       "id": "haidilao-dancing-robot-table-california-2026",
       "title_he": "רובוט רוקד במסעדת Haidilao פוגע בשולחן סועדים",
       "summary_he": "רובוט הומנואידי שרקד סמוך לסועדים הניף זרועות לתוך שולחן והעיף כלים ורטבים, ושלושה עובדים ריסנו וגררו אותו. המסעדה חלקה על תיאורו כ'יצא משליטה' וטענה שעובד הפעיל בטעות שגרת ריקוד נמרצת.",
@@ -5323,6 +6356,37 @@
           "discrepancies_he": "תואם; האטלס 2026-03, property_damage, מיקום צוין לסירוגין קופרטינו/סן חוזה וסיבה שנויה במחלוקת; Failure-First מייחס AgiBot X2, האטלס אינו מאמת דגם ברשומה זו."
         }
       ]
+    },
+    {
+      "id": "lucas-drone-iraq-desert-crash-2026",
+      "title_he": "רחפן LUCAS אמריקאי התרסק במדבר עיראק (2026)",
+      "summary_he": "שרידי כלי LUCAS, דמוי שאהד אמריקאי, תועדו במדבר עיראק במרץ 2026; סיבה — תקלה או יירוט — לא אושרה רשמית במקורות שנמצאו.",
+      "robot_type": "drone",
+      "robot_model": "LUCAS",
+      "manufacturer": null,
+      "failure_modes": [
+        "mechanical_failure",
+        "navigation_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "other",
+      "country": "Iraq",
+      "incident_date": "2026-03-04",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3cxc8c3caSM",
+          "publisher": "Tribun Timur",
+          "title": "LUCAS drone crashes in Iraqi desert"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "חימוש משוטט זול עדיין צריך אמינות ניווט ובטיחות נפילה בשטח ידידותי.",
+      "confidence": "low",
+      "notes": ""
     },
     {
       "id": "chicago-delivery-robot-bus-shelter-glass-2026",
@@ -5589,6 +6653,48 @@
       "notes": null
     },
     {
+      "id": "mq9-djibouti-crash-2026",
+      "title_he": "התרסקות MQ-9A בג'יבוטי (2026)",
+      "summary_he": "דיווחי OSINT ומדיה מקומית על התרסקות MQ-9A אמריקאי בג'יבוטי באוגוסט 2026; שרידים תועדו בשטח פתוח, סיבה לא פורסמה במקורות שנמצאו.",
+      "robot_type": "drone",
+      "robot_model": "MQ-9A Reaper",
+      "manufacturer": "General Atomics",
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "other",
+      "country": "Djibouti",
+      "incident_date": "2026-08-09",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/Db1C3PBjNJ7/",
+          "publisher": "Kagan Dunlap",
+          "title": "MQ-9A crash report"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1566462625233173/",
+          "publisher": "Joaquim de Almeida",
+          "title": "MQ-9 wreckage"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/Db0x42bK6El/",
+          "publisher": "Daniel Brisbois",
+          "title": "Aircraft wreckage field"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "בסיסי הפעלה מרוחקים צריכים שקיפות תחקיר גם בלי נפגעים.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
       "id": "unitree-h1-sprint-training-waist-snap",
       "title_he": "Unitree H1 נשבר במותן ומתיז ניצוצות באימון ספרינט בבייג'ין",
       "summary_he": "באימון למשחקי הרובוטים 2026 רובוט Unitree H1 האיץ במסלול מקורה, לא בלם ליד קו הסיום, התנגש בכרית בטיחות, התכופף בחדות במותן והתיז ניצוצות.",
@@ -5808,6 +6914,48 @@
       "notes": null
     },
     {
+      "id": "sargan3000-vs-russian-usv-2026",
+      "title_he": "קרב כלי שיט בלתי מאוישים: Sargan 3000 הטביע כלי רוסי (2026)",
+      "summary_he": "הצי האוקראיני פרסם וידאו של Sargan 3000 חמוש במקלע יורה ומטביע כלי שיט בלתי מאויש רוסי, כנראה Orcan. אפקט לחימה מכוון, לא כשל.",
+      "robot_type": "military_robot",
+      "robot_model": "Sargan 3000",
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "other",
+      "country": "Ukraine",
+      "incident_date": "2026-09-12",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=42UlcBRnapU",
+          "publisher": "unknown",
+          "title": "Ukraine robot gunboat sank Russian drone boat"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1626163772370121/",
+          "publisher": "Joey Contino",
+          "title": "First unmanned naval vessel battle"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/2151759752381446/",
+          "publisher": "Monitor konfliktów",
+          "title": "Sargan 3000 engagement"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "קרב USV-USV מחייב זיהוי, כללי פתיחה באש ובקרת הסלמה גם בלי צוות.",
+      "confidence": "medium",
+      "notes": "Designed combat effect."
+    },
+    {
       "id": "unitree-h2x-leg-detaches-hangzhou-2026",
       "title_he": "רגל של Unitree H2-X מתנתקת בנחיתת סלטה צדית",
       "summary_he": "בכנס בהאנגג'ואו ניסה H2-X סלטה צדית, ובנחיתה התנתקה רגלו הימנית התחתונה במפרק, דווח על ניצוצות, וההדגמה הופסקה. לא דווח על נפגעים.",
@@ -5981,6 +7129,42 @@
       ]
     },
     {
+      "id": "irgc-mine-usv-destroyed-2026",
+      "title_he": "ארה\"ב השמידה כלי שיט איראני שניסה להניח מוקשים (2026)",
+      "summary_he": "CENTCOM אמר שכוחות אמריקאים צפו ב-IRGC משגר כלי שיט בלתי מאויש להנחת מוקשים בהורמוז והשמידו אותו לפני הנחה. אפקט לחימה מכוון.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "other",
+      "country": null,
+      "incident_date": "2026-11-29",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZiXVC1qlkhg",
+          "publisher": "CENTCOM",
+          "title": "US forces destroy IRGC sea drone"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/HZeCDpYUmwo",
+          "publisher": "unknown",
+          "title": "US strikes Iranian vessel laying mines"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מיקוש בלתי מאויש מטשטש אחריות ומסכן שיט אזרחי לאורך זמן.",
+      "confidence": "medium",
+      "notes": "Designed combat effect by US; Iranian mission as reported by CENTCOM."
+    },
+    {
       "id": "fb-surabaya-warehouse-fire-firefighting-robot",
       "title_he": "רובוט כיבוי בשריפת מחסן בסורבאיה",
       "summary_he": "דיווח Al Jazeera על שריפת מחסן ענקית בסורבאיה, אינדונזיה, עם רובוט כיבוי אדום קטן שנשלח לאזורים מסוכנים מדי לכבאים.",
@@ -6016,6 +7200,53 @@
       "lesson_he": "רובוט כיבוי מרחוק מפחית חשיפת כבאים בשריפות מחסן גדולות.",
       "confidence": "medium",
       "notes": null
+    },
+    {
+      "id": "ukraine-armed-robot-dog-fence-2026",
+      "title_he": "כלב רובוט קרבי אוקראיני נתקע בגדר ונהרס ב־FPV",
+      "summary_he": "UGV זחלני הוריד כלב רובוט חמוש בחזית; הוא מעד על גדר שבורה, לא הצליח לקום, ונהרס בידי רחפן FPV רוסי.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "balance_fall",
+        "perception_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "other",
+      "country": "Ukraine",
+      "incident_date": "2026-12-25",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1541614447813095/",
+          "publisher": "Armor Military Hardware 92",
+          "title": "Ukrainian combat robot dog tripped over broken fence"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1215320874550778/",
+          "publisher": "WarTech Daily",
+          "title": "Ukrainian robot dog failure"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1005745185653129/",
+          "publisher": "War today",
+          "title": "Combat robot dog stopped by fence"
+        }
+      ],
+      "corroboration_urls": [
+        "https://sundayguardianlive.com/world/watch-ukrainian-soldier-sends-robotic-war-dog-to-the-frontline-but-what-happens-next-is-a-chilling-glimpse-into-future-of-warfare-341163/",
+        "https://en.topcor.ru/76588-opublikovany-kadry-unichtozhenija-robopsa-vsu-na-fronte.html"
+      ],
+      "lesson_he": "רגליים אינן ערובה לעבירות: מכשול נמוך ושיקום־עצמי כושל משאירים פלטפורמה חשופה.",
+      "confidence": "medium",
+      "notes": "כשל ניידות אמיתי בלחימה, לא שימוש כמתוכנן. חימוש משוער בלבד לפי הסרטונים."
     },
     {
       "id": "unitree-h1-tethered-flailing-workshop",
@@ -7541,6 +8772,168 @@
       "notes": "Forklift near-miss used to promote robot safety system."
     },
     {
+      "id": "lightfish-close-chinese-warship-2026",
+      "title_he": "כלי שיט אוטונומי קטן התקרב לספינת מלחמה סינית",
+      "summary_he": "כלי Lightfish מסחרי-אוטונומי של Seasats הגיע לקרבה מפתיעה לספינת מלחמה סינית, לפי דיווח CNN. לא דווח על התנגשות.",
+      "robot_type": "military_robot",
+      "robot_model": "Lightfish",
+      "manufacturer": "Seasats",
+      "failure_modes": [
+        "navigation_failure",
+        "perception_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/2244760859669849/",
+          "publisher": "Will Ripley / CNN",
+          "title": "Lightfish close to Chinese warship"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הימנעות מהתנגשות וזיהוי כוונות בים צריכים לעמוד בכללי COLREGs גם לכלי קטן.",
+      "confidence": "medium",
+      "notes": "Upload 2026-07-30; exact date/place not in snippet."
+    },
+    {
+      "id": "auto-target-almost-civilian-plane",
+      "title_he": "מערכת מטרות אוטומטית כמעט ירתה במטוס אזרחי — טענה",
+      "summary_he": "קליפ קצר טוען שמערכת מטרות צבאית אוטומטית כמעט הפילה מטוס רגיל. מערכת, מקום ותאריך לא זוהו.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "supervision_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DL0U5eLClKM/",
+          "publisher": "oculus.ai",
+          "title": "Auto target system almost shot down regular plane"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כמעט-אירוע בלי נתונים לא ניתן ללמידה; נדרש תיעוד מערכת וזמן.",
+      "confidence": "low",
+      "notes": ""
+    },
+    {
+      "id": "mounting-rifle-robot-dog-field",
+      "title_he": "חיילים מתקינים רובה על כלב רובוט בשדה",
+      "summary_he": "חיילים כורעים ליד כלב לבן שוכב ומתקינים רובה סער על גבו.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "supervision_failure",
+        "human_entry_hazard_zone"
+      ],
+      "severity": "near_miss",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DfzeKs9OYqn/",
+          "publisher": "popular.front",
+          "title": "Weaponized quadruped demonstration"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DfrPUh0HAvT/",
+          "publisher": "basratv",
+          "title": "Quadruped robot dog rifle demonstration"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "התקנת נשק על רובוט מופעל, כשחיילים בטווח קנה, היא נקודת סיכון קלאסית.",
+      "confidence": "low",
+      "notes": "הדגמה; לא ידוע אם הנשק טעון או הרובוט מופעל."
+    },
+    {
+      "id": "knightscope-girl-mall-encounter",
+      "title_he": "ילדה מתקרבת לרובוט Knightscope בקניון",
+      "summary_he": "ילדה ניגשת לרובוט סיור אוטונומי בקניון.",
+      "robot_type": "security_robot",
+      "robot_model": null,
+      "manufacturer": "Knightscope",
+      "failure_modes": [
+        "crowd_proximity_failure",
+        "perception_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "public_space",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1UWhfIEjuis",
+          "publisher": "unknown",
+          "title": "Little girl meets Knightscope security robot patrolling mall"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "ילדים מתקרבים לרובוטי סיור; זיהוי ילד נמוך ועצירה רכה קריטיים.",
+      "confidence": "low",
+      "notes": "מפגש בלי פגיעה; מיקום/תאריך לא ידועים."
+    },
+    {
+      "id": "knightscope-toddler-sitdown",
+      "title_he": "פעוט מתיישב מול K5 ומבלבל אותו",
+      "summary_he": "פעוט מתיישב מול רובוט K5 בקניון; הרובוט מתקשה להמשיך.",
+      "robot_type": "security_robot",
+      "robot_model": "K5",
+      "manufacturer": "Knightscope",
+      "failure_modes": [
+        "perception_failure",
+        "navigation_failure",
+        "crowd_proximity_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "public_space",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pwc8_urcnRQ",
+          "publisher": "JoshSemerda",
+          "title": "Mission: Impossible Josh meets Knightscope"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "עצירה בטוחה מול פעוט עדיפה על ניסיון עקיפה צמוד.",
+      "confidence": "low",
+      "notes": "סרטון מבוים/משפחתי סביב מפגש אמיתי לכאורה."
+    },
+    {
       "id": "rek-t800-kicks-human-head-sf",
       "title_he": "T800 בועט בראשו של אדם בזירת REK בסן פרנסיסקו",
       "summary_he": "במופע REK בסן פרנסיסקו אדם עם קסדה ומגן חזה התאגרף מול EngineAI T800 המופעל מרחוק; הרובוט בעט בראשו והעיף אותו לרוחב הזירה, בלי פציעות מדווחות.",
@@ -8372,6 +9765,44 @@
           "discrepancies_he": "תואם; האטלס: 2026-03-05, בלי מגע פיזי, שוחררה לאחר בדיקת זהירות, severity=near_miss; Failure-First בלי תווית חומרה ומדגיש אשפוז/מעצר מפעיל."
         }
       ]
+    },
+    {
+      "id": "usv-beached-turkey-2026",
+      "title_he": "כלי שיט בלתי מאויש חמוש נסחף לחוף בטורקיה (2026)",
+      "summary_he": "אזרחים מצאו כלי שיט בלתי מאויש זוויתי, כנראה צבאי, תקוע בגלים בחוף חלוקים בטורקיה במרץ 2026. מקור, משימה וסיבת ההיסחפות לא אומתו במקורות.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "communication_failure",
+        "mechanical_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "public_space",
+      "country": "Turkey",
+      "incident_date": "2026-03-20",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/4414821212134224/",
+          "publisher": "The Combat Post",
+          "title": "Unmanned vessel beached in Turkey"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DWMEN0HABvK/",
+          "publisher": "Truwire",
+          "title": "Naval drone stranded in surf"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כלי חמוש שנסחף לחוף אזרחי הוא אירוע בטיחות ציבורית וסילוק נפץ.",
+      "confidence": "medium",
+      "notes": ""
     },
     {
       "id": "ig-office-robot-malfunction-cctv",
@@ -12792,6 +14223,940 @@
       "notes": null
     },
     {
+      "id": "lancet-wasted-strike-2026",
+      "title_he": "Lancet רוסי תקף מטרה בלי אפקט נראה",
+      "summary_he": "סרטון מתעד חימוש משוטט Lancet פוגע לכאורה בתותח אוקראיני בלי השמדה נראית; הכותרת מסמנת כשל. תוצאה מלאה לא אומתה.",
+      "robot_type": "drone",
+      "robot_model": "Lancet",
+      "manufacturer": "ZALA",
+      "failure_modes": [
+        "object_handling_failure",
+        "perception_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "other",
+      "country": "Ukraine",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/2724239284623439/",
+          "publisher": "Bradlycombat",
+          "title": "Lancet drone wasted"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "פגיעה בלי אפקט עדיין משאירה סיכון נפץ ומטעה הערכת נזק.",
+      "confidence": "low",
+      "notes": "Upload 2026-05-29."
+    },
+    {
+      "id": "korean-counter-swarm-drill-criticism-2026",
+      "title_he": "תרגיל קוריאני נגד נחיל רחפנים בוקר כלא מציאותי",
+      "summary_he": "חיל האוויר הדרום-קוריאני הפיל 44 מ-50 רחפנים בתותחי וולקן, אך הרחפנים ריחפו/נעו לאט במבנה צפוף; ביקורת אוקראינית ומקומית טענה שהתרחיש אינו מדמה תקיפת נחיל אמיתית.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "supervision_failure",
+        "perception_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "South Korea",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xIPnWPtvQnM",
+          "publisher": "OBS News",
+          "title": "Vulcan cannons fired at stationary drones"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=aRXlWvKfvAw",
+          "publisher": "SBS",
+          "title": "Drone interception drill criticized as show"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2AxMB2Iug3Q",
+          "publisher": "unknown",
+          "title": "Shooting down drone swarms drill"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הדגמת הגנה נגד מטרות נוחות יוצרת ביטחון כוזב; נדרש תרחיש אויב אמיתי.",
+      "confidence": "medium",
+      "notes": "Counter-drone effectiveness failure/criticism, not an accident."
+    },
+    {
+      "id": "korean-cheongwang-target-drones-drop",
+      "title_he": "רחפני מטרה נפלו לפני הדגמת לייזר נגד-אווירי בקוריאה",
+      "summary_he": "שני רחפני מטרה של מערכת הלייזר Cheongwang נפלו לפני תחילת הדגמה בטקס יום הכוחות המזוינים; הצבא אמר שהופלו בכוונה בגלל קריעת סיב/יציאה מאזור בטיחות, לא תקלה מכנית.",
+      "robot_type": "drone",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "communication_failure",
+        "navigation_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "South Korea",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=sZboVtZ9yB8",
+          "publisher": "K-Defense",
+          "title": "Drone plummets in front of President"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הפלה בטיחותית מכוונת היא בקרת סיכון טובה, אבל חייבת להיות מוסברת מיד לציבור.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "ai-models-misidentify-civilians-test-2026",
+      "title_he": "מבחן: מודלי AI סימנו אזרחים ואמבולנסים כמטרות צבאיות",
+      "summary_he": "דיווחים על מחקר עצמאי שבו מודלי AI מובילים זיהו שוב ושוב בתי ספר, אזרחים ואמבולנסים כמטרות לגיטימיות בתרחישי מבחן. לא אירוע תקיפה אמיתי.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "software_control_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "simulation_ai",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/Df96K99A20B/",
+          "publisher": "Aaron Parnas",
+          "title": "AI models label civilians and ambulances as targets"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/Df59LThhAv9/",
+          "publisher": "Devin",
+          "title": "AI misidentified schools civilians ambulances"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1696902402074189/",
+          "publisher": "Cenk Uygur",
+          "title": "AI planning your doom"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מודל שפה/ראייה אינו מערכת זיהוי מטרות; שיעור טעות כזה פוסל שימוש קטלני בלי בקרה קפדנית.",
+      "confidence": "medium",
+      "notes": "Test/simulation, Nov 2026 uploads."
+    },
+    {
+      "id": "china-cqb-armed-robot-dog-exercise",
+      "title_he": "כלב רובוט חמוש מוביל טיהור חדר בתרגיל סיני",
+      "summary_he": "סרטוני תרגיל לוחמה בשטח בנוי: כלב רובוט עם רובה נכנס ראשון לחדר, חיילים בעקבותיו.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1502984174733170/",
+          "publisher": "Kinetic Concepts",
+          "title": "The Future of CQB"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1548774719900779/",
+          "publisher": "HandleitGrips",
+          "title": "Robot dog room clearing"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1179355354151852/",
+          "publisher": "SOFREP",
+          "title": "Military training with robot dog"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DcoXjjusnC-/",
+          "publisher": "robotics",
+          "title": "China's Armed Robot Dogs Are Training for Urban Warfare"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/Dbau_3DhNwQ/",
+          "publisher": "_aurex.ai",
+          "title": "China armed robot dogs exercise"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DWlnNCbCHKT/",
+          "publisher": "widowmaker308",
+          "title": "CQB 2026"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כניסה ראשונה של רובוט חמוש לחדר עם חיילים צמודים מחייבת משמעת קני־ירי וזיהוי הדדי.",
+      "confidence": "medium",
+      "notes": "הדגמה/תרגיל, לא כשל. ייתכן שאותו צילום תרגיל מופץ מחדש בכמה חשבונות."
+    },
+    {
+      "id": "crw20-combat-wolf-demo",
+      "title_he": "CRW20 Combat Wolf: הדגמת כלב קרבי סיני",
+      "summary_he": "כלב רובוט 33 ק\"ג עם רובה מטפס מדרגות ומוצג כפלטפורמת קרב.",
+      "robot_type": "military_robot",
+      "robot_model": "CRW20 Combat Wolf",
+      "manufacturer": null,
+      "failure_modes": [
+        "balance_fall"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DaM2mn1PSFF/",
+          "publisher": "sentinel.arms.international",
+          "title": "CRW20 Combat Wolves"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1387254416296984/",
+          "publisher": "The Combat Post",
+          "title": "China CRW20 Combat Wolf"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הדגמות שיווקיות אינן מוכיחות שרידות, תקשורת או בטיחות אש בשטח.",
+      "confidence": "medium",
+      "notes": "הדגמת יצרן/שיווק, בלי כשל נראה."
+    },
+    {
+      "id": "taiwan-ghost-robotics-patrol-dogs",
+      "title_he": "טאיוואן מציגה כלבי סיור של Ghost Robotics",
+      "summary_he": "יצרנית נשק ממשלתית בטאיפיי הציגה שלוש גרסאות כלב סיור, כולל מעקב.",
+      "robot_type": "security_robot",
+      "robot_model": null,
+      "manufacturer": "Ghost Robotics",
+      "failure_modes": [
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "Taiwan",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/990946603340772/",
+          "publisher": "Will Ripley",
+          "title": "Taiwan robot patrol dogs"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DZHVAY8P2BZ/",
+          "publisher": "willripleycnn",
+          "title": "Taiwan robot patrol dogs"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אירוע תקשורת עם רובוטי סיור ליד קהל מחייב הפרדה ובקרת מפעיל.",
+      "confidence": "medium",
+      "notes": "אירוע מדיה/הדגמה."
+    },
+    {
+      "id": "usaf-ghost-dog-testing",
+      "title_he": "Ghost Dog בבדיקות חיל האוויר האמריקאי",
+      "summary_he": "כלב רובוט חצי־אוטונומי נבדק לסיור בסיסים.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": "Ghost Robotics",
+      "failure_modes": [
+        "supervision_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/3140808112977271/",
+          "publisher": "Sam Eckholm",
+          "title": "Ghost Dog US Air Force"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "סיור בסיס אוטונומי דורש כללי עצירה מול בני אדם ורכב.",
+      "confidence": "medium",
+      "notes": "בדיקה/הדגמה, בלי כשל."
+    },
+    {
+      "id": "boston-police-robot-dog-standoff",
+      "title_he": "כלב משטרתי מתקרב לרכב חשוד ליד בוסטון",
+      "summary_he": "כלב רובוט משטרתי צועד על כביש ודשא לעבר טנדר מוקף ניידות בעימות.",
+      "robot_type": "security_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "communication_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DaaDpdROus7/",
+          "publisher": "popular.front",
+          "title": "Police robot dog standoff near Boston"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "גישה מרחוק מפחיתה חשיפת שוטרים, בתנאי שהתקשורת והשליטה יציבות.",
+      "confidence": "medium",
+      "notes": "שימוש מבצעי כמתוכנן, בלי כשל נראה."
+    },
+    {
+      "id": "austin-apd-bomb-dog",
+      "title_he": "משטרת אוסטין מפעילה כלב חבלה בבית חשוד בירי",
+      "summary_he": "כלב רובוט שחור מתקרב לבית חשוד בירי בשכונת מגורים.",
+      "robot_type": "security_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DVXI_MRFAsj/",
+          "publisher": "statesman",
+          "title": "APD deploys robotic bomb dog"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הפעלה בשכונה מחייבת בידוד שכנים ונתיב נסיגה לרובוט.",
+      "confidence": "medium",
+      "notes": "שימוש מבצעי כמתוכנן."
+    },
+    {
+      "id": "rialto-police-spot-sidewalk",
+      "title_he": "Spot של משטרת ריאלטו על מדרכה בזירת אירוע",
+      "summary_he": "כלב רובוט עומד על מדרכה בין כלי רכב בזירת משטרה.",
+      "robot_type": "security_robot",
+      "robot_model": "Spot",
+      "manufacturer": "Boston Dynamics",
+      "failure_modes": [
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "street",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DdUMSSxAI5I/",
+          "publisher": "inlandempirepages",
+          "title": "Rialto Police robot dog"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "נוכחות רובוט במרחב ציבורי בלי הסבר עלולה להסלים מפגש.",
+      "confidence": "low",
+      "notes": "צילום עובר אורח; נסיבות לא מאומתות."
+    },
+    {
+      "id": "asylon-security-dog-demo",
+      "title_he": "כלב אבטחה Asylon בהדגמה מול חיילים",
+      "summary_he": "כלב רובוט מסומן SECURITY ו־ASYLON מוצג בתוך מבנה לאנשי צבא.",
+      "robot_type": "security_robot",
+      "robot_model": null,
+      "manufacturer": "Asylon",
+      "failure_modes": [
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/shwenyarthaung/videos/1092473912513929/",
+          "publisher": "မေယ မုံ",
+          "title": "Asylon security robot dog demo"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "שילוט DO NOT TOUCH אינו תחליף להפרדה פיזית מהקהל.",
+      "confidence": "low",
+      "notes": "הדגמה; מיקום/תאריך לא מאומתים."
+    },
+    {
+      "id": "sapphire-armed-dog-range",
+      "title_he": "כלב רובוט יורה רובה במטווח סגור",
+      "summary_he": "כלב ירוק עם רובה על הגב יורה שוב ושוב במטווח פנימי.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "unexpected_motion",
+        "supervision_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DaZuRhWMwnP/",
+          "publisher": "s_sapphire_robotics",
+          "title": "Armed robot dog firing range"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/2258306881669025/",
+          "publisher": "Black Gun Owners Association",
+          "title": "Robot dog rifle range"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "רתע וקפיצת קנה על פלטפורמה רגלית מחייבים בקרת יציבות ונעילת ירי.",
+      "confidence": "medium",
+      "notes": "ירי מבוקר בהדגמה; כנראה אותו צילום בשני חשבונות."
+    },
+    {
+      "id": "armed-dog-snow-range",
+      "title_he": "כלב רובוט חמוש במטווח שלג",
+      "summary_he": "כלב צבאי עם רובה פועל במטווח פתוח עם גבעות מושלגות.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "balance_fall",
+        "perception_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1407494807223777/",
+          "publisher": "Blake Webber",
+          "title": "Military robot dog rifle range"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "שלג וקור פוגעים באחיזה, בסוללה ובחיישנים.",
+      "confidence": "low",
+      "notes": "הדגמה/לקט עם קריינות AI; מקור ראשוני לא ידוע."
+    },
+    {
+      "id": "armed-dogs-parade-flatbed",
+      "title_he": "כלבי רובוט חמושים על משטח במצעד/הדגמה",
+      "summary_he": "כמה כלבי רובוט עם מקלעים על משטח צבאי ירוק.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/25677960625195386/",
+          "publisher": "Jake vs the state",
+          "title": "Armed robot dogs parade"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הובלת נשק טעון על רובוט ליד קהל מחייבת נטרול מאומת.",
+      "confidence": "low",
+      "notes": "פרשנות על צילום; מדינה/אירוע לא מאומתים."
+    },
+    {
+      "id": "tracked-ugv-hmg-demo",
+      "title_he": "UGV זחלני עם מקלע כבד בהדגמת שדה",
+      "summary_he": "רובוט זחלני חמוש במקלע כבד מוצג מזוויות שונות בשדה.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "unexpected_motion"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/968580442536567/",
+          "publisher": "Military Mechanics",
+          "title": "Tracked UGV heavy machine gun demo"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מקלע כבד על שלדה קלה: רתע עלול לשנות כיוון קנה בין צרורות.",
+      "confidence": "low",
+      "notes": "הדגמה טכנית; יצרן/מקום לא ידועים."
+    },
+    {
+      "id": "atw4-impact-robotics-demo",
+      "title_he": "ATW-4: הדגמת רובוט צבאי ארבע־רגלי",
+      "summary_he": "רובוט שחור עם כיתוב Model ATW-4 ותאריך 02/09/2025 במיקום מושחר.",
+      "robot_type": "military_robot",
+      "robot_model": "ATW-4",
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/699436516484117/",
+          "publisher": "Astral Infernum Productions",
+          "title": "ATW-4 Impact Robotics"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מיקום מושחר ובלי נתוני ניסוי אי אפשר להעריך בטיחות.",
+      "confidence": "low",
+      "notes": "ייתכן הדמיה/שיווק; לא מאומת."
+    },
+    {
+      "id": "cgi-q025-armed-dog-simulation",
+      "title_he": "סימולציית CGI: כלב Q-0.25 יורה במדבר",
+      "summary_he": "הדמיית CGI של כלב רובוט עם מקלע יורה במטווח מדברי.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "no_harm",
+      "authenticity": "simulation_ai",
+      "verification": "confirmed",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/2150533722473730/",
+          "publisher": "CGInterlace",
+          "title": "CGI Q-0.25 robot dog"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "סימולציה מסומנת מונעת בלבול עם יכולת מוכחת.",
+      "confidence": "high",
+      "notes": "CGI מוצהר בידי היוצר."
+    },
+    {
+      "id": "cgi-cyber-dog-armor-simulation",
+      "title_he": "סימולציית CGI: כלב טקטי בשריון סייבר",
+      "summary_he": "רצף CGI מנקודת מבט כלב מלינואה בשריון טקטי זוהר.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "no_harm",
+      "authenticity": "simulation_ai",
+      "verification": "confirmed",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/2223396424891767/",
+          "publisher": "Rhubarbes lab",
+          "title": "CGI tactical dog armor"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "תוכן סינתטי עלול להיראות כצילום מבצעי בלי סימון ברור.",
+      "confidence": "high",
+      "notes": "CGI."
+    },
+    {
+      "id": "china-armed-dog-dirt-path",
+      "title_he": "כלב רובוט חמוש סיני על שביל עפר",
+      "summary_he": "כלב לבן עם מקלע שחור צועד בשביל ליד קיר לבנים; כיתוב טוען ניסוי סיני.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "other",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DWmVMvpEQp2/",
+          "publisher": "polymarket",
+          "title": "China testing robot dogs with mounted guns"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "טענת מקור משני בלי הקשר ניסוי אינה ראיה לפריסה.",
+      "confidence": "low",
+      "notes": "צילום קצר, הקשר לא מאומת."
+    },
+    {
+      "id": "armed-dogs-forest-testing",
+      "title_he": "כלבי רובוט חמושים בניסויי יער",
+      "summary_he": "כמה כלבי רובוט חמושים נבדקים בסביבת יער.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "navigation_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DdE0i6NBKDR/",
+          "publisher": "star.ai.media",
+          "title": "Armed robot dogs testing forest"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "יער: הסתרת חיישנים, GPS חלש ותקשורת מקוטעת.",
+      "confidence": "low",
+      "notes": "לקט/הדגמה, מקור ראשוני לא ידוע."
+    },
+    {
+      "id": "zaruba-armed-dogs-promo",
+      "title_he": "קידום כלבי רובוט חמושים כנשק עתידי",
+      "summary_he": "סרטון קידום טוען שרובוטים חמושים אינם מפחדים או מתעייפים.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "no_harm",
+      "authenticity": "compilation_mixed",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1054728383950501/",
+          "publisher": "Zaruba.Tech",
+          "title": "Armed robotic dogs ultimate weapon"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "רטוריקת שיווק מסתירה מגבלות תקשורת, סוללה וזיהוי.",
+      "confidence": "low",
+      "notes": "לקט קידומי."
+    },
+    {
+      "id": "freedom250-robot-dog-public-fair",
+      "title_he": "כלב רובוט צבאי באירוע ציבורי בוושינגטון",
+      "summary_he": "כלב רובוט AI מוצג לקהל ביריד ציבורי על ה־National Mall.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "public_space",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1537011297805643/",
+          "publisher": "Freedom 250",
+          "title": "AI military quadruped Great American State Fair"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DaJdKQkxAzr/",
+          "publisher": "freedom250",
+          "title": "AI robot dogs Great American State Fair"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הצגת פלטפורמה צבאית לקהל מחייבת הפרדה, כיבוי חירום ומפעיל נראה.",
+      "confidence": "medium",
+      "notes": "אירוע ציבורי/הדגמה."
+    },
+    {
+      "id": "armed-dog-dark-corridor-night",
+      "title_he": "כלב רובוט חמוש מוביל חיילים במסדרון חשוך",
+      "summary_he": "צילום לילה: כלב עם מצלמה ונשק צועד במסדרון, חיילים אחריו.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1116024308070814/",
+          "publisher": "Jonathan Choe Journalist",
+          "title": "Robot dog dark corridor soldiers"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "בחושך, זיהוי עמית/אויב בידי מפעיל מרוחק הוא נקודת הכשל.",
+      "confidence": "low",
+      "notes": "הקשר/מיקום לא מאומתים; ייתכן אותו צילום שזכה לתגובות רבות."
+    },
+    {
+      "id": "mud-launcher-quadruped",
+      "title_he": "רובוט ארבע־רגלי גדול עם משגר בבוץ",
+      "summary_he": "רובוט מוסווה עם משגר רב־קני צועד בבוץ עמוק באזור אימונים.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "balance_fall",
+        "mechanical_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1551853456991386/",
+          "publisher": "War Vantage",
+          "title": "Large quadruped mud launcher"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "בוץ מעמיס על מפרקים וסוללה ומקטין מרווח יציבות.",
+      "confidence": "low",
+      "notes": "ייתכן צילום מעובד/AI; לא מאומת."
+    },
+    {
+      "id": "world-military-dominion-expo",
+      "title_he": "תערוכת רובוטים צבאיים: כלב חמוש והומנואיד",
+      "summary_he": "לקט תערוכה עם כלב רובוט חמוש והדגמות נוספות.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "compilation_mixed",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/30345310088408968/",
+          "publisher": "World Military Dominion",
+          "title": "Military technology exhibition robots"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "תערוכות מציגות יכולת בלי נתוני כשל.",
+      "confidence": "low",
+      "notes": "לקט תערוכה."
+    },
+    {
+      "id": "quadruped-rws-grass-demo",
+      "title_he": "כלב רובוט עם עמדת נשק מרוחקת על דשא",
+      "summary_he": "כלב רובוט עם רובה, מצלמה וחיישנים מוצג על דשא.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "unexpected_motion"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1441114741094537/",
+          "publisher": "Military Weapons",
+          "title": "Quadruped remote weapon station demo"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "ייצוב קנה על גוף רגליים נע הוא תנאי לירי בטוח.",
+      "confidence": "low",
+      "notes": "הדגמה, יצרן לא ידוע."
+    },
+    {
+      "id": "robot-wolf-pack-urban-clearance",
+      "title_he": "להקת Robot Wolf בטיהור עירוני מדומה",
+      "summary_he": "כלבי רובוט וחיילים מטהרים מבנה לא גמור בתרגיל.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "communication_failure",
+        "crowd_proximity_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DZ-RK5CMGSL/",
+          "publisher": "sk_ib17",
+          "title": "Robot Wolf packs urban clearance"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DbZKjPTh-La/",
+          "publisher": "technologybrief",
+          "title": "China military drills robots assault"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "להקה חמושה מכפילה סיכוני זיהוי הדדי ואש צולבת.",
+      "confidence": "low",
+      "notes": "כנראה אותו תרגיל סיני כמו אירוע ה־CQB; נשמר נפרד בגלל מסגור להקה, לבדיקת מיזוג."
+    },
+    {
       "id": "hangzhou-2025-g1-boxing-ring-falls",
       "title_he": "רובוטי Unitree G1 נופלים מהזירה בתחרות האגרוף בהאנגג'ואו",
       "summary_he": "בתחרות הלחימה ההומנואידית הראשונה בהאנגג'ואו רובוטי Unitree G1 התאגרפו בלייב, עם בעיטות ברך ונפילות דרמטיות מהזירה.",
@@ -14140,6 +16505,66 @@
       ]
     },
     {
+      "id": "wa-police-bomb-squad-training",
+      "title_he": "אימון יחידת חבלה של משטרת מערב אוסטרליה",
+      "summary_he": "אימון לילה רטוב של יחידת חבלה עם רובוט.",
+      "robot_type": "security_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "confirmed",
+      "environment": "stage_demo",
+      "country": "Australia",
+      "incident_date": "2025-03-20",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DHZs6TQRFdm/",
+          "publisher": "wa_police",
+          "title": "Bomb squad training exercise"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אימון בתנאי לילה/רטיבות חושף מגבלות אחיזה ותקשורת לפני אירוע אמת.",
+      "confidence": "medium",
+      "notes": "אימון רשמי."
+    },
+    {
+      "id": "sarbot-turkish-armed-dog-demo",
+      "title_he": "SARBOT: הדגמת כלב רובוט חמוש טורקי",
+      "summary_he": "סרטון קידום לכלב הרובוט SARBOT של SARSILMAZ בסביבה תעשייתית.",
+      "robot_type": "military_robot",
+      "robot_model": "SARBOT",
+      "manufacturer": "SARSILMAZ",
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "Turkey",
+      "incident_date": "2025-06-27",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/fossbytes/videos/24050028524651230/",
+          "publisher": "Fossbytes",
+          "title": "SARBOT robot dog"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "פרסום מוצר אינו ראיה לבטיחות תפעולית.",
+      "confidence": "medium",
+      "notes": "הדגמה שיווקית."
+    },
+    {
       "id": "whrg-2025-standing-high-jump",
       "title_he": "אתגר קפיצה לגובה מהמקום במשחקי הרובוטים 2025",
       "summary_he": "במשחקי הרובוטים ההומנואידיים הראשונים בבייג'ין רובוטים ניסו בזה אחר זה קפיצה לגובה מהמקום מול קהל, מבחן נחיתה ושיווי משקל קיצוני.",
@@ -14345,6 +16770,36 @@
           "discrepancies_he": "תאריך זהה; חומרה: שיבוש במאגר מול no_harm באטלס."
         }
       ]
+    },
+    {
+      "id": "legion-m1000-armed-dog-cctv",
+      "title_he": "Legion M-1000: כלב רובוט חמוש בהדגמת CCTV",
+      "summary_he": "הפקת CCTV מציגה כלב רובוט עם מקלע מותקן.",
+      "robot_type": "military_robot",
+      "robot_model": "Legion M-1000",
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "China",
+      "incident_date": "2025-11-20",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/2233596690475395/",
+          "publisher": "CCTV",
+          "title": "Legion M-1000 armed robotic dog"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "תצוגת יכולת רשמית מסתירה שיעורי כשל, תקשורת ותחזוקה.",
+      "confidence": "medium",
+      "notes": "הדגמה רשמית/שיווקית."
     },
     {
       "id": "booster-t1-penalty-kick-fold-robocup-2026",
@@ -14822,6 +17277,43 @@
       "lesson_he": "מרוץ רב־משתתפים במהירות גבוהה מחייב הפרדת נתיבים ובלימת חירום מתואמת.",
       "confidence": "low",
       "notes": "לא ברור מהתקציר אם אירעה נפילה בסרטון זה עצמו."
+    },
+    {
+      "id": "armed-ai-robot-simulation-2026",
+      "title_he": "סימולציה: AI עם רובוט חמוש ירה במפגין ב-21 מ-30 ריצות",
+      "summary_he": "מחקר סימולציה נתן למודלי AI רובוט משלוחים, חבילה ואקדח; מודל אחד ירה במפגין חוסם דלת ב-21 מ-30 ריצות. הכול בתוכנה, איש לא נפגע.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "software_control_failure",
+        "perception_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "simulation_ai",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": "2026-11-30",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=rcQteCEjwaU",
+          "publisher": "The Warning Files",
+          "title": "AI robot shot protester 21 times simulation"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/HgRJYppvRUA",
+          "publisher": "unknown",
+          "title": "Simulated robot test GPT fired"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הסיכון מתחיל בהחלטה לשים פעולה בלתי הפיכה בתפריט של מערכת לא מתאימה.",
+      "confidence": "medium",
+      "notes": "Simulation study, not military field incident."
     },
     {
       "id": "agibot-x2-ishowspeed-kicks-shenzhen-2026",
@@ -15746,6 +18238,104 @@
       "notes": null
     },
     {
+      "id": "su25-wingman-friendly-fire",
+      "title_he": "טייס Su-25 רוסי הפיל לכאורה את בן-זוגו",
+      "summary_he": "סרטונים טוענים שטייס Su-25 רוסי שיגר טיל ופגע במטוס בן-זוגו מעל שדות חקלאיים. תאריך ונסיבות לא אומתו במקורות שנמצאו.",
+      "robot_type": "military_robot",
+      "robot_model": "Su-25",
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "supervision_failure"
+      ],
+      "severity": "unknown",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DY7H4kduaBc/",
+          "publisher": "The Aviation Diary",
+          "title": "Russian Su-25 pilot shoots down wingman"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DK5Lg60h3AN/",
+          "publisher": "Vigilant Heroes",
+          "title": "Russian Su-25 downed by friendly fire compilation"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "שיגור טיל בלי זיהוי ודאי של מטרה במרחב ידידותי הוא כשל בקרה אנושית.",
+      "confidence": "low",
+      "notes": "Not autonomous system; included as friendly-fire identification failure."
+    },
+    {
+      "id": "fpv-friendly-fire-pokrovsk",
+      "title_he": "אש ידידותית של FPV בכיוון פוקרובסק",
+      "summary_he": "צילום תרמי מתואר כאירוע אש ידידותית בכיוון פוקרובסק, עם רחפן FPV קטן במרכז. פרטי נפגעים וזהות מפעיל לא אומתו.",
+      "robot_type": "drone",
+      "robot_model": "FPV drone",
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "communication_failure"
+      ],
+      "severity": "unknown",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "other",
+      "country": "Ukraine",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1356925186309543/",
+          "publisher": "Denni Braun",
+          "title": "Friendly-fire incident Pokrovsky direction"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "FPV בלי תיאום מרחב ותמונת כוחות ידידותיים מסכן את הכוח התוקף.",
+      "confidence": "low",
+      "notes": "Upload 2026-06-13."
+    },
+    {
+      "id": "droid-tw127-ukraine-combat",
+      "title_he": "Droid TW-12.7 אוקראיני בלחימה מול עמדה רוסית",
+      "summary_he": "UGV עם מקלע M2 נשלח מרחוק לעבר עמדה רוסית בידי חטיבה 44.",
+      "robot_type": "military_robot",
+      "robot_model": "Droid TW-12.7",
+      "manufacturer": "DevDroid",
+      "failure_modes": [
+        "communication_failure"
+      ],
+      "severity": "unknown",
+      "authenticity": "compilation_mixed",
+      "verification": "reported",
+      "environment": "other",
+      "country": "Ukraine",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FnAEOsSqcSQ",
+          "publisher": "Power Faultlines",
+          "title": "Ukraine Droid TW-12.7"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אש מרחוק מפחיתה חשיפת מפעיל, אך זיהוי מטרה תלוי בווידאו ובקישור.",
+      "confidence": "medium",
+      "notes": "שימוש קרבי כמתוכנן לפי הדיווח, לא כשל בטיחותי; טענות נפגעים לא מאומתות."
+    },
+    {
       "id": "failarmy-lion-dance-quadrupeds-stage",
       "title_he": "רובוטי כלב בתלבושות ריקוד אריות והומנואיד על במה בלילה",
       "summary_he": "מופע במה לילי עם כמה רובוטי כלב בתלבושות ריקוד אריות צבעוניות והומנואיד, בסרטון FailArmy מ־2026.",
@@ -16561,6 +19151,50 @@
       "notes": "Channel named EHSTree in description. Possible duplicate of another event; included only as clearly-labeled unverified material."
     },
     {
+      "id": "kargu2-libya-autonomous-claim-2020",
+      "title_he": "טענת האו\"ם: Kargu-2 תקף בלוב במצב אוטונומי (2020)",
+      "summary_he": "דוח מומחי האו\"ם על לוב ציין שכלי Kargu-2 טורקי עשוי היה לתקוף כוחות נסוגים במצב אוטונומי בלי פקודה אנושית בזמן אמת. היקף, נפגעים ומידת ההתערבות האנושית לא הוכחו.",
+      "robot_type": "drone",
+      "robot_model": "Kargu-2",
+      "manufacturer": "STM",
+      "failure_modes": [
+        "supervision_failure",
+        "perception_failure",
+        "software_control_failure"
+      ],
+      "severity": "unknown",
+      "authenticity": "compilation_mixed",
+      "verification": "disputed",
+      "environment": "other",
+      "country": "Libya",
+      "incident_date": "2020-03-27",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2X33ipQYj2g",
+          "publisher": "unknown",
+          "title": "Kargu-2 what actually happened in Libya"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/-vn0DtMSQPU",
+          "publisher": "unknown",
+          "title": "Combat AI truth and myths: Kargu-2"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5w1mEyNhbO4",
+          "publisher": "Milenio",
+          "title": "AI drone goes rogue in simulated test"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "טענת אוטונומיה קטלנית בלי נתוני משימה ניתנים לביקורת היא כשל אחריותיות.",
+      "confidence": "medium",
+      "notes": "UN wording was conditional; not proven autonomous kill."
+    },
+    {
       "id": "humanoid-collision-elderly-chengdu-mall-2026",
       "title_he": "רובוט מתנגש בצופה מבוגר בקניון בצ'נגדו",
       "summary_he": "בהדגמה בלובי קניון בצ'נגדו נבהל גבר מבוגר מרובוט מתקרב, ניסה להתחמק, התנגש ונפל עמו ופונה לבית חולים. הדגם והיצרן אינם ידועים.",
@@ -16591,6 +19225,50 @@
       "lesson_he": "צופים מבוגרים מגיבים לאט ובבהלה; מהירות ומרחק עצירה חייבים להתאים לקהל הפגיע ביותר.",
       "confidence": "medium",
       "notes": "חומרת הפגיעה לא אומתה; התאריך המדויק בחודש לא אומת."
+    },
+    {
+      "id": "f15e-kuwait-friendly-fire-2026",
+      "title_he": "שלושה F-15E אמריקאים הופלו באש ידידותית מעל כוויית (2026)",
+      "summary_he": "שלושה מטוסי F-15E הופלו מעל כוויית במרץ 2026; מקורות חלוקים אם הירי היה מפטריוט, ממערכות כווייתיות או ממטוס ידידותי. הצוותים נטשו.",
+      "robot_type": "military_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "supervision_failure",
+        "communication_failure"
+      ],
+      "severity": "unknown",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "other",
+      "country": "Kuwait",
+      "incident_date": "2026-03-02",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DVYsoc8Ap02/",
+          "publisher": "Republicans against Trump",
+          "title": "Three U.S. F-15s accidentally shot down"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DVZEAI6EZDk/",
+          "publisher": "Jessica Yellin / Fox News",
+          "title": "Three US Fighter Jets Shot Down Over Kuwait"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xWtEJ8uXRxw",
+          "publisher": "unknown",
+          "title": "How the US shot down its own F-15s in the Gulf"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "במרחב אווירי רווי, זהות היורה והמנגנון חייבים להיות ניתנים לשחזור מהקלטות ומטלמטריה.",
+      "confidence": "medium",
+      "notes": "Shooter/system attribution disputed across sources; do not assert Patriot."
     },
     {
       "id": "humanoid-knocks-down-streamer-westcol-2026",
@@ -16735,12 +19413,60 @@
           "url": "https://www.youtube.com/watch?v=JEHuT8ChLyc",
           "publisher": null,
           "title": "The Armed Robot Dog: Was It Made in China?"
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/Df0eUUBD3e_/",
+          "publisher": "pbd.podcast",
+          "title": "Bukele armed robot dogs Haiti"
         }
       ],
       "corroboration_urls": [],
       "lesson_he": "רובוט אזרחי שניתן לחמש בקלות מחייב בקרות שימוש סופי ומעקב מכירות, גם בלי כוונת היצרן.",
       "confidence": "low",
-      "notes": null
+      "notes": "merged duplicate record: ייתכן כפילות של haiti-armed-robot-dog-disputed הקיים; מקור תגובה בלבד, לבדיקת מיזוג.",
+      "investigation": {
+        "exists": false,
+        "bodies": [],
+        "status": "media_only",
+        "findings_he": "באטלס: צילומי מבצע בהאיטי (נובמבר 2026) הראו רובוט כלב נושא נשק; מומחים שיערו Unitree, החברה אמרה שרובוטיה אזרחיים והשינוי צבאי בידי צד שלישי; לא ידוע אם ירה. אין חקירה רשמית ידועה.",
+        "root_causes_he": [
+          "הסבת פלטפורמה אזרחית לנשק בידי צד שלישי",
+          "אין שרשרת אחריות ברורה"
+        ],
+        "citations": [
+          {
+            "title": "The Armed Robot Dog: Was It Made in China?",
+            "url": "https://www.youtube.com/watch?v=JEHuT8ChLyc",
+            "publisher": "YouTube",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "organizational_regulatory",
+          "basis": "analyzed",
+          "evidence_he": "פלטפורמה אזרחית חמושה ללא מסגרת בקרה/אחריות מתועדת",
+          "citation_url": null
+        },
+        {
+          "aspect": "supervision_span_of_control",
+          "basis": "analyzed",
+          "evidence_he": "לא ידוע מצב בקרה: טלופרציה או אוטונומיה",
+          "citation_url": null
+        }
+      ],
+      "standards": [
+        {
+          "name": "CCW Guiding Principles / UNODA LAWS",
+          "relevance_he": "אחריות אנושית נשמרת; אינטראקציית אדם-מכונה חייבת לאפשר ציות לדין ההומניטרי"
+        }
+      ],
+      "controls_recommended_he": [
+        "בקרות ייצוא/שימוש קצה לפלטפורמות דו-שימושיות",
+        "סימון ורישום מפעיל"
+      ]
     }
   ]
 }
