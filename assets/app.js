@@ -113,7 +113,7 @@ function render(){
   $("#empty").hidden=rows.length>0;
   $("#grid").innerHTML=rows.map(e=>`
    <article class="card" data-id="${esc(e.id)}" tabindex="0" role="button" aria-label="${esc(e.title_he)}">
-    <div class="thumb">${thumb(e)}<span class="play" aria-hidden="true">${icon("play","ic play-ic")}</span><span class="plat">${platforms(e).map(p=>p==="youtube"?"YouTube":p==="instagram"?"Instagram":p==="linkedin"?"LinkedIn":p==="tiktok"?"TikTok":"Facebook").join(" + ")} · ${e.sources?.length||0} סרטונים</span></div>
+    ${cardMedia(e)}
     <div class="card-body">
       <div class="badges">
         <button type="button" class="badge sev-${esc(e.severity)}" data-filter="f-severity" data-value="${esc(e.severity)}" title="סנן לפי חומרה זו">${icon(SEV_ICON[e.severity]||"warn")}${esc(label("severity",e.severity))}</button>
@@ -263,3 +263,41 @@ document.addEventListener("click",ev=>{
   if(b.dataset.filter)applySubFilter(b.dataset.filter,b.dataset.value);
   else if(GROUP_TO_SELECT[b.dataset.chartGroup])applySubFilter(GROUP_TO_SELECT[b.dataset.chartGroup],b.dataset.value);
 });
+
+const PLAT_LABEL={youtube:"YouTube",facebook:"Facebook",instagram:"Instagram",linkedin:"LinkedIn",tiktok:"TikTok"};
+function sourceThumb(e,src){
+  const id=src&&ytId(src.url);
+  if(id)return `<img loading="lazy" alt="תמונה מייצגת: ${esc(e.title_he)}" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg">`;
+  return thumb(e);
+}
+function cardMedia(e,idx=0){
+  const srcs=e.sources||[];const src=srcs[idx]||srcs[0];
+  const nav=srcs.length>1?`<button type="button" class="thumb-nav prev" data-thumb-nav="-1" aria-label="סרטון קודם">‹</button>
+    <button type="button" class="thumb-nav next" data-thumb-nav="1" aria-label="סרטון הבא">›</button>
+    <span class="thumb-dots">${srcs.map((s,i)=>`<i class="${i===idx?"on":""}"></i>`).join("")}</span>`:"";
+  return `<div class="thumb" data-src-idx="${idx}">${sourceThumb(e,src)}
+    <button type="button" class="play" data-play aria-label="נגן סרטון בתוך הכרטיס">${icon("play","ic play-ic")}</button>
+    ${nav}
+    <span class="plat">${esc(PLAT_LABEL[src?.platform]||src?.platform||"")} · ${idx+1}/${srcs.length} סרטונים</span></div>`;
+}
+
+document.addEventListener("click",ev=>{
+  const navBtn=ev.target.closest("[data-thumb-nav]");
+  const playBtn=ev.target.closest("[data-play]");
+  if(!navBtn&&!playBtn)return;
+  ev.preventDefault();ev.stopPropagation();
+  const card=ev.target.closest(".card");if(!card)return;
+  const e=DATA.find(x=>x.id===card.dataset.id);if(!e)return;
+  const thumbEl=card.querySelector(".thumb");
+  let idx=Number(thumbEl?.dataset.srcIdx||0);
+  if(navBtn){
+    idx=(idx+Number(navBtn.dataset.thumbNav)+(e.sources.length))%e.sources.length;
+    thumbEl.outerHTML=cardMedia(e,idx);
+  }else if(playBtn){
+    const src=e.sources[idx];
+    thumbEl.innerHTML=playerHtml(src).replace('class="embed"','class="embed card-embed"').replace('class="embed embed-ig"','class="embed embed-ig card-embed"')
+      +(e.sources.length>1?`<button type="button" class="thumb-nav prev" data-thumb-nav="-1" aria-label="סרטון קודם">‹</button><button type="button" class="thumb-nav next" data-thumb-nav="1" aria-label="סרטון הבא">›</button>`:"")
+      +`<span class="plat">${esc(PLAT_LABEL[src?.platform]||"")} · ${idx+1}/${e.sources.length}</span>`;
+    thumbEl.classList.add("playing");
+  }
+},true);
