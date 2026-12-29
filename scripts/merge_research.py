@@ -219,6 +219,25 @@ def main():
                                       "recoverable" if e["severity"] in ("minor_injury","property_damage","disruption") else "non_critical")
         e["hog_social_severity"]=("unrecoverable" if e["severity"]=="fatal" and e["authenticity"].startswith("real_") else
                                   "recoverable" if e["severity"] in ("serious_injury","minor_injury") else "non_critical")
+
+    # Oron-Gilad group: three complementary dimensions (type / PeRF / Hedonomic need)
+    for e in events:
+        sev=e["severity"]; modes=set(e.get("failure_modes") or [])
+        if sev in ("fatal","serious_injury","minor_injury") or "failure_to_stop" in modes or "emergency_stop_failure" in modes or "safeguarding_failure" in modes:
+            e["hedonomic_level"]="safety"
+        elif sev in ("property_damage","disruption") or "power_battery_failure" in modes or "mechanical_failure" in modes:
+            e["hedonomic_level"]="functionality"
+        elif "crowd_proximity_failure" in modes or "communication_failure" in modes:
+            e["hedonomic_level"]="usability"
+        else:
+            e["hedonomic_level"]="pleasurable_experience" if sev=="no_harm" else "functionality"
+        # Personally Relevant Failure (PeRF): affects user's goals/possessions/interests
+        if sev in ("fatal","serious_injury","minor_injury","property_damage"):
+            e["perf_relevance"]="high"
+        elif sev in ("near_miss","disruption"):
+            e["perf_relevance"]="medium"
+        else:
+            e["perf_relevance"]="low"
     sev = {"fatal":7,"serious_injury":6,"minor_injury":5,"property_damage":4,"near_miss":3,"disruption":2,"no_harm":1,"unknown":0}
     events.sort(key=lambda e: (-sev.get(e["severity"],0), e.get("incident_date") or ""))
     doc = {"meta": {
