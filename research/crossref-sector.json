@@ -1,0 +1,225 @@
+[
+  {
+    "database": "FDA MAUDE (Manufacturer and User Facility Device Experience)",
+    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/textsearch.cfm",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "66,651 da Vinci reports Jan 2015-Jun 2025 (Hsieh & Huang, J Robot Surg 2025, PubMed 41366578); earlier analysis 10,624 reports 2000-2013 incl. 144 deaths, 1,391 injuries, 8,061 malfunctions",
+    "records_accessible": "Searchable last 10 years, max 500 results per query; older via MDR Data Files downloads. Atlas surgical_robot=5 events (1 fatal compilation, 1 serious-injury allegation compilation, 1 AI-suspect, 1 disruption, 1 demo) vs tens of thousands of MAUDE reports — atlas captures video-visible tip only.",
+    "matched": [
+      {
+        "atlas_id": "yt-surgical-robot-adverse-events-compilation",
+        "db_title": "MAUDE da Vinci aggregate 2015-2025: 66,651 reports; 55.2 injuries and 3.1 deaths per 100,000 procedures (~15.9M procedures)",
+        "db_url": "https://pubmed.ncbi.nlm.nih.gov/41366578/",
+        "match_basis": "aggregate/thematic — atlas record cites 10,624 events/144 deaths (2000-2013 analysis)",
+        "discrepancies_he": "האטלס מצטט את ניתוח 2000–2013; ניתוח עדכני יותר (2015–2025) מצא 66,651 דיווחים. דיווח ב-MAUDE אינו הוכחת סיבתיות."
+      },
+      {
+        "atlas_id": "yt-davinci-insulation-burns-allegation",
+        "db_title": "MAUDE individual da Vinci death/injury reports (e.g. MDR 5656216, event 2016-01-22, death)",
+        "db_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=5656216",
+        "match_basis": "thematic only — no individual atlas case identified in MAUDE",
+        "discrepancies_he": "אין התאמה פרטנית; טענות בידוד/כווייה באטלס הן מסרטון עורך־דין, לא מדוח MAUDE מזוהה."
+      }
+    ],
+    "in_db_not_in_atlas": [
+      {
+        "title": "MAUDE da Vinci report MW5062245 — death after robotic mitral valve surgery (protamine reaction)",
+        "date": "2016-01-22",
+        "country": "USA",
+        "severity": "fatal",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=5656216"
+      },
+      {
+        "title": "MAUDE daVinci curved-tip stapler report MW5182649 — death, stapler failed to close pulmonary artery",
+        "date": "2025-12-23",
+        "country": "USA",
+        "severity": "fatal",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=24159728&pc=NAY"
+      },
+      {
+        "title": "MAUDE daVinci 5 report 2955842-2026-41092 — death after cystectomy leak (wrong reload alleged)",
+        "date": "2026-07-27",
+        "country": "USA",
+        "severity": "fatal",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=51012579"
+      }
+    ],
+    "notes_he": "MAUDE הוא מעקב פסיבי: יצרנים/מוסדות חייבים לדווח, אחרים בהתנדבות; חיפוש מחזיר עד 500 תוצאות. הפער עצום: 5 אירועי וידאו באטלס מול 66,651 דיווחי da Vinci בעשור. רוב אירועי MAUDE לעולם לא יצולמו/יפורסמו כוידאו.",
+    "search_queries_used": 2
+  },
+  {
+    "database": "CPSC SaferProducts.gov (Consumer Product Safety Information Database)",
+    "url": "https://www.saferproducts.gov/IncidentReporting",
+    "accessed": "2026-12-29",
+    "total_records_claimed": null,
+    "records_accessible": "Public incident reports searchable; API (OData) available with application key. Atlas consumer_robot=22 events; only 1 relevant SaferProducts report surfaced in search.",
+    "matched": [
+      {
+        "atlas_id": "fb-robot-vacuum-fire-turkish-warning",
+        "db_title": "SaferProducts 20260323-AA9B9-2147322376 — Roomba Combo J9+ clean-base charging contact melted, burning-plastic smell, no injury",
+        "db_url": "https://www.saferproducts.gov/PublicSearch/Detail?ReportId=5961040",
+        "match_basis": "thematic (robot-vacuum thermal/charging hazard), not same event",
+        "discrepancies_he": "באטלס שריפות שואבים הן לקטים/אזהרות מחו\"ל; הדוח הרשמי היחיד שנמצא הוא התכת מגע טעינה ללא פציעה, והיצרן טען שאין בעיית בטיחות."
+      }
+    ],
+    "in_db_not_in_atlas": [
+      {
+        "title": "Roomba Combo J9+ clean base melted charging contact (ReportId 5961040)",
+        "date": "2026-03-19",
+        "country": "USA",
+        "severity": "no_harm",
+        "url": "https://www.saferproducts.gov/PublicSearch/Detail?ReportId=5961040"
+      }
+    ],
+    "notes_he": "חיפוש site:saferproducts.gov החזיר בעיקר תוצאות לא־רלוונטיות (vacuum = כלי ואקום). ספירה מלאה של דיווחי שואב/מכסחת רובוטיים דורשת גישת API עם מפתח או חיפוש ידני בממשק — לא בוצע במסגרת מגבלת החיפושים.",
+    "search_queries_used": 1
+  },
+  {
+    "database": "CPSC Recalls",
+    "url": "https://www.cpsc.gov/Recalls/2023/STIHL-Incorporated-Recalls-Docking-Stations-Sold-with-STIHL-iMOW-Robotic-Lawn-Mowers-Due-to-Fire-Hazard",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "At least 4 robotic-product recalls found: STIHL iMOW docking (2023, 8 overheating incl. 2 fires), Husqvarna Automower 435X/535 AWD (2022, 5 overheating incl. 2 fires), Wybot Osprey/S1 pool vacuums (2026, 10 overheating/fire, 9 property damage), Aiper Seagull Pro (2025, 19 melting/smoking/fire, 5 property damage)",
+    "records_accessible": "Full recall notices public. Atlas consumer_robot=22, none is a recall event; fb-robot-vacuum-recall-psa-spanish is an unverified PSA.",
+    "matched": [
+      {
+        "atlas_id": "yt-husqvarna-automower-hill-lost",
+        "db_title": "Husqvarna Automower 435X/535 AWD recall 22-727 — battery overheating/fire",
+        "db_url": "https://www.cpsc.gov/Recalls/2022/Husqvarna-Recalls-All-Wheel-Drive-Robotic-Lawnmowers-Due-to-Fire-Hazard-Recall-Alert",
+        "match_basis": "same product family, different failure (fire vs slope traction loss)",
+        "discrepancies_he": "האטלס מתעד היתקעות/אובדן אחיזה; הריקול הרשמי הוא סיכון שריפת סוללה — כשל חמור יותר שלא מופיע בוידאו באטלס."
+      },
+      {
+        "atlas_id": "fb-robot-vacuum-recall-psa-spanish",
+        "db_title": "Wybotics Osprey 700 Max/S1 robotic pool vacuum recall 26-372; Aiper Seagull Pro recall 25-187",
+        "db_url": "https://www.cpsc.gov/Recalls/2026/Wybotics-Recalls-Robotic-Pool-Vacuums-Due-to-Burn-and-Fire-Hazards",
+        "match_basis": "thematic recall category",
+        "discrepancies_he": "ה-PSA באטלס לא מזוהה עם ריקול ספציפי; ריקולים רשמיים של שואבי בריכה רובוטיים (קטגוריה חסרה באטלס) תיעדו שריפות ונזקי רכוש."
+      }
+    ],
+    "in_db_not_in_atlas": [
+      {
+        "title": "STIHL iMOW docking stations recall 23-158 — PCB short circuit, 2 fires",
+        "date": "2023-03-16",
+        "country": "USA",
+        "severity": "property_damage",
+        "url": "https://www.cpsc.gov/Recalls/2023/STIHL-Incorporated-Recalls-Docking-Stations-Sold-with-STIHL-iMOW-Robotic-Lawn-Mowers-Due-to-Fire-Hazard"
+      },
+      {
+        "title": "Husqvarna Automower 435X/535 AWD recall 22-727 — battery fire",
+        "date": "2022-02-17",
+        "country": "USA",
+        "severity": "property_damage",
+        "url": "https://www.cpsc.gov/Recalls/2022/Husqvarna-Recalls-All-Wheel-Drive-Robotic-Lawnmowers-Due-to-Fire-Hazard-Recall-Alert"
+      },
+      {
+        "title": "Wybot Osprey 700 Max/S1 robotic pool vacuum recall 26-372 — 9 property-damage incidents",
+        "date": "2026-04-09",
+        "country": "USA",
+        "severity": "property_damage",
+        "url": "https://www.cpsc.gov/Recalls/2026/Wybotics-Recalls-Robotic-Pool-Vacuums-Due-to-Burn-and-Fire-Hazards"
+      },
+      {
+        "title": "Aiper Seagull Pro ZT6001 robotic pool cleaner recall 25-187 — 19 melting/smoking/fire reports",
+        "date": "2025-03-20",
+        "country": "USA",
+        "severity": "property_damage",
+        "url": "https://www.cpsc.gov/Recalls/2025/Aiper-Seagull-Pro-Cordless-Robotic-Pool-Vacuum-Cleaners-Recalled-Due-to-Burn-and-Fire-Hazards-Distributed-by-Shenzhen-Aiper-Intelligent-Co"
+      }
+    ],
+    "notes_he": "ריקולי CPSC חושפים קטגוריה שלמה שחסרה באטלס: שואבי בריכה רובוטיים ותחנות עגינה/סוללות של מכסחות — כשלי תרמיקה מתועדים רשמית בלי וידאו ויראלי.",
+    "search_queries_used": 1
+  },
+  {
+    "database": "EU Safety Gate (RAPEX)",
+    "url": "https://ec.europa.eu/safety-gate/",
+    "accessed": "2026-12-29",
+    "total_records_claimed": null,
+    "records_accessible": "Alert search public; no aggregate robot count obtained. Atlas consumer_robot=22, 0 matched to a Safety Gate alert.",
+    "matched": [],
+    "in_db_not_in_atlas": [
+      {
+        "title": "Robotic vacuum cleaner Mini vacuum sweeper M19 — lead in solder, withdrawn (A12/03051/23, notified Sweden; via secondary index of Safety Gate)",
+        "date": "2023-12-13",
+        "country": "Sweden (EU)",
+        "severity": "unknown",
+        "url": "https://flaggedgoods.com/product/cleaning-products/"
+      },
+      {
+        "title": "Robot vacuum cleaner Innovagoods Rovac 1000 — serious environmental risk (week 17 2023; via secondary index)",
+        "date": "2023-04-28",
+        "country": "EU",
+        "severity": "unknown",
+        "url": "https://recallarchive.com/barcode/8435527814557"
+      }
+    ],
+    "notes_he": "התראות Safety Gate על שואבים רובוטיים שנמצאו הן כימיות/סביבתיות (עופרת בהלחמות), לא כשלי תנועה/שריפה. לא נמצאה התראה רשמית התואמת אירוע באטלס; החיפוש בממשק Safety Gate עצמו לא נספר/מוצה במגבלת החיפושים.",
+    "search_queries_used": 1
+  },
+  {
+    "database": "FAA / NTSB aviation accident & incident data (CAROL)",
+    "url": "https://www.faa.gov/faq?combine&field_faq_category_target_id=1491&page=6",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "No aggregate delivery-drone count obtained; at least 4 NTSB MK30 records surfaced (Pendleton x3 reports/2 dates, Tolleson 2025) plus Huntington Woods FAA investigation reported in media",
+    "records_accessible": "NTSB CAROL reports public as PDFs. Atlas drone=5 events (3 Amazon, 1 Zipline, 1 staged ad).",
+    "matched": [
+      {
+        "atlas_id": "fb-amazon-prime-air-huntington-woods-crash",
+        "db_title": "FAA investigating / NTSB gathering information, Nov 20 2026 MK30 cable strike (media-reported; no public NTSB report found in search)",
+        "db_url": "https://incidentdatabase.ai/reports/8404/",
+        "match_basis": "same event, date, model, place",
+        "discrepancies_he": "באטלס real_verified; רשמית טרם פורסם דוח NTSB/FAA ציבורי שנמצא בחיפוש — האימות נשען על דיווחי רשויות מקומיות ותקשורת."
+      }
+    ],
+    "in_db_not_in_atlas": [
+      {
+        "title": "NTSB WPR26LA001/WPR26LA002 — two Amazon MK30 struck same mobile crane, Tolleson AZ, battery fire, no injuries",
+        "date": "2025-10-01",
+        "country": "USA",
+        "severity": "property_damage",
+        "url": "https://eflight.com/aircraft/N579PA"
+      },
+      {
+        "title": "NTSB WPR24LA302 — two MK30 midair collision during simulated motor-out recovery, Pendleton OR",
+        "date": "2024-09-06",
+        "country": "USA",
+        "severity": "property_damage",
+        "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFinalReport/195091/pdf"
+      },
+      {
+        "title": "NTSB WPR25LA063 — MK30 motors stopped, incorrect altitude from software update, Pendleton OR",
+        "date": "2024-12-16",
+        "country": "USA",
+        "severity": "property_damage",
+        "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/199433/pdf"
+      },
+      {
+        "title": "NTSB WPR25LA064 — MK30 all six motors stopped on landing transition, software altitude error, Pendleton OR",
+        "date": "2024-12-16",
+        "country": "USA",
+        "severity": "property_damage",
+        "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/199434/pdf"
+      }
+    ],
+    "notes_he": "סף דיווח NTSB ל-UAS: מוות/פציעה קשה, או נזק משמעותי לרחפן מעל 300 ליברות — רוב רחפני המשלוחים מתחת לסף, ולכן תאונותיהם לרוב לא נכנסות ל-CAROL. FAA דורש דיווח תאונת small UAS תוך 10 ימים בפציעה קשה/נזק רכוש מעל $500. האטלס חסר את אירועי הניסוי ב-Pendleton ואת התנגשות המנוף ב-Tolleson — כולם עם דוחות רשמיים.",
+    "search_queries_used": 3
+  },
+  {
+    "database": "State/local personal-delivery-device (PDD) reporting — DC DDOT + Washington state framework",
+    "url": "https://ddot.dc.gov/page/personaldeliverydevices",
+    "accessed": "2026-12-29",
+    "total_records_claimed": null,
+    "records_accessible": "DDOT requires permitted companies (Robot.com, Serve, Coco) to report property-damage/injury incidents; permit terms require CSV/MDS incident reports within 24h — but no public incident list/count found. Washington framework: report injury/property incidents to local law enforcement within 48h + annual self-certification listing incidents. Atlas delivery_robot=38 events, 0 matched to a published official incident record.",
+    "matched": [
+      {
+        "atlas_id": "ig-dc-ups-truck-hits-delivery-robot",
+        "db_title": "DDOT PDD permit regime (Serve/Coco/Robot.com permitted; incident reporting required, data not public)",
+        "db_url": "https://ddot.dc.gov/page/personaldeliverydevices",
+        "match_basis": "jurisdiction/thematic only",
+        "discrepancies_he": "האירוע בוושינגטון DC אמור היה להיות מדווח ל-DDOT אם המפעיל מורשה, אך אין רשומה ציבורית לאמת מולה."
+      }
+    ],
+    "in_db_not_in_atlas": [],
+    "notes_he": "דיווח רובוטי משלוחים הוא מקומי ומפוזר: חובות דיווח קיימות (DC, וושינגטון) אך הנתונים אינם מתפרסמים כמאגר ציבורי. לכן אין מאגר רשמי להצליב מולו את 38 אירועי המשלוחים — פער ממשל, לא רק פער איסוף.",
+    "search_queries_used": 2
+  }
+]

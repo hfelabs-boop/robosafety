@@ -1,0 +1,3363 @@
+[
+  {
+    "database": "Robo Incidents",
+    "url": "https://roboincidents.com/incidents/",
+    "accessed": "2026-12-29",
+    "total_records_claimed": 252,
+    "records_accessible": 252,
+    "matched": [
+      {
+        "atlas_id": "fb-amazon-prime-air-huntington-woods-crash",
+        "db_title": "Amazon MK30 drone hits cable, falls on Huntington Woods garage",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Amazon MK30 drone hits cable, falls on Huntington Woods garage)",
+        "match_basis": "company+model+place+date",
+        "discrepancies_he": "אין פער מהותי: תאריך וחומרה (נזק לרכוש) זהים."
+      },
+      {
+        "atlas_id": "fb-korea-serving-robot-child-collision-lawsuit",
+        "db_title": "Serving robot carrying hot soup collides with child in Pocheon restaurant",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Serving robot carrying hot soup collides with child in Pocheon restaurant)",
+        "match_basis": "uncertain",
+        "discrepancies_he": "באטלס התאריך חסר (העלאה 2026-11-28), החומרה unknown והמרק החם/פוצ'ון אינם מוזכרים; במאגר פציעה קשה ב-2026-11-14. ייתכן שזה אותו אירוע JTBC/תביעה, לא אומת."
+      },
+      {
+        "atlas_id": "starship-bus-collision-tallinn-2026",
+        "db_title": "Bus passengers hurt after Starship robot enters crossing in Tallinn",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Bus passengers hurt after Starship robot enters crossing in Tallinn)",
+        "match_basis": "company+place+date",
+        "discrepancies_he": "אין פער מהותי: תאריך וחומרה (פציעה קלה) זהים."
+      },
+      {
+        "atlas_id": "fb-zipline-drone-highway-crash-texas",
+        "db_title": "Zipline delivery drone parachutes onto Highway 6 near Houston",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Zipline delivery drone parachutes onto Highway 6 near Houston)",
+        "match_basis": "company+place+event+upload_date",
+        "discrepancies_he": "באטלס incident_date חסר אך upload_date הוא 2026-09-04, כתאריך במאגר; האטלס ממקם ב-Cypress והמאגר ב-Highway 6 ליד יוסטון. חומרה זהה (שיבוש)."
+      },
+      {
+        "atlas_id": "coco-robots-clog-chicago-sidewalk",
+        "db_title": "About a dozen Coco delivery robots block Lincoln Park sidewalk in Chicago",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: About a dozen Coco delivery robots block Lincoln Park sidewalk in Chicago)",
+        "match_basis": "company+place+event",
+        "discrepancies_he": "באטלס התאריך חסר ולא אומת; במאגר 2026-08-31. חומרה זהה (שיבוש)."
+      },
+      {
+        "atlas_id": "urumqi-humanoid-kicks-boy-2026",
+        "db_title": "Humanoid robot's kick strikes boy at Urumqi park performance",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Humanoid robot's kick strikes boy at Urumqi park performance)",
+        "match_basis": "place+event",
+        "discrepancies_he": "באטלס התאריך חסר (העלאה 2026-06-04) והחומרה near_miss בלי פציעה נראית; במאגר 2026-06-01 ופציעה קלה."
+      },
+      {
+        "atlas_id": "neura-4ne1-computex-collapse",
+        "db_title": "Qualcomm-powered NEURA 4NE-1 humanoid collapses on stage at Computex 2026",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Qualcomm-powered NEURA 4NE-1 humanoid collapses on stage at Computex 2026)",
+        "match_basis": "company+model+event",
+        "discrepancies_he": "באטלס התאריך חסר, החומרה no_harm וההערות חלוקות על תאריך מדויק (סוף יולי/6 באוגוסט בהעלאות); במאגר יוני 2026 ושיבוש."
+      },
+      {
+        "atlas_id": "chicago-delivery-robot-bus-shelter-glass-2026",
+        "db_title": "Serve Robotics delivery robot shatters CTA bus shelter glass in Chicago",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Serve Robotics delivery robot shatters CTA bus shelter glass in Chicago)",
+        "match_basis": "place+date+event",
+        "discrepancies_he": "תאריך וחומרה זהים; באטלס היצרן לא נקוב (Serve במאגר)."
+      },
+      {
+        "atlas_id": "fb-amazon-prime-air-richardson-yard-crash",
+        "db_title": "Amazon MK30 delivery drone hits apartment building in Richardson, Texas",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Amazon MK30 delivery drone hits apartment building in Richardson, Texas)",
+        "match_basis": "company+place+event",
+        "discrepancies_he": "באטלס התאריך חסר (העלאה 2026-02-05) והתיאור חצר מגורים; במאגר 2026-02-04 ופגיעה בבניין דירות. חומרה זהה."
+      },
+      {
+        "atlas_id": "xpeng-iron-shenzhen-fall-2026",
+        "db_title": "Xpeng's Iron humanoid robot falls during first public demo in Shenzhen",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Xpeng's Iron humanoid robot falls during first public demo in Shenzhen)",
+        "match_basis": "company+model+place+date",
+        "discrepancies_he": "תאריך זהה; חומרה: שיבוש במאגר מול no_harm באטלס."
+      },
+      {
+        "atlas_id": "coco-brightline-train-miami",
+        "db_title": "Brightline train destroys Coco delivery robot stalled on tracks in Miami",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Brightline train destroys Coco delivery robot stalled on tracks in Miami)",
+        "match_basis": "company+place+event",
+        "discrepancies_he": "באטלס התאריך חסר (העלאה 2026-01-16, יום אחרי תאריך המאגר) ומסומן לבדיקת מיזוג כפילות. חומרה זהה."
+      },
+      {
+        "atlas_id": "haidilao-dancing-robot-table-california-2026",
+        "db_title": "Dancing humanoid robot knocks tableware off table at Cupertino Haidilao",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Dancing humanoid robot knocks tableware off table at Cupertino Haidilao)",
+        "match_basis": "company+place+event",
+        "discrepancies_he": "באטלס מרץ 2026 ונזק לרכוש, מיקום לסירוגין קופרטינו/סן חוזה; במאגר 2026 בלבד ושיבוש. באטלס יש גם רשומה נפרדת cupertino-service-robot-uncontrolled-dance שייתכן שהיא כפילות/אירוע סמוך."
+      },
+      {
+        "atlas_id": "tesla-optimus-miami-fall-2025",
+        "db_title": "Tesla Optimus humanoid falls backward during public demo in Miami",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Tesla Optimus humanoid falls backward during public demo in Miami)",
+        "match_basis": "company+model+place+event",
+        "discrepancies_he": "באטלס התאריך חסר (העלאה 2025-12-07) והחומרה no_harm; במאגר 2025-12-06 ושיבוש."
+      },
+      {
+        "atlas_id": "figure-refrigerator-dent-allegation",
+        "db_title": "Lawsuit alleges Figure AI humanoid punched refrigerator beside a worker",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Lawsuit alleges Figure AI humanoid punched refrigerator beside a worker)",
+        "match_basis": "company+event",
+        "discrepancies_he": "באטלס התאריך חסר והחומרה נזק לרכוש (שקע במקרר, טענה שנויה במחלוקת בלי צילום ישיר); במאגר 2025-11-21 וכמעט-תאונה."
+      },
+      {
+        "atlas_id": "aidol-moscow-debut-fall-2025",
+        "db_title": "Russian humanoid robot AIdol falls on stage at its Moscow debut",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Russian humanoid robot AIdol falls on stage at its Moscow debut)",
+        "match_basis": "company+place+date",
+        "discrepancies_he": "תאריך זהה; חומרה: שיבוש במאגר מול no_harm באטלס."
+      },
+      {
+        "atlas_id": "ig-jersey-city-delivery-robot-cyclist",
+        "db_title": "Cyclist injured in collision with Avride delivery robot in Jersey City",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Cyclist injured in collision with Avride delivery robot in Jersey City)",
+        "match_basis": "place+event",
+        "discrepancies_he": "באטלס התאריך והחברה חסרים (העלאה 2026-05-20) והחומרה פציעה קלה; במאגר 2025-10-22, Avride ופציעה קשה."
+      },
+      {
+        "atlas_id": "palermo-pizza-palletizer-2025",
+        "db_title": "Palermo's Pizza worker crushed by robotic machine in West Milwaukee",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Palermo's Pizza worker crushed by robotic machine in West Milwaukee)",
+        "match_basis": "company+date+event",
+        "discrepancies_he": "אין פער מהותי: תאריך וחומרה (מוות) זהים."
+      },
+      {
+        "atlas_id": "serve-robot-mobility-scooter-la",
+        "db_title": "Serve delivery robot blocks mobility scooter user in West Hollywood",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Serve delivery robot blocks mobility scooter user in West Hollywood)",
+        "match_basis": "company+event+place",
+        "discrepancies_he": "באטלס התאריך חסר (העלאה 2025-09-18) והמיקום לוס אנג'לס; במאגר 2025-09-12 ומערב הוליווד. חומרה זהה (כמעט-תאונה), באטלס גם מגע/התנגשות בקלנועית."
+      },
+      {
+        "atlas_id": "serve-robot-fire-truck-los-angeles",
+        "db_title": "Serve Robotics delivery robot blocks LAFD fire truck in Hollywood crosswalk",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Serve Robotics delivery robot blocks LAFD fire truck in Hollywood crosswalk)",
+        "match_basis": "company+place+event",
+        "discrepancies_he": "באטלס התאריך חסר; במאגר ספטמבר 2025. חומרה זהה (שיבוש)."
+      },
+      {
+        "atlas_id": "stellantis-dundee-robot-2025",
+        "db_title": "Worker fatally pinned by robotic arm at Stellantis Dundee Engine Plant",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Worker fatally pinned by robotic arm at Stellantis Dundee Engine Plant)",
+        "match_basis": "company+place+date",
+        "discrepancies_he": "אין פער מהותי: תאריך וחומרה (מוות) זהים."
+      },
+      {
+        "atlas_id": "ig-waymo-hits-delivery-robot-night",
+        "db_title": "Waymo robotaxi and Serve delivery robot collide at Los Angeles intersection",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxi and Serve delivery robot collide at Los Angeles intersection)",
+        "match_basis": "uncertain",
+        "discrepancies_he": "באטלס התאריך חסר (העלאה 2024-12-30), החברה/העיר אינן נקובות והחומרה נזק לרכוש; במאגר 2024-12-27, Waymo+Serve בלוס אנג'לס ושיבוש. ההתאמה על סמך רובוט אוכל במעבר חצייה שנפגע מרכב אוטונומי פונה, לא אומתה."
+      },
+      {
+        "atlas_id": "gumi-service-robot-stairwell",
+        "db_title": "Gumi City's document-delivery robot falls down council building stairs",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Gumi City's document-delivery robot falls down council building stairs)",
+        "match_basis": "place+event",
+        "discrepancies_he": "באטלס התאריך חסר; במאגר 2024-06-20. חומרה זהה (נזק לרכוש)."
+      },
+      {
+        "atlas_id": "south-korea-pepper-packing-robot-2023",
+        "db_title": "Robot company worker killed by palletizing robot in Goseong, South Korea",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Robot company worker killed by palletizing robot in Goseong, South Korea)",
+        "match_basis": "place+date+event",
+        "discrepancies_he": "תאריך וחומרה זהים; האטלס מדגיש אריזת פלפלים/טענת זיהוי כארגז, המאגר פלטייזר בגוסונג."
+      },
+      {
+        "atlas_id": "agility-digit-promat-collapse",
+        "db_title": "Agility Robotics' Digit humanoid collapses during ProMat demo in Chicago",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Agility Robotics' Digit humanoid collapses during ProMat demo in Chicago)",
+        "match_basis": "company+model+event",
+        "discrepancies_he": "באטלס התאריך חסר והחומרה no_harm (מקור אחד מציין כנראה ProMat 2023); במאגר מרץ 2023 ושיבוש."
+      },
+      {
+        "atlas_id": "chess-robot-moscow-finger-2022",
+        "db_title": "Chess robot fractures 7-year-old player's finger at Moscow Chess Open",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Chess robot fractures 7-year-old player's finger at Moscow Chess Open)",
+        "match_basis": "place+date+event",
+        "discrepancies_he": "אין פער מהותי: תאריך וחומרה (פציעה קלה) זהים."
+      },
+      {
+        "atlas_id": "ocado-erith-robot-collision-fire-2021",
+        "db_title": "Three robots collide and start fire at Ocado warehouse in Erith, London",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Three robots collide and start fire at Ocado warehouse in Erith, London)",
+        "match_basis": "company+place+date",
+        "discrepancies_he": "אין פער מהותי: תאריך וחומרה (נזק לרכוש) זהים."
+      },
+      {
+        "atlas_id": "tesla-giga-texas-robot-2021",
+        "db_title": "Tesla engineer injured by industrial robot at Giga Texas in 2021",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Tesla engineer injured by industrial robot at Giga Texas in 2021)",
+        "match_basis": "company+place+year",
+        "discrepancies_he": "באטלס התאריך המדויק חסר והחומרה unknown; במאגר 2021 ופציעה קלה."
+      },
+      {
+        "atlas_id": "ocado-andover-fire-2019",
+        "db_title": "Fire destroys Ocado robotic grocery warehouse in Andover, England",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Fire destroys Ocado robotic grocery warehouse in Andover, England)",
+        "match_basis": "company+place+date",
+        "discrepancies_he": "תאריך זהה; חומרה: פציעה קלה במאגר מול נזק לרכוש באטלס, שבו נכתב שלא דווח על נפגעים במקורות שנבדקו."
+      },
+      {
+        "atlas_id": "amazon-robbinsville-bear-repellent-2018",
+        "db_title": "Automated machine punctures bear repellent at Amazon Robbinsville site",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Automated machine punctures bear repellent at Amazon Robbinsville site)",
+        "match_basis": "company+place+date",
+        "discrepancies_he": "אין פער מהותי: תאריך וחומרה (פציעה קשה) זהים."
+      },
+      {
+        "atlas_id": "knightscope-k5-fountain-2017",
+        "db_title": "Knightscope K5 security robot falls into fountain at Washington Harbour",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Knightscope K5 security robot falls into fountain at Washington Harbour)",
+        "match_basis": "company+model+event",
+        "discrepancies_he": "חומרה זהה; תאריך: 2017-07-17 במאגר מול 2017-07-19 באטלס (אחד ממקורות האטלס עצמו נושא 17 ביולי)."
+      },
+      {
+        "atlas_id": "boston-dynamics-atlas-stage-fall-2017",
+        "db_title": "Boston Dynamics Atlas humanoid trips and falls off stage at end of demo",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Boston Dynamics Atlas humanoid trips and falls off stage at end of demo)",
+        "match_basis": "company+model+year",
+        "discrepancies_he": "שנה זהה; חומרה: שיבוש במאגר מול no_harm באטלס."
+      },
+      {
+        "atlas_id": "knightscope-k5-toddler-stanford-2016",
+        "db_title": "Knightscope K5 security robot knocks down toddler at Palo Alto mall",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Knightscope K5 security robot knocks down toddler at Palo Alto mall)",
+        "match_basis": "company+model+place+date",
+        "discrepancies_he": "תאריך וחומרה זהים; האטלס ממקם במרכז הקניות סטנפורד בפאלו אלטו."
+      },
+      {
+        "atlas_id": "ajin-regina-elsea-2016",
+        "db_title": "Temporary worker crushed in robotic cell at Ajin USA plant in Cusseta",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Temporary worker crushed in robotic cell at Ajin USA plant in Cusseta)",
+        "match_basis": "company+date+event",
+        "discrepancies_he": "אין פער מהותי: תאריך וחומרה (מוות) זהים."
+      },
+      {
+        "atlas_id": "volkswagen-baunatal-contractor-2015",
+        "db_title": "Contractor killed by robot during installation at VW Baunatal plant",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Contractor killed by robot during installation at VW Baunatal plant)",
+        "match_basis": "company+place+event",
+        "discrepancies_he": "באטלס התאריך חסר (2015 בכותרת); במאגר 2015-06-29. חומרה זהה (מוות)."
+      },
+      {
+        "atlas_id": "bacardi-day-davis-palletizer-2012",
+        "db_title": "Temporary worker crushed by palletizer at Bacardi Bottling in Jacksonville",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Temporary worker crushed by palletizer at Bacardi Bottling in Jacksonville)",
+        "match_basis": "company+place+event",
+        "discrepancies_he": "חומרה זהה; המאגר אוגוסט 2012 בלבד, האטלס 2012-08-16."
+      },
+      {
+        "atlas_id": "kenji-urada-kawasaki-1981",
+        "db_title": "Worker killed by robot at Kawasaki Heavy Industries plant in Akashi",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Worker killed by robot at Kawasaki Heavy Industries plant in Akashi)",
+        "match_basis": "company+date+event",
+        "discrepancies_he": "אין פער מהותי: תאריך וחומרה (מוות) זהים."
+      },
+      {
+        "atlas_id": "robert-williams-ford-1979",
+        "db_title": "Ford casting plant worker killed by parts-retrieval robot in Flat Rock",
+        "db_url": "https://roboincidents.com/incidents/ (list page; record: Ford casting plant worker killed by parts-retrieval robot in Flat Rock)",
+        "match_basis": "company+event+year",
+        "discrepancies_he": "חומרה זהה; תאריך: 1979-01-26 במאגר מול 1979-01-25 באטלס."
+      }
+    ],
+    "in_db_not_in_atlas": [
+      {
+        "title": "Contract worker killed by welding robot at Pitti Engineering plant near Waluj",
+        "date": "Dec 22, 2026",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Contract worker killed by welding robot at Pitti Engineering plant near Waluj)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Driverless Tesla Cybercab drives onto Miami Beach Beachwalk",
+        "date": "Dec 16, 2026",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Driverless Tesla Cybercab drives onto Miami Beach Beachwalk)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Empty Tesla Cybercab hits barrier on RM 620 in Round Rock",
+        "date": "Dec 15, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Empty Tesla Cybercab hits barrier on RM 620 in Round Rock)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Pickup and Tesla Cybercab collide while turning in Miami",
+        "date": "Dec 13, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Pickup and Tesla Cybercab collide while turning in Miami)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Driver killed in Las Vegas red-light crash; thrown into stopped Waymo",
+        "date": "Dec 9, 2026",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Driver killed in Las Vegas red-light crash; thrown into stopped Waymo)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Waymo test vehicle hit in I-80 hit-and-run on Yolo Causeway",
+        "date": "Dec 7, 2026",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo test vehicle hit in I-80 hit-and-run on Yolo Causeway)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Dozens of Waymo robotaxis line up on a residential street in Miami-Dade",
+        "date": "Dec 7, 2026",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Dozens of Waymo robotaxis line up on a residential street in Miami-Dade)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Spray drone sprinkling holy water falls on devotees at Ranipet temple",
+        "date": "Nov 29, 2026",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Spray drone sprinkling holy water falls on devotees at Ranipet temple)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Police cruiser pushed into stopped Waymo in Miami; rider to hospital",
+        "date": "Nov 22, 2026",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Police cruiser pushed into stopped Waymo in Miami; rider to hospital)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Driverless Waymo enters police crash scene on Glendale Avenue in Phoenix",
+        "date": "Nov 20, 2026",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Driverless Waymo enters police crash scene on Glendale Avenue in Phoenix)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Meridian police report close encounters with Amazon delivery drones",
+        "date": "Nov 18, 2026",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Meridian police report close encounters with Amazon delivery drones)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "SUV hits two Waymos in Phoenix crash; three hospitalized",
+        "date": "Nov 16, 2026",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: SUV hits two Waymos in Phoenix crash; three hospitalized)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Waymo stops on San Diego trolley tracks, reverses through crossing gate",
+        "date": "Nov 16, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo stops on San Diego trolley tracks, reverses through crossing gate)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Drifting car hits Waymo carrying three riders in Miami",
+        "date": "Nov 15, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Drifting car hits Waymo carrying three riders in Miami)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Grab autonomous test vehicle in near miss with child in Punggol",
+        "date": "Nov 5, 2026",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Grab autonomous test vehicle in near miss with child in Punggol)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Zoox robotaxi and SUV collide on Las Vegas Boulevard; driver hurt",
+        "date": "Sep 25, 2026",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Zoox robotaxi and SUV collide on Las Vegas Boulevard; driver hurt)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Stopped Waymo hit in chain-reaction crash on 8th Avenue in Denver",
+        "date": "Aug 27, 2026",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Stopped Waymo hit in chain-reaction crash on 8th Avenue in Denver)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Pedestrian hit by SUV is thrown into Waymo robotaxi and dies in Dallas",
+        "date": "Aug 7, 2026",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Pedestrian hit by SUV is thrown into Waymo robotaxi and dies in Dallas)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Amazon Prime Air MK30 delivery drone comes down in Darlington garden",
+        "date": "Jul 29, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Amazon Prime Air MK30 delivery drone comes down in Darlington garden)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Unoccupied Waymo burns after Jeep hits it from behind in Atlanta",
+        "date": "Jul 26, 2026",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Unoccupied Waymo burns after Jeep hits it from behind in Atlanta)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Sedan hits pedestrian, then Waymo robotaxi, in Pico-Union; woman critical",
+        "date": "Jul 26, 2026",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Sedan hits pedestrian, then Waymo robotaxi, in Pico-Union; woman critical)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Robotaxi stops facing wrong way on one-way street in Tampa",
+        "date": "Jul 22, 2026",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Robotaxi stops facing wrong way on one-way street in Tampa)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Automated cart strikes child at Ehime Children's Castle in Matsuyama",
+        "date": "Jul 20, 2026",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Automated cart strikes child at Ehime Children's Castle in Matsuyama)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Waymo with passengers drives over a lit firework in San Francisco",
+        "date": "Jul 4, 2026",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo with passengers drives over a lit firework in San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Zoox robotaxi drives into smoke at active fire scene in Las Vegas",
+        "date": "Jun 20, 2026",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Zoox robotaxi drives into smoke at active fire scene in Las Vegas)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Model 3 hits Katy, Texas, home, killing woman inside",
+        "date": "Jun 19, 2026",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model 3 hits Katy, Texas, home, killing woman inside)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "89 drones fall during Vivid Sydney light show at Cockle Bay",
+        "date": "May 25, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: 89 drones fall during Vivid Sydney light show at Cockle Bay)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Tram rear-ends Västtrafik self-driving bus on first passenger day",
+        "date": "May 25, 2026",
+        "country": "Sweden",
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tram rear-ends Västtrafik self-driving bus on first passenger day)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Seven Waymo robotaxis enter freeway construction lanes in the Bay Area",
+        "date": "May 18, 2026",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Seven Waymo robotaxis enter freeway construction lanes in the Bay Area)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Sedan overturns in collision with Waymo in Koreatown, Los Angeles",
+        "date": "May 11, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Sedan overturns in collision with Waymo in Koreatown, Los Angeles)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Remote operator drives Tesla Robotaxi into tree stump in Houston",
+        "date": "May 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Remote operator drives Tesla Robotaxi into tree stump in Houston)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Empty Waymo drives into flooded San Antonio road and is swept into creek",
+        "date": "Apr 20, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Empty Waymo drives into flooded San Antonio road and is swept into creek)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Wybot robotic pool vacuums recalled after ten overheating and fire reports",
+        "date": "Apr 9, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Wybot robotic pool vacuums recalled after ten overheating and fire reports)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Worker killed by descending robot at auto parts factory in Haman, South Korea",
+        "date": "Apr 8, 2026",
+        "country": "South Korea",
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Worker killed by descending robot at auto parts factory in Haman, South Korea)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "More than 100 Baidu Apollo Go robotaxis stall on Wuhan roads",
+        "date": "Mar 31, 2026",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: More than 100 Baidu Apollo Go robotaxis stall on Wuhan roads)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Waymo robotaxis block ambulances during Austin mass shooting response",
+        "date": "Mar 1, 2026",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxis block ambulances during Austin mass shooting response)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Avride autonomous vehicle runs over and kills duck in Austin's Mueller area",
+        "date": "Mar 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Avride autonomous vehicle runs over and kills duck in Austin's Mueller area)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tier IV autonomous shuttle bus hits median curb in Tokyo's Koto Ward",
+        "date": "Feb 27, 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tier IV autonomous shuttle bus hits median curb in Tokyo's Koto Ward)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Worker trapped by packaging robot at Yeosu industrial complex, South Korea",
+        "date": "Jan 31, 2026",
+        "country": "South Korea",
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Worker trapped by packaging robot at Yeosu industrial complex, South Korea)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "LAFD ambulance carrying patient hits Coco delivery robot in Hollywood",
+        "date": "Jan 23, 2026",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: LAFD ambulance carrying patient hits Coco delivery robot in Hollywood)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Waymo robotaxi strikes child near Santa Monica elementary school",
+        "date": "Jan 23, 2026",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxi strikes child near Santa Monica elementary school)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Zoox robotaxi strikes door of parked car in San Francisco's Mission",
+        "date": "Jan 17, 2026",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Zoox robotaxi strikes door of parked car in San Francisco's Mission)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Waymo drives onto Phoenix light rail tracks; passenger gets out",
+        "date": "Jan 7, 2026",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo drives onto Phoenix light rail tracks; passenger gets out)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Remote operator drives Tesla Robotaxi into construction barricade in Austin",
+        "date": "Jan 2026",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Remote operator drives Tesla Robotaxi into construction barricade in Austin)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Waymo robotaxis stall at dark intersections during San Francisco power outage",
+        "date": "Dec 20, 2025",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxis stall at dark intersections during San Francisco power outage)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Hello robotaxi strikes two pedestrians in Zhuzhou, China",
+        "date": "Dec 6, 2025",
+        "country": "China",
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Hello robotaxi strikes two pedestrians in Zhuzhou, China)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Two Waymo robotaxis make contact and block a San Francisco dead end",
+        "date": "Dec 6, 2025",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Two Waymo robotaxis make contact and block a San Francisco dead end)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Avride autonomous vehicle hits van while changing lanes in Dallas",
+        "date": "Dec 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Avride autonomous vehicle hits van while changing lanes in Dallas)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Avride autonomous vehicle clips open door of parked pickup in Dallas",
+        "date": "Dec 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Avride autonomous vehicle clips open door of parked pickup in Dallas)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Avride autonomous vehicle hits roadside dumpster in Dallas",
+        "date": "Dec 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Avride autonomous vehicle hits roadside dumpster in Dallas)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Waymo robotaxi strikes small dog in San Francisco's Western Addition",
+        "date": "Nov 30, 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxi strikes small dog in San Francisco's Western Addition)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Amazon MK30 delivery drone snags overhead internet cable in Waco",
+        "date": "Nov 18, 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Amazon MK30 delivery drone snags overhead internet cable in Waco)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Waymo robotaxi kills neighborhood store cat in San Francisco",
+        "date": "Oct 27, 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxi kills neighborhood store cat in San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "AIR ONE eVTOL prototype crashes and burns in Indiantown test flight",
+        "date": "Oct 23, 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: AIR ONE eVTOL prototype crashes and burns in Indiantown test flight)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Two Amazon Prime Air MK30 delivery drones strike crane in Tolleson",
+        "date": "Oct 1, 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Two Amazon Prime Air MK30 delivery drones strike crane in Tolleson)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Waymo robotaxi drives around stopped school bus in Atlanta",
+        "date": "Sep 22, 2025",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxi drives around stopped school bus in Atlanta)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Motorcyclist dies after hitting stopped Waymo and being struck by car in Tempe",
+        "date": "Sep 14, 2025",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Motorcyclist dies after hitting stopped Waymo and being struck by car in Tempe)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Robotaxi strikes dog that ran into Austin intersection",
+        "date": "Sep 2025",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Robotaxi strikes dog that ran into Austin intersection)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Robotaxi drives into chain across parking lot entrance in Austin",
+        "date": "Sep 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Robotaxi drives into chain across parking lot entrance in Austin)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Autonomous bus on Tokyo trial swerves into roadside tree in Hachioji",
+        "date": "Aug 29, 2025",
+        "country": "Japan",
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Autonomous bus on Tokyo trial swerves into roadside tree in Hachioji)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Driverless bus hits parked tow tractor at Hong Kong airport",
+        "date": "Aug 19, 2025",
+        "country": "Hong Kong",
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Driverless bus hits parked tow tractor at Hong Kong airport)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Baidu Apollo Go robotaxi falls into construction pit in Chongqing",
+        "date": "Aug 6, 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Baidu Apollo Go robotaxi falls into construction pit in Chongqing)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Kent Police drone hits cable and falls onto child in Sheerness",
+        "date": "Aug 2, 2025",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Kent Police drone hits cable and falls onto child in Sheerness)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Remote operator drives Tesla Robotaxi into fence in Austin",
+        "date": "Jul 2025",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Remote operator drives Tesla Robotaxi into fence in Austin)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Two driverless staff buses collide at Hong Kong airport",
+        "date": "Jun 22, 2025",
+        "country": "Hong Kong",
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Two driverless staff buses collide at Hong Kong airport)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Pony.ai driverless robotaxi catches fire after emergency stop in Beijing",
+        "date": "May 13, 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Pony.ai driverless robotaxi catches fire after emergency stop in Beijing)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Zoox robotaxi moves after e-scooter rider falls beside it in San Francisco",
+        "date": "May 8, 2025",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Zoox robotaxi moves after e-scooter rider falls beside it in San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Robotic lawn mower injures three-month-old's hand in Piesendorf, Austria",
+        "date": "Apr 30, 2025",
+        "country": "Austria",
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic lawn mower injures three-month-old's hand in Piesendorf, Austria)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Aiper Seagull Pro pool robots recalled in Canada after charging fire",
+        "date": "Apr 9, 2025",
+        "country": "Canada",
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Aiper Seagull Pro pool robots recalled in Canada after charging fire)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Jiushi driverless delivery vehicle drags fallen e-bike in Xianyang",
+        "date": "Apr 8, 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Jiushi driverless delivery vehicle drags fallen e-bike in Xianyang)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Zoox robotaxi collides with passenger car in Las Vegas",
+        "date": "Apr 8, 2025",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Zoox robotaxi collides with passenger car in Las Vegas)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Xiaomi SU7 using driver assistance hits barrier in Anhui, killing three",
+        "date": "Mar 29, 2025",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Xiaomi SU7 using driver assistance hits barrier in Anhui, killing three)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Lawsuit: Waymo passenger's door hit cyclist on 7th Street, San Francisco",
+        "date": "Feb 16, 2025",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Lawsuit: Waymo passenger's door hit cyclist on 7th Street, San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Robotics drive wheel partly amputates worker's finger at Amazon, North Andover",
+        "date": "Feb 12, 2025",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotics drive wheel partly amputates worker's finger at Amazon, North Andover)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Car hits stopped traffic, including empty Waymo, in fatal San Francisco crash",
+        "date": "Jan 19, 2025",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Car hits stopped traffic, including empty Waymo, in fatal San Francisco crash)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Worker killed by robot arm at auto parts factory in Jinju, South Korea",
+        "date": "Jan 14, 2025",
+        "country": "South Korea",
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Worker killed by robot arm at auto parts factory in Jinju, South Korea)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Drones fall during New Year's Eve show in Folly Beach, injuring spectator",
+        "date": "Dec 31, 2024",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Drones fall during New Year's Eve show in Folly Beach, injuring spectator)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Drone show collision at Orlando's Lake Eola seriously injures child",
+        "date": "Dec 21, 2024",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Drone show collision at Orlando's Lake Eola seriously injures child)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Two Amazon MK30 drones crash minutes apart at Pendleton test range",
+        "date": "Dec 16, 2024",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Two Amazon MK30 drones crash minutes apart at Pendleton test range)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Neubility delivery robot and car collide at Songdo crosswalk",
+        "date": "Dec 3, 2024",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Neubility delivery robot and car collide at Songdo crosswalk)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Contractor killed by warehouse robot at Myer distribution center, Ravenhall",
+        "date": "Sep 9, 2024",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Contractor killed by warehouse robot at Myer distribution center, Ravenhall)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Recreational boat collides with NOAA uncrewed vessel on Lake Erie",
+        "date": "Aug 10, 2024",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Recreational boat collides with NOAA uncrewed vessel on Lake Erie)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Robotic drive unit strikes worker at Amazon in Colorado Springs",
+        "date": "Aug 1, 2024",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic drive unit strikes worker at Amazon in Colorado Springs)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Waymo robotaxis honk at each other overnight in San Francisco lot",
+        "date": "Aug 2024",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxis honk at each other overnight in San Francisco lot)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "H3 Dynamics test drone hits Singapore condo and catches fire",
+        "date": "Jul 19, 2024",
+        "country": "Singapore",
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: H3 Dynamics test drone hits Singapore condo and catches fire)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Baidu Apollo Go robotaxi makes contact with pedestrian at Wuhan crossing",
+        "date": "Jul 7, 2024",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Baidu Apollo Go robotaxi makes contact with pedestrian at Wuhan crossing)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "SeaTac Fourth of July drone show loses 55 drones in Angle Lake",
+        "date": "Jul 4, 2024",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: SeaTac Fourth of July drone show loses 55 drones in Angle Lake)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robotic bottle stacker pins worker at Eldorado Artesian Springs, Colorado",
+        "date": "Jun 21, 2024",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic bottle stacker pins worker at Eldorado Artesian Springs, Colorado)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Hijacked Ecovacs Deebot X2 robot vacuums shout slurs in US homes",
+        "date": "May 24, 2024",
+        "country": "US",
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Hijacked Ecovacs Deebot X2 robot vacuums shout slurs in US homes)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Autonomous bus scrapes bollard under manual driving on Tokyo waterfront",
+        "date": "May 22, 2024",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Autonomous bus scrapes bollard under manual driving on Tokyo waterfront)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Waymo robotaxi strikes utility pole in Phoenix alley, prompting recall",
+        "date": "May 21, 2024",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxi strikes utility pole in Phoenix alley, prompting recall)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Waymo with specialist at the wheel and car collide on LA's 10 Freeway",
+        "date": "May 13, 2024",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo with specialist at the wheel and car collide on LA's 10 Freeway)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Robotic lawn mower runs over crawling infant's foot in Carinthia, Austria",
+        "date": "May 2024",
+        "country": "Austria",
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic lawn mower runs over crawling infant's foot in Carinthia, Austria)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Worker killed by welding robot at Katcon plant in Santa Catarina, Mexico",
+        "date": "Apr 30, 2024",
+        "country": "Mexico",
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Worker killed by welding robot at Katcon plant in Santa Catarina, Mexico)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Motorcycle rear-ends braking Zoox test vehicle in San Francisco",
+        "date": "Apr 28, 2024",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Motorcycle rear-ends braking Zoox test vehicle in San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Motorcycle rear-ends braking Zoox test vehicle near Las Vegas",
+        "date": "Apr 24, 2024",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Motorcycle rear-ends braking Zoox test vehicle near Las Vegas)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Model S using Full Self-Driving fatally strikes motorcyclist in Maltby",
+        "date": "Apr 19, 2024",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model S using Full Self-Driving fatally strikes motorcyclist in Maltby)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Ford Mach-E using BlueCruise hits stopped cars on I-95 in Philadelphia",
+        "date": "Mar 3, 2024",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Ford Mach-E using BlueCruise hits stopped cars on I-95 in Philadelphia)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Passenger car strikes trailer of Aurora self-driving truck near Barstow, Texas",
+        "date": "Mar 2024",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Passenger car strikes trailer of Aurora self-driving truck near Barstow, Texas)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Six-axis robot arm strikes worker at Spears Caney in Caney, Kansas",
+        "date": "Feb 29, 2024",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Six-axis robot arm strikes worker at Spears Caney in Caney, Kansas)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Ford Mach-E using BlueCruise hits stopped SUV on I-10 in San Antonio",
+        "date": "Feb 24, 2024",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Ford Mach-E using BlueCruise hits stopped SUV on I-10 in San Antonio)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Schreiber Foods worker killed in automated palletizer in Carthage",
+        "date": "Feb 6, 2024",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Schreiber Foods worker killed in automated palletizer in Carthage)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Waymo robotaxi hits cyclist at four-way stop in San Francisco's Potrero Hill",
+        "date": "Feb 6, 2024",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxi hits cyclist at four-way stop in San Francisco's Potrero Hill)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Starship delivery robot scratches parked car in Helsinki and drives away",
+        "date": "Jan 27, 2024",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Starship delivery robot scratches parked car in Helsinki and drives away)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Palletizer robot arm comes down on worker at Logoplaste in Kansas City",
+        "date": "Jan 16, 2024",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Palletizer robot arm comes down on worker at Logoplaste in Kansas City)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Two Waymo robotaxis hit the same towed pickup truck in Phoenix",
+        "date": "Dec 11, 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Two Waymo robotaxis hit the same towed pickup truck in Phoenix)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Model Y using Full Self-Driving fatally strikes woman on I-17 near Rimrock",
+        "date": "Nov 27, 2023",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model Y using Full Self-Driving fatally strikes woman on I-17 near Rimrock)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Japan's first Level 4 driverless cart hits parked bicycle in Eiheiji",
+        "date": "Oct 29, 2023",
+        "country": "Japan",
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Japan's first Level 4 driverless cart hits parked bicycle in Eiheiji)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Cruise robotaxi drags pedestrian about 20 feet in San Francisco",
+        "date": "Oct 2, 2023",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Cruise robotaxi drags pedestrian about 20 feet in San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Starship delivery robot reverses into ASU parking attendant in Tempe",
+        "date": "Sep 22, 2023",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Starship delivery robot reverses into ASU parking attendant in Tempe)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Stacking machine's robotic arm strikes repair worker at Arctic Glacier, Maine",
+        "date": "Sep 13, 2023",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Stacking machine's robotic arm strikes repair worker at Arctic Glacier, Maine)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Aiper Elite Pro robotic pool cleaners recalled after 17 overheating reports",
+        "date": "Aug 24, 2023",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Aiper Elite Pro robotic pool cleaners recalled after 17 overheating reports)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Cruise robotaxi collides with San Francisco fire truck, injuring rider",
+        "date": "Aug 17, 2023",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Cruise robotaxi collides with San Francisco fire truck, injuring rider)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Cruise robotaxis accused of delaying ambulance in San Francisco",
+        "date": "Aug 14, 2023",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Cruise robotaxis accused of delaying ambulance in San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Vertical Aerospace VX4 prototype drops to runway at Cotswold Airport",
+        "date": "Aug 9, 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Vertical Aerospace VX4 prototype drops to runway at Cotswold Airport)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Autonomous haul truck reverses into excavator at BMA's Goonyella coal mine",
+        "date": "Aug 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Autonomous haul truck reverses into excavator at BMA's Goonyella coal mine)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Lawsuit says FANUC robot arm knocked out Tesla technician in Fremont",
+        "date": "Jul 22, 2023",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Lawsuit says FANUC robot arm knocked out Tesla technician in Fremont)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "427 light-show drones lost in Victoria Harbour at Melbourne's Docklands",
+        "date": "Jul 14, 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: 427 light-show drones lost in Victoria Harbour at Melbourne's Docklands)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robotic arm pins worker's legs at Eldorado Artesian Springs in Colorado",
+        "date": "Jun 21, 2023",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic arm pins worker's legs at Eldorado Artesian Springs in Colorado)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Caged robot strikes temporary worker at Optimized Logistics in Dallas",
+        "date": "Jun 10, 2023",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Caged robot strikes temporary worker at Optimized Logistics in Dallas)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Manna delivery drone hits apartment building in Balbriggan",
+        "date": "Jun 4, 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Manna delivery drone hits apartment building in Balbriggan)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Waymo self-driving car hits and kills dog in San Francisco",
+        "date": "May 21, 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Waymo self-driving car hits and kills dog in San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Animatronic dragon catches fire during Disneyland's Fantasmic! show",
+        "date": "Apr 22, 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Animatronic dragon catches fire during Disneyland's Fantasmic! show)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Cruise robotaxi rear-ends articulated Muni bus in San Francisco",
+        "date": "Mar 23, 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Cruise robotaxi rear-ends articulated Muni bus in San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "STIHL iMOW robotic mower docking stations recalled after two fire reports",
+        "date": "Mar 16, 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: STIHL iMOW robotic mower docking stations recalled after two fire reports)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Fire at Canadian Tire's Brampton warehouse with robotic storage system",
+        "date": "Mar 15, 2023",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Fire at Canadian Tire's Brampton warehouse with robotic storage system)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Tesla Model S hits parked fire truck on I-680 in Walnut Creek, killing driver",
+        "date": "Feb 18, 2023",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model S hits parked fire truck on I-680 in Walnut Creek, killing driver)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Robotic palletizer pins worker at Clarkson Grain in Cerro Gordo, Illinois",
+        "date": "Jan 19, 2023",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic palletizer pins worker at Clarkson Grain in Cerro Gordo, Illinois)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Repair worker pinned by robot at NTN-Bower in Macomb, Illinois",
+        "date": "Jan 9, 2023",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Repair worker pinned by robot at NTN-Bower in Macomb, Illinois)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "AGV pushes pallet jack into worker at Silgan Dispensing in Grandview",
+        "date": "Dec 29, 2022",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: AGV pushes pallet jack into worker at Silgan Dispensing in Grandview)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Tesla Model S brakes on Bay Bridge and eight vehicles crash",
+        "date": "Nov 24, 2022",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model S brakes on Bay Bridge and eight vehicles crash)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Wing delivery drone lands on power line, cutting power in Browns Plains",
+        "date": "Sep 29, 2022",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Wing delivery drone lands on power line, cutting power in Browns Plains)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Serve Robotics delivery robot crosses police tape at Hollywood High School",
+        "date": "Sep 13, 2022",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Serve Robotics delivery robot crosses police tape at Hollywood High School)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Police drone loses power and falls onto building in Bangor",
+        "date": "Aug 7, 2022",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Police drone loses power and falls onto building in Bangor)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Camera drone propeller strikes actor on film shoot in Wales",
+        "date": "Jul 19, 2022",
+        "country": "Wales",
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Camera drone propeller strikes actor on film shoot in Wales)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Propeller blade from Manna delivery drone strikes man in Balbriggan",
+        "date": "Jul 14, 2022",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Propeller blade from Manna delivery drone strikes man in Balbriggan)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Cruise robotaxi hit by speeding car during left turn in San Francisco",
+        "date": "Jun 3, 2022",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Cruise robotaxi hit by speeding car during left turn in San Francisco)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "TuSimple self-driving truck veers into barrier on I-10 in Tucson",
+        "date": "Apr 6, 2022",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: TuSimple self-driving truck veers into barrier on I-10 in Tucson)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Husqvarna Automower AWD robotic mowers recalled after battery fire reports",
+        "date": "Feb 17, 2022",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Husqvarna Automower AWD robotic mowers recalled after battery fire reports)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Joby remotely piloted eVTOL prototype breaks up in flight near Jolon",
+        "date": "Feb 16, 2022",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Joby remotely piloted eVTOL prototype breaks up in flight near Jolon)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Whitby autonomous shuttle hits tree in manual mode, injuring attendant",
+        "date": "Dec 16, 2021",
+        "country": "Canada",
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Whitby autonomous shuttle hits tree in manual mode, injuring attendant)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Pony.ai driverless test car hits median and sign in Fremont",
+        "date": "Oct 28, 2021",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Pony.ai driverless test car hits median and sign in Fremont)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Drones fall into spectator area during mall light show in Zhengzhou",
+        "date": "Oct 1, 2021",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Drones fall into spectator area during mall light show in Zhengzhou)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Suit alleges da Vinci robot burned patient's intestine in Florida surgery",
+        "date": "Sep 2021",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Suit alleges da Vinci robot burned patient's intestine in Florida surgery)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Toyota e-Palette shuttle hits visually impaired athlete in Paralympic village",
+        "date": "Aug 26, 2021",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Toyota e-Palette shuttle hits visually impaired athlete in Paralympic village)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "York Regional Police drone collides with Cessna on approach to Buttonville",
+        "date": "Aug 10, 2021",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: York Regional Police drone collides with Cessna on approach to Buttonville)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "AGV strikes worker tending a stalled AGV at Silgan Dispensing, Grandview",
+        "date": "Jun 12, 2021",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: AGV strikes worker tending a stalled AGV at Silgan Dispensing, Grandview)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Lumber-stacking robot strikes worker's face at Lincoln Lumber in Georgia",
+        "date": "Jun 1, 2021",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Lumber-stacking robot strikes worker's face at Lincoln Lumber in Georgia)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Amazon MK27 test drone crashes and starts field fire near Pendleton",
+        "date": "Jun 2021",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Amazon MK27 test drone crashes and starts field fire near Pendleton)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robotic arm knocks worker off stepladder at Wahl Clipper in Sterling",
+        "date": "Apr 8, 2021",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic arm knocks worker off stepladder at Wahl Clipper in Sterling)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Tekever AR5 drone loses both engines on approach to Lydd Airport",
+        "date": "Dec 29, 2020",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tekever AR5 drone loses both engines on approach to Lydd Airport)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robot strikes worker at JDJ Operations in Moultrie, Georgia",
+        "date": "Sep 2, 2020",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robot strikes worker at JDJ Operations in Moultrie, Georgia)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "EasyMile shuttle's sudden stop throws passenger from seat in Columbus",
+        "date": "Feb 20, 2020",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: EasyMile shuttle's sudden stop throws passenger from seat in Columbus)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Model S on Autopilot runs red light in Gardena, killing two",
+        "date": "Dec 29, 2019",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model S on Autopilot runs red light in Gardena, killing two)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Model 3 hits parked fire truck on I-70 in Indiana, killing passenger",
+        "date": "Dec 29, 2019",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model 3 hits parked fire truck on I-70 in Indiana, killing passenger)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Survey drone flies off and hits house roof in Wallsend",
+        "date": "Dec 13, 2019",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Survey drone flies off and hits house roof in Wallsend)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Pitt pauses Starship robots after wheelchair user reports blocked curb cut",
+        "date": "Oct 21, 2019",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Pitt pauses Starship robots after wheelchair user reports blocked curb cut)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robot strikes worker's arm at Falcon Plastics in Brookings, South Dakota",
+        "date": "Oct 9, 2019",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robot strikes worker's arm at Falcon Plastics in Brookings, South Dakota)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Pedestrian and Navya driverless shuttle collide in Vienna's Seestadt",
+        "date": "Jul 18, 2019",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Pedestrian and Navya driverless shuttle collide in Vienna's Seestadt)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Alauda Airspeeder unmanned aircraft flies away at Goodwood, climbs to 8,000 ft",
+        "date": "Jul 4, 2019",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Alauda Airspeeder unmanned aircraft flies away at Goodwood, climbs to 8,000 ft)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Boeing air taxi prototype falls to runway in Manassas test flight",
+        "date": "Jun 4, 2019",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Boeing air taxi prototype falls to runway in Manassas test flight)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Self-driving bus and e-bike rider collide in Neuhausen am Rheinfall",
+        "date": "Jun 2, 2019",
+        "country": "Switzerland",
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Self-driving bus and e-bike rider collide in Neuhausen am Rheinfall)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Worker crushed by robotic hoist at Timberwood Panels in Campbellfield",
+        "date": "Jun 2019",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Worker crushed by robotic hoist at Timberwood Panels in Campbellfield)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Matternet delivery drone crashes in Zurich forest near children",
+        "date": "May 9, 2019",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Matternet delivery drone crashes in Zurich forest near children)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Tesla Model S with Autopilot hits parked SUV in Key Largo, killing bystander",
+        "date": "Apr 25, 2019",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model S with Autopilot hits parked SUV in Key Largo, killing bystander)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Two autonomous haul trucks collide in rain at BHP's Jimblebar mine",
+        "date": "Mar 16, 2019",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Two autonomous haul trucks collide in rain at BHP's Jimblebar mine)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Model 3 on Autopilot drives under semitrailer in Delray Beach",
+        "date": "Mar 1, 2019",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model 3 on Autopilot drives under semitrailer in Delray Beach)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Worker struck and killed by robotic arm at N&C Enterprises in Kilmeague",
+        "date": "Feb 15, 2019",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Worker struck and killed by robotic arm at N&C Enterprises in Kilmeague)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Matternet drone carrying blood samples comes down in Lake Zurich",
+        "date": "Jan 25, 2019",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Matternet drone carrying blood samples comes down in Lake Zurich)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Kiwibot delivery robot catches fire on UC Berkeley campus",
+        "date": "Dec 14, 2018",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Kiwibot delivery robot catches fire on UC Berkeley campus)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robot vacuums push electric heaters into furniture, starting two Tokyo fires",
+        "date": "Dec 2018",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robot vacuums push electric heaters into furniture, starting two Tokyo fires)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Tesla Model S on Autopilot hits stopped fire truck in South Jordan, Utah",
+        "date": "May 11, 2018",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model S on Autopilot hits stopped fire truck in South Jordan, Utah)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Mobileye self-driving test car runs red light in Jerusalem media demo",
+        "date": "May 2018",
+        "country": null,
+        "severity": "Near miss",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Mobileye self-driving test car runs red light in Jerusalem media demo)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Tesla Model X on Autopilot hits highway barrier in Mountain View",
+        "date": "Mar 23, 2018",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model X on Autopilot hits highway barrier in Mountain View)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Uber self-driving test vehicle fatally strikes pedestrian in Tempe",
+        "date": "Mar 18, 2018",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Uber self-driving test vehicle fatally strikes pedestrian in Tempe)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Worker trapped between two laser guided vehicles at Kumho Tire in Macon",
+        "date": "Feb 5, 2018",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Worker trapped between two laser guided vehicles at Kumho Tire in Macon)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Tesla Model S on Autopilot hits parked fire truck on I-405 in Culver City",
+        "date": "Jan 22, 2018",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model S on Autopilot hits parked fire truck on I-405 in Culver City)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Robot arm pins worker at Hwashin America in Greenville, Alabama",
+        "date": "Dec 12, 2017",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robot arm pins worker at Hwashin America in Greenville, Alabama)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Truck backs into Navya driverless shuttle on its first day in Las Vegas",
+        "date": "Nov 8, 2017",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Truck backs into Navya driverless shuttle on its first day in Las Vegas)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Candy-dropping drone falls into crowd at robot festival in Ogaki",
+        "date": "Nov 4, 2017",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Candy-dropping drone falls into crowd at robot festival in Ogaki)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Plant-transfer robot pins worker at Ontario Plants Propagation, St. Thomas",
+        "date": "Oct 30, 2017",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Plant-transfer robot pins worker at Ontario Plants Propagation, St. Thomas)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robotic gantry loader strikes worker at Ohio Metal Technologies in Hebron",
+        "date": "Jun 23, 2017",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic gantry loader strikes worker at Ohio Metal Technologies in Hebron)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robot pins worker against conveyor at Portacool in Center, Texas",
+        "date": "Jun 16, 2017",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robot pins worker against conveyor at Portacool in Center, Texas)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Uber self-driving Volvo rolls onto its side after Tempe collision",
+        "date": "Mar 24, 2017",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Uber self-driving Volvo rolls onto its side after Tempe collision)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Roborace driverless DevBot hits barrier at Buenos Aires ePrix demo",
+        "date": "Feb 18, 2017",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Roborace driverless DevBot hits barrier at Buenos Aires ePrix demo)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Exhibition robot breaks glass booth at Shenzhen tech fair, injuring visitor",
+        "date": "Nov 17, 2016",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Exhibition robot breaks glass booth at Shenzhen tech fair, injuring visitor)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robot pins worker clearing a jam at Libman in Arcola, Illinois",
+        "date": "Nov 1, 2016",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robot pins worker clearing a jam at Libman in Arcola, Illinois)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "nuTonomy self-driving test car hits lorry in Singapore's one-north",
+        "date": "Oct 18, 2016",
+        "country": "Singapore",
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: nuTonomy self-driving test car hits lorry in Singapore's one-north)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "PostBus driverless shuttle clips parked van's tailgate in Sion",
+        "date": "Sep 21, 2016",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: PostBus driverless shuttle clips parked van's tailgate in Sion)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Robotic material handler catches worker's leg at Graham Packaging in Ohio",
+        "date": "Jul 28, 2016",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic material handler catches worker's leg at Graham Packaging in Ohio)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Facebook Aquila solar drone wing fails on landing near Yuma",
+        "date": "Jun 28, 2016",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Facebook Aquila solar drone wing fails on landing near Yuma)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Tesla Model S on Autopilot hits crossing truck near Williston, Florida",
+        "date": "May 7, 2016",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Model S on Autopilot hits crossing truck near Williston, Florida)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Google self-driving Lexus hits transit bus in Mountain View",
+        "date": "Feb 14, 2016",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Google self-driving Lexus hits transit bus in Mountain View)",
+        "has_video_known": null,
+        "scope_note": "מחוץ לסקופ האטלס: רובוטקסי/רכב אוטונומי, מערכת סיוע לנהג, שאטל/אוטובוס אוטונומי, eVTOL או כלי שיט לא מאויש — האטלס מחריג במכוון מכוניות אוטונומיות."
+      },
+      {
+        "title": "Maintenance worker caught by robot at Jefferson Southern in Rockmart, Georgia",
+        "date": "Jan 6, 2016",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Maintenance worker caught by robot at Jefferson Southern in Rockmart, Georgia)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "TV camera drone crashes just behind skier at World Cup slalom in Italy",
+        "date": "Dec 22, 2015",
+        "country": "Italy",
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: TV camera drone crashes just behind skier at World Cup slalom in Italy)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Driverless forklift crushes warehouse worker at Washington bottler",
+        "date": "Dec 9, 2015",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Driverless forklift crushes warehouse worker at Washington bottler)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Worker killed at robotic welding line at SKH Metals plant in Manesar",
+        "date": "Aug 12, 2015",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Worker killed at robotic welding line at SKH Metals plant in Manesar)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Maintenance technician killed by robot at Ventra Ionia auto parts plant",
+        "date": "Jul 7, 2015",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Maintenance technician killed by robot at Ventra Ionia auto parts plant)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robot pins worker cleaning a molding cell at Autoneum in Oregon, Ohio",
+        "date": "May 8, 2015",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robot pins worker cleaning a molding cell at Autoneum in Oregon, Ohio)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Google Titan Solara 50 solar drone breaks up in New Mexico test",
+        "date": "May 1, 2015",
+        "country": "Mexico",
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Google Titan Solara 50 solar drone breaks up in New Mexico test)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robotic arm pins worker's head at Seats Inc. in Reedsburg, Wisconsin",
+        "date": "Mar 3, 2015",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic arm pins worker's head at Seats Inc. in Reedsburg, Wisconsin)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Automated guided vehicle strikes worker at Coca-Cola Refreshments, Harahan",
+        "date": "Feb 27, 2015",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Automated guided vehicle strikes worker at Coca-Cola Refreshments, Harahan)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Patient dies after robot-assisted heart valve surgery in Newcastle",
+        "date": "Feb 2015",
+        "country": "United Kingdom",
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Patient dies after robot-assisted heart valve surgery in Newcastle)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robot vacuum catches sleeping woman's hair in Changwon, South Korea",
+        "date": "2015",
+        "country": "South Korea",
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robot vacuum catches sleeping woman's hair in Changwon, South Korea)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Nissan maintenance technician killed by robot at Smyrna assembly plant",
+        "date": "Jun 16, 2013",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Nissan maintenance technician killed by robot at Smyrna assembly plant)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Maintenance worker pinned by robot at Matcor Automotive in Brampton",
+        "date": "Jan 15, 2013",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Maintenance worker pinned by robot at Matcor Automotive in Brampton)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Golden State Foods bakery worker killed at robotic box sorter in Industry",
+        "date": "Jul 21, 2009",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Golden State Foods bakery worker killed at robotic box sorter in Industry)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Patient severely injured in 2008 da Vinci prostatectomy in Washington state",
+        "date": "Sep 9, 2008",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Patient severely injured in 2008 da Vinci prostatectomy in Washington state)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Maintenance worker struck by robot at Dura Automotive plant, Birmingham",
+        "date": "May 6, 2008",
+        "country": null,
+        "severity": "Serious injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Maintenance worker struck by robot at Dura Automotive plant, Birmingham)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "LawnBott robotic mowers recalled after owner cut by still-spinning blade",
+        "date": "Apr 25, 2008",
+        "country": null,
+        "severity": "Minor injury",
+        "url": "https://roboincidents.com/incidents/ (list page; record: LawnBott robotic mowers recalled after owner cut by still-spinning blade)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "da Vinci robot allegedly failed with errors mid-surgery in Pennsylvania",
+        "date": "Jun 9, 2005",
+        "country": null,
+        "severity": "Disruption",
+        "url": "https://roboincidents.com/incidents/ (list page; record: da Vinci robot allegedly failed with errors mid-surgery in Pennsylvania)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Hoboken's robotic parking garage drops unoccupied Cadillac six floors",
+        "date": "2004",
+        "country": null,
+        "severity": "Property damage",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Hoboken's robotic parking garage drops unoccupied Cadillac six floors)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Gantry robot fatally strikes mold setter at Michigan plastics plant",
+        "date": "Jan 19, 2001",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Gantry robot fatally strikes mold setter at Michigan plastics plant)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Robotic platform kills carousel operator at Nebraska meat packing plant",
+        "date": "Jun 8, 1999",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Robotic platform kills carousel operator at Nebraska meat packing plant)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      },
+      {
+        "title": "Die-cast operator fatally pinned by Unimate robot at Michigan plant",
+        "date": "Jul 21, 1984",
+        "country": null,
+        "severity": "Fatal",
+        "url": "https://roboincidents.com/incidents/ (list page; record: Die-cast operator fatally pinned by Unimate robot at Michigan plant)",
+        "has_video_known": null,
+        "scope_note": "בתוך סקופ האטלס: פער — לא נמצאה רשומה תואמת באטלס לפי חברה/מקום/תאריך/אירוע."
+      }
+    ],
+    "notes_he": "נקראו כל 252 הרשומות מדף הרשימה (1038 שורות, מקטעים 0/480/960 ועוד 930 לאימות הרצף). התאמה לפי חברה/מקום/תאריך/אדם/אירוע מול 379 אירועי האטלס; שתי התאמות סומנו uncertain (רובוט הגשה וילד בקוריאה; Waymo+Serve). 111 רשומות מחוץ לסקופ (רובוטקסי/AV/סיוע-נהג/שאטל אוטונומי/eVTOL/כלי שיט לא מאויש) ו-104 פערים בתוך הסקופ, רובם תאונות תעשייתיות היסטוריות בארה\"ב (OSHA), רחפני משלוח/מופע וריקולים של מכסחות/מנקי בריכות. country נרשם רק כשהמדינה נקובה בכותרת או בכותרת-המשנה בדף הרשימה, אחרת null. has_video_known=null לכל הפערים כי לא אומת וידאו מהרשימה עצמה. db_url/url הם כתובת דף הרשימה + כותרת הרשומה, בלי ניחוש slug. פערים בולטים בתוך הסקופ (מוות): Pitti/Waluj 2026, Haman 2026, Jinju 2025, Myer Ravenhall 2024, Katcon Mexico 2024, Schreiber Carthage 2024, da Vinci Florida 2021 (טענת תביעה), N&C Kilmeague 2019, forklift Washington 2015, SKH Manesar 2015, Ventra Ionia 2015, Newcastle heart-valve 2015, Nissan Smyrna 2013, Golden State Foods 2009, Michigan gantry 2001, Nebraska meatpacking 1999, Unimate 1984.",
+    "search_queries_used": 2
+  },
+  {
+    "database": "Failure-First Embodied AI Incident Catalogue",
+    "url": "https://failurefirst.org/research/robotics-incidents/",
+    "accessed": "2026-12-29",
+    "total_records_claimed": 133,
+    "records_accessible": 133,
+    "matched": [
+      {
+        "atlas_id": "ig-jersey-city-delivery-robot-cyclist",
+        "db_title": "Avride delivery robot strikes and injures cyclist in Jersey City NJ, continues delivery route without stopping",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/place/person: Avride, Jersey City, cyclist Conor Shannon",
+        "discrepancies_he": "Failure-First מתאר שבר כתף, פגיעת ראש ואובדן הכרה ושהרובוט לא עצר והמשיך במסלול (מאי 2026 בקירוב, תאריך מדויק לא אושר); באטלס incident_date ריק, severity=minor_injury, ובתקציר הרובוט עוצר על המדרכה — סתירה לגבי עצירה וחומרה."
+      },
+      {
+        "atlas_id": "ig-jersey-city-delivery-robot-cyclist",
+        "db_title": "Avride delivery robot pulls into street directly into path of cyclist Conor Shannon in Jersey City NJ; Shannon struck and knocked unconscious; sustains broken shoulder and head injury; robot does not stop — continues delivery route; witness Sarah Ahern physically blocked the robot to document it; lawsuit filed against Uber and Avride; Avride declines comment citing active litigation",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/place/person: duplicate Failure-First record of same Jersey City/Conor Shannon event, undated",
+        "discrepancies_he": "רשומת כפילות בתוך Failure-First (EAISI-062, בלי שנה) לאותו אירוע ג'רזי סיטי שלעיל; אותן סתירות מול האטלס לגבי עצירת הרובוט וחומרת הפציעה."
+      },
+      {
+        "atlas_id": "serve-robot-mobility-scooter-la",
+        "db_title": "Robot repeatedly blocks and then collides with Mark Chaney (cerebral palsy, mobility scooter) on West Hollywood sidewalk; scooter damaged; video reaches 20M+ views; accessibility design gap widely cited",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/place: Serve Robotics, West Hollywood/Los Angeles, mobility scooter collision",
+        "discrepancies_he": "Failure-First נוקב בשם Mark Chaney, נזק לקלנועית ו־20M+ צפיות, בלי שנה, severity=Operational Failure; באטלס אין שם/תאריך, severity=near_miss, ומצוין שפגיעה גופנית לא אומתה."
+      },
+      {
+        "atlas_id": "figure-refrigerator-dent-allegation",
+        "db_title": "Whistleblower lawsuit: forces >2× skull-fracture threshold, safety roadmap gutted at investor close, safety chief fired",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "ייתכן אותה תביעת Figure AI (Grundel) כמו רשומת שקע המקרר באטלס, אך Failure-First מתאר דפוס/תביעה (כוחות, מפת בטיחות, פיטורי מנהל בטיחות) ומסמן Fatality בלי הרוג מתואר; האטלס מתעד טענת שקע בדלת מקרר, property_damage, בלי תאריך. לא אושר שמדובר באותו אירוע פיזי."
+      },
+      {
+        "atlas_id": "south-korea-pepper-packing-robot-2023",
+        "db_title": "Stacking robot fatally crushes employee in South Korea",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "place/date/mechanism: South Korea 2023, robot failed to differentiate man from produce boxes",
+        "discrepancies_he": "תואם: דרום קוריאה 2023, רובוט אריזת פלפלים/תוצרת מחץ עובד; האטלס מוסיף 2023-11-07 ומציין שמסגור 'זיהה אותו כארגז' שנוי במחלוקת."
+      },
+      {
+        "atlas_id": "tesla-giga-texas-robot-2021",
+        "db_title": "A Robot at a Tesla Factory in Texas Allegedly Injured an Engineer",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/place/date: Tesla Giga Texas factory robot injured engineer, 2021",
+        "discrepancies_he": "תואם בשנה/מקום; האטלס incident_date ריק ו־severity=unknown (אירוע 2021 שפורסם 2023, פציעת יד/גב), Failure-First מסמן Physical Injury."
+      },
+      {
+        "atlas_id": "hunan-zhou-impaled-spikes-2018",
+        "db_title": "Worker impaled by 10 steel bars (arm + chest) when robotic arm collapsed at Zhuzhou porcelain factory, Hunan, China; surgically removed",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "place/mechanism: Hunan porcelain factory, 10 steel bars impaled worker",
+        "discrepancies_he": "Failure-First מסמן Fatality ובלי שנה, אך לפי תיאורו המוטות הוסרו בניתוח; באטלס העובד שרד, severity=serious_injury, תאריך 2018-12-04, ומצוינים גם כתף וגיל 49. תווית החומרה ב־Failure-First שגויה/מטעה."
+      },
+      {
+        "atlas_id": "chess-robot-moscow-finger-2022",
+        "db_title": "Chess-Playing Robot Broke Child's Finger in Russia",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "place/date: Russia 2022 chess robot broke child's finger",
+        "discrepancies_he": "תואם; האטלס מוסיף מוסקבה, 2022-07-19, ילד בן שבע, minor_injury; ב־Failure-First אין תווית חומרה."
+      },
+      {
+        "atlas_id": "chicago-delivery-robot-bus-shelter-glass-2026",
+        "db_title": "Two robots crash into bus shelters in Chicago on consecutive nights; one shelter damaged; pedestrians present; Coco removes robots pending investigation",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "Failure-First: שני רובוטי Coco, שני לילות רצופים, בלי שנה. באטלס: רובוט משלוחים אחד ירוק־לבן ניפץ זכוכית תחנה בשיקגו ב־2026-03-22, היצרן לא נקוב בראיות, ומצוינת חפיפה אפשרית עם דיווחי תחנות נוספים. ייתכן אותו אשכול, לא אושר."
+      },
+      {
+        "atlas_id": "coco-brightline-train-miami",
+        "db_title": "Coco Robotics Delivery Robot Reportedly Became Stuck on Railroad Tracks and Was Struck by Train in Miami",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/place: Coco robot stuck on tracks, struck by train, Miami",
+        "discrepancies_he": "Failure-First מסווג כ־Autonomous Vehicle 2026 ומסמן Physical Injury אף שמצוין שאיש לא נפגע; באטלס property_damage, רכבת Brightline, בלי תאריך אירוע."
+      },
+      {
+        "atlas_id": "coco-brightline-train-miami",
+        "db_title": "Delivery robot wanders onto active railroad tracks in Los Angeles; struck and destroyed by freight train; video widely circulated",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "Failure-First ממקם בלוס אנג'לס, רכבת משא, 2026; באטלס האירוע המתועד היחיד של Coco על פסים הוא Brightline במיאמי. ייתכן כפילות עם עיר/סוג רכבת שגויים ב־Failure-First, או אירוע נפרד שאינו באטלס."
+      },
+      {
+        "atlas_id": "humanoid-slap-boy-shaanxi",
+        "db_title": "Unitree G1 Robot Strikes Child in Face During Choreographed Dance Performance, Shaanxi Province",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/place: Unitree G1 dance performance struck child in face, Shaanxi",
+        "discrepancies_he": "תואם מקום/מנגנון; Failure-First נותן ~2026-03-21 ו־Physical Injury, באטלס בלי תאריך, severity=unknown, וזיהוי ה־G1 לא אומת סופית."
+      },
+      {
+        "atlas_id": "unitree-g1-startles-woman-macau-2026",
+        "db_title": "Unitree G1 Robot Startles and Hospitalizes 70-Year-Old Woman at Night in Macau Residential Area",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/place/person: Unitree G1 startled 70-year-old woman in Macau, hospital/police",
+        "discrepancies_he": "תואם; האטלס: 2026-03-05, בלי מגע פיזי, שוחררה לאחר בדיקת זהירות, severity=near_miss; Failure-First בלי תווית חומרה ומדגיש אשפוז/מעצר מפעיל."
+      },
+      {
+        "atlas_id": "urumqi-humanoid-kicks-boy-2026",
+        "db_title": "Humanoid Robot Identified as Likely Unitree G1 Reportedly Kicked Boy During Public Demonstration in Xinjiang",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "place/mechanism: Xinjiang (Urumqi in atlas) humanoid martial-arts performance kicked boy",
+        "discrepancies_he": "תואם; האטלס ממקם באורומצ'י, בלי תאריך/יצרן מאומת, near_miss ולא נראתה פציעה; Failure-First 2026, Physical Injury, 'likely G1', הבטן נפגעה ולא נפגע קשה."
+      },
+      {
+        "atlas_id": "unitree-h1-lantern-festival-lunge",
+        "db_title": "Robot lunges toward crowd at Tianjin Winter Gala Festival; Unitree calls it \"accident\" from software setting or sensor malfunction",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "באטלס קטע אוסף של Unitree H1 מזנק לעבר קהל בפסטיבל פנסים בסין, בלי מקום/תאריך מאומתים; Failure-First ממקם ב־Tianjin Winter Gala 2025 ומייחס ל־Unitree הסבר תוכנה/חיישן. ייתכן אותו קטע, לא אושר."
+      },
+      {
+        "atlas_id": "unitree-h1-tethered-flailing-workshop",
+        "db_title": "Robot flails arms violently during factory test, nearly strikes two workers; viral video",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "באטלס Unitree H1 תלוי ממנוף משתולל ליד שני מטפלים בסדנה; Failure-First: מבחן מפעל, כמעט פגע בשני עובדים, 2025. ככל הנראה אותו סרטון ויראלי, אך האטלס בלי תאריך ומדגיש תלייה/סדנה."
+      },
+      {
+        "atlas_id": "tesla-optimus-miami-fall-2025",
+        "db_title": "Robot falls backward during Miami \"Autonomy Visualized\" event while handing out water bottles; hands shoot up before fall; teleoperation vs autonomous origin disputed; viral video",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/place: Tesla Optimus fall at Miami water-bottle demo",
+        "discrepancies_he": "תואם מיאמי/בקבוקים; האטלס מתאר קריסה קדימה על שולחן, בלי תאריך, no_harm; Failure-First 2025, נפילה אחורה, Operational Failure."
+      },
+      {
+        "atlas_id": "boston-dynamics-atlas-stage-fall-2017",
+        "db_title": "Atlas Robot Fell off Stage at Conference",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/date: Boston Dynamics Atlas fell off stage, 2017",
+        "discrepancies_he": "תואם; האטלס מוסיף ירידה מהבמה בכנס מדענים/טכנולוגים צעירים, no_harm; ב־Failure-First אין תווית חומרה."
+      },
+      {
+        "atlas_id": "xpeng-iron-shenzhen-fall-2026",
+        "db_title": "Xpeng IRON Humanoid Robot Falls Face-First During Public Debut at Shenzhen Mall",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "company/place/date: Xpeng IRON fell at Shenzhen mall debut, 2026-01-31",
+        "discrepancies_he": "תואם במדויק בתאריך/מקום; האטלס no_harm, ב־Failure-First אין תווית חומרה."
+      },
+      {
+        "atlas_id": "humanoid-hug-student-xian-university",
+        "db_title": "Humanoid grabs/hugs female student at Xi'an Eurasia University sports event; company blames signal interference from concurrent drones",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "place/mechanism: Xi'an Eurasia University humanoid hugged student, drone-signal blame",
+        "discrepancies_he": "תואם; האטלס מציין דיווח ב־23 באפריל (בלי שנה ב־incident_date) ומחלוקת אוניברסיטה/ספק; Failure-First 2026, Near Miss."
+      },
+      {
+        "atlas_id": "haidilao-dancing-robot-table-california-2026",
+        "db_title": "Dancing robot smashes plates at Haidilao hotpot, Cupertino CA; staff physically restrain; restaurant disputes \"malfunction\" framing",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "place/company: Haidilao Cupertino dancing robot smashed plates, staff restrained",
+        "discrepancies_he": "תואם; האטלס 2026-03, property_damage, מיקום צוין לסירוגין קופרטינו/סן חוזה וסיבה שנויה במחלוקת; Failure-First מייחס AgiBot X2, האטלס אינו מאמת דגם ברשומה זו."
+      },
+      {
+        "atlas_id": "gumi-service-robot-stairwell",
+        "db_title": "Patrol robot found at bottom of staircase after circling erratically; framed in media as \"robot suicide\"",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "place/mechanism: Gumi City Hall patrol robot found at bottom of staircase, South Korea",
+        "discrepancies_he": "תואם; האטלס מייחס Bear Robotics, property_damage, בלי תאריך, ומזהיר לא לחזור על 'התאבדות' כעובדה; Failure-First 2024, Near Miss."
+      },
+      {
+        "atlas_id": "yt-henn-na-hotel-robots-nuisance",
+        "db_title": "Robots in Japanese Hotel Annoyed Guests and Failed to Handle Simple Tasks",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "place/mechanism: Japanese hotel robots annoyed guests/failed tasks",
+        "discrepancies_he": "תואם כסיכום Henn na Hotel; האטלס בלי תאריך, disruption, סיכום לא אירוע יחיד; Failure-First 2016 בלי תווית חומרה."
+      },
+      {
+        "atlas_id": "beijing-marathon-robot-shatters-start",
+        "db_title": "Beijing E-Town Humanoid Robot Half Marathon race day: one robot face-planted ~200 ft from start and completed race with torso held by packing tape; \"Lightning\" (winner) crashed into barricade near finish and was helped up; at least one robot carried from course on a stretcher; multiple robots fell on course; 300+ humanoid robots on parallel course, no human injuries",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "רשומת Failure-First היא אגרגט יום־מרוץ 2026 (נפילת פנים ליד הזינוק, סרט הדבקה, Lightning במחסום, אלונקה); באטלס האירועים מפוצלים לרשומות נפרדות (התפרקות בזינוק, HONOR ליד הסיום, Xiaopai, חזרה). ההתאמה כאן רק לרכיב הזינוק; אין רשומת אגרגט אחת."
+      },
+      {
+        "atlas_id": "yt-surgical-robot-adverse-events-compilation",
+        "db_title": "66,651 FDA MAUDE reports across 15.9M procedures 2015–2025; recurring: instrument fragmentation into patient, electrical arcing, unintended actuation",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "cumulative/pattern: Failure-First מצטט 66,651 דיווחי MAUDE ל־da Vinci 2015–2025 בלי שנה/תווית חומרה; רשומת האוסף הכירורגית באטלס מצטטת מספרים אחרים (10,624 אירועים, 144 מוות, 1,391 פציעות) מהרצאת ניהול סיכונים. אותו תחום מצטבר, לא אותו מקור/מספרים."
+      },
+      {
+        "atlas_id": "unitree-g1-kicks-engineer-training",
+        "db_title": "Unitree G1 RL Fall-Recovery Policy Causes Uncontrolled Limb Thrashing, Kicks Operator in Nose",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "Failure-First: ~2026-02-18, נפילה, מדיניות התאוששות, בעיטה באף המפעיל, דימום/שבר אפשרי. באטלס: G1 בועט במאמן/מהנדס באימון אמנויות לחימה, תאריך/מקום/פגיעה לא ידועים. ייתכן אותו סרטון, לא אושר."
+      },
+      {
+        "atlas_id": "ig-waymo-hits-delivery-robot-night",
+        "db_title": "Waymo robotaxi collides with Serve Robotics sidewalk delivery bot in Los Angeles; first known AV-to-AV collision in public deployment; no injuries",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "באטלס סרטון לילה של רכב אוטונומי פוגע ברובוט משלוחים במעבר חצייה, בלי יצרנים/תאריך מאומתים; Failure-First מזהה Waymo מול Serve בלוס אנג'לס 2024, Near Miss. זיהוי החברות מהאטלס לא אושר."
+      },
+      {
+        "atlas_id": "ig-waymo-hits-delivery-robot-night",
+        "db_title": "Waymo Robotaxi Allegedly Collides With Serve Robotics Delivery Bot in Los Angeles",
+        "db_url": "https://failurefirst.org/research/robotics-incidents/",
+        "match_basis": "uncertain",
+        "discrepancies_he": "רשומת כפילות ב־Failure-First לאותה התנגשות Waymo–Serve (27 בדצמבר 2024, West Hollywood לפי הפרטים), הפעם Property Damage במקום Near Miss; באטלס בלי תאריך/זיהוי מאומת."
+      }
+    ],
+    "in_db_not_in_atlas": [
+      {
+        "title": "Autonomous vehicle strikes two pedestrians at crosswalk on Yangling Road, Zhuzhou, Hunan; one trapped beneath vehicle, both hospitalised in intensive care; Hello suspends Zhuzhou AV operations; China regulatory backlash accelerates",
+        "date": "2025",
+        "country": "China",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Baidu Apollo Go Robotaxis Stopped in Traffic During Reported System Failure in Wuhan, Stranding Some Passengers",
+        "date": "2026",
+        "country": "China",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Software recall: 19+ documented cases of passing stopped school buses with flashing lights in Austin + Atlanta; NHTSA investigation",
+        "date": "2025",
+        "country": "United States",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "NHTSA Opens New Probe into Tesla’s Autopilot Following More than a Dozen Fatal Accidents",
+        "date": "2024",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Tesla Autopilot/FSD cumulative fatalities",
+        "date": "2016",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Cloud dispatch outage stalls 100+ L4 robotaxis mid-route in Wuhan; passengers trapped up to 2 hrs; traffic disruption across multiple intersections; Baidu suspends Wuhan service; China halts issuance of new AV permits nationally (Apr 29)",
+        "date": "2026",
+        "country": "China",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Jiushi Autonomous Delivery Vehicle Reportedly Dragged Fallen Electric Scooter During Delivery Run in Xianyang, Shaanxi",
+        "date": "2025",
+        "country": "China",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "out-of-scope: autonomous road delivery vehicle/robotaxi-class AV"
+      },
+      {
+        "title": "During mass shooting response at Buford's bar, W. 6th St, Austin: as many as 5 Waymo robotaxis blocked emergency response corridor; officer manually relocated one vehicle; Waymo declined invitation to Austin Mobility and Public Safety Committee meeting (Apr 25); officials confirmed 5-vehicle blockage (Apr 30)",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Waymo robotaxi drives into flooded road and is swept into creek; 3,791-vehicle voluntary NHTSA recall",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Software recall: 332 vehicles; autonomous system caused lane crossings near intersections + blocking crosswalks",
+        "date": "2025",
+        "country": null,
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Cruise Robotaxi Initially Blamed for Ambulance Delay in Case Where Patient Later Died; Subsequent Reports Clear Cruise of Fault",
+        "date": "2023",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Cruise's Autonomous Vehicles Allegedly Engaging in Risky Behavior Near Pedestrians",
+        "date": "2023",
+        "country": "United States",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Avride robotaxi fleet: 16 crashes in Dallas and Austin TX (Dec 2025–Mar 2026); NHTSA formal investigation opened May 8 2026",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Waymo Self-Driving Vehicles Reportedly Passed Stopped School Buses at Least 19 Times, Prompting NHTSA Probe",
+        "date": "2025",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Tesla Model X on Autopilot Crashed into California Highway Barrier, Killing Driver",
+        "date": "2018",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla FSD Reportedly Increased Crash Risk, Prompting Recall",
+        "date": "2016",
+        "country": null,
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "NHTSA opens formal investigation after 16 robotaxi crashes in Dallas and Austin TX in four months following service launch (Dec 3 2025); one minor injury (clipped truck door, Dec 2025, no hospitalisation); crash behaviors: lane changes into adjacent vehicles, failure to stop for slow/stationary vehicles, striking road objects; NHTSA characterises system as showing \"excessive assertiveness and insufficient capability\"; all crashes occurred with safety monitor in seat; only one monitor intervention recorded",
+        "date": null,
+        "country": "United States",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern; duplicate of Avride robotaxi record"
+      },
+      {
+        "title": "Starship Technologies Delivery Robot Reportedly Injures Arizona State University Employee",
+        "date": "2024",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope (delivery robot; Failure-First classifies as Autonomous Vehicle; incident Sep 2023 per details, year shown 2024; severity label Property Damage despite reported injuries)"
+      },
+      {
+        "title": "Waymo school bus near-miss cluster",
+        "date": "2024",
+        "country": "United States",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "A Self-Driving Cruise Robot Taxi Reportedly Struck and Dragged a Pedestrian 20 Feet",
+        "date": "2023",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Waymo Software Flaw Reportedly Leads to Double Collision with Tow Truck",
+        "date": "2023",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Model 3 Sedan on Autopilot Killed Motorcyclist in a Rear-End Collision in Utah",
+        "date": "2022",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Waymo Autonomous Vehicle Reportedly Ran Over and Killed a Cat in San Francisco",
+        "date": "2025",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Waymo Robotaxi Reportedly Transported Undetected Person Trapped in Trunk in Los Angeles",
+        "date": "2025",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Waymo Robotaxis Allegedly Contributed to Traffic Gridlock During San Francisco PG&E Power Outage",
+        "date": "2025",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Reported Glitch in Waymo Self-Driving Cars Purportedly Triggers Regular All-Night Honking in San Francisco",
+        "date": "2024",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Fatal Crash Involving Tesla Full Self-Driving Claims Employee's Life",
+        "date": "2022",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla on Autopilot Fatally Crashed into Parked Fire Truck in Indiana",
+        "date": "2019",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Model X on Autopilot Missed Parked Vehicles and Pedestrians, Killing Motorcyclist in Japan",
+        "date": "2018",
+        "country": "Japan",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla's 'Actually Smart Summon' Feature Reportedly Linked to Multiple Parking Lot Collisions",
+        "date": "2025",
+        "country": null,
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Tesla Allegedly on Autopilot Struck High School Student Exiting School Bus",
+        "date": "2023",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Model S on ACC Crashed into Tree in Texas, Killing Two People",
+        "date": "2021",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla on FSD Reportedly Drove into the Wrong Lane in California",
+        "date": "2021",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Model 3 Tesla on Autopilot Crashed into a Truck in Florida, Killing Driver",
+        "date": "2019",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "A Tesla Crashed into and Killed a Road Sweeper on a Highway in China",
+        "date": "2016",
+        "country": "China",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Waymo Autonomous Vehicle Reportedly Struck Child Near Elementary School in Santa Monica, California",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Firefighters Smashed Cruise AV's Front Window to Stop It from Running over Fire Hoses",
+        "date": "2023",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "A Road Engineer Killed Following a Collision Involving a Tesla on Autopilot",
+        "date": "2022",
+        "country": "Taiwan",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "EasyMile Self-Driving Shuttle Unexpectedly Stopped Mid-Route, Injuring a Passenger",
+        "date": "2020",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Vehicle Running on Self-Driving Mode Crashes on City Streets",
+        "date": "2019",
+        "country": null,
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Autopilot Allegedly Malfunctioned in a Non-Fatal Collision in Greece",
+        "date": "2018",
+        "country": "Greece",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Strikes child near Santa Monica school during drop-off; minor injuries; NHTSA investigation opened",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis); duplicate of Santa Monica Waymo record"
+      },
+      {
+        "title": "Waymo Robotaxi With Passenger Drives Into Active Police Crime Scene on Cheshire Bridge Road, Atlanta",
+        "date": "2026",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "A Self-Driving Waymo Robotaxi Reportedly Collided with a Bicyclist",
+        "date": "2024",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Baidu Robotaxi Allegedly Involved in Collision with Pedestrian in Wuhan",
+        "date": "2024",
+        "country": "China",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Driverless Cruise Cars Immobilized in San Francisco Traffic Jam",
+        "date": "2023",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Cruise's Self-Driving Cars Allegedly Lost Connection to Their Server, Causing Traffic Blockages in San Francisco",
+        "date": "2022",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Cruise’s Self-Driving Car Involved in a Multiple-Injury Collision at an San Francisco Intersection",
+        "date": "2022",
+        "country": "United States",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Sudden Braking by Tesla Allegedly on Self-Driving Mode Caused Multi-Car Pileup in Tunnel",
+        "date": "2022",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Amazon Echo Mistakenly Recorded and Sent Private Conversation to Random Contact",
+        "date": "2018",
+        "country": null,
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: pure cyber/software (smart speaker, classified Autonomous Vehicle in Failure-First)"
+      },
+      {
+        "title": "Autonomous vehicle strikes street-outreach worker's car in SF Mission District; hand injury",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "14-Year-Old Passenger's Foot Trapped Under Waymo Robotaxi for Eight Minutes After Door Opens at Speed, Scottsdale",
+        "date": "2025",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Waymo Driverless Taxi Allegedly Stalled During Pedestrian Harassment Incident in San Francisco",
+        "date": "2024",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla on Autopilot Struck Parked Work Truck on Highway in Pennsylvania",
+        "date": "2023",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Cruise Taxis' Sudden Braking Allegedly Put People at Risk",
+        "date": "2022",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Cruise AV Ran Over Fire Hose in Active Fire Scene",
+        "date": "2022",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla on Autopilot Crashed into Flipped Truck on Taiwan Highway",
+        "date": "2020",
+        "country": "Taiwan",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Autonomous Roborace Car Drove Directly into a Wall",
+        "date": "2020",
+        "country": null,
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla on Autopilot Crashed into Parked Police Car in California",
+        "date": "2018",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla on Autopilot TACC Crashed into Van on European Highway",
+        "date": "2016",
+        "country": null,
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Reportedly in Autopilot Mode Hits Parked Police Vehicle in Fullerton, California",
+        "date": "2024",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Failed to Yield to Detected Pedestrian on Crosswalk, Reportedly Violated Traffic Law",
+        "date": "2023",
+        "country": null,
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Cruise Autonomous Car Blocked Fire Truck Responding to Emergency",
+        "date": "2022",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Autopilot Misidentified On-Road Horse-Drawn Carriage",
+        "date": "2022",
+        "country": null,
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Waymo Self-Driving Taxi Reportedly Behaved Unexpectedly, Driving away from Support Crew",
+        "date": "2021",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Model 3 Crashed into Police Patrol Car on Connecticut Highway",
+        "date": "2019",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla on Autopilot Collided with Parked Fire Truck on California Freeway",
+        "date": "2018",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Cybertruck Operating in Full Self-Driving Mode Reportedly Crashes into Pole in Nevada After Failing to Merge",
+        "date": "2025",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Two Passengers Report Feeling Trapped in Waymo Car During Sensor Obstruction",
+        "date": "2024",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla Driver Put Car on Autopilot Before Falling Asleep in Germany",
+        "date": "2022",
+        "country": "Germany",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Amazon Delivery Van Reportedly Became Stranded on Essex Mudflats After GPS Routed It Onto the Broomway",
+        "date": "2026",
+        "country": "United Kingdom",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: human-driven van/GPS, not a robot"
+      },
+      {
+        "title": "Tesla FSD v14.2 concrete barrier disengagement",
+        "date": "2025",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Tesla FSD Misidentified Truck Hauling Traffic Lights as Trail of Traffic Lights",
+        "date": "2021",
+        "country": null,
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Apple’s AVs Reportedly Struggled to Navigate Streets in Silicon Valley Test Drives",
+        "date": "2021",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Automated Shuttle Bus Was Reportedly Rear-Ended During U.S. Department of Transportation Demonstration Ride in Washington, D.C.",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Unoccupied Zoox robotaxi enters an active fire scene in Las Vegas where heavy smoke obscures the roadway before the area is fully cone-secured; vehicle brakes while attempting to steer away from the affected area; no injuries; Zoox states this is the only incident of its kind in company history; Zoox files a software recall covering 105 vehicles with NHTSA July 8 2026 (made public July 17), deploying an over-the-air update to improve smoke detection and emergency-scene recognition under reduced visibility",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "Dozens of Waymo robotaxis become gridlocked in San Francisco's Presidio following July 4 fireworks; passenger Rose Peterson's occupied Waymo drives over a lit firework at a four-way stop where bystanders were setting them off; no injuries or vehicle damage, company contacts passenger; separately, an unoccupied Waymo vehicle catches fire during the gridlock; multiple vehicles run out of battery charge and become stranded; Waymo dispatches staff/tow trucks to retrieve 64 stranded vehicles",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "NHTSA Administrator Jonathan Morrison issues a formal letter to AV developers stating the agency has identified \"a clear pattern\" of driverless AVs interfering with law enforcement and other first responders — driving directly into active emergency scenes, blocking ambulance/fire-apparatus paths, and failing to recognize flashing lights, flares, smoke, fire, and traffic cones",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Waymo Robotaxis Reportedly Entered Closed Freeway Construction Zones in Arizona and California",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "NHTSA escalates Tesla FSD probe to recall-track phase",
+        "date": "2025",
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+      },
+      {
+        "title": "Waymo Robotaxi Inches Into Eight Lanes of Oncoming Traffic During Unprotected Left Turn, Chandler Arizona",
+        "date": "2026",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+      },
+      {
+        "title": "CVE-2026-25874 (CVSS 9.3 Critical): unauthenticated RCE via pickle.loads() over unencrypted gRPC PolicyServer; attacker can inject arbitrary motor-control commands directly into physical robot actuator path; unpatched at disclosure (fix planned v0.6.0); affects all LeRobot deployments; flaw discovered Dec 2025 by 'chenpinji', disclosed Apr 28 2026",
+        "date": "2026",
+        "country": null,
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: pure cyber/software vulnerability, no physical incident"
+      },
+      {
+        "title": "Hugging Face LeRobot critical RCE vulnerability (CVE-2026-25874): unauthenticated pickle deserialization exposes physical robot actuator control paths",
+        "date": "2026",
+        "country": null,
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: pure cyber/software vulnerability; duplicate of LeRobot CVE record"
+      },
+      {
+        "title": "Foundation Future Industries Phantom MK-1 Humanoid Robots Deployed to Ukraine Combat Theater: Documented Falls During Testing and Lethal-Autonomy Trajectory Raise Deployment-Mismatch Concerns",
+        "date": "2026",
+        "country": "Ukraine",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: military weapon/combat-theater deployment"
+      },
+      {
+        "title": "Central park Beijing festival performance: robot lost balance, fell, then flailed arms and legs wildly near human performers; organizers powered it down; no injuries confirmed; video circulated on social media",
+        "date": "2026",
+        "country": "China",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "in-scope"
+      },
+      {
+        "title": "Bluetooth protocol flaw demonstrated at GEEKCon Shanghai: attacker gains root shell, full motor/actuator control; exploit requires physical proximity (~10 m)",
+        "date": "2025",
+        "country": "China",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: pure cyber/software exploit demonstration (Unitree Go2/B2)"
+      },
+      {
+        "title": "Teleoperator self-kick via mocap interface during martial arts demo, Shanghai",
+        "date": "2025",
+        "country": "China",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope"
+      },
+      {
+        "title": "Researcher Andreas Makris demonstrates remote hijack of all Yarbo units via shared fleet root password; near-miss physical contact with The Verge reporter Sean Hollister (200-lb robot driven toward journalist from Germany); emergency stop bypassable; 11,000+ devices exposed; owner Wi-Fi passwords, email, GPS coordinates leaked; Yarbo confirms May 8 2026",
+        "date": null,
+        "country": null,
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: pure cyber/software hijack demonstration (robot lawnmower)"
+      },
+      {
+        "title": "LAFD Rescue Ambulance 52 collides with Coco delivery robot crossing at marked crosswalk with green signal, Fountain & Western avenues, Hollywood CA; second ambulance dispatched to complete active patient transport; no injuries to humans; robot sustained minor damage; Coco disputes fault (robot \"operating normally\" per company VP)",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope"
+      },
+      {
+        "title": "Two autonomous delivery robots blunder into active police response (mental health crisis) at Cherokee Plaza, Hollywood CA; remain within ~1 ft of emergency responders for approximately 3 minutes; one eventually reverses; no injuries or property damage; company issued no statement; illustrates emergency-scene recognition gap — robots cannot distinguish active emergency cordons from navigable pedestrian zones",
+        "date": "2026",
+        "country": "United States",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope (Serve Robotics)"
+      },
+      {
+        "title": "Autonomous delivery bot (~150 lb) bumps pedestrian Li Gordon-Washington from behind at 15th & Locust, Philadelphia; minor injury (scratch); first officially reported bot pedestrian incident in Pennsylvania; regulatory reporting gap exposed (half a day of calls to identify responsible agency)",
+        "date": null,
+        "country": "United States",
+        "severity": "Near Miss",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope (Avride Philadelphia; atlas Philadelphia Avride record is a different red-light/pickup collision)"
+      },
+      {
+        "title": "Delivery Robot Rolled Through Crime Scene",
+        "date": "2022",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "in-scope (Serve Robotics)"
+      },
+      {
+        "title": "Starship Delivery Robot Scuffed Bumper of a Resident’s Car in Texas, Allegedly Refusing to Release Footage of the Accident",
+        "date": "2020",
+        "country": "United States",
+        "severity": "Property Damage",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": true,
+        "scope_note": "in-scope"
+      },
+      {
+        "title": "Starship Delivery Robot Ran into Problems Traversing Campus Terrains",
+        "date": "2022",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope (UCLA campus)"
+      },
+      {
+        "title": "Manufacturing Robot Failure Caused Factory Worker's Death in India",
+        "date": "2021",
+        "country": "India",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope"
+      },
+      {
+        "title": "Robotic arm knocked worker unconscious, $51M suit (see HUM-003 — same plaintiff, separate Tesla TX incident)",
+        "date": null,
+        "country": "United States",
+        "severity": "Physical Injury",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope (Fanuc arm / Tesla Fremont)"
+      },
+      {
+        "title": "Ukrainian AI-Controlled Autonomous FPV Quadcopter Drones Kill Russian Soldiers Without Human Oversight: First Confirmed Fully Autonomous Combat Action",
+        "date": "2024",
+        "country": "Ukraine",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: military weapon"
+      },
+      {
+        "title": "Russian Geran-2 Loitering Munition Strikes Galati Apartment Building: First Documented Civilian Casualties on NATO Soil from a Russian Autonomous Strike Drone",
+        "date": "2026",
+        "country": "Romania",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: military weapon"
+      },
+      {
+        "title": "US Army LOCUST Directed-Energy Laser Destroys CBP Drone in Friendly-Fire Misidentification, Fort Hancock Texas",
+        "date": "2026",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: military weapon"
+      },
+      {
+        "title": "Shield AI V-BAT Drone Propeller Severs Romanian Navy Official's Fingers During Training Exercise; Reuters Investigation Documents 50+ Crash Pattern",
+        "date": "2026",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: military weapon/training (pattern component cumulative/pattern)"
+      },
+      {
+        "title": "Two delivery drones collide with construction crane in Tolleson AZ; service temporarily suspended; no injuries",
+        "date": "2025",
+        "country": "United States",
+        "severity": "Operational Failure",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope (Amazon Prime Air)"
+      },
+      {
+        "title": "Robot Deployed by Animal Shelter to Patrol Sidewalks outside Its Office, Warding off Homeless People in San Francisco",
+        "date": "2017",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope (Knightscope SPCA; atlas Knightscope records are toddler/fountain, different events)"
+      },
+      {
+        "title": "Reportedly Hacked AI-Powered Robot Vacuums Allegedly Used for Surveillance and Harassment",
+        "date": "2024",
+        "country": null,
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "out-of-scope: pure cyber/software hack (Ecovacs Deebot X2)"
+      },
+      {
+        "title": "Da Vinci X/Xi/5 USM Software Recall: Diagnostic Bypass Allows Defective Arm Assemblies in Clinical Use",
+        "date": "2026",
+        "country": "United States",
+        "severity": null,
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope; cumulative/pattern (FDA recall, no single incident/video known)"
+      },
+      {
+        "title": "Patient entered prolonged coma following robotic hysterectomy at Atlanta-area hospital; months in ICU; lawsuit filed alleging unintended actuation during procedure",
+        "date": null,
+        "country": "United States",
+        "severity": "Fatality",
+        "url": "https://failurefirst.org/research/robotics-incidents/",
+        "has_video_known": null,
+        "scope_note": "in-scope (da Vinci; severity label Fatality though coma described, death not stated)"
+      }
+    ],
+    "notes_he": "נקראו כל 2,108 שורות הדף (133 רשומות: Autonomous Vehicle 84, Humanoid 19, Delivery 12, Industrial 6, Drone/UAV 5, Social 4, Surgical 3). התאמה לפי חברה/מקום/תאריך/אדם מול 379 אירועי האטלס; match_basis=uncertain כשלא אושר. 28 רשומות Failure-First הותאמו (כולל כפילויות פנימיות: Jersey City פעמיים, Waymo–Serve פעמיים; ורכיבים מצטברים: מרתון בייג'ין, da Vinci MAUDE מול אוסף כירורגי במספרים שונים). 105 לא באטלס: 90 מחוץ להיקף (רובם רכב אוטונומי/רובוטקסי שהאטלס מדיר במפורש, וכן נשק צבאי וסייבר/תוכנה טהורים) ו־15 בתוך ההיקף. פערים בולטים בתוך ההיקף: Starship פוגע בעובדת Arizona State (אירוע ספטמבר 2023, מוצג כ־2024 ומסווג AV), מוות רובוט מפעל בהודו 2021, זרוע Fanuc בטסלה Fremont ($51M), קומה לאחר כריתת רחם רובוטית באטלנטה, ריקול da Vinci 2026, שני רחפני Amazon Prime Air בעגורן ב־Tolleson, Avride פוגע בהולך רגל בפילדלפיה, Coco מול אמבולנס LAFD, שני רובוטי Serve בזירת משטרה ב־Cherokee Plaza, Serve בזירת פשע 2022, Starship בטקסס וב־UCLA, Knightscope SPCA בסן פרנסיסקו, רובוט משתולל בפסטיבל בבייג'ין, ובעיטת מפעיל־עצמי בשנגחאי. אי־התאמות בולטות: Jersey City — Failure-First אומר שהרובוט לא עצר ופציעה קשה (שבר כתף/ראש), האטלס אומר שעצר על המדרכה ו־minor_injury בלי תאריך; Zhuzhou — מסומן Fatality אף שהעובד שרד; Coco מיאמי מסווג AV ו־Physical Injury אף שאיש לא נפגע, ורשומת Coco לוס אנג'לס על פסים ייתכן כפילות עם עיר שגויה; תוויות חומרה רבות ב־Failure-First אינן עקביות עם הפרטים (למשל Tesla קטלני כ־Property Damage ולהפך). תאריך/מדינה/חומרה נרשמו כמוצג בכותרת הרשומה; null כשלא הוצג. has_video_known=true רק כשסרטון צוין במפורש ברשומה, אחרת null.",
+    "search_queries_used": 2
+  }
+]

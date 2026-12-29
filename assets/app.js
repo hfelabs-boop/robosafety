@@ -141,6 +141,7 @@ function openDetail(id){
     <dl class="kv">${kv.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
     ${e.notes?`<p><strong>הערות ראיות:</strong> ${esc(e.notes)}</p>`:""}
     ${hfeHtml(e)}
+    ${(e.official_refs||[]).length?`<h3>הצלבה מול מאגרים רשמיים/מוכרים</h3><ul class="src-list">${e.official_refs.map(r=>`<li>[${esc(r.database||"")}] <a href="${esc(r.url||"#")}" target="_blank" rel="noopener">${esc(r.title||r.database||"רשומה")}</a>${r.discrepancies_he?` — ${esc(r.discrepancies_he)}`:""}</li>`).join("")}</ul>`:""}
     <h3>סרטוני מקור</h3>
     <ul class="src-list">${(e.sources||[]).map(s=>`<li>[${esc(s.platform)}] <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.publisher||s.url)}</a>${s.publisher?` — ${esc(s.publisher)}`:""}</li>`).join("")}</ul>
     ${(e.corroboration_urls||[]).length?`<h3>מקורות מאמתים</h3><ul class="src-list">${e.corroboration_urls.map(u=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join("")}</ul>`:""}

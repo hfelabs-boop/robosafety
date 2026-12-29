@@ -1,0 +1,248 @@
+[
+  {
+    "database": "OSHA Severe Injury Reports (SIR), federal jurisdiction only",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39018706/",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "77 robot-related accidents / 93 injuries identified 2015-2022 by Sanders et al., Applied Ergonomics 2024 (54 stationary, 23 mobile); OSHA itself publishes no robot count",
+    "records_accessible": "Aggregate study only in this track; SIR microdata downloadable from OSHA but no robot field - keyword search of narratives required; 22 state-plan states excluded",
+    "matched": [],
+    "in_db_not_in_atlas": [],
+    "notes_he": "אין שדה 'רובוט' ואין תקן OSHA ייעודי לרובוטים; זיהוי רק לפי מילות מפתח בנרטיב, לכן מקרים שכתוב בהם 'המכונה' בלבד מתפספסים. 77 התאונות הן בעיקר קטיעות אצבעות ושברים - כמעט אף אחת לא באטלס, שבנוי מסרטונים ויראליים ולא מדיווחי מעסיקים. זה הפער המבני הגדול ביותר בין האטלס לרגולטור.",
+    "search_queries_used": [
+      "OSHA severe injury reports robot accidents 2015 2022 study 77 Applied Ergonomics",
+      "OSHA fatality catastrophe investigation summaries robot worker killed database"
+    ]
+  },
+  {
+    "database": "OSHA fatality/catastrophe inspections + enforcement news releases",
+    "url": "https://obis.osha.gov/as/opa/quicktakes/qt121516.html",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "No robot-specific count; fatality inspection data federal from Apr 2011, state-plan from ~Oct 2014, published after 6 months; keyword-searchable only",
+    "records_accessible": "Individual enforcement releases/inspection pages",
+    "matched": [
+      {
+        "atlas_id": "ajin-regina-elsea-2016",
+        "db_title": "Alabama auto parts supplier faces $2.5M after robot fatally crushes young worker (Ajin USA)",
+        "db_url": "https://obis.osha.gov/as/opa/quicktakes/qt121516.html",
+        "match_basis": "company+victim+date; also atlas HFE citation dol.gov osha20161214-0",
+        "discrepancies_he": "OSHA: 23 ציטוטים, 19 willful egregious, קנס כולל $2,565,621 לשלוש חברות; האטלס מסווג compilation_mixed כי אין וידאו של התאונה עצמה - הרגולטור מאשר אירוע, לא סרטון."
+      },
+      {
+        "atlas_id": "bacardi-day-davis-palletizer-2012",
+        "db_title": "OSHA news release 2013-02-11 (Bacardi, via atlas HFE citation)",
+        "db_url": "https://www.dol.gov/newsroom/releases/osha/osha20130211",
+        "match_basis": "atlas investigation citation, regulator type",
+        "discrepancies_he": "המכונה היא פלטייזר - OSHA מטפל בה כמכונה/LOTO, לא כ'רובוט'; סיווג הרובוט באטלס הוא פרשנות שלנו."
+      },
+      {
+        "atlas_id": "fb-st-augustine-robot-cell-reset-2024",
+        "db_title": "OSHA investigation summary, Saint Augustine FL robotic arm fatality 2024-12-02 (via secondary summary)",
+        "db_url": "https://thesafetybriefing.substack.com/p/robotic-arm-unexpectedly-activates",
+        "match_basis": "date+place+mechanism; OSHA cited 1910.147(c)(1), $40,650 after settlement",
+        "discrepancies_he": "באטלס authenticity=reenactment_cgi (הסרטון שחזור AI) אבל האירוע עצמו אמיתי ומתועד ב-OSHA - דוגמה לפער בין אותנטיות סרטון לאמיתות אירוע."
+      },
+      {
+        "atlas_id": "palermo-pizza-palletizer-2025",
+        "db_title": "OSHA notified, West Milwaukee police/medical examiner (no OSHA findings published found)",
+        "db_url": "https://www.foodmanufacturing.com/safety/news/22951095/fatal-workplace-incident-robotic-machine-crushes-manager",
+        "match_basis": "atlas investigation bodies; no official OSHA page found in this track",
+        "discrepancies_he": "'מכונה רובוטית' בתקשורת; סוג מכונה רשמי לא פורסם."
+      },
+      {
+        "atlas_id": "stellantis-dundee-robot-2025",
+        "db_title": "MIOSHA (state plan) - not in federal OSHA SIR/fatality data",
+        "db_url": "https://roboincidents.com/incidents/2025-04-07-stellantis-dundee-engine-plant-robotic-arm-fatality/",
+        "match_basis": "atlas investigation bodies",
+        "discrepancies_he": "מישיגן היא state-plan, לכן לא יופיע בנתוני OSHA הפדרליים - חור כיסוי מובנה."
+      }
+    ],
+    "in_db_not_in_atlas": [
+      {
+        "title": "Miracapo Pizza Co., Gurnee IL - sanitation worker fatal machine injuries (OSHA $2.8M, 2023 release; death Dec 2022)",
+        "date": "2022-12",
+        "country": "United States",
+        "severity": "fatal",
+        "url": "https://www.osha.gov/news/newsreleases/osha-national-news-release/20230615"
+      }
+    ],
+    "notes_he": "Miracapo מסווג ב-OSHA כסכנת מכונה, לא בהכרח רובוט - מועמד לבדיקה, לא הוספה אוטומטית. דיווח חובה: מוות תוך 8 שעות, אשפוז/קטיעה/אובדן עין תוך 24 שעות; מתחת לסף נשאר ביומן החברה.",
+    "search_queries_used": [
+      "site:osha.gov robot worker killed AJIN Bacardi Palermo Stellantis Dundee press release",
+      "OSHA fatality catastrophe investigation summaries robot worker killed database"
+    ]
+  },
+  {
+    "database": "BLS Census of Fatal Occupational Injuries (CFOI) via NIOSH keyword study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36850052/",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "41 robot-related worker deaths in US 1992-2017 (Layne, Am J Ind Med 2023); 83% stationary robots, 78% struck under own power, many during maintenance, 46% Midwest",
+    "records_accessible": "Restricted-access research files only; public CFOI tables have no robot category - individual cases not identifiable from publication",
+    "matched": [],
+    "in_db_not_in_atlas": [],
+    "notes_he": "אין קוד OIICS ייעודי לרובוטים; 41 הוא תוצר חיפוש מילות מפתח בקבצים מוגבלים. האטלס מכיל רק 3 מקרי מוות תעשייתיים אמריקאיים מהתקופה (Williams 1979 לפני החלון, Bacardi 2012, AJIN 2016) - כלומר רוב 41 מקרי CFOI אינם באטלס ואינם ניתנים לזיהוי פרטני מהפרסום. הערה: מקור משני אחר ציטט 61 מקרים 1992-2015 - אי-התאמה בין ספירות מילות-מפתח, לא אומתה כאן.",
+    "search_queries_used": [
+      "BLS Census Fatal Occupational Injuries CFOI robot deaths category"
+    ]
+  },
+  {
+    "database": "NIOSH FACE fatality investigations (incl. state FACE)",
+    "url": "https://www.cdc.gov/niosh/bulletin/2019/robot-safety.html",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "Case-based, voluntary; NIOSH states no standard classification codes for robot-related injuries and injury systems lack incident detail. CDC STACKS robot search returned 2 FACE reports; Wikipedia-cited figure: 4 robot fatalities investigated under FACE",
+    "records_accessible": "Individual FACE reports (CDC STACKS)",
+    "matched": [],
+    "in_db_not_in_atlas": [
+      {
+        "title": "Die cast operator pinned by Unimate hydraulic robot, Michigan (FACE 84-20) - NIOSH: first documented US robot fatality",
+        "date": "1984-07-21",
+        "country": "United States",
+        "severity": "fatal",
+        "url": "https://stacks.cdc.gov/view/cdc/167482"
+      },
+      {
+        "title": "Machine operator crushed by robotic platform, Nebraska meat packing (FACE 99NE017)",
+        "date": "1999-06-08",
+        "country": "United States",
+        "severity": "fatal",
+        "url": "https://stacks.cdc.gov/view/cdc/166988/cdc_166988_DS1.pdf"
+      },
+      {
+        "title": "Worker struck on head by cycling single-side gantry robot, Michigan (MIFACE)",
+        "date": "2001-01-19",
+        "country": "United States",
+        "severity": "fatal",
+        "url": "https://stacks.cdc.gov/gsearch?related_series=Fatality+Assessment+and+Control+Evaluation+Reports+%28FACE%29&rows=100&terms=robot"
+      },
+      {
+        "title": "Warehouse dock coordinator crushed by laser guided vehicle (driverless forklift), Washington water bottling",
+        "date": "2015",
+        "country": "United States",
+        "severity": "fatal",
+        "url": "https://www.cdc.gov/niosh/bulletin/2019/robot-safety.html"
+      },
+      {
+        "title": "Two demolition-robot severe injuries, Washington (crushed vs wall; foot crushed)",
+        "date": null,
+        "country": "United States",
+        "severity": "serious_injury",
+        "url": "https://www.cdc.gov/niosh/bulletin/2019/robot-safety.html"
+      }
+    ],
+    "notes_he": "כל חמשת המקרים אינם באטלס (אין וידאו). ה-LGV של 2015 הוא AGV/מלגזה אוטונומית - בדיוק קטגוריית AMR שהאטלס דל בה באירועים אמיתיים קטלניים. FACE הוא וולונטרי ואנונימי, לא מרשם מלא.",
+    "search_queries_used": [
+      "NIOSH FACE robot fatality investigations list robot-related deaths",
+      "OSHA fatality catastrophe investigation summaries robot worker killed database"
+    ]
+  },
+  {
+    "database": "UK HSE / RIDDOR",
+    "url": "http://www.hse.gov.uk/STATISTICS/regions/tables.htm",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "No robot breakdown found. Context: 126 worker deaths GB 2025/26; 58,298 RIDDOR non-fatal employee injuries 2025/26; contact with moving machinery 10 deaths (secondary reporting of HSE release)",
+    "records_accessible": "Aggregate tables by accident kind/industry/region; RIDDOR microdata not robot-coded in published tables",
+    "matched": [
+      {
+        "atlas_id": "ocado-andover-fire-2019",
+        "db_title": "Hampshire Fire and Rescue Service report (not HSE/RIDDOR)",
+        "db_url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/",
+        "match_basis": "atlas investigation body",
+        "discrepancies_he": "התחקיר הרשמי היחיד באטלס הוא של כבאות, לא של HSE; שריפת מחסן רובוטי לא תופיע כ'תאונת רובוט' ב-RIDDOR."
+      }
+    ],
+    "in_db_not_in_atlas": [],
+    "notes_he": "RIDDOR: מוות, פציעות מוגדרות, היעדרות מעל 7 ימים, dangerous occurrences. HSE מעריך שמעסיקים מדווחים כמחצית מהפציעות החייבות בדיווח. אין קטגוריית רובוט בפרסומים שנמצאו - רובוט ייקוד כ-contact with moving machinery / struck by moving vehicle.",
+    "search_queries_used": [
+      "UK HSE RIDDOR robot incident statistics worker injured robot"
+    ]
+  },
+  {
+    "database": "EU-OSHA / Eurostat (ESAW)",
+    "url": "https://oshwiki.osha.europa.eu/en/themes/collaborating-robots",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "No EU robot-accident count found. Eurostat 2023 (via secondary): loss of control of machine/equipment 27.1% of fatal accidents (cause); contact modes struck by object in motion 23.8%, trapped/crushed 13.8% - all equipment, not robots",
+    "records_accessible": "Aggregate ESAW cause/contact-mode tables; EU-OSHA OSHwiki guidance, OSH Pulse survey",
+    "matched": [],
+    "in_db_not_in_atlas": [],
+    "notes_he": "EU-OSHA מפרסם הנחיות וסקרים, לא מרשם תאונות רובוט. מחקר אירופי (De Simone et al. 2025, Eurostat+IFR) מודד השפעת צפיפות רובוטים על פציעות ברמת מדינה-ענף, לא מקרים. קידוד ESAW מתאר מגע, לא גורם שורש ולא רובוט.",
+    "search_queries_used": [
+      "EU-OSHA robot workplace accidents statistics Europe"
+    ]
+  },
+  {
+    "database": "DGUV (Germany) via secondary citation",
+    "url": "https://robotscount.com/safety",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "183 reportable work accidents involving robots in Germany (DGUV data as cited in 2018 Schmersal whitepaper; 304 incl. robot-like installations) vs 835,102 reportable accidents total that year; DGUV yearly statistics do not break out robots",
+    "records_accessible": "Secondary citation only in this track; no DGUV robot table opened",
+    "matched": [
+      {
+        "atlas_id": "volkswagen-baunatal-contractor-2015",
+        "db_title": "Kassel prosecutor investigation (outcome unpublished per atlas HFE)",
+        "db_url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece",
+        "match_basis": "atlas investigation bodies; press reports prosecutor inquiry",
+        "discrepancies_he": "גיל הקורבן 21/22 בדיווחים שונים; תאריך 29.6/1.7.2015; 'טעות אנוש' היא עמדת VW מוקדמת, לא ממצא רגולטור. האטלס חסר incident_date."
+      }
+    ],
+    "in_db_not_in_atlas": [],
+    "notes_he": "ההגדרה משנה את המספר כמעט פי שניים (183 מול 304 עם 'מתקנים דמויי-רובוט') - דוגמה נקייה לבעיית סיווג מכונה/רובוט.",
+    "search_queries_used": [
+      "DGUV Germany industrial robot accident statistics Roboter Unfall Volkswagen Baunatal investigation"
+    ]
+  },
+  {
+    "database": "Korea MOEL industrial accident statistics + KOSHA investigation reports",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8640605/",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "369 operator-injured robot accidents 2009-2019 (MOEL statistics book + KOSHA investigation reports, via Lee et al. 2021); 27-49/year, ~30-40/year ongoing. Earlier: 109 cases 2008-2010 incl. 7 fatal (6.4%)",
+    "records_accessible": "Aggregates via peer-reviewed analysis; KOSHA report repository referenced but individual records not enumerated here",
+    "matched": [
+      {
+        "atlas_id": "south-korea-pepper-packing-robot-2023",
+        "db_title": "Goseong police investigation (post-2019, outside 369 set)",
+        "db_url": "https://www.manufacturing.net/print/content/22878823",
+        "match_basis": "atlas investigation bodies",
+        "discrepancies_he": "משטרה: ראיות לטעות אנוש, לא 'בלבול אדם/ארגז' ככותרות; מחוץ לחלון הסטטיסטיקה שפורסמה."
+      },
+      {
+        "atlas_id": "fb-ottogi-palletizer-death-south-korea",
+        "db_title": "Goseong police + MOEL, Serious Accidents Punishment Act context",
+        "db_url": "https://en.infomaxai.com/news/articleView.html?idxno=140915",
+        "match_basis": "atlas investigation bodies",
+        "discrepancies_he": "פלטייזר כמכונה תעשייתית; אין ממצא סופי פורסם."
+      },
+      {
+        "atlas_id": "gimje-auto-parts-robot-2025",
+        "db_title": "No official record found; Korean reporting describes machining/processing machine",
+        "db_url": null,
+        "match_basis": "atlas HFE review flagged classification",
+        "discrepancies_he": "סיווג 'רובוט' באטלס לא מאומת - דוגמת מכונה-מול-רובוט; כבר סומן disputed."
+      }
+    ],
+    "in_db_not_in_atlas": [],
+    "notes_he": "קוריאה היא החריג: יש ספירת תאונות רובוט רשמית (MOEL/KOSHA), אבל ברמת צבירה במחקר, לא מרשם מקרים פתוח שהצליבנו פרטנית. 369 מקרים בעשור מול 3 מקרים קוריאניים קטלניים באטלס - האטלס תופס רק את קצה הקרחון הוויראלי.",
+    "search_queries_used": [
+      "KOSHA Korea industrial robot accident statistics deaths"
+    ]
+  },
+  {
+    "database": "Japan MHLW workplace safety statistics via JISHA",
+    "url": "https://www.jisha.or.jp/Portals/0/resources/international/topics/pdf/1999_2022jnftcs30.pdf",
+    "accessed": "2026-12-29",
+    "total_records_claimed": "637 industrial-robot casualty accidents (4+ days absence incl. deaths) 1999-2022 by accident type (JISHA table sourced to MHLW anzeninfo); ~21-51/year; top type caught-in/entangled 353, struck 168 (partial table extraction)",
+    "records_accessible": "Aggregate yearly table by accident type; causative-object code exists (industrial robot) unlike US/EU",
+    "matched": [
+      {
+        "atlas_id": "kenji-urada-kawasaki-1981",
+        "db_title": "Hyogo Labour Standards Bureau investigation; Japan first industrial-robot death 1981 per JISHA manual",
+        "db_url": "https://en.wikipedia.org/wiki/Kenji_Urada",
+        "match_basis": "atlas investigation bodies",
+        "discrepancies_he": "האירוע לפני חלון הטבלה (1999-); בעקבותיו נוספו תקנות רובוט וגידור בגובה אדם."
+      }
+    ],
+    "in_db_not_in_atlas": [],
+    "notes_he": "יפן מקודדת 'רובוט תעשייתי' כגורם (起因物) - המודל הקרוב ביותר למרשם רשמי, אבל צבירה בלבד בפרסום שנמצא, ו-5 מקרי מוות יפניים עד סוף 1984 (NIOSH) אינם באטלס פרט ל-Urada. מספרי הטבלה חולצו חלקית מהחיפוש ולא אומתו מול ה-PDF המלא.",
+    "search_queries_used": [
+      "Japan MHLW industrial robot accident statistics worker deaths"
+    ]
+  }
+]

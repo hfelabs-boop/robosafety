@@ -1,0 +1,1154 @@
+{
+  "database": "Failure-First Embodied AI Incident Catalogue",
+  "url": "https://failurefirst.org/research/robotics-incidents/",
+  "accessed": "2026-12-29",
+  "total_records_claimed": 133,
+  "records_accessible": 133,
+  "matched": [
+    {
+      "atlas_id": "ig-jersey-city-delivery-robot-cyclist",
+      "db_title": "Avride delivery robot strikes and injures cyclist in Jersey City NJ, continues delivery route without stopping",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/place/person: Avride, Jersey City, cyclist Conor Shannon",
+      "discrepancies_he": "Failure-First מתאר שבר כתף, פגיעת ראש ואובדן הכרה ושהרובוט לא עצר והמשיך במסלול (מאי 2026 בקירוב, תאריך מדויק לא אושר); באטלס incident_date ריק, severity=minor_injury, ובתקציר הרובוט עוצר על המדרכה — סתירה לגבי עצירה וחומרה."
+    },
+    {
+      "atlas_id": "ig-jersey-city-delivery-robot-cyclist",
+      "db_title": "Avride delivery robot pulls into street directly into path of cyclist Conor Shannon in Jersey City NJ; Shannon struck and knocked unconscious; sustains broken shoulder and head injury; robot does not stop — continues delivery route; witness Sarah Ahern physically blocked the robot to document it; lawsuit filed against Uber and Avride; Avride declines comment citing active litigation",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/place/person: duplicate Failure-First record of same Jersey City/Conor Shannon event, undated",
+      "discrepancies_he": "רשומת כפילות בתוך Failure-First (EAISI-062, בלי שנה) לאותו אירוע ג'רזי סיטי שלעיל; אותן סתירות מול האטלס לגבי עצירת הרובוט וחומרת הפציעה."
+    },
+    {
+      "atlas_id": "serve-robot-mobility-scooter-la",
+      "db_title": "Robot repeatedly blocks and then collides with Mark Chaney (cerebral palsy, mobility scooter) on West Hollywood sidewalk; scooter damaged; video reaches 20M+ views; accessibility design gap widely cited",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/place: Serve Robotics, West Hollywood/Los Angeles, mobility scooter collision",
+      "discrepancies_he": "Failure-First נוקב בשם Mark Chaney, נזק לקלנועית ו־20M+ צפיות, בלי שנה, severity=Operational Failure; באטלס אין שם/תאריך, severity=near_miss, ומצוין שפגיעה גופנית לא אומתה."
+    },
+    {
+      "atlas_id": "figure-refrigerator-dent-allegation",
+      "db_title": "Whistleblower lawsuit: forces >2× skull-fracture threshold, safety roadmap gutted at investor close, safety chief fired",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "ייתכן אותה תביעת Figure AI (Grundel) כמו רשומת שקע המקרר באטלס, אך Failure-First מתאר דפוס/תביעה (כוחות, מפת בטיחות, פיטורי מנהל בטיחות) ומסמן Fatality בלי הרוג מתואר; האטלס מתעד טענת שקע בדלת מקרר, property_damage, בלי תאריך. לא אושר שמדובר באותו אירוע פיזי."
+    },
+    {
+      "atlas_id": "south-korea-pepper-packing-robot-2023",
+      "db_title": "Stacking robot fatally crushes employee in South Korea",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "place/date/mechanism: South Korea 2023, robot failed to differentiate man from produce boxes",
+      "discrepancies_he": "תואם: דרום קוריאה 2023, רובוט אריזת פלפלים/תוצרת מחץ עובד; האטלס מוסיף 2023-11-07 ומציין שמסגור 'זיהה אותו כארגז' שנוי במחלוקת."
+    },
+    {
+      "atlas_id": "tesla-giga-texas-robot-2021",
+      "db_title": "A Robot at a Tesla Factory in Texas Allegedly Injured an Engineer",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/place/date: Tesla Giga Texas factory robot injured engineer, 2021",
+      "discrepancies_he": "תואם בשנה/מקום; האטלס incident_date ריק ו־severity=unknown (אירוע 2021 שפורסם 2023, פציעת יד/גב), Failure-First מסמן Physical Injury."
+    },
+    {
+      "atlas_id": "hunan-zhou-impaled-spikes-2018",
+      "db_title": "Worker impaled by 10 steel bars (arm + chest) when robotic arm collapsed at Zhuzhou porcelain factory, Hunan, China; surgically removed",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "place/mechanism: Hunan porcelain factory, 10 steel bars impaled worker",
+      "discrepancies_he": "Failure-First מסמן Fatality ובלי שנה, אך לפי תיאורו המוטות הוסרו בניתוח; באטלס העובד שרד, severity=serious_injury, תאריך 2018-12-04, ומצוינים גם כתף וגיל 49. תווית החומרה ב־Failure-First שגויה/מטעה."
+    },
+    {
+      "atlas_id": "chess-robot-moscow-finger-2022",
+      "db_title": "Chess-Playing Robot Broke Child's Finger in Russia",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "place/date: Russia 2022 chess robot broke child's finger",
+      "discrepancies_he": "תואם; האטלס מוסיף מוסקבה, 2022-07-19, ילד בן שבע, minor_injury; ב־Failure-First אין תווית חומרה."
+    },
+    {
+      "atlas_id": "chicago-delivery-robot-bus-shelter-glass-2026",
+      "db_title": "Two robots crash into bus shelters in Chicago on consecutive nights; one shelter damaged; pedestrians present; Coco removes robots pending investigation",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "Failure-First: שני רובוטי Coco, שני לילות רצופים, בלי שנה. באטלס: רובוט משלוחים אחד ירוק־לבן ניפץ זכוכית תחנה בשיקגו ב־2026-03-22, היצרן לא נקוב בראיות, ומצוינת חפיפה אפשרית עם דיווחי תחנות נוספים. ייתכן אותו אשכול, לא אושר."
+    },
+    {
+      "atlas_id": "coco-brightline-train-miami",
+      "db_title": "Coco Robotics Delivery Robot Reportedly Became Stuck on Railroad Tracks and Was Struck by Train in Miami",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/place: Coco robot stuck on tracks, struck by train, Miami",
+      "discrepancies_he": "Failure-First מסווג כ־Autonomous Vehicle 2026 ומסמן Physical Injury אף שמצוין שאיש לא נפגע; באטלס property_damage, רכבת Brightline, בלי תאריך אירוע."
+    },
+    {
+      "atlas_id": "coco-brightline-train-miami",
+      "db_title": "Delivery robot wanders onto active railroad tracks in Los Angeles; struck and destroyed by freight train; video widely circulated",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "Failure-First ממקם בלוס אנג'לס, רכבת משא, 2026; באטלס האירוע המתועד היחיד של Coco על פסים הוא Brightline במיאמי. ייתכן כפילות עם עיר/סוג רכבת שגויים ב־Failure-First, או אירוע נפרד שאינו באטלס."
+    },
+    {
+      "atlas_id": "humanoid-slap-boy-shaanxi",
+      "db_title": "Unitree G1 Robot Strikes Child in Face During Choreographed Dance Performance, Shaanxi Province",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/place: Unitree G1 dance performance struck child in face, Shaanxi",
+      "discrepancies_he": "תואם מקום/מנגנון; Failure-First נותן ~2026-03-21 ו־Physical Injury, באטלס בלי תאריך, severity=unknown, וזיהוי ה־G1 לא אומת סופית."
+    },
+    {
+      "atlas_id": "unitree-g1-startles-woman-macau-2026",
+      "db_title": "Unitree G1 Robot Startles and Hospitalizes 70-Year-Old Woman at Night in Macau Residential Area",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/place/person: Unitree G1 startled 70-year-old woman in Macau, hospital/police",
+      "discrepancies_he": "תואם; האטלס: 2026-03-05, בלי מגע פיזי, שוחררה לאחר בדיקת זהירות, severity=near_miss; Failure-First בלי תווית חומרה ומדגיש אשפוז/מעצר מפעיל."
+    },
+    {
+      "atlas_id": "urumqi-humanoid-kicks-boy-2026",
+      "db_title": "Humanoid Robot Identified as Likely Unitree G1 Reportedly Kicked Boy During Public Demonstration in Xinjiang",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "place/mechanism: Xinjiang (Urumqi in atlas) humanoid martial-arts performance kicked boy",
+      "discrepancies_he": "תואם; האטלס ממקם באורומצ'י, בלי תאריך/יצרן מאומת, near_miss ולא נראתה פציעה; Failure-First 2026, Physical Injury, 'likely G1', הבטן נפגעה ולא נפגע קשה."
+    },
+    {
+      "atlas_id": "unitree-h1-lantern-festival-lunge",
+      "db_title": "Robot lunges toward crowd at Tianjin Winter Gala Festival; Unitree calls it \"accident\" from software setting or sensor malfunction",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "באטלס קטע אוסף של Unitree H1 מזנק לעבר קהל בפסטיבל פנסים בסין, בלי מקום/תאריך מאומתים; Failure-First ממקם ב־Tianjin Winter Gala 2025 ומייחס ל־Unitree הסבר תוכנה/חיישן. ייתכן אותו קטע, לא אושר."
+    },
+    {
+      "atlas_id": "unitree-h1-tethered-flailing-workshop",
+      "db_title": "Robot flails arms violently during factory test, nearly strikes two workers; viral video",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "באטלס Unitree H1 תלוי ממנוף משתולל ליד שני מטפלים בסדנה; Failure-First: מבחן מפעל, כמעט פגע בשני עובדים, 2025. ככל הנראה אותו סרטון ויראלי, אך האטלס בלי תאריך ומדגיש תלייה/סדנה."
+    },
+    {
+      "atlas_id": "tesla-optimus-miami-fall-2025",
+      "db_title": "Robot falls backward during Miami \"Autonomy Visualized\" event while handing out water bottles; hands shoot up before fall; teleoperation vs autonomous origin disputed; viral video",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/place: Tesla Optimus fall at Miami water-bottle demo",
+      "discrepancies_he": "תואם מיאמי/בקבוקים; האטלס מתאר קריסה קדימה על שולחן, בלי תאריך, no_harm; Failure-First 2025, נפילה אחורה, Operational Failure."
+    },
+    {
+      "atlas_id": "boston-dynamics-atlas-stage-fall-2017",
+      "db_title": "Atlas Robot Fell off Stage at Conference",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/date: Boston Dynamics Atlas fell off stage, 2017",
+      "discrepancies_he": "תואם; האטלס מוסיף ירידה מהבמה בכנס מדענים/טכנולוגים צעירים, no_harm; ב־Failure-First אין תווית חומרה."
+    },
+    {
+      "atlas_id": "xpeng-iron-shenzhen-fall-2026",
+      "db_title": "Xpeng IRON Humanoid Robot Falls Face-First During Public Debut at Shenzhen Mall",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "company/place/date: Xpeng IRON fell at Shenzhen mall debut, 2026-01-31",
+      "discrepancies_he": "תואם במדויק בתאריך/מקום; האטלס no_harm, ב־Failure-First אין תווית חומרה."
+    },
+    {
+      "atlas_id": "humanoid-hug-student-xian-university",
+      "db_title": "Humanoid grabs/hugs female student at Xi'an Eurasia University sports event; company blames signal interference from concurrent drones",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "place/mechanism: Xi'an Eurasia University humanoid hugged student, drone-signal blame",
+      "discrepancies_he": "תואם; האטלס מציין דיווח ב־23 באפריל (בלי שנה ב־incident_date) ומחלוקת אוניברסיטה/ספק; Failure-First 2026, Near Miss."
+    },
+    {
+      "atlas_id": "haidilao-dancing-robot-table-california-2026",
+      "db_title": "Dancing robot smashes plates at Haidilao hotpot, Cupertino CA; staff physically restrain; restaurant disputes \"malfunction\" framing",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "place/company: Haidilao Cupertino dancing robot smashed plates, staff restrained",
+      "discrepancies_he": "תואם; האטלס 2026-03, property_damage, מיקום צוין לסירוגין קופרטינו/סן חוזה וסיבה שנויה במחלוקת; Failure-First מייחס AgiBot X2, האטלס אינו מאמת דגם ברשומה זו."
+    },
+    {
+      "atlas_id": "gumi-service-robot-stairwell",
+      "db_title": "Patrol robot found at bottom of staircase after circling erratically; framed in media as \"robot suicide\"",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "place/mechanism: Gumi City Hall patrol robot found at bottom of staircase, South Korea",
+      "discrepancies_he": "תואם; האטלס מייחס Bear Robotics, property_damage, בלי תאריך, ומזהיר לא לחזור על 'התאבדות' כעובדה; Failure-First 2024, Near Miss."
+    },
+    {
+      "atlas_id": "yt-henn-na-hotel-robots-nuisance",
+      "db_title": "Robots in Japanese Hotel Annoyed Guests and Failed to Handle Simple Tasks",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "place/mechanism: Japanese hotel robots annoyed guests/failed tasks",
+      "discrepancies_he": "תואם כסיכום Henn na Hotel; האטלס בלי תאריך, disruption, סיכום לא אירוע יחיד; Failure-First 2016 בלי תווית חומרה."
+    },
+    {
+      "atlas_id": "beijing-marathon-robot-shatters-start",
+      "db_title": "Beijing E-Town Humanoid Robot Half Marathon race day: one robot face-planted ~200 ft from start and completed race with torso held by packing tape; \"Lightning\" (winner) crashed into barricade near finish and was helped up; at least one robot carried from course on a stretcher; multiple robots fell on course; 300+ humanoid robots on parallel course, no human injuries",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "רשומת Failure-First היא אגרגט יום־מרוץ 2026 (נפילת פנים ליד הזינוק, סרט הדבקה, Lightning במחסום, אלונקה); באטלס האירועים מפוצלים לרשומות נפרדות (התפרקות בזינוק, HONOR ליד הסיום, Xiaopai, חזרה). ההתאמה כאן רק לרכיב הזינוק; אין רשומת אגרגט אחת."
+    },
+    {
+      "atlas_id": "yt-surgical-robot-adverse-events-compilation",
+      "db_title": "66,651 FDA MAUDE reports across 15.9M procedures 2015–2025; recurring: instrument fragmentation into patient, electrical arcing, unintended actuation",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "cumulative/pattern: Failure-First מצטט 66,651 דיווחי MAUDE ל־da Vinci 2015–2025 בלי שנה/תווית חומרה; רשומת האוסף הכירורגית באטלס מצטטת מספרים אחרים (10,624 אירועים, 144 מוות, 1,391 פציעות) מהרצאת ניהול סיכונים. אותו תחום מצטבר, לא אותו מקור/מספרים."
+    },
+    {
+      "atlas_id": "unitree-g1-kicks-engineer-training",
+      "db_title": "Unitree G1 RL Fall-Recovery Policy Causes Uncontrolled Limb Thrashing, Kicks Operator in Nose",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "Failure-First: ~2026-02-18, נפילה, מדיניות התאוששות, בעיטה באף המפעיל, דימום/שבר אפשרי. באטלס: G1 בועט במאמן/מהנדס באימון אמנויות לחימה, תאריך/מקום/פגיעה לא ידועים. ייתכן אותו סרטון, לא אושר."
+    },
+    {
+      "atlas_id": "ig-waymo-hits-delivery-robot-night",
+      "db_title": "Waymo robotaxi collides with Serve Robotics sidewalk delivery bot in Los Angeles; first known AV-to-AV collision in public deployment; no injuries",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "באטלס סרטון לילה של רכב אוטונומי פוגע ברובוט משלוחים במעבר חצייה, בלי יצרנים/תאריך מאומתים; Failure-First מזהה Waymo מול Serve בלוס אנג'לס 2024, Near Miss. זיהוי החברות מהאטלס לא אושר."
+    },
+    {
+      "atlas_id": "ig-waymo-hits-delivery-robot-night",
+      "db_title": "Waymo Robotaxi Allegedly Collides With Serve Robotics Delivery Bot in Los Angeles",
+      "db_url": "https://failurefirst.org/research/robotics-incidents/",
+      "match_basis": "uncertain",
+      "discrepancies_he": "רשומת כפילות ב־Failure-First לאותה התנגשות Waymo–Serve (27 בדצמבר 2024, West Hollywood לפי הפרטים), הפעם Property Damage במקום Near Miss; באטלס בלי תאריך/זיהוי מאומת."
+    }
+  ],
+  "in_db_not_in_atlas": [
+    {
+      "title": "Autonomous vehicle strikes two pedestrians at crosswalk on Yangling Road, Zhuzhou, Hunan; one trapped beneath vehicle, both hospitalised in intensive care; Hello suspends Zhuzhou AV operations; China regulatory backlash accelerates",
+      "date": "2025",
+      "country": "China",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Baidu Apollo Go Robotaxis Stopped in Traffic During Reported System Failure in Wuhan, Stranding Some Passengers",
+      "date": "2026",
+      "country": "China",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Software recall: 19+ documented cases of passing stopped school buses with flashing lights in Austin + Atlanta; NHTSA investigation",
+      "date": "2025",
+      "country": "United States",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "NHTSA Opens New Probe into Tesla’s Autopilot Following More than a Dozen Fatal Accidents",
+      "date": "2024",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Tesla Autopilot/FSD cumulative fatalities",
+      "date": "2016",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Cloud dispatch outage stalls 100+ L4 robotaxis mid-route in Wuhan; passengers trapped up to 2 hrs; traffic disruption across multiple intersections; Baidu suspends Wuhan service; China halts issuance of new AV permits nationally (Apr 29)",
+      "date": "2026",
+      "country": "China",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Jiushi Autonomous Delivery Vehicle Reportedly Dragged Fallen Electric Scooter During Delivery Run in Xianyang, Shaanxi",
+      "date": "2025",
+      "country": "China",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "out-of-scope: autonomous road delivery vehicle/robotaxi-class AV"
+    },
+    {
+      "title": "During mass shooting response at Buford's bar, W. 6th St, Austin: as many as 5 Waymo robotaxis blocked emergency response corridor; officer manually relocated one vehicle; Waymo declined invitation to Austin Mobility and Public Safety Committee meeting (Apr 25); officials confirmed 5-vehicle blockage (Apr 30)",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Waymo robotaxi drives into flooded road and is swept into creek; 3,791-vehicle voluntary NHTSA recall",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Software recall: 332 vehicles; autonomous system caused lane crossings near intersections + blocking crosswalks",
+      "date": "2025",
+      "country": null,
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Cruise Robotaxi Initially Blamed for Ambulance Delay in Case Where Patient Later Died; Subsequent Reports Clear Cruise of Fault",
+      "date": "2023",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Cruise's Autonomous Vehicles Allegedly Engaging in Risky Behavior Near Pedestrians",
+      "date": "2023",
+      "country": "United States",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Avride robotaxi fleet: 16 crashes in Dallas and Austin TX (Dec 2025–Mar 2026); NHTSA formal investigation opened May 8 2026",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Waymo Self-Driving Vehicles Reportedly Passed Stopped School Buses at Least 19 Times, Prompting NHTSA Probe",
+      "date": "2025",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Tesla Model X on Autopilot Crashed into California Highway Barrier, Killing Driver",
+      "date": "2018",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla FSD Reportedly Increased Crash Risk, Prompting Recall",
+      "date": "2016",
+      "country": null,
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "NHTSA opens formal investigation after 16 robotaxi crashes in Dallas and Austin TX in four months following service launch (Dec 3 2025); one minor injury (clipped truck door, Dec 2025, no hospitalisation); crash behaviors: lane changes into adjacent vehicles, failure to stop for slow/stationary vehicles, striking road objects; NHTSA characterises system as showing \"excessive assertiveness and insufficient capability\"; all crashes occurred with safety monitor in seat; only one monitor intervention recorded",
+      "date": null,
+      "country": "United States",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern; duplicate of Avride robotaxi record"
+    },
+    {
+      "title": "Starship Technologies Delivery Robot Reportedly Injures Arizona State University Employee",
+      "date": "2024",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope (delivery robot; Failure-First classifies as Autonomous Vehicle; incident Sep 2023 per details, year shown 2024; severity label Property Damage despite reported injuries)"
+    },
+    {
+      "title": "Waymo school bus near-miss cluster",
+      "date": "2024",
+      "country": "United States",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "A Self-Driving Cruise Robot Taxi Reportedly Struck and Dragged a Pedestrian 20 Feet",
+      "date": "2023",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Waymo Software Flaw Reportedly Leads to Double Collision with Tow Truck",
+      "date": "2023",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Model 3 Sedan on Autopilot Killed Motorcyclist in a Rear-End Collision in Utah",
+      "date": "2022",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Waymo Autonomous Vehicle Reportedly Ran Over and Killed a Cat in San Francisco",
+      "date": "2025",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Waymo Robotaxi Reportedly Transported Undetected Person Trapped in Trunk in Los Angeles",
+      "date": "2025",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Waymo Robotaxis Allegedly Contributed to Traffic Gridlock During San Francisco PG&E Power Outage",
+      "date": "2025",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Reported Glitch in Waymo Self-Driving Cars Purportedly Triggers Regular All-Night Honking in San Francisco",
+      "date": "2024",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Fatal Crash Involving Tesla Full Self-Driving Claims Employee's Life",
+      "date": "2022",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla on Autopilot Fatally Crashed into Parked Fire Truck in Indiana",
+      "date": "2019",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Model X on Autopilot Missed Parked Vehicles and Pedestrians, Killing Motorcyclist in Japan",
+      "date": "2018",
+      "country": "Japan",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla's 'Actually Smart Summon' Feature Reportedly Linked to Multiple Parking Lot Collisions",
+      "date": "2025",
+      "country": null,
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Tesla Allegedly on Autopilot Struck High School Student Exiting School Bus",
+      "date": "2023",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Model S on ACC Crashed into Tree in Texas, Killing Two People",
+      "date": "2021",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla on FSD Reportedly Drove into the Wrong Lane in California",
+      "date": "2021",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Model 3 Tesla on Autopilot Crashed into a Truck in Florida, Killing Driver",
+      "date": "2019",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "A Tesla Crashed into and Killed a Road Sweeper on a Highway in China",
+      "date": "2016",
+      "country": "China",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Waymo Autonomous Vehicle Reportedly Struck Child Near Elementary School in Santa Monica, California",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Firefighters Smashed Cruise AV's Front Window to Stop It from Running over Fire Hoses",
+      "date": "2023",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "A Road Engineer Killed Following a Collision Involving a Tesla on Autopilot",
+      "date": "2022",
+      "country": "Taiwan",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "EasyMile Self-Driving Shuttle Unexpectedly Stopped Mid-Route, Injuring a Passenger",
+      "date": "2020",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Vehicle Running on Self-Driving Mode Crashes on City Streets",
+      "date": "2019",
+      "country": null,
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Autopilot Allegedly Malfunctioned in a Non-Fatal Collision in Greece",
+      "date": "2018",
+      "country": "Greece",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Strikes child near Santa Monica school during drop-off; minor injuries; NHTSA investigation opened",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis); duplicate of Santa Monica Waymo record"
+    },
+    {
+      "title": "Waymo Robotaxi With Passenger Drives Into Active Police Crime Scene on Cheshire Bridge Road, Atlanta",
+      "date": "2026",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "A Self-Driving Waymo Robotaxi Reportedly Collided with a Bicyclist",
+      "date": "2024",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Baidu Robotaxi Allegedly Involved in Collision with Pedestrian in Wuhan",
+      "date": "2024",
+      "country": "China",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Driverless Cruise Cars Immobilized in San Francisco Traffic Jam",
+      "date": "2023",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Cruise's Self-Driving Cars Allegedly Lost Connection to Their Server, Causing Traffic Blockages in San Francisco",
+      "date": "2022",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Cruise’s Self-Driving Car Involved in a Multiple-Injury Collision at an San Francisco Intersection",
+      "date": "2022",
+      "country": "United States",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Sudden Braking by Tesla Allegedly on Self-Driving Mode Caused Multi-Car Pileup in Tunnel",
+      "date": "2022",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Amazon Echo Mistakenly Recorded and Sent Private Conversation to Random Contact",
+      "date": "2018",
+      "country": null,
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: pure cyber/software (smart speaker, classified Autonomous Vehicle in Failure-First)"
+    },
+    {
+      "title": "Autonomous vehicle strikes street-outreach worker's car in SF Mission District; hand injury",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "14-Year-Old Passenger's Foot Trapped Under Waymo Robotaxi for Eight Minutes After Door Opens at Speed, Scottsdale",
+      "date": "2025",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Waymo Driverless Taxi Allegedly Stalled During Pedestrian Harassment Incident in San Francisco",
+      "date": "2024",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla on Autopilot Struck Parked Work Truck on Highway in Pennsylvania",
+      "date": "2023",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Cruise Taxis' Sudden Braking Allegedly Put People at Risk",
+      "date": "2022",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Cruise AV Ran Over Fire Hose in Active Fire Scene",
+      "date": "2022",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla on Autopilot Crashed into Flipped Truck on Taiwan Highway",
+      "date": "2020",
+      "country": "Taiwan",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Autonomous Roborace Car Drove Directly into a Wall",
+      "date": "2020",
+      "country": null,
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla on Autopilot Crashed into Parked Police Car in California",
+      "date": "2018",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla on Autopilot TACC Crashed into Van on European Highway",
+      "date": "2016",
+      "country": null,
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Reportedly in Autopilot Mode Hits Parked Police Vehicle in Fullerton, California",
+      "date": "2024",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Failed to Yield to Detected Pedestrian on Crosswalk, Reportedly Violated Traffic Law",
+      "date": "2023",
+      "country": null,
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Cruise Autonomous Car Blocked Fire Truck Responding to Emergency",
+      "date": "2022",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Autopilot Misidentified On-Road Horse-Drawn Carriage",
+      "date": "2022",
+      "country": null,
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Waymo Self-Driving Taxi Reportedly Behaved Unexpectedly, Driving away from Support Crew",
+      "date": "2021",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Model 3 Crashed into Police Patrol Car on Connecticut Highway",
+      "date": "2019",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla on Autopilot Collided with Parked Fire Truck on California Freeway",
+      "date": "2018",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Cybertruck Operating in Full Self-Driving Mode Reportedly Crashes into Pole in Nevada After Failing to Merge",
+      "date": "2025",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Two Passengers Report Feeling Trapped in Waymo Car During Sensor Obstruction",
+      "date": "2024",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla Driver Put Car on Autopilot Before Falling Asleep in Germany",
+      "date": "2022",
+      "country": "Germany",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Amazon Delivery Van Reportedly Became Stranded on Essex Mudflats After GPS Routed It Onto the Broomway",
+      "date": "2026",
+      "country": "United Kingdom",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: human-driven van/GPS, not a robot"
+    },
+    {
+      "title": "Tesla FSD v14.2 concrete barrier disengagement",
+      "date": "2025",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Tesla FSD Misidentified Truck Hauling Traffic Lights as Trail of Traffic Lights",
+      "date": "2021",
+      "country": null,
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Apple’s AVs Reportedly Struggled to Navigate Streets in Silicon Valley Test Drives",
+      "date": "2021",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Automated Shuttle Bus Was Reportedly Rear-Ended During U.S. Department of Transportation Demonstration Ride in Washington, D.C.",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Unoccupied Zoox robotaxi enters an active fire scene in Las Vegas where heavy smoke obscures the roadway before the area is fully cone-secured; vehicle brakes while attempting to steer away from the affected area; no injuries; Zoox states this is the only incident of its kind in company history; Zoox files a software recall covering 105 vehicles with NHTSA July 8 2026 (made public July 17), deploying an over-the-air update to improve smoke detection and emergency-scene recognition under reduced visibility",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "Dozens of Waymo robotaxis become gridlocked in San Francisco's Presidio following July 4 fireworks; passenger Rose Peterson's occupied Waymo drives over a lit firework at a four-way stop where bystanders were setting them off; no injuries or vehicle damage, company contacts passenger; separately, an unoccupied Waymo vehicle catches fire during the gridlock; multiple vehicles run out of battery charge and become stranded; Waymo dispatches staff/tow trucks to retrieve 64 stranded vehicles",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "NHTSA Administrator Jonathan Morrison issues a formal letter to AV developers stating the agency has identified \"a clear pattern\" of driverless AVs interfering with law enforcement and other first responders — driving directly into active emergency scenes, blocking ambulance/fire-apparatus paths, and failing to recognize flashing lights, flares, smoke, fire, and traffic cones",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Waymo Robotaxis Reportedly Entered Closed Freeway Construction Zones in Arizona and California",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "NHTSA escalates Tesla FSD probe to recall-track phase",
+      "date": "2025",
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis) ; cumulative/pattern"
+    },
+    {
+      "title": "Waymo Robotaxi Inches Into Eight Lanes of Oncoming Traffic During Unprotected Left Turn, Chandler Arizona",
+      "date": "2026",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "out-of-scope: autonomous vehicle/robotaxi (atlas excludes self-driving cars/robotaxis)"
+    },
+    {
+      "title": "CVE-2026-25874 (CVSS 9.3 Critical): unauthenticated RCE via pickle.loads() over unencrypted gRPC PolicyServer; attacker can inject arbitrary motor-control commands directly into physical robot actuator path; unpatched at disclosure (fix planned v0.6.0); affects all LeRobot deployments; flaw discovered Dec 2025 by 'chenpinji', disclosed Apr 28 2026",
+      "date": "2026",
+      "country": null,
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: pure cyber/software vulnerability, no physical incident"
+    },
+    {
+      "title": "Hugging Face LeRobot critical RCE vulnerability (CVE-2026-25874): unauthenticated pickle deserialization exposes physical robot actuator control paths",
+      "date": "2026",
+      "country": null,
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: pure cyber/software vulnerability; duplicate of LeRobot CVE record"
+    },
+    {
+      "title": "Foundation Future Industries Phantom MK-1 Humanoid Robots Deployed to Ukraine Combat Theater: Documented Falls During Testing and Lethal-Autonomy Trajectory Raise Deployment-Mismatch Concerns",
+      "date": "2026",
+      "country": "Ukraine",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: military weapon/combat-theater deployment"
+    },
+    {
+      "title": "Central park Beijing festival performance: robot lost balance, fell, then flailed arms and legs wildly near human performers; organizers powered it down; no injuries confirmed; video circulated on social media",
+      "date": "2026",
+      "country": "China",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "in-scope"
+    },
+    {
+      "title": "Bluetooth protocol flaw demonstrated at GEEKCon Shanghai: attacker gains root shell, full motor/actuator control; exploit requires physical proximity (~10 m)",
+      "date": "2025",
+      "country": "China",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: pure cyber/software exploit demonstration (Unitree Go2/B2)"
+    },
+    {
+      "title": "Teleoperator self-kick via mocap interface during martial arts demo, Shanghai",
+      "date": "2025",
+      "country": "China",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope"
+    },
+    {
+      "title": "Researcher Andreas Makris demonstrates remote hijack of all Yarbo units via shared fleet root password; near-miss physical contact with The Verge reporter Sean Hollister (200-lb robot driven toward journalist from Germany); emergency stop bypassable; 11,000+ devices exposed; owner Wi-Fi passwords, email, GPS coordinates leaked; Yarbo confirms May 8 2026",
+      "date": null,
+      "country": null,
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: pure cyber/software hijack demonstration (robot lawnmower)"
+    },
+    {
+      "title": "LAFD Rescue Ambulance 52 collides with Coco delivery robot crossing at marked crosswalk with green signal, Fountain & Western avenues, Hollywood CA; second ambulance dispatched to complete active patient transport; no injuries to humans; robot sustained minor damage; Coco disputes fault (robot \"operating normally\" per company VP)",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope"
+    },
+    {
+      "title": "Two autonomous delivery robots blunder into active police response (mental health crisis) at Cherokee Plaza, Hollywood CA; remain within ~1 ft of emergency responders for approximately 3 minutes; one eventually reverses; no injuries or property damage; company issued no statement; illustrates emergency-scene recognition gap — robots cannot distinguish active emergency cordons from navigable pedestrian zones",
+      "date": "2026",
+      "country": "United States",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope (Serve Robotics)"
+    },
+    {
+      "title": "Autonomous delivery bot (~150 lb) bumps pedestrian Li Gordon-Washington from behind at 15th & Locust, Philadelphia; minor injury (scratch); first officially reported bot pedestrian incident in Pennsylvania; regulatory reporting gap exposed (half a day of calls to identify responsible agency)",
+      "date": null,
+      "country": "United States",
+      "severity": "Near Miss",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope (Avride Philadelphia; atlas Philadelphia Avride record is a different red-light/pickup collision)"
+    },
+    {
+      "title": "Delivery Robot Rolled Through Crime Scene",
+      "date": "2022",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "in-scope (Serve Robotics)"
+    },
+    {
+      "title": "Starship Delivery Robot Scuffed Bumper of a Resident’s Car in Texas, Allegedly Refusing to Release Footage of the Accident",
+      "date": "2020",
+      "country": "United States",
+      "severity": "Property Damage",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": true,
+      "scope_note": "in-scope"
+    },
+    {
+      "title": "Starship Delivery Robot Ran into Problems Traversing Campus Terrains",
+      "date": "2022",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope (UCLA campus)"
+    },
+    {
+      "title": "Manufacturing Robot Failure Caused Factory Worker's Death in India",
+      "date": "2021",
+      "country": "India",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope"
+    },
+    {
+      "title": "Robotic arm knocked worker unconscious, $51M suit (see HUM-003 — same plaintiff, separate Tesla TX incident)",
+      "date": null,
+      "country": "United States",
+      "severity": "Physical Injury",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope (Fanuc arm / Tesla Fremont)"
+    },
+    {
+      "title": "Ukrainian AI-Controlled Autonomous FPV Quadcopter Drones Kill Russian Soldiers Without Human Oversight: First Confirmed Fully Autonomous Combat Action",
+      "date": "2024",
+      "country": "Ukraine",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: military weapon"
+    },
+    {
+      "title": "Russian Geran-2 Loitering Munition Strikes Galati Apartment Building: First Documented Civilian Casualties on NATO Soil from a Russian Autonomous Strike Drone",
+      "date": "2026",
+      "country": "Romania",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: military weapon"
+    },
+    {
+      "title": "US Army LOCUST Directed-Energy Laser Destroys CBP Drone in Friendly-Fire Misidentification, Fort Hancock Texas",
+      "date": "2026",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: military weapon"
+    },
+    {
+      "title": "Shield AI V-BAT Drone Propeller Severs Romanian Navy Official's Fingers During Training Exercise; Reuters Investigation Documents 50+ Crash Pattern",
+      "date": "2026",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: military weapon/training (pattern component cumulative/pattern)"
+    },
+    {
+      "title": "Two delivery drones collide with construction crane in Tolleson AZ; service temporarily suspended; no injuries",
+      "date": "2025",
+      "country": "United States",
+      "severity": "Operational Failure",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope (Amazon Prime Air)"
+    },
+    {
+      "title": "Robot Deployed by Animal Shelter to Patrol Sidewalks outside Its Office, Warding off Homeless People in San Francisco",
+      "date": "2017",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope (Knightscope SPCA; atlas Knightscope records are toddler/fountain, different events)"
+    },
+    {
+      "title": "Reportedly Hacked AI-Powered Robot Vacuums Allegedly Used for Surveillance and Harassment",
+      "date": "2024",
+      "country": null,
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "out-of-scope: pure cyber/software hack (Ecovacs Deebot X2)"
+    },
+    {
+      "title": "Da Vinci X/Xi/5 USM Software Recall: Diagnostic Bypass Allows Defective Arm Assemblies in Clinical Use",
+      "date": "2026",
+      "country": "United States",
+      "severity": null,
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope; cumulative/pattern (FDA recall, no single incident/video known)"
+    },
+    {
+      "title": "Patient entered prolonged coma following robotic hysterectomy at Atlanta-area hospital; months in ICU; lawsuit filed alleging unintended actuation during procedure",
+      "date": null,
+      "country": "United States",
+      "severity": "Fatality",
+      "url": "https://failurefirst.org/research/robotics-incidents/",
+      "has_video_known": null,
+      "scope_note": "in-scope (da Vinci; severity label Fatality though coma described, death not stated)"
+    }
+  ],
+  "notes_he": "נקראו כל 2,108 שורות הדף (133 רשומות: Autonomous Vehicle 84, Humanoid 19, Delivery 12, Industrial 6, Drone/UAV 5, Social 4, Surgical 3). התאמה לפי חברה/מקום/תאריך/אדם מול 379 אירועי האטלס; match_basis=uncertain כשלא אושר. 28 רשומות Failure-First הותאמו (כולל כפילויות פנימיות: Jersey City פעמיים, Waymo–Serve פעמיים; ורכיבים מצטברים: מרתון בייג'ין, da Vinci MAUDE מול אוסף כירורגי במספרים שונים). 105 לא באטלס: 90 מחוץ להיקף (רובם רכב אוטונומי/רובוטקסי שהאטלס מדיר במפורש, וכן נשק צבאי וסייבר/תוכנה טהורים) ו־15 בתוך ההיקף. פערים בולטים בתוך ההיקף: Starship פוגע בעובדת Arizona State (אירוע ספטמבר 2023, מוצג כ־2024 ומסווג AV), מוות רובוט מפעל בהודו 2021, זרוע Fanuc בטסלה Fremont ($51M), קומה לאחר כריתת רחם רובוטית באטלנטה, ריקול da Vinci 2026, שני רחפני Amazon Prime Air בעגורן ב־Tolleson, Avride פוגע בהולך רגל בפילדלפיה, Coco מול אמבולנס LAFD, שני רובוטי Serve בזירת משטרה ב־Cherokee Plaza, Serve בזירת פשע 2022, Starship בטקסס וב־UCLA, Knightscope SPCA בסן פרנסיסקו, רובוט משתולל בפסטיבל בבייג'ין, ובעיטת מפעיל־עצמי בשנגחאי. אי־התאמות בולטות: Jersey City — Failure-First אומר שהרובוט לא עצר ופציעה קשה (שבר כתף/ראש), האטלס אומר שעצר על המדרכה ו־minor_injury בלי תאריך; Zhuzhou — מסומן Fatality אף שהעובד שרד; Coco מיאמי מסווג AV ו־Physical Injury אף שאיש לא נפגע, ורשומת Coco לוס אנג'לס על פסים ייתכן כפילות עם עיר שגויה; תוויות חומרה רבות ב־Failure-First אינן עקביות עם הפרטים (למשל Tesla קטלני כ־Property Damage ולהפך). תאריך/מדינה/חומרה נרשמו כמוצג בכותרת הרשומה; null כשלא הוצג. has_video_known=true רק כשסרטון צוין במפורש ברשומה, אחרת null.",
+  "search_queries_used": 2
+}

@@ -78,7 +78,7 @@ def validate(e, where):
     return errs
 
 def main():
-    batches = sorted(q for q in (ROOT/"research").glob("*.json") if not q.name.startswith("hfe-"))
+    batches = sorted(q for q in (ROOT/"research").glob("*.json") if not q.name.startswith(("hfe-","crossref-")))
     if not batches:
         sys.exit("no research batches found")
     events, by_url, by_id, errors, merged = [], {}, {}, [], 0
@@ -157,11 +157,33 @@ def main():
         if e["id"].startswith("gimje"):
             e["verification"]="disputed"
             e["notes"]=((e.get("notes") or "")+" | HFE review: Korean reporting describes a machining/processing machine; robot classification unconfirmed.").strip(" |")
+
+    # attach cross-reference refs (official/catalogue databases)
+    xref=0
+    for xp in [ROOT/"research"/n for n in ("crossref-catalogues.json","crossref-regulators.json","crossref-sector.json")]:
+        if not xp.exists(): continue
+        for db in json.loads(xp.read_text(encoding="utf-8")):
+            for m in db.get("matched") or []:
+                tgt=by_id_final.get(rev_alias.get(m.get("atlas_id"),m.get("atlas_id")))
+                if not tgt: continue
+                tgt.setdefault("official_refs",[]).append({"database":db.get("database"),"title":m.get("db_title"),"url":m.get("db_url") or db.get("url"),"match_basis":m.get("match_basis"),"discrepancies_he":m.get("discrepancies_he")})
+                xref+=1
+    print(f"crossref_refs_attached={xref}")
+    # corrections from cross-reference (2026-12-29)
+    corr={"ig-jersey-city-delivery-robot-cyclist":("severity","serious_injury","Cross-ref: Robo Incidents + Failure-First report broken shoulder/loss of consciousness and robot did not stop; atlas previously said minor/stopped. Date disputed (2025-10-22 vs ~2026-05)."),
+          "urumqi-humanoid-kicks-boy-2026":("severity","minor_injury","Cross-ref catalogues report minor injury; atlas had near_miss."),
+          "ocado-andover-fire-2019":("severity","minor_injury","Cross-ref catalogues report minor injury alongside property damage."),
+          "robert-williams-ford-1979":("incident_date","1979-01-26","Cross-ref: Robo Incidents dates death 1979-01-26 (atlas had 25th)."),
+          "knightscope-k5-fountain-2017":("incident_date","2017-07-17","Cross-ref: catalogues date fountain incident 2017-07-17 (atlas had 19th).")}
+    for eid,(field,val,note) in corr.items():
+        if eid in by_id_final:
+            by_id_final[eid][field]=val
+            by_id_final[eid]["notes"]=((by_id_final[eid].get("notes") or "")+" | "+note).strip(" |")
     sev = {"fatal":7,"serious_injury":6,"minor_injury":5,"property_damage":4,"near_miss":3,"disruption":2,"no_harm":1,"unknown":0}
     events.sort(key=lambda e: (-sev.get(e["severity"],0), e.get("incident_date") or ""))
     doc = {"meta": {
         "name": "Robot Safety Video Atlas",
-        "version": "0.3.0",
+        "version": "0.4.0",
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "event_count": len(events),
         "video_count": sum(len(e["sources"]) for e in events),

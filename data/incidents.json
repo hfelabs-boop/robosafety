@@ -1,8 +1,8 @@
 {
   "meta": {
     "name": "Robot Safety Video Atlas",
-    "version": "0.3.0",
-    "generated_at": "2026-12-28T19:27:06+00:00",
+    "version": "0.4.0",
+    "generated_at": "2026-12-29T04:12:05+00:00",
     "event_count": 379,
     "video_count": 610,
     "batches": [
@@ -123,6 +123,15 @@
         "מנעול אישי לכל נכנס; איפוס אפשרי רק לאחר הסרת כל המנעולים",
         "חישת נוכחות בתא שמונעת הפעלה מחדש",
         "נהל אישור פינוי קולי/חתום לפני איפוס"
+      ],
+      "official_refs": [
+        {
+          "database": "Korea MOEL industrial accident statistics + KOSHA investigation reports",
+          "title": "Goseong police + MOEL, Serious Accidents Punishment Act context",
+          "url": "https://en.infomaxai.com/news/articleView.html?idxno=140915",
+          "match_basis": "atlas investigation bodies",
+          "discrepancies_he": "פלטייזר כמכונה תעשייתית; אין ממצא סופי פורסם."
+        }
       ]
     },
     {
@@ -443,6 +452,22 @@
         "מצב כיוון במהירות מופחתת עם deadman ואישור נוכחות",
         "נהל כניסה לתא משותף למארח ולקבלן עם בעל שליטה יחיד בהפעלה",
         "אימות אינטרלוקים לפני הפעלה ראשונה עם אדם בתא"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Contractor killed by robot during installation at VW Baunatal plant",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Contractor killed by robot during installation at VW Baunatal plant)",
+          "match_basis": "company+place+event",
+          "discrepancies_he": "באטלס התאריך חסר (2015 בכותרת); במאגר 2015-06-29. חומרה זהה (מוות)."
+        },
+        {
+          "database": "DGUV (Germany) via secondary citation",
+          "title": "Kassel prosecutor investigation (outcome unpublished per atlas HFE)",
+          "url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece",
+          "match_basis": "atlas investigation bodies; press reports prosecutor inquiry",
+          "discrepancies_he": "גיל הקורבן 21/22 בדיווחים שונים; תאריך 29.6/1.7.2015; 'טעות אנוש' היא עמדת VW מוקדמת, לא ממצא רגולטור. האטלס חסר incident_date."
+        }
       ]
     },
     {
@@ -474,7 +499,23 @@
       "corroboration_urls": [],
       "lesson_he": "מעקב שיטתי אחר אירועים חריגים ויכולת המרה מהירה לניתוח ידני הם שכבת בטיחות קריטית.",
       "confidence": "medium",
-      "notes": "סיכום/הרצאה, לא צילום אירוע יחיד; המספרים כפי שצוטטו בסרטון."
+      "notes": "סיכום/הרצאה, לא צילום אירוע יחיד; המספרים כפי שצוטטו בסרטון.",
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "66,651 FDA MAUDE reports across 15.9M procedures 2015–2025; recurring: instrument fragmentation into patient, electrical arcing, unintended actuation",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "cumulative/pattern: Failure-First מצטט 66,651 דיווחי MAUDE ל־da Vinci 2015–2025 בלי שנה/תווית חומרה; רשומת האוסף הכירורגית באטלס מצטטת מספרים אחרים (10,624 אירועים, 144 מוות, 1,391 פציעות) מהרצאת ניהול סיכונים. אותו תחום מצטבר, לא אותו מקור/מספרים."
+        },
+        {
+          "database": "FDA MAUDE (Manufacturer and User Facility Device Experience)",
+          "title": "MAUDE da Vinci aggregate 2015-2025: 66,651 reports; 55.2 injuries and 3.1 deaths per 100,000 procedures (~15.9M procedures)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41366578/",
+          "match_basis": "aggregate/thematic — atlas record cites 10,624 events/144 deaths (2000-2013 analysis)",
+          "discrepancies_he": "האטלס מצטט את ניתוח 2000–2013; ניתוח עדכני יותר (2015–2025) מצא 66,651 דיווחים. דיווח ב-MAUDE אינו הוכחת סיבתיות."
+        }
+      ]
     },
     {
       "id": "robert-williams-ford-1979",
@@ -492,7 +533,7 @@
       "verification": "confirmed",
       "environment": "factory",
       "country": "United States",
-      "incident_date": "1979-01-25",
+      "incident_date": "1979-01-26",
       "upload_date": null,
       "sources": [
         {
@@ -559,7 +600,7 @@
       "corroboration_urls": [],
       "lesson_he": "הפרדה פיזית ונעילת אנרגיה לפני כניסה למרחב עבודת רובוט.",
       "confidence": "high",
-      "notes": "Instagram sources for existing event; dates of posts vary. | merged duplicate record: Many duplicates clustered. Some clips mix archival/stock/AI visuals and are not footage of the incident.",
+      "notes": "Instagram sources for existing event; dates of posts vary. | merged duplicate record: Many duplicates clustered. Some clips mix archival/stock/AI visuals and are not footage of the incident. | Cross-ref: Robo Incidents dates death 1979-01-26 (atlas had 25th).",
       "investigation": {
         "exists": true,
         "bodies": [
@@ -638,6 +679,15 @@
         "זיהוי נוכחות אדם באזור האחסון ועצירה אוטומטית",
         "נהל LOTO + הדרכה מוסמכת לפני כל כניסה",
         "אזעקת קרבה/תנועה בתוך התא"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Ford casting plant worker killed by parts-retrieval robot in Flat Rock",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Ford casting plant worker killed by parts-retrieval robot in Flat Rock)",
+          "match_basis": "company+event+year",
+          "discrepancies_he": "חומרה זהה; תאריך: 1979-01-26 במאגר מול 1979-01-25 באטלס."
+        }
       ]
     },
     {
@@ -777,6 +827,22 @@
         "שער אינטרלוק עם ניטור מצב ונטרול אנרגיה",
         "הדרכת עצירת חירום לכל עובדי האזור, לא רק למפעילים",
         "בקרת הפעלה במצב ידני: מהירות מופחתת + deadman switch"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Worker killed by robot at Kawasaki Heavy Industries plant in Akashi",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Worker killed by robot at Kawasaki Heavy Industries plant in Akashi)",
+          "match_basis": "company+date+event",
+          "discrepancies_he": "אין פער מהותי: תאריך וחומרה (מוות) זהים."
+        },
+        {
+          "database": "Japan MHLW workplace safety statistics via JISHA",
+          "title": "Hyogo Labour Standards Bureau investigation; Japan first industrial-robot death 1981 per JISHA manual",
+          "url": "https://en.wikipedia.org/wiki/Kenji_Urada",
+          "match_basis": "atlas investigation bodies",
+          "discrepancies_he": "האירוע לפני חלון הטבלה (1999-); בעקבותיו נוספו תקנות רובוט וגידור בגובה אדם."
+        }
       ]
     },
     {
@@ -907,6 +973,22 @@
         "מנעול אישי + תג לכל עובד, כולל זמניים, לפני משמרת ראשונה",
         "אישור פינוי אזור לפני הפעלה מחדש (presence sensing / trapped key)",
         "איסור ניקוי מתחת למטען/מנוף בלי נטרול אנרגיה ואימות"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Temporary worker crushed by palletizer at Bacardi Bottling in Jacksonville",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Temporary worker crushed by palletizer at Bacardi Bottling in Jacksonville)",
+          "match_basis": "company+place+event",
+          "discrepancies_he": "חומרה זהה; המאגר אוגוסט 2012 בלבד, האטלס 2012-08-16."
+        },
+        {
+          "database": "OSHA fatality/catastrophe inspections + enforcement news releases",
+          "title": "OSHA news release 2013-02-11 (Bacardi, via atlas HFE citation)",
+          "url": "https://www.dol.gov/newsroom/releases/osha/osha20130211",
+          "match_basis": "atlas investigation citation, regulator type",
+          "discrepancies_he": "המכונה היא פלטייזר - OSHA מטפל בה כמכונה/LOTO, לא כ'רובוט'; סיווג הרובוט באטלס הוא פרשנות שלנו."
+        }
       ]
     },
     {
@@ -1055,6 +1137,22 @@
         "אינטרלוק שער עם ניטור ומניעת הפעלה מחדש כשאדם בפנים",
         "הדרכת בטיחות מתועדת לעובדים זמניים לפני משמרת ראשונה",
         "ביקורת בטיחות בשרשרת אספקה ולא רק אצל היצרן"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Temporary worker crushed in robotic cell at Ajin USA plant in Cusseta",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Temporary worker crushed in robotic cell at Ajin USA plant in Cusseta)",
+          "match_basis": "company+date+event",
+          "discrepancies_he": "אין פער מהותי: תאריך וחומרה (מוות) זהים."
+        },
+        {
+          "database": "OSHA fatality/catastrophe inspections + enforcement news releases",
+          "title": "Alabama auto parts supplier faces $2.5M after robot fatally crushes young worker (Ajin USA)",
+          "url": "https://obis.osha.gov/as/opa/quicktakes/qt121516.html",
+          "match_basis": "company+victim+date; also atlas HFE citation dol.gov osha20161214-0",
+          "discrepancies_he": "OSHA: 23 ציטוטים, 19 willful egregious, קנס כולל $2,565,621 לשלוש חברות; האטלס מסווג compilation_mixed כי אין וידאו של התאונה עצמה - הרגולטור מאשר אירוע, לא סרטון."
+        }
       ]
     },
     {
@@ -1234,6 +1332,29 @@
         "איסור החזקת מטען־מטרה בתוך אזור החישה בזמן בדיקה",
         "גידור/וילון אור סביב נקודת המעיכה מול המסוע",
         "איתות קולי/חזותי לפני תחילת מחזור"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Robot company worker killed by palletizing robot in Goseong, South Korea",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Robot company worker killed by palletizing robot in Goseong, South Korea)",
+          "match_basis": "place+date+event",
+          "discrepancies_he": "תאריך וחומרה זהים; האטלס מדגיש אריזת פלפלים/טענת זיהוי כארגז, המאגר פלטייזר בגוסונג."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Stacking robot fatally crushes employee in South Korea",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "place/date/mechanism: South Korea 2023, robot failed to differentiate man from produce boxes",
+          "discrepancies_he": "תואם: דרום קוריאה 2023, רובוט אריזת פלפלים/תוצרת מחץ עובד; האטלס מוסיף 2023-11-07 ומציין שמסגור 'זיהה אותו כארגז' שנוי במחלוקת."
+        },
+        {
+          "database": "Korea MOEL industrial accident statistics + KOSHA investigation reports",
+          "title": "Goseong police investigation (post-2019, outside 369 set)",
+          "url": "https://www.manufacturing.net/print/content/22878823",
+          "match_basis": "atlas investigation bodies",
+          "discrepancies_he": "משטרה: ראיות לטעות אנוש, לא 'בלבול אדם/ארגז' ככותרות; מחוץ לחלון הסטטיסטיקה שפורסמה."
+        }
       ]
     },
     {
@@ -1337,6 +1458,15 @@
         "LOTO + אימות 'Lock, Tag, Try, Verify' לפני כניסה לתא",
         "חיווי נוכחות בתא בלוח הבקרה וחסימת איפוס כשאדם בפנים",
         "נהלים ייעודיים לכל ציוד והדרכה מתועדת"
+      ],
+      "official_refs": [
+        {
+          "database": "OSHA fatality/catastrophe inspections + enforcement news releases",
+          "title": "OSHA investigation summary, Saint Augustine FL robotic arm fatality 2024-12-02 (via secondary summary)",
+          "url": "https://thesafetybriefing.substack.com/p/robotic-arm-unexpectedly-activates",
+          "match_basis": "date+place+mechanism; OSHA cited 1910.147(c)(1), $40,650 after settlement",
+          "discrepancies_he": "באטלס authenticity=reenactment_cgi (הסרטון שחזור AI) אבל האירוע עצמו אמיתי ומתועד ב-OSHA - דוגמה לפער בין אותנטיות סרטון לאמיתות אירוע."
+        }
       ]
     },
     {
@@ -1460,6 +1590,22 @@
         "ניטור מצב אינטרלוק עם אזעקה על עקיפה",
         "איסור עבודה יחיד בתא רובוטי פעיל",
         "טיפול מחייב בדיווחי 'תנועה בלתי צפויה' ככמעט־תאונה"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Worker fatally pinned by robotic arm at Stellantis Dundee Engine Plant",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Worker fatally pinned by robotic arm at Stellantis Dundee Engine Plant)",
+          "match_basis": "company+place+date",
+          "discrepancies_he": "אין פער מהותי: תאריך וחומרה (מוות) זהים."
+        },
+        {
+          "database": "OSHA fatality/catastrophe inspections + enforcement news releases",
+          "title": "MIOSHA (state plan) - not in federal OSHA SIR/fatality data",
+          "url": "https://roboincidents.com/incidents/2025-04-07-stellantis-dundee-engine-plant-robotic-arm-fatality/",
+          "match_basis": "atlas investigation bodies",
+          "discrepancies_he": "מישיגן היא state-plan, לכן לא יופיע בנתוני OSHA הפדרליים - חור כיסוי מובנה."
+        }
       ]
     },
     {
@@ -1541,6 +1687,15 @@
       "controls_recommended_he": [
         "אימות מקור ראשוני לפני סיווג כרובוט",
         "נהל בדיקת פנים מכונה עם LOTO ואישור כניסה"
+      ],
+      "official_refs": [
+        {
+          "database": "Korea MOEL industrial accident statistics + KOSHA investigation reports",
+          "title": "No official record found; Korean reporting describes machining/processing machine",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8640605/",
+          "match_basis": "atlas HFE review flagged classification",
+          "discrepancies_he": "סיווג 'רובוט' באטלס לא מאומת - דוגמת מכונה-מול-רובוט; כבר סומן disputed."
+        }
       ]
     },
     {
@@ -1650,6 +1805,22 @@
       "controls_recommended_he": [
         "פרסום ממצאי חקירה ותיקונים לאחר סיום בדיקת OSHA",
         "ביקורת גידור ואינטרלוקים בכל תאי הרובוט במפעל חדש"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Palermo's Pizza worker crushed by robotic machine in West Milwaukee",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Palermo's Pizza worker crushed by robotic machine in West Milwaukee)",
+          "match_basis": "company+date+event",
+          "discrepancies_he": "אין פער מהותי: תאריך וחומרה (מוות) זהים."
+        },
+        {
+          "database": "OSHA fatality/catastrophe inspections + enforcement news releases",
+          "title": "OSHA notified, West Milwaukee police/medical examiner (no OSHA findings published found)",
+          "url": "https://www.foodmanufacturing.com/safety/news/22951095/fatal-workplace-incident-robotic-machine-crushes-manager",
+          "match_basis": "atlas investigation bodies; no official OSHA page found in this track",
+          "discrepancies_he": "'מכונה רובוטית' בתקשורת; סוג מכונה רשמי לא פורסם."
+        }
       ]
     },
     {
@@ -1684,6 +1855,139 @@
       "notes": "Robot involvement not established in summary; flagged."
     },
     {
+      "id": "ig-jersey-city-delivery-robot-cyclist",
+      "title_he": "רובוט משלוחים פוגע ברוכב אופניים בג'רזי סיטי",
+      "summary_he": "רובוט נכנס לצומת ולנתיב רוכב אופניים; הרוכב עף ונופל, הרובוט עוצר על המדרכה.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "perception_failure"
+      ],
+      "severity": "serious_injury",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": "2026-05-20",
+      "sources": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DYkQr-xxYe2/",
+          "publisher": "@jersey__news",
+          "title": null
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DYcV3z0uFdX/",
+          "publisher": "@chamota2015",
+          "title": null
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DYOi7qEOIqc/",
+          "publisher": "@humansonbikenyc",
+          "title": null
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כניסה לצומת בלי זיהוי רוכב מהיר היא כשל תפיסה קריטי.",
+      "confidence": "high",
+      "notes": "Cross-ref: Robo Incidents + Failure-First report broken shoulder/loss of consciousness and robot did not stop; atlas previously said minor/stopped. Date disputed (2025-10-22 vs ~2026-05).",
+      "investigation": {
+        "exists": true,
+        "bodies": [
+          "Civil lawsuit (planned/filed per reports)"
+        ],
+        "status": "court",
+        "findings_he": "רוכב אופניים בן 32 טוען שרובוט Avride/Uber Eats זינק לנתיב האופניים ב-Varick Street ב-22.10.2025, העיף אותו מעל הכידון וגרם זעזוע מוח ושבר עצם בריח; עדה עצמאית תמכה וטענה שהרובוט ניסה להמשיך עד שחסמה אותו. עורך דינו נע לתבוע את Avride ו-Uber בטענת 'מבחן בטא על רחובות העיר'. Avride אישרה שהתאונה קרתה וסירבה להגיב בזמן ליטיגציה; אין פסק דין או טלמטריה פומבית.",
+        "root_causes_he": [
+          "לפי הטענה: כניסה פתאומית לנתיב אופניים ללא ויתור/איתות",
+          "לאחר מגע: אי־עצירה ודיווח מיידיים לפי עדה"
+        ],
+        "citations": [
+          {
+            "title": "Cyclist alleges Avride robot caused crash and tried to flee",
+            "url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/",
+            "publisher": "Vibe Graveyard (Newsweek/News12 based)",
+            "type": "media"
+          },
+          {
+            "title": "Delivery robot incidents registry",
+            "url": "https://themachinerecord.com/stats/delivery-robot-incidents",
+            "publisher": "The Machine Record",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "situation_awareness",
+          "basis": "analyzed",
+          "evidence_he": "כניסה לנתיב אופניים מול רוכב מתקרב מרמזת על כשל בזיהוי/חיזוי משתמש דרך מהיר יחסית לרובוט מדרכה.",
+          "citation_url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/"
+        },
+        {
+          "aspect": "intent_signaling_communication",
+          "basis": "analyzed",
+          "evidence_he": "רוכב לא קיבל איתות כוונה לפני החיתוך; בנתיב אופניים זמן התגובה קצר והציפייה היא שרובוט לא ייכנס.",
+          "citation_url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/"
+        },
+        {
+          "aspect": "organizational_regulatory",
+          "basis": "cited",
+          "evidence_he": "עורך הדין מסגר ככשל הנדסי וממשלי: פריסת מערכת בניסוי במרחב ציבורי ללא הוכחת בטיחות מספקת.",
+          "citation_url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/"
+        },
+        {
+          "aspect": "shared_workspace_design",
+          "basis": "analyzed",
+          "evidence_he": "ממשק מדרכה/נתיב אופניים הוא נקודת חיכוך קבועה; תכנון מסלול החוצה נתיבי אופניים דורש כללי ויתור כמו במעבר חצייה.",
+          "citation_url": "https://themachinerecord.com/stats/delivery-robot-incidents"
+        }
+      ],
+      "standards": [
+        {
+          "name": "ANSI/CAN/UL 3300",
+          "relevance_he": "רובוטי שירות במרחב ציבורי"
+        },
+        {
+          "name": "State/local personal delivery device laws",
+          "relevance_he": "היתרי רובוטי משלוחים מדרכה"
+        }
+      ],
+      "controls_recommended_he": [
+        "איסור כניסה לנתיב אופניים בלי עצירה, סריקה ואיתות",
+        "עצירה ודיווח אוטומטיים לאחר כל מגע, עם שימור וידאו/טלמטריה",
+        "פרסום נתוני תאונות כתנאי היתר עירוני"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Cyclist injured in collision with Avride delivery robot in Jersey City",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Cyclist injured in collision with Avride delivery robot in Jersey City)",
+          "match_basis": "place+event",
+          "discrepancies_he": "באטלס התאריך והחברה חסרים (העלאה 2026-05-20) והחומרה פציעה קלה; במאגר 2025-10-22, Avride ופציעה קשה."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Avride delivery robot strikes and injures cyclist in Jersey City NJ, continues delivery route without stopping",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place/person: Avride, Jersey City, cyclist Conor Shannon",
+          "discrepancies_he": "Failure-First מתאר שבר כתף, פגיעת ראש ואובדן הכרה ושהרובוט לא עצר והמשיך במסלול (מאי 2026 בקירוב, תאריך מדויק לא אושר); באטלס incident_date ריק, severity=minor_injury, ובתקציר הרובוט עוצר על המדרכה — סתירה לגבי עצירה וחומרה."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Avride delivery robot pulls into street directly into path of cyclist Conor Shannon in Jersey City NJ; Shannon struck and knocked unconscious; sustains broken shoulder and head injury; robot does not stop — continues delivery route; witness Sarah Ahern physically blocked the robot to document it; lawsuit filed against Uber and Avride; Avride declines comment citing active litigation",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place/person: duplicate Failure-First record of same Jersey City/Conor Shannon event, undated",
+          "discrepancies_he": "רשומת כפילות בתוך Failure-First (EAISI-062, בלי שנה) לאותו אירוע ג'רזי סיטי שלעיל; אותן סתירות מול האטלס לגבי עצירת הרובוט וחומרת הפציעה."
+        }
+      ]
+    },
+    {
       "id": "yt-davinci-insulation-burns-allegation",
       "title_he": "טענות לבידוד לקוי בזרועות da Vinci",
       "summary_he": "סרטון עורך דין הטוען שדיווחי FDA קישרו בידוד לקוי לכוויות, קרעים ונזק לאיברים.",
@@ -1712,7 +2016,16 @@
       "corroboration_urls": [],
       "lesson_he": "בידוד חשמלי ובדיקות תקופתיות של מכשירים הם נקודת כשל שקטה בחדר ניתוח.",
       "confidence": "low",
-      "notes": "טענות משפטיות/שיווקיות, לא ממצא מאומת בסרטון."
+      "notes": "טענות משפטיות/שיווקיות, לא ממצא מאומת בסרטון.",
+      "official_refs": [
+        {
+          "database": "FDA MAUDE (Manufacturer and User Facility Device Experience)",
+          "title": "MAUDE individual da Vinci death/injury reports (e.g. MDR 5656216, event 2016-01-22, death)",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=5656216",
+          "match_basis": "thematic only — no individual atlas case identified in MAUDE",
+          "discrepancies_he": "אין התאמה פרטנית; טענות בידוד/כווייה באטלס הן מסרטון עורך־דין, לא מדוח MAUDE מזוהה."
+        }
+      ]
     },
     {
       "id": "hunan-zhou-impaled-spikes-2018",
@@ -1746,7 +2059,16 @@
       ],
       "lesson_he": "כלי קצה חד וזרוע כבדה חייבים תמיכה/בלימה מפני נפילה, והרחקת עובדים ממסלול הנפילה האפשרי.",
       "confidence": "medium",
-      "notes": "ה־URL כפי שהופיע מוטמע בתוצאת חיפוש. תאריך לפי דיווח Inquirer."
+      "notes": "ה־URL כפי שהופיע מוטמע בתוצאת חיפוש. תאריך לפי דיווח Inquirer.",
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Worker impaled by 10 steel bars (arm + chest) when robotic arm collapsed at Zhuzhou porcelain factory, Hunan, China; surgically removed",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "place/mechanism: Hunan porcelain factory, 10 steel bars impaled worker",
+          "discrepancies_he": "Failure-First מסמן Fatality ובלי שנה, אך לפי תיאורו המוטות הוסרו בניתוח; באטלס העובד שרד, severity=serious_injury, תאריך 2018-12-04, ומצוינים גם כתף וגיל 49. תווית החומרה ב־Failure-First שגויה/מטעה."
+        }
+      ]
     },
     {
       "id": "amazon-robbinsville-bear-repellent-2018",
@@ -1865,6 +2187,185 @@
         "סיווג וניתוב אוטומטי של אירוסולים/חומרים מסוכנים למסלול נפרד עם אריזת מגן",
         "חיישן דליפה/כימיקלים ועצירת קו ובידוד HVAC אוטומטיים",
         "מגבלת כוח/אחיזה ובדיקת שלמות אריזה לפני טיפול רובוטי"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Automated machine punctures bear repellent at Amazon Robbinsville site",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Automated machine punctures bear repellent at Amazon Robbinsville site)",
+          "match_basis": "company+place+date",
+          "discrepancies_he": "אין פער מהותי: תאריך וחומרה (פציעה קשה) זהים."
+        }
+      ]
+    },
+    {
+      "id": "urumqi-humanoid-kicks-boy-2026",
+      "title_he": "רובוט מופע בועט בילד באורומצ'י",
+      "summary_he": "הומנואיד עם פאה כחולה ביצע ריקוד/אמנויות לחימה על מזרן בפארק שעשועים ובעט בילד שעמד בקצה אזור ההופעה; הילד נסוג ולא נראתה פציעה בסרטון.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "crowd_proximity_failure",
+        "motion_planning_failure",
+        "supervision_failure"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "public_space",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": "2026-06-04",
+      "sources": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/991154140216839/",
+          "publisher": "USA Daily",
+          "title": "Humanoid robot kicks child Urumqi"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1015013161036034/",
+          "publisher": "Fossbytes",
+          "title": "Robot dance martial arts kicks child China"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1237795251611460/",
+          "publisher": "Tawanda Denise",
+          "title": "Urumqi robot performance NBC News"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/o9WHOC-S6mQ",
+          "publisher": "unknown",
+          "title": "unknown"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/sPkQQEbCB6E",
+          "publisher": null,
+          "title": null
+        }
+      ],
+      "corroboration_urls": [
+        "https://m.thepaper.cn/newsDetail_forward_33307683",
+        "https://www.scmp.com/video/china/3356525/humanoid-robot-kicks-child-during-performance-chinas-western-xinjiang-region"
+      ],
+      "lesson_he": "טווח הבעיטה חייב להיות מחוץ להישג הקהל, במיוחד ילדים; מזרן בלי מחסום אינו אזור בטיחות.",
+      "confidence": "high",
+      "notes": "Model/manufacturer and injury outcome not in FB evidence. | merged duplicate record: זיהוי הדגם כ-G1 מבוסס על דיווחים; חומרת הפגיעה המדויקת לא אומתה. | Cross-ref catalogues report minor injury; atlas had near_miss.",
+      "investigation": {
+        "exists": true,
+        "bodies": [
+          "משטרת אורומצ'י (דיווח משפחה)",
+          "הנהלת גן החיות הבוטני/פארק השעשועים אורומצ'י"
+        ],
+        "status": "media_only",
+        "findings_he": "1.6.2026: רובוט במופע אמנויות לחימה בעט בבטנו של ילד שעמד קרוב; פציעה קלה, ההורה אמר שהוא בסדר ודווח למשטרה. הפארק השעה את המופעים ופרסם סרטון התנצלות עם שלט על הרובוט. לא נמצא ממצא סיבה רשמי; דגם G1 לא אושר בידי החברה או הפארק. מקור סיני אחד ציין שלא היה מחסום/קו הפרדה בין הרובוט לקהל.",
+        "root_causes_he": [
+          "הפעלת רוטינת בעיטות מהירות בתוך טווח הגעה של ילדים ללא מחסום",
+          "פיקוח/עצירה שלא מנעו את המגע (לפי ניתוח אחד: מפעיל מרוחק יכול היה לעצור בלחיצה ולא עשה זאת)"
+        ],
+        "citations": [
+          {
+            "title": "Humanoid robot incidents: what has gone wrong so far",
+            "url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/",
+            "publisher": "Physical AI Handbook",
+            "type": "academic"
+          },
+          {
+            "title": "AIID Incident 1536 risk classification",
+            "url": "https://airisk.mit.edu/ai-incidents/1536-humanoid-robot-identified-as-likely-unitree-g1",
+            "publisher": "MIT AI Risk Repository",
+            "type": "academic"
+          },
+          {
+            "title": "Maybe the Worst Humanoid Accident Ever: A Safety Case Study",
+            "url": "https://www.linkedin.com/posts/jens-peder-kristensen-0116b2_maybe-the-worst-humanoid-accident-ever-a-activity-7468042444895412224-3Fvx",
+            "publisher": "Jens Peder Kristensen (LinkedIn)",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "reach_envelope_proxemics",
+          "basis": "cited",
+          "evidence_he": "ילדים עמדו קרוב, בתוך טווח הבעיטה; נטען שלא היה מחסום או קו הפרדה",
+          "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+        },
+        {
+          "aspect": "vulnerable_users_children_elderly",
+          "basis": "cited",
+          "evidence_he": "הנפגע ילד; האירוע ביום הילד במופע משפחתי",
+          "citation_url": "https://airisk.mit.edu/ai-incidents/1536-humanoid-robot-identified-as-likely-unitree-g1"
+        },
+        {
+          "aspect": "supervision_span_of_control",
+          "basis": "cited",
+          "evidence_he": "ניתוח מקרה טוען שהרובוט היה בשליטה מרחוק, הרוטינה הופעלה במכוון, והמפעיל לא עצר אף שיכול היה בלחיצה אחת",
+          "citation_url": "https://www.linkedin.com/posts/jens-peder-kristensen-0116b2_maybe-the-worst-humanoid-accident-ever-a-activity-7468042444895412224-3Fvx"
+        },
+        {
+          "aspect": "speed_force_limits",
+          "basis": "cited",
+          "evidence_he": "סיווג הסיכון של MIT מדגיש רובוט חזק במרחב צפוף ללא מחסומים",
+          "citation_url": "https://airisk.mit.edu/ai-incidents/1536-humanoid-robot-identified-as-likely-unitree-g1"
+        },
+        {
+          "aspect": "mental_model_mode_confusion",
+          "basis": "analyzed",
+          "evidence_he": "הקהל והמשפחה לא יכלו לדעת אם הרובוט אוטונומי, מתוסרט או מופעל מרחוק — מצב הבקרה לא הובהר גם בדיעבד",
+          "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+        },
+        {
+          "aspect": "organizational_regulatory",
+          "basis": "cited",
+          "evidence_he": "אין ממצא סיבה רשמי באף אחד מתשעת האירועים ברשומה; ההסברים מגיעים מהמפעילים",
+          "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+        }
+      ],
+      "standards": [
+        {
+          "name": "ISO 12100",
+          "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+        },
+        {
+          "name": "ISO 13482:2014",
+          "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+        },
+        {
+          "name": "ISO 25785-1 (טיוטה)",
+          "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+        },
+        {
+          "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+          "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+        }
+      ],
+      "controls_recommended_he": [
+        "מחסום פיזי במרחק טווח-הגעה מרבי + מרווח נפילה, לא קו על הרצפה",
+        "איסור רוטינות בעיטה/אמנויות לחימה ליד קהל, ובפרט ילדים בשורה ראשונה",
+        "מפעיל ייעודי עם עצירת חירום ביד וקו ראייה מלא, ותרגול עצירה",
+        "הגבלת מהירות/כוח במצב מופע ציבורי (speed and separation monitoring)"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Humanoid robot's kick strikes boy at Urumqi park performance",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Humanoid robot's kick strikes boy at Urumqi park performance)",
+          "match_basis": "place+event",
+          "discrepancies_he": "באטלס התאריך חסר (העלאה 2026-06-04) והחומרה near_miss בלי פציעה נראית; במאגר 2026-06-01 ופציעה קלה."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Humanoid Robot Identified as Likely Unitree G1 Reportedly Kicked Boy During Public Demonstration in Xinjiang",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "place/mechanism: Xinjiang (Urumqi in atlas) humanoid martial-arts performance kicked boy",
+          "discrepancies_he": "תואם; האטלס ממקם באורומצ'י, בלי תאריך/יצרן מאומת, near_miss ולא נראתה פציעה; Failure-First 2026, Physical Injury, 'likely G1', הבטן נפגעה ולא נפגע קשה."
+        }
       ]
     },
     {
@@ -1897,116 +2398,6 @@
       "lesson_he": "פרסומת מבוימת אינה ראיה לשכיחות פגיעות רחפנים.",
       "confidence": "medium",
       "notes": "Staged advertisement."
-    },
-    {
-      "id": "ig-jersey-city-delivery-robot-cyclist",
-      "title_he": "רובוט משלוחים פוגע ברוכב אופניים בג'רזי סיטי",
-      "summary_he": "רובוט נכנס לצומת ולנתיב רוכב אופניים; הרוכב עף ונופל, הרובוט עוצר על המדרכה.",
-      "robot_type": "delivery_robot",
-      "robot_model": null,
-      "manufacturer": null,
-      "failure_modes": [
-        "navigation_failure",
-        "perception_failure"
-      ],
-      "severity": "minor_injury",
-      "authenticity": "real_verified",
-      "verification": "reported",
-      "environment": "street",
-      "country": "United States",
-      "incident_date": null,
-      "upload_date": "2026-05-20",
-      "sources": [
-        {
-          "platform": "instagram",
-          "url": "https://www.instagram.com/reel/DYkQr-xxYe2/",
-          "publisher": "@jersey__news",
-          "title": null
-        },
-        {
-          "platform": "instagram",
-          "url": "https://www.instagram.com/reel/DYcV3z0uFdX/",
-          "publisher": "@chamota2015",
-          "title": null
-        },
-        {
-          "platform": "instagram",
-          "url": "https://www.instagram.com/reel/DYOi7qEOIqc/",
-          "publisher": "@humansonbikenyc",
-          "title": null
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "כניסה לצומת בלי זיהוי רוכב מהיר היא כשל תפיסה קריטי.",
-      "confidence": "high",
-      "notes": null,
-      "investigation": {
-        "exists": true,
-        "bodies": [
-          "Civil lawsuit (planned/filed per reports)"
-        ],
-        "status": "court",
-        "findings_he": "רוכב אופניים בן 32 טוען שרובוט Avride/Uber Eats זינק לנתיב האופניים ב-Varick Street ב-22.10.2025, העיף אותו מעל הכידון וגרם זעזוע מוח ושבר עצם בריח; עדה עצמאית תמכה וטענה שהרובוט ניסה להמשיך עד שחסמה אותו. עורך דינו נע לתבוע את Avride ו-Uber בטענת 'מבחן בטא על רחובות העיר'. Avride אישרה שהתאונה קרתה וסירבה להגיב בזמן ליטיגציה; אין פסק דין או טלמטריה פומבית.",
-        "root_causes_he": [
-          "לפי הטענה: כניסה פתאומית לנתיב אופניים ללא ויתור/איתות",
-          "לאחר מגע: אי־עצירה ודיווח מיידיים לפי עדה"
-        ],
-        "citations": [
-          {
-            "title": "Cyclist alleges Avride robot caused crash and tried to flee",
-            "url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/",
-            "publisher": "Vibe Graveyard (Newsweek/News12 based)",
-            "type": "media"
-          },
-          {
-            "title": "Delivery robot incidents registry",
-            "url": "https://themachinerecord.com/stats/delivery-robot-incidents",
-            "publisher": "The Machine Record",
-            "type": "media"
-          }
-        ]
-      },
-      "hfe_aspects": [
-        {
-          "aspect": "situation_awareness",
-          "basis": "analyzed",
-          "evidence_he": "כניסה לנתיב אופניים מול רוכב מתקרב מרמזת על כשל בזיהוי/חיזוי משתמש דרך מהיר יחסית לרובוט מדרכה.",
-          "citation_url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/"
-        },
-        {
-          "aspect": "intent_signaling_communication",
-          "basis": "analyzed",
-          "evidence_he": "רוכב לא קיבל איתות כוונה לפני החיתוך; בנתיב אופניים זמן התגובה קצר והציפייה היא שרובוט לא ייכנס.",
-          "citation_url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/"
-        },
-        {
-          "aspect": "organizational_regulatory",
-          "basis": "cited",
-          "evidence_he": "עורך הדין מסגר ככשל הנדסי וממשלי: פריסת מערכת בניסוי במרחב ציבורי ללא הוכחת בטיחות מספקת.",
-          "citation_url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/"
-        },
-        {
-          "aspect": "shared_workspace_design",
-          "basis": "analyzed",
-          "evidence_he": "ממשק מדרכה/נתיב אופניים הוא נקודת חיכוך קבועה; תכנון מסלול החוצה נתיבי אופניים דורש כללי ויתור כמו במעבר חצייה.",
-          "citation_url": "https://themachinerecord.com/stats/delivery-robot-incidents"
-        }
-      ],
-      "standards": [
-        {
-          "name": "ANSI/CAN/UL 3300",
-          "relevance_he": "רובוטי שירות במרחב ציבורי"
-        },
-        {
-          "name": "State/local personal delivery device laws",
-          "relevance_he": "היתרי רובוטי משלוחים מדרכה"
-        }
-      ],
-      "controls_recommended_he": [
-        "איסור כניסה לנתיב אופניים בלי עצירה, סריקה ואיתות",
-        "עצירה ודיווח אוטומטיים לאחר כל מגע, עם שימור וידאו/טלמטריה",
-        "פרסום נתוני תאונות כתנאי היתר עירוני"
-      ]
     },
     {
       "id": "knightscope-k5-toddler-stanford-2016",
@@ -2111,6 +2502,153 @@
         "זיהוי ילדים נמוכים ועצירה במרחק בטוח, עם רישום מגע רגיש",
         "איתות קולי/חזותי של כיוון ותנועה במרחב משפחתי",
         "דיווח חובה לרשות ושימור לוגים לבדיקה עצמאית"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Knightscope K5 security robot knocks down toddler at Palo Alto mall",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Knightscope K5 security robot knocks down toddler at Palo Alto mall)",
+          "match_basis": "company+model+place+date",
+          "discrepancies_he": "תאריך וחומרה זהים; האטלס ממקם במרכז הקניות סטנפורד בפאלו אלטו."
+        }
+      ]
+    },
+    {
+      "id": "ocado-andover-fire-2019",
+      "title_he": "שריפת מחסן אוקאדו באנדובר מרובוט שעלה באש (2019)",
+      "summary_he": "תקלה חשמלית ביחידת טעינת סוללה גרמה לרובוט במחסן האוטומטי של אוקאדו באנדובר לעלות באש בפברואר 2019, והמבנה נשרף ונדרש לבנייה מחדש. לא דווח על נפגעים במקורות שנבדקו.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": "Ocado",
+      "failure_modes": [
+        "power_battery_failure"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "compilation_mixed",
+      "verification": "confirmed",
+      "environment": "warehouse",
+      "country": "United Kingdom",
+      "incident_date": "2019-02-05",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=VL61QPBwEXM",
+          "publisher": null,
+          "title": "The British Robot Warehouse Amazon Can't Ignore"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=uKVXroj00nw",
+          "publisher": null,
+          "title": "London Built a Warehouse With No Shelves. Just 2,000 Robots."
+        }
+      ],
+      "corroboration_urls": [
+        "https://www.thegrocer.co.uk/news/ocado-robot-collision-causes-fire-at-erith-cfc/658089.article",
+        "https://www.supermarketnews.com/grocery-technology/robot-collision-triggers-fire-at-u-k-ocado-facility",
+        "https://www.retail-insight-network.com/analyst-comment/robot-issues-cause-fire-outbreak/"
+      ],
+      "lesson_he": "רשת רובוטים צפופה על סוללות ליתיום מחייבת תאי אש, גילוי מוקדם ובידוד טעינה כחלק מתכנון המחסן.",
+      "confidence": "high",
+      "notes": "Narrated documentary videos covering both Ocado fires; not raw incident footage. Grid robots designed in-house by Ocado per sources. | Cross-ref catalogues report minor injury alongside property damage.",
+      "investigation": {
+        "exists": true,
+        "bodies": [
+          "Hampshire Fire and Rescue Service",
+          "Ocado",
+          "FM Global (insurers)"
+        ],
+        "status": "official_report",
+        "findings_he": "תקלה חשמלית ביחידת טעינה מדור ראשון הציתה מכסה פלסטיק של רובוט; האש בערה 4 ימים והמבנה אבד. דוח זמני של מפקד הכבאות: גילוי אוטומטי לא עבד כמתוכנן, הצוות ניסה לכבות בעצמו, עברו 60 דקות עד קריאת 999, והמתזים כובו ל-5 דקות — גורם משמעותי. Ocado הוסיפה גלאי עשן מקומיים, הסירה מכסים ותכננה חיישני חום.",
+        "root_causes_he": [
+          "תקלת טעינה + חומר דליק על הרובוט בתוך גריד צפוף",
+          "כשל גילוי אוטומטי ועיכוב אנושי בקריאה לכבאות",
+          "כיבוי מתזים ידני ל-5 דקות",
+          "מבנה שתוכנן למכונות, קשה לגישת כבאים לגובה"
+        ],
+        "citations": [
+          {
+            "title": "Fire destroys Ocado robotic warehouse in Andover",
+            "url": "https://roboincidents.com/incidents/2019-02-05-ocado-andover-robotic-warehouse-fire/",
+            "publisher": "Robo Incidents",
+            "type": "media"
+          },
+          {
+            "title": "Ocado warehouse fire: the questions that need answers",
+            "url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/",
+            "publisher": "IFSEC Global",
+            "type": "media"
+          },
+          {
+            "title": "Electrical Fault in Battery Caused Huge Blaze at Ocado",
+            "url": "https://www.insurancejournal.com/news/international/2019/04/29/524970.htm",
+            "publisher": "Insurance Journal/Reuters",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "human_error_slip_lapse_mistake",
+          "basis": "cited",
+          "evidence_he": "דוח הכבאות קבע ש'כשל מערכת וגורמי אנוש' שניהם מרכזיים: ניסיון כיבוי עצמי, עיכוב שעה בקריאה, כיבוי מתזים.",
+          "citation_url": "https://roboincidents.com/incidents/2019-02-05-ocado-andover-robotic-warehouse-fire/"
+        },
+        {
+          "aspect": "feedback_alarms",
+          "basis": "cited",
+          "evidence_he": "מערכת גילוי שאיפת־אוויר לא גילתה כמתוכנן; מהנדס הבחין באש כ-34 דקות אחרי ההצתה המשוערת.",
+          "citation_url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/"
+        },
+        {
+          "aspect": "procedure_training",
+          "basis": "analyzed",
+          "evidence_he": "ההחלטה לכבות מתזים ולנסות לטפל לבד מעידה על נוהל/הדרכת חירום שלא הטמיע 'קריאה מיידית ואי־התערבות במערכת כיבוי'.",
+          "citation_url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/"
+        },
+        {
+          "aspect": "shared_workspace_design",
+          "basis": "cited",
+          "evidence_he": "הבניין לא תוכנן לעבודה אנושית ליד הגריד; כבאים נאלצו לחתוך חורים בגג — תכנון למכונות בלי תכנון להתערבות אנושית בחירום.",
+          "citation_url": "https://roboincidents.com/incidents/2019-02-05-ocado-andover-robotic-warehouse-fire/"
+        }
+      ],
+      "standards": [
+        {
+          "name": "UK Regulatory Reform (Fire Safety) Order 2005",
+          "relevance_he": "חובות בטיחות אש במבנה תעסוקתי"
+        },
+        {
+          "name": "BS EN 12845 / NFPA 13",
+          "relevance_he": "תכנון מתזים, כולל אחסון צפוף/ASRS"
+        },
+        {
+          "name": "FM Global Property Loss Prevention Data Sheets",
+          "relevance_he": "הגנת מחסנים אוטומטיים"
+        }
+      ],
+      "controls_recommended_he": [
+        "גילוי עשן/חום בתוך הגריד עצמו, לא רק בתקרה",
+        "איסור/אינטרלוק על כיבוי מתזים ידני ללא אישור כבאות",
+        "קריאת חירום אוטומטית עם גילוי, בלי שיקול דעת מקומי",
+        "נתיבי גישת כבאים ותרגילי חירום למבנה רובוטי"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Fire destroys Ocado robotic grocery warehouse in Andover, England",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Fire destroys Ocado robotic grocery warehouse in Andover, England)",
+          "match_basis": "company+place+date",
+          "discrepancies_he": "תאריך זהה; חומרה: פציעה קלה במאגר מול נזק לרכוש באטלס, שבו נכתב שלא דווח על נפגעים במקורות שנבדקו."
+        },
+        {
+          "database": "UK HSE / RIDDOR",
+          "title": "Hampshire Fire and Rescue Service report (not HSE/RIDDOR)",
+          "url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/",
+          "match_basis": "atlas investigation body",
+          "discrepancies_he": "התחקיר הרשמי היחיד באטלס הוא של כבאות, לא של HSE; שריפת מחסן רובוטי לא תופיע כ'תאונת רובוט' ב-RIDDOR."
+        }
       ]
     },
     {
@@ -2221,6 +2759,22 @@
         "הגבלת כוח תופסן ושחרור אוטומטי על התנגדות",
         "איתות תור חזותי ברור והדרכת ילדים/הורים",
         "מפעיל עם עצירת חירום נגישה בכל משחק"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Chess robot fractures 7-year-old player's finger at Moscow Chess Open",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Chess robot fractures 7-year-old player's finger at Moscow Chess Open)",
+          "match_basis": "place+date+event",
+          "discrepancies_he": "אין פער מהותי: תאריך וחומרה (פציעה קלה) זהים."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Chess-Playing Robot Broke Child's Finger in Russia",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "place/date: Russia 2022 chess robot broke child's finger",
+          "discrepancies_he": "תואם; האטלס מוסיף מוסקבה, 2022-07-19, ילד בן שבע, minor_injury; ב־Failure-First אין תווית חומרה."
+        }
       ]
     },
     {
@@ -2358,6 +2912,15 @@
         "חצייה רק על אימות חיובי כפול של רמזור ירוק להולכי רגל, ברירת מחדל עצירה בספק",
         "מיפוי צמתים בעייתיים תאורתית והימנעות/פיקוח אנושי בהם",
         "פרוטוקול עצירה ודיווח מיידי לאחר מגע, עם שימור טלמטריה למשטרה"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Bus passengers hurt after Starship robot enters crossing in Tallinn",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Bus passengers hurt after Starship robot enters crossing in Tallinn)",
+          "match_basis": "company+place+date",
+          "discrepancies_he": "אין פער מהותי: תאריך וחומרה (פציעה קלה) זהים."
+        }
       ]
     },
     {
@@ -2425,7 +2988,16 @@
       "corroboration_urls": [],
       "lesson_he": "התפרקות מבנית בנפילה יוצרת שברים חדים; שלמות מעטפת היא דרישת בטיחות, לא רק ביצועים.",
       "confidence": "medium",
-      "notes": "Year from upload context (2026 race coverage); incident date not explicit. | merged duplicate record: אירוע נפרד מנפילת Honor סמוך לקו הסיום."
+      "notes": "Year from upload context (2026 race coverage); incident date not explicit. | merged duplicate record: אירוע נפרד מנפילת Honor סמוך לקו הסיום.",
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Beijing E-Town Humanoid Robot Half Marathon race day: one robot face-planted ~200 ft from start and completed race with torso held by packing tape; \"Lightning\" (winner) crashed into barricade near finish and was helped up; at least one robot carried from course on a stretcher; multiple robots fell on course; 300+ humanoid robots on parallel course, no human injuries",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "רשומת Failure-First היא אגרגט יום־מרוץ 2026 (נפילת פנים ליד הזינוק, סרט הדבקה, Lightning במחסום, אלונקה); באטלס האירועים מפוצלים לרשומות נפרדות (התפרקות בזינוק, HONOR ליד הסיום, Xiaopai, חזרה). ההתאמה כאן רק לרכיב הזינוק; אין רשומת אגרגט אחת."
+        }
+      ]
     },
     {
       "id": "delivery-robot-wheel-fire-los-angeles",
@@ -2625,7 +3197,16 @@
       "corroboration_urls": [],
       "lesson_he": "טעינת שואב רובוטי בלי השגחה וסוללה פגומה הם סיכון שריפה ביתי ממשי.",
       "confidence": "low",
-      "notes": "Compilation; same smoking-vacuum opening in both posts, incident details unverified."
+      "notes": "Compilation; same smoking-vacuum opening in both posts, incident details unverified.",
+      "official_refs": [
+        {
+          "database": "CPSC SaferProducts.gov (Consumer Product Safety Information Database)",
+          "title": "SaferProducts 20260323-AA9B9-2147322376 — Roomba Combo J9+ clean-base charging contact melted, burning-plastic smell, no injury",
+          "url": "https://www.saferproducts.gov/PublicSearch/Detail?ReportId=5961040",
+          "match_basis": "thematic (robot-vacuum thermal/charging hazard), not same event",
+          "discrepancies_he": "באטלס שריפות שואבים הן לקטים/אזהרות מחו\"ל; הדוח הרשמי היחיד שנמצא הוא התכת מגע טעינה ללא פציעה, והיצרן טען שאין בעיית בטיחות."
+        }
+      ]
     },
     {
       "id": "fb-roomba-stairs-shatter-film",
@@ -2789,7 +3370,16 @@
       "corroboration_urls": [],
       "lesson_he": "תקלה מעל שכונת מגורים מחייבת אזור נפילה בטוח וניתוק מנועים.",
       "confidence": "medium",
-      "notes": null
+      "notes": null,
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Amazon MK30 delivery drone hits apartment building in Richardson, Texas",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Amazon MK30 delivery drone hits apartment building in Richardson, Texas)",
+          "match_basis": "company+place+event",
+          "discrepancies_he": "באטלס התאריך חסר (העלאה 2026-02-05) והתיאור חצר מגורים; במאגר 2026-02-04 ופגיעה בבניין דירות. חומרה זהה."
+        }
+      ]
     },
     {
       "id": "fb-amr-rack-collapse-planned-test",
@@ -3162,6 +3752,29 @@
         "איסור חציית מסילה בלי אימות פנוי + יכולת יציאה מובטחת גם בתקלה",
         "אזעקת תקיעה מיידית וצוות פינוי עם זמן תגובה מוגדר",
         "תיאום/התראה למפעיל מסילה כשמכשול על הפסים"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Brightline train destroys Coco delivery robot stalled on tracks in Miami",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Brightline train destroys Coco delivery robot stalled on tracks in Miami)",
+          "match_basis": "company+place+event",
+          "discrepancies_he": "באטלס התאריך חסר (העלאה 2026-01-16, יום אחרי תאריך המאגר) ומסומן לבדיקת מיזוג כפילות. חומרה זהה."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Coco Robotics Delivery Robot Reportedly Became Stuck on Railroad Tracks and Was Struck by Train in Miami",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place: Coco robot stuck on tracks, struck by train, Miami",
+          "discrepancies_he": "Failure-First מסווג כ־Autonomous Vehicle 2026 ומסמן Physical Injury אף שמצוין שאיש לא נפגע; באטלס property_damage, רכבת Brightline, בלי תאריך אירוע."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Delivery robot wanders onto active railroad tracks in Los Angeles; struck and destroyed by freight train; video widely circulated",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "Failure-First ממקם בלוס אנג'לס, רכבת משא, 2026; באטלס האירוע המתועד היחיד של Coco על פסים הוא Brightline במיאמי. ייתכן כפילות עם עיר/סוג רכבת שגויים ב־Failure-First, או אירוע נפרד שאינו באטלס."
+        }
       ]
     },
     {
@@ -3352,7 +3965,30 @@
       "corroboration_urls": [],
       "lesson_he": "שני מערכות אוטונומיות בלי תקשורת ביניהן עדיין מתנגשות.",
       "confidence": "medium",
-      "notes": null
+      "notes": null,
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Waymo robotaxi and Serve delivery robot collide at Los Angeles intersection",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Waymo robotaxi and Serve delivery robot collide at Los Angeles intersection)",
+          "match_basis": "uncertain",
+          "discrepancies_he": "באטלס התאריך חסר (העלאה 2024-12-30), החברה/העיר אינן נקובות והחומרה נזק לרכוש; במאגר 2024-12-27, Waymo+Serve בלוס אנג'לס ושיבוש. ההתאמה על סמך רובוט אוכל במעבר חצייה שנפגע מרכב אוטונומי פונה, לא אומתה."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Waymo robotaxi collides with Serve Robotics sidewalk delivery bot in Los Angeles; first known AV-to-AV collision in public deployment; no injuries",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "באטלס סרטון לילה של רכב אוטונומי פוגע ברובוט משלוחים במעבר חצייה, בלי יצרנים/תאריך מאומתים; Failure-First מזהה Waymo מול Serve בלוס אנג'לס 2024, Near Miss. זיהוי החברות מהאטלס לא אושר."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Waymo Robotaxi Allegedly Collides With Serve Robotics Delivery Bot in Los Angeles",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "רשומת כפילות ב־Failure-First לאותה התנגשות Waymo–Serve (27 בדצמבר 2024, West Hollywood לפי הפרטים), הפעם Property Damage במקום Near Miss; באטלס בלי תאריך/זיהוי מאומת."
+        }
+      ]
     },
     {
       "id": "ig-delivery-robot-sedan-contact-curb",
@@ -3871,7 +4507,23 @@
       "corroboration_urls": [],
       "lesson_he": "רובוטי שירות בבנייני ציבור חייבים זיהוי מדרגות וגידור אזורים אסורים; 'התאבדות רובוט' היא כותרת, לא הסבר.",
       "confidence": "medium",
-      "notes": "Cause unknown; do not repeat 'suicide' as fact."
+      "notes": "Cause unknown; do not repeat 'suicide' as fact.",
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Gumi City's document-delivery robot falls down council building stairs",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Gumi City's document-delivery robot falls down council building stairs)",
+          "match_basis": "place+event",
+          "discrepancies_he": "באטלס התאריך חסר; במאגר 2024-06-20. חומרה זהה (נזק לרכוש)."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Patrol robot found at bottom of staircase after circling erratically; framed in media as \"robot suicide\"",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "place/mechanism: Gumi City Hall patrol robot found at bottom of staircase, South Korea",
+          "discrepancies_he": "תואם; האטלס מייחס Bear Robotics, property_damage, בלי תאריך, ומזהיר לא לחזור על 'התאבדות' כעובדה; Failure-First 2024, Near Miss."
+        }
+      ]
     },
     {
       "id": "shanghai-museum-arm-drops-robot",
@@ -4016,6 +4668,22 @@
         "הגבלת כוח/מהירות מאומתת במדידה לפני עבודה לצד אדם",
         "עצירת חירום מאושרת ונגישה כתנאי להדגמות",
         "מערכת דיווח כמעט-תאונות מוגנת ובלתי תלויה בהנהלת המוצר"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Lawsuit alleges Figure AI humanoid punched refrigerator beside a worker",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Lawsuit alleges Figure AI humanoid punched refrigerator beside a worker)",
+          "match_basis": "company+event",
+          "discrepancies_he": "באטלס התאריך חסר והחומרה נזק לרכוש (שקע במקרר, טענה שנויה במחלוקת בלי צילום ישיר); במאגר 2025-11-21 וכמעט-תאונה."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Whistleblower lawsuit: forces >2× skull-fracture threshold, safety roadmap gutted at investor close, safety chief fired",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "ייתכן אותה תביעת Figure AI (Grundel) כמו רשומת שקע המקרר באטלס, אך Failure-First מתאר דפוס/תביעה (כוחות, מפת בטיחות, פיטורי מנהל בטיחות) ומסמן Fatality בלי הרוג מתואר; האטלס מתעד טענת שקע בדלת מקרר, property_damage, בלי תאריך. לא אושר שמדובר באותו אירוע פיזי."
+        }
       ]
     },
     {
@@ -4222,7 +4890,7 @@
       "verification": "reported",
       "environment": "public_space",
       "country": "United States",
-      "incident_date": "2017-07-19",
+      "incident_date": "2017-07-17",
       "upload_date": null,
       "sources": [
         {
@@ -4259,128 +4927,15 @@
       "corroboration_urls": [],
       "lesson_he": "גופי מים וקצוות מוגבהים חייבים להיות אזורים אסורים במפת סיור של רובוט אבטחה.",
       "confidence": "medium",
-      "notes": "merged duplicate record: FB sources are animated retellings, not original footage."
-    },
-    {
-      "id": "ocado-andover-fire-2019",
-      "title_he": "שריפת מחסן אוקאדו באנדובר מרובוט שעלה באש (2019)",
-      "summary_he": "תקלה חשמלית ביחידת טעינת סוללה גרמה לרובוט במחסן האוטומטי של אוקאדו באנדובר לעלות באש בפברואר 2019, והמבנה נשרף ונדרש לבנייה מחדש. לא דווח על נפגעים במקורות שנבדקו.",
-      "robot_type": "amr_agv",
-      "robot_model": null,
-      "manufacturer": "Ocado",
-      "failure_modes": [
-        "power_battery_failure"
-      ],
-      "severity": "property_damage",
-      "authenticity": "compilation_mixed",
-      "verification": "confirmed",
-      "environment": "warehouse",
-      "country": "United Kingdom",
-      "incident_date": "2019-02-05",
-      "upload_date": null,
-      "sources": [
+      "notes": "merged duplicate record: FB sources are animated retellings, not original footage. | Cross-ref: catalogues date fountain incident 2017-07-17 (atlas had 19th).",
+      "official_refs": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=VL61QPBwEXM",
-          "publisher": null,
-          "title": "The British Robot Warehouse Amazon Can't Ignore"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=uKVXroj00nw",
-          "publisher": null,
-          "title": "London Built a Warehouse With No Shelves. Just 2,000 Robots."
+          "database": "Robo Incidents",
+          "title": "Knightscope K5 security robot falls into fountain at Washington Harbour",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Knightscope K5 security robot falls into fountain at Washington Harbour)",
+          "match_basis": "company+model+event",
+          "discrepancies_he": "חומרה זהה; תאריך: 2017-07-17 במאגר מול 2017-07-19 באטלס (אחד ממקורות האטלס עצמו נושא 17 ביולי)."
         }
-      ],
-      "corroboration_urls": [
-        "https://www.thegrocer.co.uk/news/ocado-robot-collision-causes-fire-at-erith-cfc/658089.article",
-        "https://www.supermarketnews.com/grocery-technology/robot-collision-triggers-fire-at-u-k-ocado-facility",
-        "https://www.retail-insight-network.com/analyst-comment/robot-issues-cause-fire-outbreak/"
-      ],
-      "lesson_he": "רשת רובוטים צפופה על סוללות ליתיום מחייבת תאי אש, גילוי מוקדם ובידוד טעינה כחלק מתכנון המחסן.",
-      "confidence": "high",
-      "notes": "Narrated documentary videos covering both Ocado fires; not raw incident footage. Grid robots designed in-house by Ocado per sources.",
-      "investigation": {
-        "exists": true,
-        "bodies": [
-          "Hampshire Fire and Rescue Service",
-          "Ocado",
-          "FM Global (insurers)"
-        ],
-        "status": "official_report",
-        "findings_he": "תקלה חשמלית ביחידת טעינה מדור ראשון הציתה מכסה פלסטיק של רובוט; האש בערה 4 ימים והמבנה אבד. דוח זמני של מפקד הכבאות: גילוי אוטומטי לא עבד כמתוכנן, הצוות ניסה לכבות בעצמו, עברו 60 דקות עד קריאת 999, והמתזים כובו ל-5 דקות — גורם משמעותי. Ocado הוסיפה גלאי עשן מקומיים, הסירה מכסים ותכננה חיישני חום.",
-        "root_causes_he": [
-          "תקלת טעינה + חומר דליק על הרובוט בתוך גריד צפוף",
-          "כשל גילוי אוטומטי ועיכוב אנושי בקריאה לכבאות",
-          "כיבוי מתזים ידני ל-5 דקות",
-          "מבנה שתוכנן למכונות, קשה לגישת כבאים לגובה"
-        ],
-        "citations": [
-          {
-            "title": "Fire destroys Ocado robotic warehouse in Andover",
-            "url": "https://roboincidents.com/incidents/2019-02-05-ocado-andover-robotic-warehouse-fire/",
-            "publisher": "Robo Incidents",
-            "type": "media"
-          },
-          {
-            "title": "Ocado warehouse fire: the questions that need answers",
-            "url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/",
-            "publisher": "IFSEC Global",
-            "type": "media"
-          },
-          {
-            "title": "Electrical Fault in Battery Caused Huge Blaze at Ocado",
-            "url": "https://www.insurancejournal.com/news/international/2019/04/29/524970.htm",
-            "publisher": "Insurance Journal/Reuters",
-            "type": "media"
-          }
-        ]
-      },
-      "hfe_aspects": [
-        {
-          "aspect": "human_error_slip_lapse_mistake",
-          "basis": "cited",
-          "evidence_he": "דוח הכבאות קבע ש'כשל מערכת וגורמי אנוש' שניהם מרכזיים: ניסיון כיבוי עצמי, עיכוב שעה בקריאה, כיבוי מתזים.",
-          "citation_url": "https://roboincidents.com/incidents/2019-02-05-ocado-andover-robotic-warehouse-fire/"
-        },
-        {
-          "aspect": "feedback_alarms",
-          "basis": "cited",
-          "evidence_he": "מערכת גילוי שאיפת־אוויר לא גילתה כמתוכנן; מהנדס הבחין באש כ-34 דקות אחרי ההצתה המשוערת.",
-          "citation_url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/"
-        },
-        {
-          "aspect": "procedure_training",
-          "basis": "analyzed",
-          "evidence_he": "ההחלטה לכבות מתזים ולנסות לטפל לבד מעידה על נוהל/הדרכת חירום שלא הטמיע 'קריאה מיידית ואי־התערבות במערכת כיבוי'.",
-          "citation_url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/"
-        },
-        {
-          "aspect": "shared_workspace_design",
-          "basis": "cited",
-          "evidence_he": "הבניין לא תוכנן לעבודה אנושית ליד הגריד; כבאים נאלצו לחתוך חורים בגג — תכנון למכונות בלי תכנון להתערבות אנושית בחירום.",
-          "citation_url": "https://roboincidents.com/incidents/2019-02-05-ocado-andover-robotic-warehouse-fire/"
-        }
-      ],
-      "standards": [
-        {
-          "name": "UK Regulatory Reform (Fire Safety) Order 2005",
-          "relevance_he": "חובות בטיחות אש במבנה תעסוקתי"
-        },
-        {
-          "name": "BS EN 12845 / NFPA 13",
-          "relevance_he": "תכנון מתזים, כולל אחסון צפוף/ASRS"
-        },
-        {
-          "name": "FM Global Property Loss Prevention Data Sheets",
-          "relevance_he": "הגנת מחסנים אוטומטיים"
-        }
-      ],
-      "controls_recommended_he": [
-        "גילוי עשן/חום בתוך הגריד עצמו, לא רק בתקרה",
-        "איסור/אינטרלוק על כיבוי מתזים ידני ללא אישור כבאות",
-        "קריאת חירום אוטומטית עם גילוי, בלי שיקול דעת מקומי",
-        "נתיבי גישת כבאים ותרגילי חירום למבנה רובוטי"
       ]
     },
     {
@@ -4484,6 +5039,15 @@
         "פרסום תחקיר סיבתי ותיקוני תוכנה לאחר התנגשות רב־רובוטית",
         "הגדלת מרווחי הפרדה/האטה אוטומטית בצפיפות גבוהה",
         "גילוי התנגשות ועצירת אזור מיידית עם בידוד סוללות"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Three robots collide and start fire at Ocado warehouse in Erith, London",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Three robots collide and start fire at Ocado warehouse in Erith, London)",
+          "match_basis": "company+place+date",
+          "discrepancies_he": "אין פער מהותי: תאריך וחומרה (נזק לרכוש) זהים."
+        }
       ]
     },
     {
@@ -4594,7 +5158,16 @@
       "corroboration_urls": [],
       "lesson_he": "יציאה לכביש מול רכב פונה היא נקודת הסיכון המרכזית.",
       "confidence": "medium",
-      "notes": null
+      "notes": null,
+      "official_refs": [
+        {
+          "database": "State/local personal-delivery-device (PDD) reporting — DC DDOT + Washington state framework",
+          "title": "DDOT PDD permit regime (Serve/Coco/Robot.com permitted; incident reporting required, data not public)",
+          "url": "https://ddot.dc.gov/page/personaldeliverydevices",
+          "match_basis": "jurisdiction/thematic only",
+          "discrepancies_he": "האירוע בוושינגטון DC אמור היה להיות מדווח ל-DDOT אם המפעיל מורשה, אך אין רשומה ציבורית לאמת מולה."
+        }
+      ]
     },
     {
       "id": "china-robot-olympics-sprinter-fire-compilation-2026",
@@ -4733,6 +5306,22 @@
         "אזור הופעה מסומן ומרחק מינימלי משולחנות, נעול בתוכנה",
         "מתג עצירה בולט אחד + הדרכת כל משמרת ותרגול",
         "מצבי תנועה מוגבלי־משרעת כשחיישנים מזהים קרבה לאנשים"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Dancing humanoid robot knocks tableware off table at Cupertino Haidilao",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Dancing humanoid robot knocks tableware off table at Cupertino Haidilao)",
+          "match_basis": "company+place+event",
+          "discrepancies_he": "באטלס מרץ 2026 ונזק לרכוש, מיקום לסירוגין קופרטינו/סן חוזה; במאגר 2026 בלבד ושיבוש. באטלס יש גם רשומה נפרדת cupertino-service-robot-uncontrolled-dance שייתכן שהיא כפילות/אירוע סמוך."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Dancing robot smashes plates at Haidilao hotpot, Cupertino CA; staff physically restrain; restaurant disputes \"malfunction\" framing",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "place/company: Haidilao Cupertino dancing robot smashed plates, staff restrained",
+          "discrepancies_he": "תואם; האטלס 2026-03, property_damage, מיקום צוין לסירוגין קופרטינו/סן חוזה וסיבה שנויה במחלוקת; Failure-First מייחס AgiBot X2, האטלס אינו מאמת דגם ברשומה זו."
+        }
       ]
     },
     {
@@ -4881,6 +5470,22 @@
         "מיפוי תחנות/זכוכית כמכשול קשיח עם אזור הרחקה",
         "בדיקת תפיסת זכוכית בתנאי שמש/לילה לפני חידוש פיילוט",
         "פרסום סיבת שורש כתנאי היתר"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Serve Robotics delivery robot shatters CTA bus shelter glass in Chicago",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Serve Robotics delivery robot shatters CTA bus shelter glass in Chicago)",
+          "match_basis": "place+date+event",
+          "discrepancies_he": "תאריך וחומרה זהים; באטלס היצרן לא נקוב (Serve במאגר)."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Two robots crash into bus shelters in Chicago on consecutive nights; one shelter damaged; pedestrians present; Coco removes robots pending investigation",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "Failure-First: שני רובוטי Coco, שני לילות רצופים, בלי שנה. באטלס: רובוט משלוחים אחד ירוק־לבן ניפץ זכוכית תחנה בשיקגו ב־2026-03-22, היצרן לא נקוב בראיות, ומצוינת חפיפה אפשרית עם דיווחי תחנות נוספים. ייתכן אותו אשכול, לא אושר."
+        }
       ]
     },
     {
@@ -5357,6 +5962,22 @@
         "מיפוי כבלי שירות וסריקת נתיב טיפוס לפני כל מסירה",
         "ביטול מסירה כשמכשול דק בתוך מעטפת הטיפוס",
         "נחיתת חירום מבוקרת הרחק מגגות/קווי חשמל"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Amazon MK30 drone hits cable, falls on Huntington Woods garage",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Amazon MK30 drone hits cable, falls on Huntington Woods garage)",
+          "match_basis": "company+model+place+date",
+          "discrepancies_he": "אין פער מהותי: תאריך וחומרה (נזק לרכוש) זהים."
+        },
+        {
+          "database": "FAA / NTSB aviation accident & incident data (CAROL)",
+          "title": "FAA investigating / NTSB gathering information, Nov 20 2026 MK30 cable strike (media-reported; no public NTSB report found in search)",
+          "url": "https://incidentdatabase.ai/reports/8404/",
+          "match_basis": "same event, date, model, place",
+          "discrepancies_he": "באטלס real_verified; רשמית טרם פורסם דוח NTSB/FAA ציבורי שנמצא בחיפוש — האימות נשען על דיווחי רשויות מקומיות ותקשורת."
+        }
       ]
     },
     {
@@ -5541,160 +6162,15 @@
         "אזור בדיקה מגודר/מסומן במרחק מעטפת תנועה מלאה בעת הפעלה ראשונה",
         "רצועות אבטחה שמותאמות לבקר (חיישן מתח/מצב 'קשור' בתוכנה) או מסגרת שאינה מפריעה לאיזון",
         "עצירת חירום אלחוטית בידי צופה שני מחוץ למעטפת"
-      ]
-    },
-    {
-      "id": "urumqi-humanoid-kicks-boy-2026",
-      "title_he": "רובוט מופע בועט בילד באורומצ'י",
-      "summary_he": "הומנואיד עם פאה כחולה ביצע ריקוד/אמנויות לחימה על מזרן בפארק שעשועים ובעט בילד שעמד בקצה אזור ההופעה; הילד נסוג ולא נראתה פציעה בסרטון.",
-      "robot_type": "humanoid",
-      "robot_model": null,
-      "manufacturer": null,
-      "failure_modes": [
-        "crowd_proximity_failure",
-        "motion_planning_failure",
-        "supervision_failure"
       ],
-      "severity": "near_miss",
-      "authenticity": "real_verified",
-      "verification": "reported",
-      "environment": "public_space",
-      "country": "China",
-      "incident_date": null,
-      "upload_date": "2026-06-04",
-      "sources": [
+      "official_refs": [
         {
-          "platform": "facebook",
-          "url": "https://www.facebook.com/reel/991154140216839/",
-          "publisher": "USA Daily",
-          "title": "Humanoid robot kicks child Urumqi"
-        },
-        {
-          "platform": "facebook",
-          "url": "https://www.facebook.com/reel/1015013161036034/",
-          "publisher": "Fossbytes",
-          "title": "Robot dance martial arts kicks child China"
-        },
-        {
-          "platform": "facebook",
-          "url": "https://www.facebook.com/reel/1237795251611460/",
-          "publisher": "Tawanda Denise",
-          "title": "Urumqi robot performance NBC News"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/o9WHOC-S6mQ",
-          "publisher": "unknown",
-          "title": "unknown"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/sPkQQEbCB6E",
-          "publisher": null,
-          "title": null
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Robot flails arms violently during factory test, nearly strikes two workers; viral video",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "באטלס Unitree H1 תלוי ממנוף משתולל ליד שני מטפלים בסדנה; Failure-First: מבחן מפעל, כמעט פגע בשני עובדים, 2025. ככל הנראה אותו סרטון ויראלי, אך האטלס בלי תאריך ומדגיש תלייה/סדנה."
         }
-      ],
-      "corroboration_urls": [
-        "https://m.thepaper.cn/newsDetail_forward_33307683",
-        "https://www.scmp.com/video/china/3356525/humanoid-robot-kicks-child-during-performance-chinas-western-xinjiang-region"
-      ],
-      "lesson_he": "טווח הבעיטה חייב להיות מחוץ להישג הקהל, במיוחד ילדים; מזרן בלי מחסום אינו אזור בטיחות.",
-      "confidence": "high",
-      "notes": "Model/manufacturer and injury outcome not in FB evidence. | merged duplicate record: זיהוי הדגם כ-G1 מבוסס על דיווחים; חומרת הפגיעה המדויקת לא אומתה.",
-      "investigation": {
-        "exists": true,
-        "bodies": [
-          "משטרת אורומצ'י (דיווח משפחה)",
-          "הנהלת גן החיות הבוטני/פארק השעשועים אורומצ'י"
-        ],
-        "status": "media_only",
-        "findings_he": "1.6.2026: רובוט במופע אמנויות לחימה בעט בבטנו של ילד שעמד קרוב; פציעה קלה, ההורה אמר שהוא בסדר ודווח למשטרה. הפארק השעה את המופעים ופרסם סרטון התנצלות עם שלט על הרובוט. לא נמצא ממצא סיבה רשמי; דגם G1 לא אושר בידי החברה או הפארק. מקור סיני אחד ציין שלא היה מחסום/קו הפרדה בין הרובוט לקהל.",
-        "root_causes_he": [
-          "הפעלת רוטינת בעיטות מהירות בתוך טווח הגעה של ילדים ללא מחסום",
-          "פיקוח/עצירה שלא מנעו את המגע (לפי ניתוח אחד: מפעיל מרוחק יכול היה לעצור בלחיצה ולא עשה זאת)"
-        ],
-        "citations": [
-          {
-            "title": "Humanoid robot incidents: what has gone wrong so far",
-            "url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/",
-            "publisher": "Physical AI Handbook",
-            "type": "academic"
-          },
-          {
-            "title": "AIID Incident 1536 risk classification",
-            "url": "https://airisk.mit.edu/ai-incidents/1536-humanoid-robot-identified-as-likely-unitree-g1",
-            "publisher": "MIT AI Risk Repository",
-            "type": "academic"
-          },
-          {
-            "title": "Maybe the Worst Humanoid Accident Ever: A Safety Case Study",
-            "url": "https://www.linkedin.com/posts/jens-peder-kristensen-0116b2_maybe-the-worst-humanoid-accident-ever-a-activity-7468042444895412224-3Fvx",
-            "publisher": "Jens Peder Kristensen (LinkedIn)",
-            "type": "media"
-          }
-        ]
-      },
-      "hfe_aspects": [
-        {
-          "aspect": "reach_envelope_proxemics",
-          "basis": "cited",
-          "evidence_he": "ילדים עמדו קרוב, בתוך טווח הבעיטה; נטען שלא היה מחסום או קו הפרדה",
-          "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
-        },
-        {
-          "aspect": "vulnerable_users_children_elderly",
-          "basis": "cited",
-          "evidence_he": "הנפגע ילד; האירוע ביום הילד במופע משפחתי",
-          "citation_url": "https://airisk.mit.edu/ai-incidents/1536-humanoid-robot-identified-as-likely-unitree-g1"
-        },
-        {
-          "aspect": "supervision_span_of_control",
-          "basis": "cited",
-          "evidence_he": "ניתוח מקרה טוען שהרובוט היה בשליטה מרחוק, הרוטינה הופעלה במכוון, והמפעיל לא עצר אף שיכול היה בלחיצה אחת",
-          "citation_url": "https://www.linkedin.com/posts/jens-peder-kristensen-0116b2_maybe-the-worst-humanoid-accident-ever-a-activity-7468042444895412224-3Fvx"
-        },
-        {
-          "aspect": "speed_force_limits",
-          "basis": "cited",
-          "evidence_he": "סיווג הסיכון של MIT מדגיש רובוט חזק במרחב צפוף ללא מחסומים",
-          "citation_url": "https://airisk.mit.edu/ai-incidents/1536-humanoid-robot-identified-as-likely-unitree-g1"
-        },
-        {
-          "aspect": "mental_model_mode_confusion",
-          "basis": "analyzed",
-          "evidence_he": "הקהל והמשפחה לא יכלו לדעת אם הרובוט אוטונומי, מתוסרט או מופעל מרחוק — מצב הבקרה לא הובהר גם בדיעבד",
-          "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
-        },
-        {
-          "aspect": "organizational_regulatory",
-          "basis": "cited",
-          "evidence_he": "אין ממצא סיבה רשמי באף אחד מתשעת האירועים ברשומה; ההסברים מגיעים מהמפעילים",
-          "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
-        }
-      ],
-      "standards": [
-        {
-          "name": "ISO 12100",
-          "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
-        },
-        {
-          "name": "ISO 13482:2014",
-          "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
-        },
-        {
-          "name": "ISO 25785-1 (טיוטה)",
-          "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
-        },
-        {
-          "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
-          "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
-        }
-      ],
-      "controls_recommended_he": [
-        "מחסום פיזי במרחק טווח-הגעה מרבי + מרווח נפילה, לא קו על הרצפה",
-        "איסור רוטינות בעיטה/אמנויות לחימה ליד קהל, ובפרט ילדים בשורה ראשונה",
-        "מפעיל ייעודי עם עצירת חירום ביד וקו ראייה מלא, ותרגול עצירה",
-        "הגבלת מהירות/כוח במצב מופע ציבורי (speed and separation monitoring)"
       ]
     },
     {
@@ -6002,6 +6478,22 @@
         "בדיקות עם משתמשי קלנועית/כיסא גלגלים/מקל לבן לפני פריסה ושדרוג",
         "ויתור מוקדם עם יציאה מהנתיב, לא עצירה בנתיב",
         "איתות כוונה קולי/חזותי ומועצת נגישות קבועה"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Serve delivery robot blocks mobility scooter user in West Hollywood",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Serve delivery robot blocks mobility scooter user in West Hollywood)",
+          "match_basis": "company+event+place",
+          "discrepancies_he": "באטלס התאריך חסר (העלאה 2025-09-18) והמיקום לוס אנג'לס; במאגר 2025-09-12 ומערב הוליווד. חומרה זהה (כמעט-תאונה), באטלס גם מגע/התנגשות בקלנועית."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Robot repeatedly blocks and then collides with Mark Chaney (cerebral palsy, mobility scooter) on West Hollywood sidewalk; scooter damaged; video reaches 20M+ views; accessibility design gap widely cited",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place: Serve Robotics, West Hollywood/Los Angeles, mobility scooter collision",
+          "discrepancies_he": "Failure-First נוקב בשם Mark Chaney, נזק לקלנועית ו־20M+ צפיות, בלי שנה, severity=Operational Failure; באטלס אין שם/תאריך, severity=near_miss, ומצוין שפגיעה גופנית לא אומתה."
+        }
       ]
     },
     {
@@ -7336,7 +7828,16 @@
       "corroboration_urls": [],
       "lesson_he": "מגע פיזי לא מתוכנן עם קהל הוא אירוע בטיחות גם ללא פציעה; נדרשת עצירה חיצונית מהירה.",
       "confidence": "medium",
-      "notes": "דווח על 23 באפריל; הסיבה שנויה במחלוקת בין האוניברסיטה לספק."
+      "notes": "דווח על 23 באפריל; הסיבה שנויה במחלוקת בין האוניברסיטה לספק.",
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Humanoid grabs/hugs female student at Xi'an Eurasia University sports event; company blames signal interference from concurrent drones",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "place/mechanism: Xi'an Eurasia University humanoid hugged student, drone-signal blame",
+          "discrepancies_he": "תואם; האטלס מציין דיווח ב־23 באפריל (בלי שנה ב־incident_date) ומחלוקת אוניברסיטה/ספק; Failure-First 2026, Near Miss."
+        }
+      ]
     },
     {
       "id": "proppy-kungfu-kick-norway-home",
@@ -7861,6 +8362,15 @@
         "איתות נוכחות/כוונה קולי וחזותי בעצירה ליד אדם, ושמירת מרחק אישי מינימלי",
         "מלווה אנושי נראה בהפעלה ציבורית וזיהוי מפעיל",
         "איסור 'המתנה מאחורי אדם' — עצירה בצד או נסיגה"
+      ],
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Unitree G1 Robot Startles and Hospitalizes 70-Year-Old Woman at Night in Macau Residential Area",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place/person: Unitree G1 startled 70-year-old woman in Macau, hospital/police",
+          "discrepancies_he": "תואם; האטלס: 2026-03-05, בלי מגע פיזי, שוחררה לאחר בדיקת זהירות, severity=near_miss; Failure-First בלי תווית חומרה ומדגיש אשפוז/מעצר מפעיל."
+        }
       ]
     },
     {
@@ -8368,7 +8878,16 @@
       "corroboration_urls": [],
       "lesson_he": "נחיתת חירום על כביש פעיל מסכנת נהגים גם בלי פגיעה ישירה.",
       "confidence": "medium",
-      "notes": null
+      "notes": null,
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Zipline delivery drone parachutes onto Highway 6 near Houston",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Zipline delivery drone parachutes onto Highway 6 near Houston)",
+          "match_basis": "company+place+event+upload_date",
+          "discrepancies_he": "באטלס incident_date חסר אך upload_date הוא 2026-09-04, כתאריך במאגר; האטלס ממקם ב-Cypress והמאגר ב-Highway 6 ליד יוסטון. חומרה זהה (שיבוש)."
+        }
+      ]
     },
     {
       "id": "fb-ai-robot-waiter-spills-drinks",
@@ -8853,7 +9372,16 @@
       "corroboration_urls": [],
       "lesson_he": "כשל צי (fleet) אחד יכול לחסום מדרכה שלמה; נדרש פיזור אוטומטי ומגבלת צפיפות לאזור.",
       "confidence": "medium",
-      "notes": "תאריך מדויק לא אומת."
+      "notes": "תאריך מדויק לא אומת.",
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "About a dozen Coco delivery robots block Lincoln Park sidewalk in Chicago",
+          "url": "https://roboincidents.com/incidents/ (list page; record: About a dozen Coco delivery robots block Lincoln Park sidewalk in Chicago)",
+          "match_basis": "company+place+event",
+          "discrepancies_he": "באטלס התאריך חסר ולא אומת; במאגר 2026-08-31. חומרה זהה (שיבוש)."
+        }
+      ]
     },
     {
       "id": "serve-robot-fire-truck-los-angeles",
@@ -8885,7 +9413,16 @@
       "corroboration_urls": [],
       "lesson_he": "זיהוי רכב חירום ופינוי מיידי של מעבר חצייה הם דרישת בטיחות בסיסית.",
       "confidence": "high",
-      "notes": ""
+      "notes": "",
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Serve Robotics delivery robot blocks LAFD fire truck in Hollywood crosswalk",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Serve Robotics delivery robot blocks LAFD fire truck in Hollywood crosswalk)",
+          "match_basis": "company+place+event",
+          "discrepancies_he": "באטלס התאריך חסר; במאגר ספטמבר 2025. חומרה זהה (שיבוש)."
+        }
+      ]
     },
     {
       "id": "serve-robot-crosswalk-button-los-angeles",
@@ -9166,7 +9703,16 @@
       "corroboration_urls": [],
       "lesson_he": "גבולות שיפוע ולחות חייבים להיאכף בתוכנה, לא רק במפרט.",
       "confidence": "medium",
-      "notes": "מבחן שטח."
+      "notes": "מבחן שטח.",
+      "official_refs": [
+        {
+          "database": "CPSC Recalls",
+          "title": "Husqvarna Automower 435X/535 AWD recall 22-727 — battery overheating/fire",
+          "url": "https://www.cpsc.gov/Recalls/2022/Husqvarna-Recalls-All-Wheel-Drive-Robotic-Lawnmowers-Due-to-Fire-Hazard-Recall-Alert",
+          "match_basis": "same product family, different failure (fire vs slope traction loss)",
+          "discrepancies_he": "האטלס מתעד היתקעות/אובדן אחיזה; הריקול הרשמי הוא סיכון שריפת סוללה — כשל חמור יותר שלא מופיע בוידאו באטלס."
+        }
+      ]
     },
     {
       "id": "yt-yarbo-mower-stump-track",
@@ -9506,7 +10052,16 @@
       "corroboration_urls": [],
       "lesson_he": "אוטומציית שירות בלי חריגים אנושיים יוצרת עומס צוות.",
       "confidence": "medium",
-      "notes": "סיכום, לא אירוע יחיד."
+      "notes": "סיכום, לא אירוע יחיד.",
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Robots in Japanese Hotel Annoyed Guests and Failed to Handle Simple Tasks",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "place/mechanism: Japanese hotel robots annoyed guests/failed tasks",
+          "discrepancies_he": "תואם כסיכום Henn na Hotel; האטלס בלי תאריך, disruption, סיכום לא אירוע יחיד; Failure-First 2016 בלי תווית חומרה."
+        }
+      ]
     },
     {
       "id": "promobot-escape-perm-2016",
@@ -9861,6 +10416,22 @@
         "גילוי מפורש של טלופרציה בהדגמות ציבוריות",
         "נוהל ניתוק: עצירה מבוקרת/התיישבות לפני הסרת קסדה, עם אינטרלוק תוכנה",
         "מרחק קהל מטווח נפילה גם במשימות 'אירוח'"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Tesla Optimus humanoid falls backward during public demo in Miami",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Tesla Optimus humanoid falls backward during public demo in Miami)",
+          "match_basis": "company+model+place+event",
+          "discrepancies_he": "באטלס התאריך חסר (העלאה 2025-12-07) והחומרה no_harm; במאגר 2025-12-06 ושיבוש."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Robot falls backward during Miami \"Autonomy Visualized\" event while handing out water bottles; hands shoot up before fall; teleoperation vs autonomous origin disputed; viral video",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place: Tesla Optimus fall at Miami water-bottle demo",
+          "discrepancies_he": "תואם מיאמי/בקבוקים; האטלס מתאר קריסה קדימה על שולחן, בלי תאריך, no_harm; Failure-First 2025, נפילה אחורה, Operational Failure."
+        }
       ]
     },
     {
@@ -9993,6 +10564,15 @@
         "חיווי מצב חיצוני (אור/קול) לירידה בטוחה מול תקלה",
         "מרחק מנחה מטווח נפילה מלא",
         "פרסום לוג אירוע קצר אחרי כשל בהדגמה"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Qualcomm-powered NEURA 4NE-1 humanoid collapses on stage at Computex 2026",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Qualcomm-powered NEURA 4NE-1 humanoid collapses on stage at Computex 2026)",
+          "match_basis": "company+model+event",
+          "discrepancies_he": "באטלס התאריך חסר, החומרה no_harm וההערות חלוקות על תאריך מדויק (סוף יולי/6 באוגוסט בהעלאות); במאגר יוני 2026 ושיבוש."
+        }
       ]
     },
     {
@@ -10152,6 +10732,15 @@
         "המשך הפרדה פיזית בפריסה עד נתוני נפילה-ליד-אדם",
         "פרסום שיעורי כשל עם מכנה חשיפה, לא רק אחוז הצלחת הדגמה",
         "מצב כשל בטוח: הקפאת זרוע/התיישבות מבוקרת במקום קריסה"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Agility Robotics' Digit humanoid collapses during ProMat demo in Chicago",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Agility Robotics' Digit humanoid collapses during ProMat demo in Chicago)",
+          "match_basis": "company+model+event",
+          "discrepancies_he": "באטלס התאריך חסר והחומרה no_harm (מקור אחד מציין כנראה ProMat 2023); במאגר מרץ 2023 ושיבוש."
+        }
       ]
     },
     {
@@ -13532,7 +14121,23 @@
       "corroboration_urls": [],
       "lesson_he": "מעברי גובה וקצה במה הם נקודת כשל קלאסית לרובוטים דו־רגליים ומחייבים תכנון מסלול ייעודי.",
       "confidence": "medium",
-      "notes": ""
+      "notes": "",
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Boston Dynamics Atlas humanoid trips and falls off stage at end of demo",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Boston Dynamics Atlas humanoid trips and falls off stage at end of demo)",
+          "match_basis": "company+model+year",
+          "discrepancies_he": "שנה זהה; חומרה: שיבוש במאגר מול no_harm באטלס."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Atlas Robot Fell off Stage at Conference",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/date: Boston Dynamics Atlas fell off stage, 2017",
+          "discrepancies_he": "תואם; האטלס מוסיף ירידה מהבמה בכנס מדענים/טכנולוגים צעירים, no_harm; ב־Failure-First אין תווית חומרה."
+        }
+      ]
     },
     {
       "id": "whrg-2025-standing-high-jump",
@@ -13730,6 +14335,15 @@
         "חזרה מלאה בתנאי במה זהים (תאורה, רצפה) לפני קהל",
         "רצועת אבטחה/מסגרת תמיכה בהשקות ראשונות",
         "גילוי מצב בקרה (אוטונומי/טלופרציה) בהדגמות"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Russian humanoid robot AIdol falls on stage at its Moscow debut",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Russian humanoid robot AIdol falls on stage at its Moscow debut)",
+          "match_basis": "company+place+date",
+          "discrepancies_he": "תאריך זהה; חומרה: שיבוש במאגר מול no_harm באטלס."
+        }
       ]
     },
     {
@@ -13896,6 +14510,22 @@
         "מסגרת/רצועת אבטחה בהדגמות ראשונות בקניון",
         "תכנית חילוץ לרובוט שנפל בלי נשיאה ידנית ליד קהל",
         "גילוי מצב בקרה בהדגמות"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Xpeng's Iron humanoid robot falls during first public demo in Shenzhen",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Xpeng's Iron humanoid robot falls during first public demo in Shenzhen)",
+          "match_basis": "company+model+place+date",
+          "discrepancies_he": "תאריך זהה; חומרה: שיבוש במאגר מול no_harm באטלס."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Xpeng IRON Humanoid Robot Falls Face-First During Public Debut at Shenzhen Mall",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place/date: Xpeng IRON fell at Shenzhen mall debut, 2026-01-31",
+          "discrepancies_he": "תואם במדויק בתאריך/מקום; האטלס no_harm, ב־Failure-First אין תווית חומרה."
+        }
       ]
     },
     {
@@ -14624,7 +15254,16 @@
       "corroboration_urls": [],
       "lesson_he": "אזהרות ריקול ויראליות דורשות בדיקת מקור רשמי לפני פעולה.",
       "confidence": "low",
-      "notes": "Sensational PSA; recall claim not corroborated in evidence."
+      "notes": "Sensational PSA; recall claim not corroborated in evidence.",
+      "official_refs": [
+        {
+          "database": "CPSC Recalls",
+          "title": "Wybotics Osprey 700 Max/S1 robotic pool vacuum recall 26-372; Aiper Seagull Pro recall 25-187",
+          "url": "https://www.cpsc.gov/Recalls/2026/Wybotics-Recalls-Robotic-Pool-Vacuums-Due-to-Burn-and-Fire-Hazards",
+          "match_basis": "thematic recall category",
+          "discrepancies_he": "ה-PSA באטלס לא מזוהה עם ריקול ספציפי; ריקולים רשמיים של שואבי בריכה רובוטיים (קטגוריה חסרה באטלס) תיעדו שריפות ונזקי רכוש."
+        }
+      ]
     },
     {
       "id": "fb-korea-serving-robot-child-collision-lawsuit",
@@ -14724,6 +15363,15 @@
         "מזון חם רק במכל סגור במדף תחתון עם מגן שפיכה",
         "האטה/עצירה ליד ילדים ופינות עיוורות, איתות קולי",
         "נתיבי רובוט מסומנים נפרדים מתנועת לקוחות"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Serving robot carrying hot soup collides with child in Pocheon restaurant",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Serving robot carrying hot soup collides with child in Pocheon restaurant)",
+          "match_basis": "uncertain",
+          "discrepancies_he": "באטלס התאריך חסר (העלאה 2026-11-28), החומרה unknown והמרק החם/פוצ'ון אינם מוזכרים; במאגר פציעה קשה ב-2026-11-14. ייתכן שזה אותו אירוע JTBC/תביעה, לא אומת."
+        }
       ]
     },
     {
@@ -15575,6 +16223,15 @@
         "מרחק מחסום = טווח הגעה + צעד זינוק אחד לפחות",
         "איסור הושטת ידיים/מגע קהל במהלך רוטינה נעה",
         "מטפל עם עצירה מרחוק, לא משיכה פיזית של רובוט 47 ק\"ג"
+      ],
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Robot lunges toward crowd at Tianjin Winter Gala Festival; Unitree calls it \"accident\" from software setting or sensor malfunction",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "באטלס קטע אוסף של Unitree H1 מזנק לעבר קהל בפסטיבל פנסים בסין, בלי מקום/תאריך מאומתים; Failure-First ממקם ב־Tianjin Winter Gala 2025 ומייחס ל־Unitree הסבר תוכנה/חיישן. ייתכן אותו קטע, לא אושר."
+        }
       ]
     },
     {
@@ -15692,6 +16349,15 @@
         "גידור קשיח במרחק טווח-זרוע + סחף רוטינה מרבי",
         "ילדים לא בשורה ראשונה במופעי תנועה מהירה",
         "עצירת חירום ביד מטפל ועצירה אוטומטית בחריגה מגבול וירטואלי"
+      ],
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Unitree G1 Robot Strikes Child in Face During Choreographed Dance Performance, Shaanxi Province",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place: Unitree G1 dance performance struck child in face, Shaanxi",
+          "discrepancies_he": "תואם מקום/מנגנון; Failure-First נותן ~2026-03-21 ו־Physical Injury, באטלס בלי תאריך, severity=unknown, וזיהוי ה־G1 לא אומת סופית."
+        }
       ]
     },
     {
@@ -15724,7 +16390,16 @@
       "corroboration_urls": [],
       "lesson_he": "אימון חיקוי תנועה מחייב מרחק מהמדריך האנושי או מגביל מהירות/כוח בתקופת למידה.",
       "confidence": "medium",
-      "notes": ""
+      "notes": "",
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Unitree G1 RL Fall-Recovery Policy Causes Uncontrolled Limb Thrashing, Kicks Operator in Nose",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "uncertain",
+          "discrepancies_he": "Failure-First: ~2026-02-18, נפילה, מדיניות התאוששות, בעיטה באף המפעיל, דימום/שבר אפשרי. באטלס: G1 בועט במאמן/מהנדס באימון אמנויות לחימה, תאריך/מקום/פגיעה לא ידועים. ייתכן אותו סרטון, לא אושר."
+        }
+      ]
     },
     {
       "id": "tesla-giga-texas-robot-2021",
@@ -15836,6 +16511,22 @@
         "נעילת LOTO קבוצתית לכל התא עם אימות אפס־אנרגיה לפני כניסה",
         "חיווי מצב חי/כבוי גדול לכל רובוט + אינטרלוק שער",
         "מצב תחזוקה במהירות מופחתת עם מתג אחיזה (enabling device)"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Tesla engineer injured by industrial robot at Giga Texas in 2021",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Tesla engineer injured by industrial robot at Giga Texas in 2021)",
+          "match_basis": "company+place+year",
+          "discrepancies_he": "באטלס התאריך המדויק חסר והחומרה unknown; במאגר 2021 ופציעה קלה."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "A Robot at a Tesla Factory in Texas Allegedly Injured an Engineer",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place/date: Tesla Giga Texas factory robot injured engineer, 2021",
+          "discrepancies_he": "תואם בשנה/מקום; האטלס incident_date ריק ו־severity=unknown (אירוע 2021 שפורסם 2023, פציעת יד/גב), Failure-First מסמן Physical Injury."
+        }
       ]
     },
     {
