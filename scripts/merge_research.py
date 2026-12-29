@@ -79,7 +79,7 @@ def validate(e, where):
     return errs
 
 def main():
-    batches = sorted(q for q in (ROOT/"research").glob("*.json") if not q.name.startswith(("hfe-","crossref-")))
+    batches = sorted(q for q in (ROOT/"research").glob("*.json") if not q.name.startswith(("hfe-","crossref-","autonomy-")))
     if not batches:
         sys.exit("no research batches found")
     events, by_url, by_id, errors, merged = [], {}, {}, [], 0
@@ -180,11 +180,22 @@ def main():
         if eid in by_id_final:
             by_id_final[eid][field]=val
             by_id_final[eid]["notes"]=((by_id_final[eid].get("notes") or "")+" | "+note).strip(" |")
+
+    # attach autonomy/control-mode classification
+    aut=0
+    for i in range(4):
+        ap=ROOT/"research"/f"autonomy-{i}.json"
+        if not ap.exists(): continue
+        for item in json.loads(ap.read_text(encoding="utf-8")):
+            tgt=by_id_final.get(item["id"])
+            if tgt:
+                tgt["autonomy_level"]=item["autonomy_level"]; tgt["autonomy_evidence"]=item["evidence"]; tgt["autonomy_basis_he"]=item.get("basis_he"); aut+=1
+    print(f"autonomy_classified={aut}")
     sev = {"fatal":7,"serious_injury":6,"minor_injury":5,"property_damage":4,"near_miss":3,"disruption":2,"no_harm":1,"unknown":0}
     events.sort(key=lambda e: (-sev.get(e["severity"],0), e.get("incident_date") or ""))
     doc = {"meta": {
         "name": "Robot Safety Video Atlas",
-        "version": "0.5.0",
+        "version": "0.6.0",
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "event_count": len(events),
         "video_count": sum(len(e["sources"]) for e in events),

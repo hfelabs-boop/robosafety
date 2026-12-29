@@ -7,6 +7,7 @@ const LABELS = {
   environment: {warehouse:"מחסן",factory:"מפעל",public_space:"מרחב ציבורי",restaurant:"מסעדה",hospital:"בית חולים",home:"בית",stage_demo:"במה/הדגמה",street:"רחוב",other:"אחר",unknown:"לא ידוע"}
 };
 const HFE_LABELS={situation_awareness:"מודעות מצב",mental_model_mode_confusion:"מודל מנטלי / בלבול מצבים",trust_reliance_calibration:"כיול אמון והסתמכות",vigilance_monitoring:"ערנות וניטור",workload:"עומס עבודה",visibility_occlusion:"נראות והסתרה",anthropometry_posture:"אנתרופומטריה ותנוחה",reach_envelope_proxemics:"מעטפת הגעה ופרוקסמיקה",intent_signaling_communication:"איתות כוונות ותקשורת",feedback_alarms:"משוב והתראות",affordance_signifier:"אפורדנס ומסמנים",procedure_training:"נהלים והכשרה",lockout_tagout_maintenance:"LOTO ותחזוקה",supervision_span_of_control:"פיקוח וטווח שליטה",human_error_slip_lapse_mistake:"טעות אנוש",normalization_of_deviance_safety_culture:"נורמליזציה של סטייה / תרבות בטיחות",production_pressure:"לחץ ייצור",guarding_interlock_design:"גידור ואינטרלוקים",emergency_stop_accessibility:"נגישות עצירת חירום",speed_force_limits:"גבולות מהירות וכוח",shared_workspace_design:"תכנון מרחב משותף",vulnerable_users_children_elderly:"משתמשים פגיעים",accessibility_disability:"נגישות ומוגבלות",organizational_regulatory:"ארגוני ורגולטורי"};
+const AUTONOMY_LABELS={autonomous:"אוטונומי",supervised_autonomy:"אוטונומיה מפוקחת",teleoperated:"טלופרציה",preprogrammed:"מתוכנת מראש",scripted_demo:"הדגמה מתוסרטת",unknown:"מצב בקרה לא ידוע"};
 const INV_LABELS={official_report:"דוח חקירה רשמי",regulator_action:"פעולת רגולטור",court:"הליך משפטי",company_statement:"הצהרת חברה",media_only:"תקשורת בלבד",none_found:"לא נמצא תחקיר"};
 const SEV_RANK={fatal:7,serious_injury:6,minor_injury:5,property_damage:4,near_miss:3,disruption:2,no_harm:1,unknown:0};
 let DATA=[], META={};
@@ -44,7 +45,7 @@ function renderCharts(){
 }
 function filtered(){
   const q=$("#q").value.trim().toLowerCase();
-  const f={robot:$("#f-robot").value,failure:$("#f-failure").value,auth:$("#f-auth").value,sev:$("#f-severity").value,ver:$("#f-verification").value,plat:$("#f-platform").value,hfe:$("#f-hfe").value};
+  const f={robot:$("#f-robot").value,failure:$("#f-failure").value,auth:$("#f-auth").value,sev:$("#f-severity").value,ver:$("#f-verification").value,plat:$("#f-platform").value,hfe:$("#f-hfe").value,aut:$("#f-autonomy").value};
   let out=DATA.filter(e=>{
     if(f.robot&&e.robot_type!==f.robot)return false;
     if(f.failure&&!(e.failure_modes||[]).includes(f.failure))return false;
@@ -54,6 +55,7 @@ function filtered(){
     if(f.ver&&e.verification!==f.ver)return false;
     if(f.plat&&!platforms(e).includes(f.plat))return false;
     if(f.hfe&&!(e.hfe_aspects||[]).some(a=>a.aspect===f.hfe))return false;
+    if(f.aut&&e.autonomy_level!==f.aut)return false;
     if(q){const hay=[e.title_he,e.summary_he,e.robot_model,e.manufacturer,e.country,e.lesson_he,label("robot_type",e.robot_type),...(e.failure_modes||[]).map(v=>label("failure_modes",v)),...(e.sources||[]).map(s=>s.publisher+" "+s.title)].join(" ").toLowerCase();if(!hay.includes(q))return false;}
     return true;
   });
@@ -131,7 +133,7 @@ function openDetail(id){
    ["סוגי כשל",(e.failure_modes||[]).map(v=>label("failure_modes",v)).join(", ")],
    ["חומרה",label("severity",e.severity)],["אותנטיות",label("authenticity",e.authenticity)],["אימות",label("verification",e.verification)],
    ["סביבה",label("environment",e.environment)],["מדינה",e.country||"לא ידועה"],["תאריך אירוע",e.incident_date||"לא ידוע"],
-   ["ביטחון בסיווג",e.confidence||"—"]];
+   ["ביטחון בסיווג",e.confidence||"—"],["רמת אוטונומיה",(AUTONOMY_LABELS[e.autonomy_level]||e.autonomy_level||"—")+(e.autonomy_evidence?` (${e.autonomy_evidence})`:"")]];
   $("#detail").innerHTML=`<div class="detail-body">
     <button class="close" onclick="document.querySelector('#detail').close()" aria-label="סגירה">✕</button>
     <div class="badges"><span class="badge sev-${esc(e.severity)}">${esc(label("severity",e.severity))}</span><span class="badge auth-${esc(e.authenticity)}">${esc(label("authenticity",e.authenticity))}</span></div>
@@ -156,9 +158,10 @@ async function init(){
   fillSelect("#f-auth","authenticity",Object.keys(LABELS.authenticity));
   fillSelect("#f-severity","severity",Object.keys(LABELS.severity));
   fillSelect("#f-verification","verification",Object.keys(LABELS.verification));
+  $("#f-autonomy").innerHTML=`<option value="">הכול</option>`+counts("aut",e=>[e.autonomy_level]).map(([v,n])=>`<option value="${esc(v)}">${esc(AUTONOMY_LABELS[v]||v)} (${n})</option>`).join("");
   $("#f-hfe").innerHTML=`<option value="">הכול</option>`+counts("hfe",e=>(e.hfe_aspects||[]).map(a=>a.aspect)).map(([v,n])=>`<option value="${esc(v)}">${esc(HFE_LABELS[v]||v)} (${n})</option>`).join("");
   renderStats();renderCharts();render();
-  for(const id of ["#q","#f-robot","#f-failure","#f-auth","#f-severity","#f-verification","#f-platform","#f-hfe","#f-sort"])
+  for(const id of ["#q","#f-robot","#f-failure","#f-auth","#f-severity","#f-verification","#f-platform","#f-hfe","#f-autonomy","#f-sort"])
     $(id).addEventListener("input",render);
   document.querySelectorAll("[data-quick]").forEach(b=>b.addEventListener("click",()=>{
     const k=b.dataset.quick;

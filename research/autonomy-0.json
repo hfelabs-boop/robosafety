@@ -1,0 +1,686 @@
+[
+  {
+    "id": "fb-ottogi-palletizer-death-south-korea",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "fb-hosono-1997-ai-fabrication-disputed",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "yt-surgical-robot-adverse-events-compilation",
+    "autonomy_level": "teleoperated",
+    "evidence": "inferred",
+    "basis_he": "רובוטי da Vinci מופעלים בידי מנתח בממשק master–slave."
+  },
+  {
+    "id": "eod-robot-failed-retrieval-2011",
+    "autonomy_level": "teleoperated",
+    "evidence": "inferred",
+    "basis_he": "רובוטי סילוק חבלה מופעלים מרחוק בידי טכנאי."
+  },
+  {
+    "id": "fb-st-augustine-robot-cell-reset-2024",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "fb-farmer-run-over-worksafer-nz",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מעורבות רובוט ומצב בקרה לא הוכחו בתקציר."
+  },
+  {
+    "id": "amazon-robbinsville-bear-repellent-2018",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "knightscope-k5-toddler-stanford-2016",
+    "autonomy_level": "autonomous",
+    "evidence": "documented",
+    "basis_he": "התקציר מתאר במפורש רובוט אבטחה אוטונומי."
+  },
+  {
+    "id": "starship-bus-collision-tallinn-2026",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "delivery-robot-wheel-fire-los-angeles",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "fb-patient-attacks-surgical-robot-ai",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "סרטון חשוד כ־AI; מצב בקרה לא מתועד."
+  },
+  {
+    "id": "fb-agri-drone-tree-collision-seed-spill",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "רחפן ריסוס/זריעה במסלול מפוקח מעל שדה."
+  },
+  {
+    "id": "fb-agv-rice-pile-collapse",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "fb-warehouse-lithium-battery-fire-cctv",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "שריפת סוללות במחסן; לא הוכח שרובוט פעל או באיזה מצב בקרה."
+  },
+  {
+    "id": "ig-beijing-games-runner-waist-break",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "ig-waymo-hits-delivery-robot-night",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "ig-penn-station-robot-falls-tracks-ai-suspect",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "ig-automation-guru-orange-arm-animation",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "jasdf-global-hawk-tottori-crash",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "כטב\"ם צבאי בטיסה מפוקחת מרחוק עם טייס אוטומטי."
+  },
+  {
+    "id": "korean-defense-drone-demo-crashes",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "הדגמות נחיל ורחפנים בלי גילוי מצב בקרה לכל כלי."
+  },
+  {
+    "id": "mq9-houthi-marib-claim",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "MQ-9 מוטס מרחוק עם מערכות אוטונומיות מפוקחות."
+  },
+  {
+    "id": "abb-arm-crushed-by-press-vietnam-fb",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "coupang-incheon-warehouse-fire-robot-batteries",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "הרובוטים היו בקומה מאוימת באש, לא מתועדים בפעולה."
+  },
+  {
+    "id": "yt-robot-vacuum-fires-korea-compilation",
+    "autonomy_level": "autonomous",
+    "evidence": "inferred",
+    "basis_he": "רובוט ביתי פועל עצמאית בבית בלי מפעיל בזמן אמת."
+  },
+  {
+    "id": "yt-roomba-660-dog-poop",
+    "autonomy_level": "autonomous",
+    "evidence": "inferred",
+    "basis_he": "רובוט ביתי פועל עצמאית בבית בלי מפעיל בזמן אמת."
+  },
+  {
+    "id": "knightscope-k5-fountain-2017",
+    "autonomy_level": "autonomous",
+    "evidence": "documented",
+    "basis_he": "התקציר מתאר במפורש רובוט אבטחה אוטונומי."
+  },
+  {
+    "id": "spot-roscoe-shot-barnstable-2024",
+    "autonomy_level": "teleoperated",
+    "evidence": "inferred",
+    "basis_he": "כלב משטרתי מופעל מרחוק בידי יחידת החבלה."
+  },
+  {
+    "id": "china-robot-olympics-sprinter-fire-compilation-2026",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "lucas-drone-iraq-desert-crash-2026",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "כלי תקיפה חד־כיווני במסלול מפוקח/מתוכנן מראש."
+  },
+  {
+    "id": "urkl-2026-t800-head-knocked-off",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "tiangong-3-clean-jerk-fell-twice",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "sargan3000-vs-russian-usv-2026",
+    "autonomy_level": "teleoperated",
+    "evidence": "inferred",
+    "basis_he": "כלי שיט בלתי מאויש חמוש מופעל מרחוק בידי מפעיל."
+  },
+  {
+    "id": "fb-surabaya-warehouse-fire-firefighting-robot",
+    "autonomy_level": "teleoperated",
+    "evidence": "inferred",
+    "basis_he": "רובוט כיבוי נשלח לאזור מסוכן ומופעל מרחוק."
+  },
+  {
+    "id": "unitree-h1-arm-hits-child-demo",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "serve-robot-mobility-scooter-la",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "fb-orange-arm-near-miss-blue-shirt",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "fb-ai-rescueforge-trapped-worker-estop",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "fb-aqvoryn-autonomous-forklift-instant-stop-demo",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת; נהג נראה במושב ולכן טענת האוטונומיה מוגבלת."
+  },
+  {
+    "id": "fb-kitchen-fire-robot-suppresses-pan",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "ig-exhibition-humanoid-flailing-floor",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "ig-serve-repeatedly-bumps-wheelchair",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "lightfish-close-chinese-warship-2026",
+    "autonomy_level": "autonomous",
+    "evidence": "documented",
+    "basis_he": "התקציר מתאר כלי שיט מסחרי־אוטונומי."
+  },
+  {
+    "id": "knightscope-toddler-sitdown",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "optimus-kung-fu-strikes-person",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "טענת החברה ל־AI מול חשד הפעלה מרחוק שנויה במחלוקת."
+  },
+  {
+    "id": "borunte-welding-bowl-held-no-ppe-fb",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "korean-ehs-ai-drama-robot-restart",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "yt-vacuum-obstacle-avoidance-limits",
+    "autonomy_level": "autonomous",
+    "evidence": "inferred",
+    "basis_he": "רובוט ביתי פועל עצמאית בבית בלי מפעיל בזמן אמת."
+  },
+  {
+    "id": "unitree-g1-startles-woman-macau-2026",
+    "autonomy_level": "teleoperated",
+    "evidence": "documented",
+    "basis_he": "התקציר מציין שהרובוט הופעל מרחוק ולווה בידי מפעיל."
+  },
+  {
+    "id": "unitree-kick-operator-shaoxing-2026",
+    "autonomy_level": "teleoperated",
+    "evidence": "documented",
+    "basis_he": "התיאור מציין הומנואיד בשליטה מרחוק במבחן תנועה."
+  },
+  {
+    "id": "serve-robots-stuck-curb-ramp",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "servi-robot-tray-detaches-restaurant",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "fb-safety-curtain-false-trigger-investigation",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "fb-serving-robot-failarmy-compilation",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "ig-xenox-blue-amr-fleet-stationary",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "1x-neo-teleoperator-stuck-home",
+    "autonomy_level": "teleoperated",
+    "evidence": "documented",
+    "basis_he": "מתועדת תלות במפעיל אנושי עם משקפי VR."
+  },
+  {
+    "id": "coco-robots-clog-chicago-sidewalk",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "omron-md650-scanner-false-stop",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "yt-ecovacs-deebot-stuck-sock-cord",
+    "autonomy_level": "autonomous",
+    "evidence": "inferred",
+    "basis_he": "רובוט ביתי פועל עצמאית בבית בלי מפעיל בזמן אמת."
+  },
+  {
+    "id": "yt-anthbot-m9-stuck-edge",
+    "autonomy_level": "autonomous",
+    "evidence": "inferred",
+    "basis_he": "רובוט ביתי פועל עצמאית בבית בלי מפעיל בזמן אמת."
+  },
+  {
+    "id": "yt-quadruped-lidar-loss-simulation",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של הפלטפורמה לא גולה במקור."
+  },
+  {
+    "id": "yt-panasonic-hospi-simulated-exception",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "uk-delivery-robots-pedestrian-nuisance-2026",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "tesla-optimus-miami-fall-2025",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "stage-dance-humanoid-falls-steps",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "beijing-marathon-2025-falls-compilation",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "coco-robot-tumbles-stairs-night",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "ניווט אוטונומי עם ניטור/סיוע מרחוק כמקובל בסוג זה."
+  },
+  {
+    "id": "hebei-quadruped-stairs-crate-fall",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של הפלטפורמה לא גולה במקור."
+  },
+  {
+    "id": "fb-world-robot-hub-cobot-vs-industrial-animation",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "fb-donnie-cobot-touch-stop-test",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "fb-davinci-xi-system-stop-protocol",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "fb-lesen-firefighting-robot-furnace-test",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "ig-humanoid-weightlifting-fall-beijing-games",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "ig-bart3-bumped-fall-convention",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "ig-newsflare-dancing-robot-street-fall-china",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "ig-robonetics-aira-amr-safety-demo",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "ig-jaka-cobot-mannequin-collision",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "ig-intouch-cobot-antcollision-torque",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "ig-lnc-robot-collision-detection",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "ig-dlangston-palletizer-sim-tablet",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "korean-cheongwang-target-drones-drop",
+    "autonomy_level": "supervised_autonomy",
+    "evidence": "inferred",
+    "basis_he": "רחפני מטרה בטיסת הדגמה מפוקחת בידי הצבא."
+  },
+  {
+    "id": "taiwan-ghost-robotics-patrol-dogs",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "rialto-police-spot-sidewalk",
+    "autonomy_level": "teleoperated",
+    "evidence": "inferred",
+    "basis_he": "Spot משטרתי בזירה מופעל בדרך כלל מרחוק."
+  },
+  {
+    "id": "armed-dogs-parade-flatbed",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "cgi-cyber-dog-armor-simulation",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של הפלטפורמה לא גולה במקור."
+  },
+  {
+    "id": "freedom250-robot-dog-public-fair",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "quadruped-rws-grass-demo",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "mount-tai-b2-quadruped-descent",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "why-robots-fall-balance-compilation",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "moncee-agv-lidar-scanning-zones-demo-fb",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "lnc-robot-collision-detection-retreat-demo-fb",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "koza-agv-pallet-amr-demo-fb",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "hikvision-arm-collision-camera-animation-fb",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "spot-stairs-simulation-webots",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של הפלטפורמה לא גולה במקור."
+  },
+  {
+    "id": "quasi-model-c2-obstacle-avoidance-demo",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "dobot-cobot-lidar-zoning-demo",
+    "autonomy_level": "scripted_demo",
+    "evidence": "inferred",
+    "basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+  },
+  {
+    "id": "yt-ai-rice-planting-robot-falls",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה לא מתועד בתקציר."
+  },
+  {
+    "id": "boston-dynamics-atlas-stage-fall-2017",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "robocup-chongqing-2025-goalkeeper-fall",
+    "autonomy_level": "autonomous",
+    "evidence": "documented",
+    "basis_he": "התקציר מתאר שוער הומנואידי אוטונומי."
+  },
+  {
+    "id": "xpeng-iron-shenzhen-fall-2026",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "robocup-incheon-2026-bump-fall-score",
+    "autonomy_level": "autonomous",
+    "evidence": "inferred",
+    "basis_he": "משחק RoboCup מתנהל בלי מפעיל בזמן אמת."
+  },
+  {
+    "id": "whrg-2026-boxing-tumble",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "agibot-x2-ball-balance-dismount-2026",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה לא גולה בסרטון ההדגמה."
+  },
+  {
+    "id": "fb-pink-helmet-red-arms-pinned",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "fb-5s-animated-phone-distraction-arm",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "ig-blue-wig-robot-kicks-child-ai-suspect",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "ig-bannedscenes-factory-cctv-arms",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "ig-ehstree-arms-worker-periphery",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "su25-wingman-friendly-fire",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מטוס מאויש, לא מערכת אוטונומית; אין מצב בקרה רובוטי."
+  },
+  {
+    "id": "live-robot-failures-compilation-2026",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "susmita-bw-arm-strikes-worker-fb",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "yt-hillarious-robot-arm-malfunction",
+    "autonomy_level": "preprogrammed",
+    "evidence": "inferred",
+    "basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+  },
+  {
+    "id": "humanoid-slap-boy-shaanxi",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+  },
+  {
+    "id": "kargu2-libya-autonomous-claim-2020",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "לשון האו\"ם מותנית; תקיפה אוטונומית לא הוכחה."
+  },
+  {
+    "id": "haiti-armed-robot-dog-disputed",
+    "autonomy_level": "unknown",
+    "evidence": "undisclosed",
+    "basis_he": "לא ידוע מי הפעיל את הכלב החמוש או אם ירה."
+  }
+]
