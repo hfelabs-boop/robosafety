@@ -2,9 +2,9 @@
   "meta": {
     "name": "Robot Safety Video Atlas",
     "version": "0.8.0",
-    "generated_at": "2026-12-29T05:09:21+00:00",
-    "event_count": 511,
-    "video_count": 832,
+    "generated_at": "2026-12-29T05:10:40+00:00",
+    "event_count": 509,
+    "video_count": 830,
     "batches": [
       "fb-humanoid-service.json",
       "fb-industrial.json",
@@ -1799,6 +1799,9 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "unrecoverable",
+      "autonomy_level": "preprogrammed",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -1839,6 +1842,9 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "unrecoverable",
+      "autonomy_level": "preprogrammed",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -2589,6 +2595,9 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "recoverable",
+      "autonomy_level": "preprogrammed",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -2629,6 +2638,9 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "recoverable",
+      "autonomy_level": "preprogrammed",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -3175,6 +3187,9 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "recoverable",
+      "autonomy_level": "preprogrammed",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -3221,46 +3236,9 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "recoverable",
-      "hedonomic_level": "safety",
-      "perf_relevance": "high"
-    },
-    {
-      "id": "unitree-dance-slap-child-china-2026",
-      "title_he": "הומנואיד Unitree סטר לכאורה לילד במופע ריקוד בסין",
-      "summary_he": "פוסט לינקדאין: במופע ריקוד ציבורי בסין הומנואיד Unitree סטר בטעות לילד סמוך; מפעיל התערב ועצר בשלט. קליפ ויראלי.",
-      "robot_type": "humanoid",
-      "robot_model": null,
-      "manufacturer": "Unitree",
-      "failure_modes": [
-        "crowd_proximity_failure",
-        "supervision_failure"
-      ],
-      "severity": "minor_injury",
-      "authenticity": "real_unverified",
-      "verification": "unverified",
-      "environment": "public_space",
-      "country": "China",
-      "incident_date": null,
-      "upload_date": "2026-11-27",
-      "sources": [
-        {
-          "platform": "linkedin",
-          "url": "https://www.linkedin.com/posts/anandlalwani_application-specific-robots-that-do-one-task-activity-7532187667740999680-P_xp",
-          "publisher": "Anand V Lalwani",
-          "title": "Unitree slap child dance performance"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "מופעי ריקוד ליד ילדים דורשים היקף ומפעיל עם עצירה מיידית.",
-      "confidence": "low",
-      "notes": "May duplicate shaanxi slap event; flagged for merge check.",
-      "hog_failure_classes": [
-        "interaction_social_norm",
-        "interaction_human_error"
-      ],
-      "hog_primary_class": "interaction_social_norm",
-      "hog_functional_severity": "recoverable",
-      "hog_social_severity": "recoverable",
+      "autonomy_level": "preprogrammed",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -3349,54 +3327,9 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "recoverable",
-      "hedonomic_level": "safety",
-      "perf_relevance": "high"
-    },
-    {
-      "id": "shaanxi-unitree-dance-slap-child",
-      "title_he": "הומנואיד רוקד סטר לילד בפניו במופע בשאנשי",
-      "summary_he": "במופע ריקוד בשאנשי, סין, הסתובב הומנואיד Unitree בפירואט, התקרב לקהל ופגע בפניו של ילד צעיר בידו המתנופפת. הילד ניסה להתחמק אך לא הצליח.",
-      "robot_type": "humanoid",
-      "robot_model": null,
-      "manufacturer": "Unitree",
-      "failure_modes": [
-        "crowd_proximity_failure",
-        "motion_planning_failure",
-        "unexpected_motion"
-      ],
-      "severity": "minor_injury",
-      "authenticity": "real_unverified",
-      "verification": "reported",
-      "environment": "stage_demo",
-      "country": "China",
-      "incident_date": null,
-      "upload_date": null,
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=arWI7HJffAM",
-          "publisher": null,
-          "title": "Moment dancing humanoid robot slaps young boy in the face"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=B9NUDkOvBvI",
-          "publisher": null,
-          "title": "Shocking moment robot slaps boy in the face during dance show in China"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "מופע הומנואיד בלי מחסום ומרחק קהל הופך כוריאוגרפיה לסיכון פגיעה בילדים.",
-      "confidence": "medium",
-      "notes": "Second source says machine appears to be a G1; model not asserted. 'Saturday 21 March' without verified year, so date null.",
-      "hog_failure_classes": [
-        "interaction_social_norm",
-        "technical_software_processing",
-        "technical_software_design"
-      ],
-      "hog_primary_class": "interaction_social_norm",
-      "hog_functional_severity": "recoverable",
-      "hog_social_severity": "recoverable",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -3922,12 +3855,18 @@
           "url": "https://www.youtube.com/watch?v=arWI7HJffAM",
           "publisher": "unknown",
           "title": "unknown"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/anandlalwani_application-specific-robots-that-do-one-task-activity-7532187667740999680-P_xp",
+          "publisher": "Anand V Lalwani",
+          "title": "Unitree slap child dance performance"
         }
       ],
       "corroboration_urls": [],
       "lesson_he": "רצף מתוכנת חייב להיעצר במגע/התערבות, לא להמשיך.",
       "confidence": "medium",
-      "notes": "HFE cited: 35kg, >100Nm/joint in crowds of children; standards gap ISO 10218 vs ISO 25785-1 draft; deployment outpacing safety culture.",
+      "notes": "HFE cited: 35kg, >100Nm/joint in crowds of children; standards gap ISO 10218 vs ISO 25785-1 draft; deployment outpacing safety culture. | merged duplicate record: Second source says machine appears to be a G1; model not asserted. 'Saturday 21 March' without verified year, so date null. | merged duplicate record: May duplicate shaanxi slap event; flagged for merge check.",
       "investigation": {
         "exists": false,
         "bodies": [],
@@ -6181,6 +6120,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -6221,6 +6163,9 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -6260,6 +6205,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -6299,6 +6247,9 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -7058,6 +7009,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -7098,6 +7052,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -7136,6 +7093,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -11837,6 +11797,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -11877,6 +11840,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -11916,6 +11882,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -11956,6 +11925,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -11996,6 +11968,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -12038,6 +12013,9 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -12077,6 +12055,9 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -12853,6 +12834,9 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -12893,6 +12877,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -12933,6 +12920,9 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -14603,6 +14593,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14645,6 +14638,9 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14859,6 +14855,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14898,6 +14897,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14936,6 +14938,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14974,6 +14979,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -15012,6 +15020,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -15052,6 +15063,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -15092,6 +15106,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -15132,6 +15149,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -19778,6 +19798,9 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19816,6 +19839,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -19860,6 +19886,9 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -19898,6 +19927,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -19938,6 +19970,9 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -19976,6 +20011,9 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20014,6 +20052,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20054,6 +20095,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -20094,6 +20138,9 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -20134,6 +20181,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -22389,6 +22439,9 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22427,6 +22480,9 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22465,6 +22521,9 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22503,6 +22562,9 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22541,6 +22603,9 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22580,6 +22645,9 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -22618,6 +22686,9 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22656,6 +22727,9 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -26459,6 +26533,9 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -26497,6 +26574,9 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -26535,6 +26615,9 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "scripted_demo",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -26573,6 +26656,9 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },

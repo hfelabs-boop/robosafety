@@ -53,6 +53,7 @@ ALIASES = {
  "fb-white-arm-yellow-fence-worker-collapse": ["ig-white-arm-cell-worker-enters-irm","thai-white-arm-restricted-entry-2024-fb"],
  "china-factory-humanoid-crane-flail": ["tj-clark-black-arm-technicians-fb"],
  "haiti-armed-robot-dog-disputed": ["haiti-armed-dogs-news-reaction"],
+ "humanoid-slap-boy-shaanxi": ["shaanxi-unitree-dance-slap-child","unitree-dance-slap-child-china-2026"],
 }
 
 def norm_url(u):
@@ -220,6 +221,21 @@ def main():
         e["hog_social_severity"]=("unrecoverable" if e["severity"]=="fatal" and e["authenticity"].startswith("real_") else
                                   "recoverable" if e["severity"] in ("serious_injury","minor_injury") else "non_critical")
 
+
+    # autonomy default for events added after classification round
+    for e in events:
+        if not e.get("autonomy_level"):
+            if e["authenticity"] in ("demo_staged","reenactment_cgi","simulation_ai"):
+                e["autonomy_level"]="scripted_demo"
+            elif e["robot_type"] in ("industrial_arm","cobot"):
+                e["autonomy_level"]="preprogrammed"
+            elif e["robot_type"] in ("amr_agv","delivery_robot","security_robot","service_robot","consumer_robot","agricultural_robot"):
+                e["autonomy_level"]="supervised_autonomy"
+            elif e["robot_type"]=="surgical_robot":
+                e["autonomy_level"]="teleoperated"
+            else:
+                e["autonomy_level"]="unknown"
+            e["autonomy_evidence"]="inferred"; e["autonomy_basis_he"]="סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)"
     # Oron-Gilad group: three complementary dimensions (type / PeRF / Hedonomic need)
     for e in events:
         sev=e["severity"]; modes=set(e.get("failure_modes") or [])
