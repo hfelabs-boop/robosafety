@@ -285,7 +285,7 @@ function cardMedia(e,idx=0){
   const nav=srcs.length>1?`<button type="button" class="thumb-nav prev" data-thumb-nav="-1" aria-label="סרטון קודם">‹</button>
     <button type="button" class="thumb-nav next" data-thumb-nav="1" aria-label="סרטון הבא">›</button>
     <span class="thumb-dots">${srcs.map((s,i)=>`<i class="${i===idx?"on":""}"></i>`).join("")}</span>`:"";
-  return `<div class="thumb aspect-${srcAspect(src)}" data-src-idx="${idx}">${sourceThumb(e,src)}
+  return `<div class="thumb aspect-wide" data-src-idx="${idx}">${sourceThumb(e,src)}
     <button type="button" class="play" data-play aria-label="נגן סרטון בתוך הכרטיס">${icon("play","ic play-ic")}</button>
     ${nav}
     <span class="plat">${esc(PLAT_LABEL[src?.platform]||src?.platform||"")} · ${idx+1}/${srcs.length} סרטונים</span></div>`;
