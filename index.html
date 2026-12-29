@@ -4,15 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>אטלס סרטוני בטיחות רובוטים | Robot Safety Video Atlas</title>
-<meta name="description" content="מאגר פתוח וגדל של סרטוני כשלי בטיחות של רובוטים מפייסבוק ומיוטיוב, מסווגים לפי סוג רובוט, סוג כשל, חומרה, אותנטיות ורמת אימות.">
+<meta name="description" content="מאגר פתוח וגדל של סרטוני כשלי בטיחות של רובוטים מפייסבוק, יוטיוב, אינסטגרם, לינקדאין וטיקטוק, מסווגים לפי סוג רובוט, סוג כשל, חומרה, אותנטיות ורמת אימות.">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-<header class="hero">
+<nav class="topnav" aria-label="ניווט ראשי">
+  <a class="brand" href="#top">אטלס בטיחות רובוטים</a>
+  <div class="nav-links">
+    <a href="#grid">אירועים</a><a href="#charts">התפלגויות</a><a href="docs/methodology.md">מתודולוגיה</a><a href="data/incidents.json" download>נתונים</a>
+  </div>
+  <button id="nav-filter-btn" type="button">סינון</button>
+</nav>
+<header class="hero" id="top">
   <div class="hero-inner">
     <div class="kicker">מאגר פתוח · Open dataset</div>
     <h1>אטלס סרטוני בטיחות רובוטים</h1>
-    <p class="subtitle">כל אירוע פעם אחת — עם כל הסרטונים שלו מפייסבוק ומיוטיוב, מסווג לפי סוג הרובוט, סוג הכשל, החומרה, האותנטיות ורמת האימות. שחזורים, הדגמות וסימולציות מסומנים בנפרד ולא מתערבבים עם צילום אמיתי.</p>
+    <p class="subtitle">כל אירוע פעם אחת — עם כל הסרטונים שלו מפייסבוק, יוטיוב, אינסטגרם, לינקדאין וטיקטוק, מסווג לפי סוג הרובוט, סוג הכשל, החומרה, האותנטיות ורמת האימות. שחזורים, הדגמות וסימולציות מסומנים בנפרד ולא מתערבבים עם צילום אמיתי.</p>
     <div class="stats" id="stats"></div>
     <div class="hero-links">
       <a href="data/incidents.json" download>הורדת הנתונים (JSON)</a>
@@ -23,7 +30,7 @@
 </header>
 
 <main>
-  <section class="controls" aria-label="חיפוש וסינון">
+  <section class="controls" id="controls" aria-label="חיפוש וסינון">
     <input id="q" type="search" placeholder="חיפוש חופשי: דגם, חברה, מדינה, כשל, מילה בתיאור…" autocomplete="off">
     <div class="filter-grid">
       <label>סוג רובוט<select id="f-robot"></select></label>
@@ -63,6 +70,9 @@
   <p id="generated"></p>
 </footer>
 
+<nav class="bottomnav" aria-label="ניווט מובייל">
+  <a href="#top">בית</a><a href="#controls">חיפוש</a><button id="bottom-filter-btn" type="button">סינון</button><a href="#grid">אירועים</a><a href="#top" id="to-top">למעלה ↑</a>
+</nav>
 <dialog id="detail"></dialog>
 <script src="assets/app.js"></script>
 </body>

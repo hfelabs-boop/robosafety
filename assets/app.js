@@ -176,3 +176,8 @@ async function init(){
   }));
 }
 init().catch(err=>{$("#grid").innerHTML=`<p class="empty">שגיאה בטעינת הנתונים: ${esc(err.message)}</p>`;});
+
+document.querySelectorAll("#nav-filter-btn,#bottom-filter-btn").forEach(b=>b.addEventListener("click",()=>{
+  document.body.classList.toggle("filters-open");
+  document.getElementById("controls").scrollIntoView({behavior:"smooth",block:"start"});
+}));

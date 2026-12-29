@@ -78,3 +78,41 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .hfe{border-top:1px solid var(--border);margin-top:18px;padding-top:6px}
 .hfe-list li{margin:7px 0}
 .muted{color:var(--muted);font-size:.9rem}
+
+/* navigation + mobile */
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+.topnav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:10px 16px;background:rgba(13,17,23,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.topnav .brand{font-weight:800;color:var(--text);text-decoration:none;white-space:nowrap}
+.nav-links{display:flex;gap:14px;margin-inline-start:auto}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.95rem;padding:6px 2px}
+.nav-links a:hover{color:var(--accent)}
+#nav-filter-btn{display:none;background:var(--accent);color:#111;border:0;border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
+.bottomnav{display:none}
+.controls{top:58px}
+@media(max-width:760px){
+  .nav-links{display:none}
+  #nav-filter-btn{display:block;margin-inline-start:auto}
+  .hero-inner{padding:26px 16px 20px}
+  h1{font-size:1.85rem}.subtitle{font-size:.98rem}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{min-width:0;padding:10px 12px}.stat b{font-size:1.35rem}
+  main{padding:14px 12px 90px}
+  .controls{position:static;padding:12px}
+  #q{font-size:16px;padding:13px}
+  .filter-grid{display:none;grid-template-columns:1fr 1fr}
+  body.filters-open .filter-grid{display:grid}
+  select{font-size:16px;padding:11px;min-height:46px}
+  .quick{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+  .quick button{white-space:nowrap;padding:10px 16px;min-height:42px}
+  .result-count{white-space:nowrap}
+  .charts{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr;gap:12px}
+  .card:hover{transform:none}
+  dialog{width:100%;max-width:100%;height:100dvh;max-height:100dvh;border-radius:0;margin:0}
+  .detail-body{max-height:100dvh;padding:16px 16px 40px}
+  .kv{grid-template-columns:105px 1fr}
+  .bottomnav{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:30;background:rgba(22,27,34,.96);backdrop-filter:blur(10px);border-top:1px solid var(--border);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .bottomnav a,.bottomnav button{flex:1;text-align:center;color:var(--muted);text-decoration:none;background:none;border:0;font-size:.86rem;padding:10px 2px;min-height:44px;cursor:pointer;font-family:inherit}
+  .bottomnav a:active,.bottomnav button:active{color:var(--accent)}
+  footer{padding-bottom:90px}
+}
