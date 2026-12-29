@@ -11,6 +11,41 @@ const AUTONOMY_LABELS={autonomous:"אוטונומי",supervised_autonomy:"אוט
 const INV_LABELS={official_report:"דוח חקירה רשמי",regulator_action:"פעולת רגולטור",court:"הליך משפטי",company_statement:"הצהרת חברה",media_only:"תקשורת בלבד",none_found:"לא נמצא תחקיר"};
 const SEV_RANK={fatal:7,serious_injury:6,minor_injury:5,property_damage:4,near_miss:3,disruption:2,no_harm:1,unknown:0};
 let DATA=[], META={};
+
+// inline SVG icon set (stroke, currentColor)
+const P={
+ humanoid:'<circle cx="12" cy="5" r="2.4"/><path d="M12 8v6M7 10l5-1 5 1M9 21l3-7 3 7"/>',
+ industrial_arm:'<path d="M4 21h7M7 21v-6l6-5 4 3M17 13l3-3M14 7a2 2 0 1 0 .01 0"/>',
+ cobot:'<circle cx="8" cy="6" r="2.2"/><path d="M8 9v5M4 21l4-7 3 4M14 21l-3-4 5-6 3 2"/>',
+ amr_agv:'<rect x="3" y="10" width="18" height="7" rx="2"/><circle cx="7.5" cy="19" r="1.8"/><circle cx="16.5" cy="19" r="1.8"/><path d="M7 10V6h7l3 4"/>',
+ delivery_robot:'<rect x="4" y="8" width="16" height="9" rx="3"/><path d="M12 8V4M9 4h6"/><circle cx="8" cy="19.5" r="1.6"/><circle cx="16" cy="19.5" r="1.6"/><circle cx="9.5" cy="12.5" r=".6" fill="currentColor"/><circle cx="14.5" cy="12.5" r=".6" fill="currentColor"/>',
+ service_robot:'<path d="M4 17a8 8 0 0 1 16 0Z"/><path d="M2 20h20M12 9V5M10 5h4"/>',
+ security_robot:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6Z"/><circle cx="12" cy="11" r="2.6"/>',
+ military_robot:'<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>',
+ quadruped:'<rect x="4" y="8" width="13" height="6" rx="3"/><path d="M17 10l4-3M7 14l-1 6M11 14v6M15 14l2 6"/>',
+ drone:'<circle cx="5" cy="5" r="2.4"/><circle cx="19" cy="5" r="2.4"/><circle cx="5" cy="19" r="2.4"/><circle cx="19" cy="19" r="2.4"/><rect x="9" y="9" width="6" height="6" rx="1.5"/><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"/>',
+ surgical_robot:'<path d="M12 3v18M6 8h12M8 21h8"/><circle cx="12" cy="8" r="2"/>',
+ agricultural_robot:'<path d="M12 21V11M12 11C12 7 9 4 5 4c0 4 3 7 7 7ZM12 13c0-4 3-7 7-7 0 4-3 7-7 7Z"/>',
+ consumer_robot:'<circle cx="12" cy="13" r="7"/><path d="M12 6V3M9 3h6"/><circle cx="9.5" cy="12" r=".7" fill="currentColor"/><circle cx="14.5" cy="12" r=".7" fill="currentColor"/><path d="M9 16h6"/>',
+ other_robot:'<rect x="5" y="8" width="14" height="10" rx="2"/><path d="M12 8V4M9 4h6"/><circle cx="9.5" cy="13" r=".7" fill="currentColor"/><circle cx="14.5" cy="13" r=".7" fill="currentColor"/>',
+ fatal:'<path d="M12 3 2.5 20h19Z"/><path d="M12 10v5M12 17.8v.2"/>',
+ harm:'<path d="M12 21C6 16.5 3 13.2 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 3.9-3 7.2-9 11.7Z"/>',
+ real:'<circle cx="12" cy="12" r="3.2"/><path d="M3 12c2.5-4.5 5.5-6.5 9-6.5S18.5 7.5 21 12c-2.5 4.5-5.5 6.5-9 6.5S5.5 16.5 3 12Z"/>',
+ demo:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 5v14M17 5v14"/>',
+ autonomy:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',
+ search:'<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3"/>',
+ filter:'<path d="M4 5h16M7 12h10M10 19h4"/>',
+ home:'<path d="m4 11 8-7 8 7M6 9.5V20h12V9.5"/>',
+ grid:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
+ up:'<path d="M12 19V5M6 11l6-6 6 6"/>',
+ check:'<path d="m5 13 4 4L19 7"/>',
+ warn:'<circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.8v.2"/>',
+ play:'<path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/>'
+};
+function icon(name,cls="ic"){return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[name]||P.other_robot}</svg>`;}
+const SEV_ICON={fatal:"fatal",serious_injury:"warn",minor_injury:"warn",property_damage:"warn",near_miss:"warn",disruption:"warn",no_harm:"check",unknown:"warn"};
+const AUTH_ICON={real_verified:"real",real_unverified:"real",demo_staged:"demo",reenactment_cgi:"demo",simulation_ai:"demo",compilation_mixed:"demo"};
+
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const label=(group,v)=>LABELS[group]?.[v]||v||"—";
@@ -72,12 +107,12 @@ function render(){
   $("#empty").hidden=rows.length>0;
   $("#grid").innerHTML=rows.map(e=>`
    <article class="card" data-id="${esc(e.id)}" tabindex="0" role="button" aria-label="${esc(e.title_he)}">
-    <div class="thumb">${thumb(e)}<span class="play" aria-hidden="true">▶</span><span class="plat">${platforms(e).map(p=>p==="youtube"?"YouTube":p==="instagram"?"Instagram":p==="linkedin"?"LinkedIn":p==="tiktok"?"TikTok":"Facebook").join(" + ")} · ${e.sources?.length||0} סרטונים</span></div>
+    <div class="thumb">${thumb(e)}<span class="play" aria-hidden="true">${icon("play","ic play-ic")}</span><span class="plat">${platforms(e).map(p=>p==="youtube"?"YouTube":p==="instagram"?"Instagram":p==="linkedin"?"LinkedIn":p==="tiktok"?"TikTok":"Facebook").join(" + ")} · ${e.sources?.length||0} סרטונים</span></div>
     <div class="card-body">
       <div class="badges">
-        <span class="badge sev-${esc(e.severity)}">${esc(label("severity",e.severity))}</span>
-        <span class="badge auth-${esc(e.authenticity)}">${esc(label("authenticity",e.authenticity))}</span>
-        <span class="badge">${esc(label("robot_type",e.robot_type))}</span>${e.investigation?`<span class="badge inv">${esc(INV_LABELS[e.investigation.status]||"תחקיר")}</span>`:""}
+        <span class="badge sev-${esc(e.severity)}">${icon(SEV_ICON[e.severity]||"warn")}${esc(label("severity",e.severity))}</span>
+        <span class="badge auth-${esc(e.authenticity)}">${icon(AUTH_ICON[e.authenticity]||"real")}${esc(label("authenticity",e.authenticity))}</span>
+        <span class="badge robot">${icon(e.robot_type)}${esc(label("robot_type",e.robot_type))}</span>${e.investigation?`<span class="badge inv">${esc(INV_LABELS[e.investigation.status]||"תחקיר")}</span>`:""}
       </div>
       <h2>${esc(e.title_he)}</h2><p>${esc(e.summary_he)}</p>
       <div class="badges">${(e.failure_modes||[]).slice(0,3).map(v=>`<span class="badge">${esc(label("failure_modes",v))}</span>`).join("")}</div>
@@ -138,7 +173,7 @@ function openDetail(id){
    ["ביטחון בסיווג",e.confidence||"—"],["רמת אוטונומיה",(AUTONOMY_LABELS[e.autonomy_level]||e.autonomy_level||"—")+(e.autonomy_evidence?` (${e.autonomy_evidence})`:"")]];
   $("#detail").innerHTML=`<div class="detail-body">
     <button class="close" onclick="document.querySelector('#detail').close()" aria-label="סגירה">✕</button>
-    <div class="badges"><span class="badge sev-${esc(e.severity)}">${esc(label("severity",e.severity))}</span><span class="badge auth-${esc(e.authenticity)}">${esc(label("authenticity",e.authenticity))}</span></div>
+    <div class="badges"><span class="badge sev-${esc(e.severity)}">${icon(SEV_ICON[e.severity]||"warn")}${esc(label("severity",e.severity))}</span><span class="badge auth-${esc(e.authenticity)}">${icon(AUTH_ICON[e.authenticity]||"real")}${esc(label("authenticity",e.authenticity))}</span></div>
     <h2>${esc(e.title_he)}</h2><p>${esc(e.summary_he)}</p>
     ${embedHtml(e)}
     ${e.lesson_he?`<p class="lesson"><strong>לקח בטיחותי:</strong> ${esc(e.lesson_he)}</p>`:""}
@@ -181,3 +216,17 @@ document.querySelectorAll("#nav-filter-btn,#bottom-filter-btn").forEach(b=>b.add
   document.body.classList.toggle("filters-open");
   document.getElementById("controls").scrollIntoView({behavior:"smooth",block:"start"});
 }));
+
+(function(){
+  const navIcon=(sel,name)=>{const el=document.querySelector(sel);if(el)el.insertAdjacentHTML("afterbegin",icon(name,"ic nav-ic"));};
+  navIcon('.bottomnav a[href="#top"]',"home");
+  navIcon('.bottomnav a[href="#controls"]',"search");
+  navIcon('#bottom-filter-btn',"filter");
+  navIcon('.bottomnav a[href="#grid"]',"grid");
+  navIcon('#to-top',"up");
+  navIcon('#nav-filter-btn',"filter");
+  const quickIcons={real:"real",harm:"harm",humanoid:"humanoid",amr:"amr_agv",reset:"up"};
+  document.querySelectorAll("[data-quick]").forEach(b=>b.insertAdjacentHTML("afterbegin",icon(quickIcons[b.dataset.quick]||"filter")));
+  const labelIcons={"f-robot":"humanoid","f-failure":"warn","f-auth":"real","f-severity":"fatal","f-verification":"check","f-autonomy":"autonomy","f-hfe":"grid","f-platform":"play","f-sort":"filter"};
+  for(const [id,name] of Object.entries(labelIcons)){const sel=document.getElementById(id);const lab=sel&&sel.closest("label");if(lab)lab.insertAdjacentHTML("afterbegin",icon(name,"ic label-ic"));}
+})();

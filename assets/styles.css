@@ -116,3 +116,15 @@ html{scroll-behavior:smooth;scroll-padding-top:64px}
   .bottomnav a:active,.bottomnav button:active{color:var(--accent)}
   footer{padding-bottom:90px}
 }
+
+.ic{width:15px;height:15px;vertical-align:-3px;margin-inline-end:5px;flex:none}
+.badge{display:inline-flex;align-items:center;gap:2px}
+.badge.robot{color:var(--accent2)}
+.quick button{display:inline-flex;align-items:center}
+.quick .ic{width:17px;height:17px}
+.label-ic{width:16px;height:16px;color:var(--accent);margin:0 0 2px}
+.filter-grid label{position:relative}
+.nav-ic{width:19px;height:19px;display:block;margin:0 auto 2px}
+#nav-filter-btn .nav-ic{display:inline-block;margin:0 0 0 4px;vertical-align:-4px}
+.play-ic{width:24px;height:24px;margin:0}
+.thumb .play{padding:0}
