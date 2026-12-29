@@ -51,10 +51,16 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const label=(group,v)=>LABELS[group]?.[v]||v||"—";
 
 function ytId(url){const m=String(url).match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{6,})/);return m?m[1]:null;}
+const COVER_HUES={humanoid:210,industrial_arm:28,cobot:36,amr_agv:160,delivery_robot:190,service_robot:265,security_robot:220,military_robot:0,quadruped:95,drone:200,surgical_robot:330,agricultural_robot:110,consumer_robot:280,other_robot:230};
 function thumb(e){
-  for(const s of e.sources||[]){const id=ytId(s.url);if(id)return `<img loading="lazy" alt="" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg">`;}
-  const icon={humanoid:"🧍",industrial_arm:"🦾",amr_agv:"🛒",delivery_robot:"📦",quadruped:"🐕",cobot:"🤖"}[e.robot_type]||"🤖";
-  return `<span aria-hidden="true">${icon}</span>`;
+  for(const s of e.sources||[]){const id=ytId(s.url);if(id)return `<img loading="lazy" alt="תמונה מייצגת: ${esc(e.title_he)}" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${id}/mqdefault.jpg'">`;}
+  const hue=COVER_HUES[e.robot_type]??230;
+  const fail=label("failure_modes",(e.failure_modes||[])[0]);
+  return `<div class="cover" style="background:radial-gradient(420px 220px at 80% 0%,hsla(${hue},75%,55%,.45),transparent 65%),linear-gradient(135deg,hsl(${hue},45%,20%),hsl(${(hue+40)%360},50%,12%))" role="img" aria-label="תמונה מייצגת: ${esc(label("robot_type",e.robot_type))}">
+    <span class="cover-icon">${icon(e.robot_type,"cover-svg")}</span>
+    <span class="cover-label">${esc(label("robot_type",e.robot_type))}</span>
+    <span class="cover-fail">${esc(fail)}</span>
+  </div>`;
 }
 function platforms(e){return [...new Set((e.sources||[]).map(s=>s.platform))];}
 
