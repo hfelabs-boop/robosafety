@@ -274,6 +274,7 @@ document.addEventListener("click",ev=>{
 
 const PLAT_LABEL={youtube:"YouTube",facebook:"Facebook",instagram:"Instagram",linkedin:"LinkedIn",tiktok:"TikTok"};
 function sourceThumb(e,src){
+  if(e.preview&&src===e.sources[cardIdx.get(e.id)||0])return `<img loading="lazy" alt="פריים מהסרטון: ${esc(e.title_he)}" src="${(window.PREVIEWS&&window.PREVIEWS[e.id])||esc(e.preview)}">`;
   const id=src&&ytId(src.url);
   if(id&&/youtube\.com\/shorts\//.test(src.url))return `<img loading="lazy" alt="תמונה מייצגת: ${esc(e.title_he)}" src="https://i.ytimg.com/vi/${id}/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${id}/hqdefault.jpg'">`;
   if(id)return `<img loading="lazy" alt="תמונה מייצגת: ${esc(e.title_he)}" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg">`;

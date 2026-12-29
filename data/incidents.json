@@ -2,7 +2,7 @@
   "meta": {
     "name": "Robot Safety Video Atlas",
     "version": "0.8.0",
-    "generated_at": "2026-12-29T05:18:21+00:00",
+    "generated_at": "2026-12-29T06:03:45+00:00",
     "event_count": 503,
     "video_count": 830,
     "batches": [
@@ -151,6 +151,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-ottogi-palletizer-death-south-korea.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -235,6 +236,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-zack-d-vegetable-box-robot-fiction.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -286,6 +288,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-animated-agv-dock-wedged-technician.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -331,6 +334,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-animated-palletizer-crush-technician.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -374,6 +378,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-hosono-1997-ai-fabrication-disputed.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -425,6 +430,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-sckeimer-palletizer-case-files.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -474,6 +480,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "unrecoverable",
+      "preview": "assets/thumbs/ai-drone-killed-student-claim-2026.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -1799,6 +1806,7 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "unrecoverable",
+      "preview": "assets/thumbs/vandapac-thailand-robotic-arm-2024.jpg",
       "autonomy_level": "preprogrammed",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -1842,6 +1850,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "unrecoverable",
+      "preview": "assets/thumbs/linkedin-automotive-robot-cell-fatal-2024-10-05.jpg",
       "autonomy_level": "preprogrammed",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -1975,6 +1984,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-st-augustine-robot-cell-reset-2024.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -2409,6 +2419,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-farmer-run-over-worksafer-nz.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -2554,6 +2565,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "recoverable",
+      "preview": "assets/thumbs/ig-jersey-city-delivery-robot-cyclist.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -2595,6 +2607,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "recoverable",
+      "preview": "assets/thumbs/narangba-queensland-robotic-arm-restart.jpg",
       "autonomy_level": "preprogrammed",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -2638,6 +2651,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "terminal",
       "hog_social_severity": "recoverable",
+      "preview": "assets/thumbs/shop-floor-double-trap-robot-arm.jpg",
       "autonomy_level": "preprogrammed",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -3145,6 +3159,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "recoverable",
+      "preview": "assets/thumbs/fb-delivery-drone-legal-ad-staged-hit.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -3187,6 +3202,7 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "recoverable",
+      "preview": "assets/thumbs/palletizing-cell-operator-trapped-3c-factory.jpg",
       "autonomy_level": "preprogrammed",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -3236,6 +3252,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "recoverable",
+      "preview": "assets/thumbs/industrial-robot-strikes-worker-face-video.jpg",
       "autonomy_level": "preprogrammed",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -3327,6 +3344,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "recoverable",
+      "preview": "assets/thumbs/tiktok-unitree-g1-nosebleed-flail-report.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -4220,6 +4238,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/engineai-t800-lab-fall.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4325,6 +4344,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/delivery-robot-wheel-fire-los-angeles.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4369,6 +4389,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-orange-arm-throws-crushes-boxes.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4414,6 +4435,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-orange-arm-spinning-crate-sparks.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4464,6 +4486,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-animated-amr-drives-off-dock-lidar.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -4507,6 +4530,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-patient-attacks-surgical-robot-ai.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4563,6 +4587,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-robot-vacuum-fire-turkish-warning.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4607,6 +4632,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-roomba-stairs-shatter-film.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4651,6 +4677,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-dji-spray-drone-propulsion-failure.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4693,6 +4720,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-agri-drone-tree-collision-seed-spill.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4737,6 +4765,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-agri-industrial-drone-crash-montage.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4794,6 +4823,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-amazon-prime-air-richardson-yard-crash.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4837,6 +4867,7 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-amr-rack-collapse-planned-test.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -4880,6 +4911,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-agv-rice-pile-collapse.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4924,6 +4956,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-delivery-robot-cliff-fireball.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -4967,6 +5000,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-coco-robot-truck-drag-los-angeles.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5010,6 +5044,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-delivery-robot-pier-water-fall.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5057,6 +5092,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-warehouse-lithium-battery-fire-cctv.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5100,6 +5136,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-agri-drone-crash-travis-gidley.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5143,6 +5180,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-amazon-drone-golf-course-crash.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5348,6 +5386,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-beijing-games-runner-waist-break.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5397,6 +5436,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-dji-booth-humanoid-flip-crash.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5445,6 +5485,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-avride-pickup-collision-crosswalk.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5486,6 +5527,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-san-luis-delivery-robot-pickup-hit.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5563,6 +5605,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-waymo-hits-delivery-robot-night.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5611,6 +5654,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-delivery-robot-sedan-contact-curb.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5652,6 +5696,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-serve-amba-run-over-la-brea.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5694,6 +5739,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-campus-van-runs-over-delivery-robot.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5736,6 +5782,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-penn-station-robot-falls-tracks-ai-suspect.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5787,6 +5834,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-streamer-robot-punch-glass-display.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5829,6 +5877,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-road-runner-humanoid-shatters.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5871,6 +5920,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-physical-ai-conference-backflip-crash.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -5914,6 +5964,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-automation-guru-orange-arm-animation.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -6120,6 +6171,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/glendale-delivery-robots-backlash.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -6163,6 +6215,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/sidewalk-robot-vandalism-nyt-compilation.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -6205,6 +6258,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-neteon-amr-fleet-collisions.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -6247,6 +6301,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-wibotic-charging-contact-fires.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -6385,6 +6440,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/mq9-flaming-crash-crowd-2026.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -6530,6 +6586,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/geran2-disintegrates-midair-2026.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -6667,6 +6724,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/yolka-interceptor-friendly-fire-2026.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -6969,6 +7027,7 @@
       "hog_primary_class": "technical_software_communication",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/abb-arm-crushed-by-press-vietnam-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "high"
     },
@@ -7009,6 +7068,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-home-humanoid-smashes-mirror-claim.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -7052,6 +7112,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-philadelphia-delivery-robot-truck-struck.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -7093,6 +7154,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tt-roomba-dog-poop-white-carpet.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -8365,6 +8427,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/traffic-cam-truck-destroys-delivery-robot.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -8415,6 +8478,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-dc-ups-truck-hits-delivery-robot.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -8999,6 +9063,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/mq9-djibouti-crash-2026.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -9541,6 +9606,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-amazon-prime-air-huntington-woods-crash.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -9637,6 +9703,7 @@
       "hog_primary_class": "technical_software_communication",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-surabaya-warehouse-fire-firefighting-robot.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -9696,6 +9763,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ukraine-armed-robot-dog-fence-2026.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "high"
     },
@@ -9980,6 +10048,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/unitree-h1-arm-hits-child-demo.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -10025,6 +10094,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/russian-store-humanoid-kick-explainer.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -10068,6 +10138,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/cafe-humanoid-falls-patio.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -10111,6 +10182,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/avride-robot-run-over-crosswalk.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -10330,6 +10402,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-amr-crouching-worker-china-demo-disputed.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -10374,6 +10447,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-orange-arm-near-miss-conveyor-jam.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -10429,6 +10503,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-kuka-arm-snap-cage-car-panel.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -10472,6 +10547,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-orange-arm-near-miss-blue-shirt.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -10515,6 +10591,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-worker-inside-orange-arm-cell.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -10565,6 +10642,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-pebnetics-amr-blind-corner-animation.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -10644,6 +10722,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-animated-robot-cell-entry-supervisor-stop.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -10687,6 +10766,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-ai-rescueforge-trapped-worker-estop.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -10729,6 +10809,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-next-twist-trapped-cage-drama.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -10773,6 +10854,7 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-safetyhelp-animated-interlock-bypass.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -10817,6 +10899,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-teknect-agv-forklift-anti-collision-demo.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -10860,6 +10943,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-aqvoryn-autonomous-forklift-instant-stop-demo.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -10903,6 +10987,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-mall-security-robot-children-close.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -10964,6 +11049,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-wandercraft-atalante-exoskeleton-fall.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -11006,6 +11092,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-avride-robot-red-light-philadelphia.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -11048,6 +11135,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-kitchen-fire-robot-suppresses-pan.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -11091,6 +11179,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-hotel-robot-elevator-family-encounter.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -11134,6 +11223,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-window-cleaning-robot-highrise-demo.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -11179,6 +11269,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-office-martial-arts-humanoid-fall.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -11229,6 +11320,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-exhibition-humanoid-flailing-floor.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -11273,6 +11365,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-silver-humanoid-seizure-flail-floor.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -11316,6 +11409,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-cafe-humanoid-deliberate-fall-roll.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -11358,6 +11452,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-brickell-delivery-robot-near-miss.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -11402,6 +11497,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-serve-repeatedly-bumps-wheelchair.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -11597,6 +11693,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-ssong-60-robots-worker-simulation.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -11640,6 +11737,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-ati-near-miss-forklift-promo.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -11797,6 +11895,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/keenon-dinerbot-toronto-table-crash.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -11840,6 +11939,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/finland-delivery-robot-near-miss-car-hit.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -11882,6 +11982,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/sentics-agv-forklift-near-miss-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -11925,6 +12026,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fanuc-collision-prediction-safety-glass-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -11968,6 +12070,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-aaron-cao-presence-detection-packaging.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -12013,6 +12116,7 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-machinesafety-palletizer-hazards.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -12055,6 +12159,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-robot-danger-zone-loto-training.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -12100,6 +12205,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/lightfish-close-chinese-warship-2026.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -12143,6 +12249,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/auto-target-almost-civilian-plane.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -12191,6 +12298,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/mounting-rifle-robot-dog-field.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -12374,6 +12482,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/chongqing-quadruped-porter-steep-stairs.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "medium"
     },
@@ -12550,6 +12659,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/md-rasel-white-machine9-arm-close-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -12593,6 +12703,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/borunte-welding-men-close-snack-money-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -12636,6 +12747,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/borunte-welding-bowl-held-no-ppe-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -12834,6 +12946,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-kai-cenat-humanoid-bullied-run.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -12877,6 +12990,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-humanoid-confuses-foot-ball-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -12920,6 +13034,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-unitree-g1-boxing-gloves-runs-at-man.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -13504,6 +13619,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/usv-beached-turkey-2026.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13547,6 +13663,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-office-robot-malfunction-cctv.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13590,6 +13707,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/mount-tai-quadruped-wet-stairs-loaded.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13632,6 +13750,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/coco-robot-blocks-west-hollywood-sidewalk.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13674,6 +13793,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/uber-eats-robot-blocks-wheelchair.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13716,6 +13836,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/serve-robots-stuck-curb-ramp.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13759,6 +13880,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/living-streets-starship-accessibility.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13802,6 +13924,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/seoul-robot-waiter-soup-spill.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13847,6 +13970,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/cupertino-service-robot-uncontrolled-dance.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13890,6 +14014,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/servi-robot-tray-detaches-restaurant.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13933,6 +14058,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tesla-diner-robot-spill.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -13976,6 +14102,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/coby-persin-robot-server-tips-sodas.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14020,6 +14147,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-amr-head-on-deadlock-aisle.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14063,6 +14191,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-safety-curtain-false-trigger-investigation.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "medium"
     },
@@ -14115,6 +14244,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-zipline-drone-highway-crash-texas.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14158,6 +14288,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-ai-robot-waiter-spills-drinks.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14202,6 +14333,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-tug-hospital-elevator-stuck.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14245,6 +14377,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-serving-robot-failarmy-compilation.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14288,6 +14421,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-milking-robot-cow-down-lely.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14331,6 +14465,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-wanamaker-woman-blocks-delivery-robot.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14380,6 +14515,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-serve-blocks-wheelchair-la-sidewalk.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14423,6 +14559,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-xenox-blue-amr-fleet-stationary.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14466,6 +14603,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-amr-mast-warning-triangle.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14556,6 +14694,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/coco-lincoln-park-sidewalk-jam.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -14601,6 +14740,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-raghu-amr-stalled-forklift-loophole.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -14773,6 +14913,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/sunny-welding-fanuc-tree-paint-fb.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -14818,6 +14959,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-delivery-robot-fails-compilation.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -14859,6 +15001,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-ubereats-robot-jersey-city-fail.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -14900,6 +15043,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-figure-f03-sorting-challenge-loss.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -14941,6 +15085,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tt-zabka-nano-hotdog-robot-empty-bun.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -14984,6 +15129,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tt-delivery-robot-two-hours-late.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -15033,6 +15179,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tt-delivery-robot-broken-sidewalk.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -15076,6 +15223,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tt-roomba-stuck-soapy-water.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -16302,6 +16450,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "recoverable",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-beijing-robot-games-malfunctions-compilation.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "medium"
     },
@@ -16734,6 +16883,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/neura-4ne1-computex-collapse.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -16954,6 +17104,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/beijing-exhibition-humanoid-fall-recover.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17009,6 +17160,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/stage-dance-humanoid-falls-steps.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17058,6 +17210,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/banquet-hall-humanoid-double-collapse.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17143,6 +17296,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/pushed-humanoid-durability-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17191,6 +17345,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/beijing-marathon-2025-falls-compilation.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -17291,6 +17446,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/lion-dance-bipedal-collapse-erko.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17346,6 +17502,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/quadruped-delivery-porch-tumble.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17389,6 +17546,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/coco-robot-tumbles-stairs-night.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17430,6 +17588,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/quadruped-kicked-recovery-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17473,6 +17632,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/unitree-go2-aframe-fall-home.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17516,6 +17676,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/spot-banana-peel-slip-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17559,6 +17720,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/hebei-quadruped-stairs-crate-fall.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17602,6 +17764,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-neurobolab-arm-cannot-see-people.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17645,6 +17808,7 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-pizzato-safetysight-cell-monitoring-animation.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -17692,6 +17856,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-hikvision-robot-arm-anti-collision-animation.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -17735,6 +17900,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-world-robot-hub-cobot-vs-industrial-animation.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -17790,6 +17956,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-gaugehow-cobot-safety-layers-animation.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -17839,6 +18006,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-huayan-cobot-collision-detection-demo.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -17882,6 +18050,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-zbosn-cobot-palletizer-halt-approach-demo.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -17931,6 +18100,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-donnie-cobot-touch-stop-test.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -17980,6 +18150,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-vietnam-zone-tracking-safety-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18023,6 +18194,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-moncee-contact-edge-agv-demo.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -18064,6 +18236,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-danny33-cobot-emergency-stop-demo.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -18107,6 +18280,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-davinci-xi-system-stop-protocol.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18148,6 +18322,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-irmo-exoskeleton-deliberate-fall-test.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18190,6 +18365,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-cyber-pug-toy-robot-fall.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -18233,6 +18409,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-uconn-pharmacy-robot-corridor.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -18275,6 +18452,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-lesen-firefighting-robot-furnace-test.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -18318,6 +18496,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-tianlang-quadruped-fire-suit-test.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -18367,6 +18546,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-keeno-hotel-robot-elevator-demo.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -18409,6 +18589,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-exoskeleton-leg-brace-street-demo.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -18458,6 +18639,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-humanoid-weightlifting-fall-beijing-games.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18499,6 +18681,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-engineered-arts-squat-fall-expo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18548,6 +18731,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-red-dress-dancing-robot-fall-plaza.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -18595,6 +18779,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-stage-dancing-robot-collapse-stairs.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18638,6 +18823,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-bart3-bumped-fall-convention.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -18679,6 +18865,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-unitree-balance-push-kick-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18720,6 +18907,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-booster-t1-pushed-fall-expo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18761,6 +18949,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-cto-stage-dancing-robot-fall.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18802,6 +18991,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-newsflare-dancing-robot-street-fall-china.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18843,6 +19033,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-charleston-dance-robot-fall-expo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18884,6 +19075,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-optimus-outdoor-dirt-mound-fall.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18927,6 +19119,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-humanoid-boxing-mirror-fall.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -18968,6 +19161,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-robonetics-aira-amr-safety-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -19015,6 +19209,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-agv-safety-promo-shenzhen.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -19056,6 +19251,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-roy-yang-cobot-collision-test.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19097,6 +19293,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-jaka-cobot-mannequin-collision.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19144,6 +19341,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-neura-cobot-one-finger-stop.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19185,6 +19383,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-esab-cobot-protective-stop-welding.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19226,6 +19425,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-galexon-fairino-cobot-safety-test.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19273,6 +19473,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-intouch-cobot-antcollision-torque.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19314,6 +19515,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-superlongfrog-cobot-auto-stop.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19355,6 +19557,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-kuka-iiwa-bump-simulation.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -19396,6 +19599,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-cereboto-openarm-collision-hold.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19437,6 +19641,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-borunte-cobot-anticollision-audience.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19478,6 +19683,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-atomrobot-cobot-palletizer-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -19521,6 +19727,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-paltz-cobot-palletizer-promo.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -19562,6 +19769,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-dlangston-palletizer-sim-tablet.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -19611,6 +19819,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-iimt-cobot-collision-brake.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -19649,6 +19858,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-autoxing-amr-bumper-estop-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -19690,6 +19900,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-ati-sherpa-xt-lite-obstacle-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -19737,6 +19948,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-addverb-syncro10-protective-stop-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -19778,6 +19990,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-dobot-safeskin-precollision-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -19821,6 +20034,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-larry-york-lab-forced-collision-recovery.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -19862,6 +20076,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-tcb610-cobot-collision-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -19903,6 +20118,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-pudu-industrial-amr-perception-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -19946,6 +20162,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-bowe-amr-collision-avoidance-logimat.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -19989,6 +20206,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-suhassan-amr-anomaly-estop-sim.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -20032,6 +20250,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/linkedin-ros2-lidar-safety-stop-sim.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -20077,6 +20296,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/lancet-wasted-strike-2026.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20229,6 +20449,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ai-models-misidentify-civilians-test-2026.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20300,6 +20521,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/china-cqb-armed-robot-dog-exercise.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -20347,6 +20569,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/crw20-combat-wolf-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20394,6 +20617,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/taiwan-ghost-robotics-patrol-dogs.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -20435,6 +20659,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/usaf-ghost-dog-testing.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20476,6 +20701,7 @@
       "hog_primary_class": "technical_software_communication",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/boston-police-robot-dog-standoff.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -20517,6 +20743,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/austin-apd-bomb-dog.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -20558,6 +20785,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/rialto-police-spot-sidewalk.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -20599,6 +20827,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/asylon-security-dog-demo.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -20648,6 +20877,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/sapphire-armed-dog-range.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20691,6 +20921,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/armed-dog-snow-range.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20732,6 +20963,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/armed-dogs-parade-flatbed.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -20773,6 +21005,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tracked-ugv-hmg-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20814,6 +21047,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/atw4-impact-robotics-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20855,6 +21089,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/cgi-q025-armed-dog-simulation.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20896,6 +21131,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/cgi-cyber-dog-armor-simulation.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20937,6 +21173,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/china-armed-dog-dirt-path.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -20979,6 +21216,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/armed-dogs-forest-testing.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -21020,6 +21258,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/zaruba-armed-dogs-promo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -21067,6 +21306,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/freedom250-robot-dog-public-fair.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -21110,6 +21350,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/armed-dog-dark-corridor-night.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -21152,6 +21393,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/mud-launcher-quadruped.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -21193,6 +21435,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/world-military-dominion-expo.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -21234,6 +21477,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/quadruped-rws-grass-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -21283,6 +21527,7 @@
       "hog_primary_class": "technical_software_communication",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/robot-wolf-pack-urban-clearance.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -21410,6 +21655,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/mount-tai-b2-quadruped-descent.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -21623,6 +21869,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/safety1st-agv-transports-man-in-crate-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -21664,6 +21911,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tech-master-fanuc-loto-training-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -21705,6 +21953,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/borunte-mobile-welding-cobot-demo-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -21748,6 +21997,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/moncee-agv-lidar-scanning-zones-demo-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -21796,6 +22046,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/hikvision-agv-lidar-navigation-demo-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -21838,6 +22089,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/hyundai-agv-amr-animation-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -21881,6 +22133,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/lyncuan-cobot-palletizer-force-stop-demo-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -21929,6 +22182,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/lnc-robot-collision-detection-retreat-demo-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -21970,6 +22224,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/readyon-cobot-welding-observers-demo-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22013,6 +22268,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/abb-gofa-press-brake-demo-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -22054,6 +22310,7 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/dobot-nova5-caged-cobot-dip-demo-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -22096,6 +22353,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/koza-agv-pallet-amr-demo-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22138,6 +22396,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/southward-aiten-amr-pallet-demo-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22180,6 +22439,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/kuka-mobile-forklift-amr-demo-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22221,6 +22481,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/longen-welding-worker-observer-fb.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -22259,6 +22520,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-unitree-g1-fall-recovery-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -22300,6 +22562,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-lab-humanoid-floor-engineers.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -22341,6 +22604,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-atlanta-patrol-robot-dog-beth.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -22382,6 +22646,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-beijing-marathon-training-faceplant.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -22423,6 +22688,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-dance-robot-lie-flat-beijing.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -22465,6 +22731,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-tugofwar-humanoid-fall-beijing-games.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -22506,6 +22773,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tt-esatech-omnidirectional-amr-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -22547,6 +22815,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tt-agv-underdrive-forklift-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -23469,6 +23738,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/wa-police-bomb-squad-training.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -23510,6 +23780,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/sarbot-turkish-armed-dog-demo.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -23551,6 +23822,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/whrg-2025-standing-high-jump.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -23792,6 +24064,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/legion-m1000-armed-dog-cctv.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -24052,6 +24325,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-engineai-pm01-kicked-collapse-live.jpg",
       "hedonomic_level": "pleasurable_experience",
       "perf_relevance": "low"
     },
@@ -24232,6 +24506,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/funker530-sprint-stadium-2026.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -24275,6 +24550,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/sky-sports-whrg-compilation-2026.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -24410,6 +24686,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/xinhua-sports-sprint-race-whrg-2026.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -24611,6 +24888,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-red-arm-crushing-entrapment-cctv.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -24662,6 +24940,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-conveyor-arm-throws-worker-bw.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -24707,6 +24986,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-orange-arms-hit-worker-concrete-blocks.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -24758,6 +25038,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-pink-helmet-red-arms-pinned.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -24826,6 +25107,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-white-arm-yellow-fence-worker-collapse.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -24871,6 +25153,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-blue-arm-knocks-worker-conveyor.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -24915,6 +25198,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-orange-arm-strikes-worker-foam-discharge.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -24959,6 +25243,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-5s-animated-phone-distraction-arm.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -25003,6 +25288,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-azurewolf-bipedal-warehouse-robot-ai.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -25053,6 +25339,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-robot-vacuum-recall-psa-spanish.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -25175,6 +25462,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fb-korea-serving-robot-child-collision-lawsuit.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -25218,6 +25506,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-blue-wig-robot-kicks-child-ai-suspect.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -25259,6 +25548,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-tesla-show-humanoid-throws-man-ai.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -25308,6 +25598,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-china-palletizer-cell-entry-cctv.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -25351,6 +25642,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-yaskawa-blue-arm-worker-stations.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -25392,6 +25684,7 @@
       "hog_primary_class": "interaction_environment",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-bannedscenes-factory-cctv-arms.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -25433,6 +25726,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-california-workshop-worker-desk-arm.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -25474,6 +25768,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-california-post-warehouse-cctv-warning.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -25515,6 +25810,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-hangzhou-dock-woman-night-cctv.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -25558,6 +25854,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-ehstree-arms-worker-periphery.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -25599,6 +25896,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-blue-arms-worker-bent-fixture.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -25642,6 +25940,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-worker-prone-tracks-agv.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -25683,6 +25982,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/ig-orange-amr-2006-stack-warehouse.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -25732,6 +26032,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/su25-wingman-friendly-fire.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -25775,6 +26076,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/fpv-friendly-fire-pokrovsk.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -25859,6 +26161,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/failarmy-lion-dance-quadrupeds-stage.jpg",
       "hedonomic_level": "usability",
       "perf_relevance": "low"
     },
@@ -25945,6 +26248,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/lux-lucky-cctv-worker-machinery-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -25988,6 +26292,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/padam-vyas-cctv-large-machine-fb.jpg",
       "hedonomic_level": "safety",
       "perf_relevance": "low"
     },
@@ -26030,6 +26335,7 @@
       "hog_primary_class": "interaction_human_error",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/indonesia-safety-cctv-repair-large-equipment-fb.jpg",
       "hedonomic_level": "functionality",
       "perf_relevance": "low"
     },
@@ -26314,6 +26620,7 @@
       "hog_primary_class": "technical_hardware",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-humanoid-leg-defect-2026.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -26355,6 +26662,7 @@
       "hog_primary_class": "interaction_social_norm",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-chongqing-robot-waiter-hotpot.jpg",
       "autonomy_level": "supervised_autonomy",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -26396,6 +26704,7 @@
       "hog_primary_class": "technical_software_processing",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tiktok-optimus-grok-waiter-mode-demo.jpg",
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
@@ -26437,6 +26746,7 @@
       "hog_primary_class": "technical_software_design",
       "hog_functional_severity": "non_critical",
       "hog_social_severity": "non_critical",
+      "preview": "assets/thumbs/tt-funny-robot-fails-compilation.jpg",
       "autonomy_level": "unknown",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "סיווג ברירת מחדל לפי סוג רובוט ואותנטיות (אירוע נוסף אחרי סבב הסיווג)",
