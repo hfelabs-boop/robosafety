@@ -191,11 +191,39 @@ def main():
             if tgt:
                 tgt["autonomy_level"]=item["autonomy_level"]; tgt["autonomy_evidence"]=item["evidence"]; tgt["autonomy_basis_he"]=item.get("basis_he"); aut+=1
     print(f"autonomy_classified={aut}")
+
+    # Honig & Oron-Gilad (2018) human-robot failure taxonomy mapping
+    HOG_MAP={
+      "perception_failure":"technical_software_processing","navigation_failure":"technical_software_processing",
+      "localization_failure":"technical_software_processing","motion_planning_failure":"technical_software_processing",
+      "object_handling_failure":"technical_software_processing","software_control_failure":"technical_software_processing",
+      "communication_failure":"technical_software_communication",
+      "power_battery_failure":"technical_hardware","mechanical_failure":"technical_hardware","balance_fall":"technical_hardware",
+      "unexpected_motion":"technical_software_design","failure_to_stop":"technical_software_design","emergency_stop_failure":"technical_software_design",
+      "safeguarding_failure":"interaction_environment","human_entry_hazard_zone":"interaction_human_error",
+      "lockout_tagout_failure":"interaction_human_error","supervision_failure":"interaction_human_error",
+      "crowd_proximity_failure":"interaction_social_norm","other":"technical_software_design"}
+    for e in events:
+        classes=[]
+        for fm in e.get("failure_modes") or []:
+            c=HOG_MAP.get(fm)
+            if c and c not in classes: classes.append(c)
+        aspects={a.get("aspect") for a in e.get("hfe_aspects") or []}
+        if "human_error_slip_lapse_mistake" in aspects and "interaction_human_error" not in classes:
+            classes.append("interaction_human_error")
+        if "intent_signaling_communication" in aspects and "interaction_social_norm" not in classes:
+            classes.append("interaction_social_norm")
+        e["hog_failure_classes"]=classes or ["technical_software_design"]
+        e["hog_primary_class"]=e["hog_failure_classes"][0]
+        e["hog_functional_severity"]=("terminal" if e["severity"] in ("fatal","serious_injury") else
+                                      "recoverable" if e["severity"] in ("minor_injury","property_damage","disruption") else "non_critical")
+        e["hog_social_severity"]=("unrecoverable" if e["severity"]=="fatal" and e["authenticity"].startswith("real_") else
+                                  "recoverable" if e["severity"] in ("serious_injury","minor_injury") else "non_critical")
     sev = {"fatal":7,"serious_injury":6,"minor_injury":5,"property_damage":4,"near_miss":3,"disruption":2,"no_harm":1,"unknown":0}
     events.sort(key=lambda e: (-sev.get(e["severity"],0), e.get("incident_date") or ""))
     doc = {"meta": {
         "name": "Robot Safety Video Atlas",
-        "version": "0.7.0",
+        "version": "0.8.0",
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "event_count": len(events),
         "video_count": sum(len(e["sources"]) for e in events),

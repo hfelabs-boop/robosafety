@@ -8,6 +8,7 @@ const LABELS = {
 };
 const HFE_LABELS={situation_awareness:"מודעות מצב",mental_model_mode_confusion:"מודל מנטלי / בלבול מצבים",trust_reliance_calibration:"כיול אמון והסתמכות",vigilance_monitoring:"ערנות וניטור",workload:"עומס עבודה",visibility_occlusion:"נראות והסתרה",anthropometry_posture:"אנתרופומטריה ותנוחה",reach_envelope_proxemics:"מעטפת הגעה ופרוקסמיקה",intent_signaling_communication:"איתות כוונות ותקשורת",feedback_alarms:"משוב והתראות",affordance_signifier:"אפורדנס ומסמנים",procedure_training:"נהלים והכשרה",lockout_tagout_maintenance:"LOTO ותחזוקה",supervision_span_of_control:"פיקוח וטווח שליטה",human_error_slip_lapse_mistake:"טעות אנוש",normalization_of_deviance_safety_culture:"נורמליזציה של סטייה / תרבות בטיחות",production_pressure:"לחץ ייצור",guarding_interlock_design:"גידור ואינטרלוקים",emergency_stop_accessibility:"נגישות עצירת חירום",speed_force_limits:"גבולות מהירות וכוח",shared_workspace_design:"תכנון מרחב משותף",vulnerable_users_children_elderly:"משתמשים פגיעים",accessibility_disability:"נגישות ומוגבלות",organizational_regulatory:"ארגוני ורגולטורי"};
 const AUTONOMY_LABELS={autonomous:"אוטונומי",supervised_autonomy:"אוטונומיה מפוקחת",teleoperated:"טלופרציה",preprogrammed:"מתוכנת מראש",scripted_demo:"הדגמה מתוסרטת",unknown:"מצב בקרה לא ידוע"};
+const HOG_LABELS={technical_hardware:"טכני · חומרה",technical_software_design:"טכני · תוכנה/תכנון",technical_software_communication:"טכני · תוכנה/תקשורת",technical_software_processing:"טכני · תוכנה/עיבוד",interaction_environment:"אינטראקציה · סביבה/סוכנים",interaction_social_norm:"אינטראקציה · נורמה חברתית",interaction_human_error:"אינטראקציה · טעות אנוש"};
 const INV_LABELS={official_report:"דוח חקירה רשמי",regulator_action:"פעולת רגולטור",court:"הליך משפטי",company_statement:"הצהרת חברה",media_only:"תקשורת בלבד",none_found:"לא נמצא תחקיר"};
 const SEV_RANK={fatal:7,serious_injury:6,minor_injury:5,property_damage:4,near_miss:3,disruption:2,no_harm:1,unknown:0};
 let DATA=[], META={};
@@ -86,7 +87,7 @@ function renderCharts(){
 }
 function filtered(){
   const q=$("#q").value.trim().toLowerCase();
-  const f={robot:$("#f-robot").value,failure:$("#f-failure").value,auth:$("#f-auth").value,sev:$("#f-severity").value,ver:$("#f-verification").value,plat:$("#f-platform").value,hfe:$("#f-hfe").value,aut:$("#f-autonomy").value};
+  const f={robot:$("#f-robot").value,failure:$("#f-failure").value,auth:$("#f-auth").value,sev:$("#f-severity").value,ver:$("#f-verification").value,plat:$("#f-platform").value,hfe:$("#f-hfe").value,aut:$("#f-autonomy").value,hog:$("#f-hog").value};
   let out=DATA.filter(e=>{
     if(f.robot&&e.robot_type!==f.robot)return false;
     if(f.failure&&!(e.failure_modes||[]).includes(f.failure))return false;
@@ -97,6 +98,7 @@ function filtered(){
     if(f.plat&&!platforms(e).includes(f.plat))return false;
     if(f.hfe&&!(e.hfe_aspects||[]).some(a=>a.aspect===f.hfe))return false;
     if(f.aut&&e.autonomy_level!==f.aut)return false;
+    if(f.hog&&!(e.hog_failure_classes||[]).includes(f.hog))return false;
     if(q){const hay=[e.title_he,e.summary_he,e.robot_model,e.manufacturer,e.country,e.lesson_he,label("robot_type",e.robot_type),...(e.failure_modes||[]).map(v=>label("failure_modes",v)),...(e.sources||[]).map(s=>s.publisher+" "+s.title)].join(" ").toLowerCase();if(!hay.includes(q))return false;}
     return true;
   });
@@ -118,7 +120,7 @@ function render(){
       <div class="badges">
         <button type="button" class="badge sev-${esc(e.severity)}" data-filter="f-severity" data-value="${esc(e.severity)}" title="סנן לפי חומרה זו">${icon(SEV_ICON[e.severity]||"warn")}${esc(label("severity",e.severity))}</button>
         <button type="button" class="badge auth-${esc(e.authenticity)}" data-filter="f-auth" data-value="${esc(e.authenticity)}" title="סנן לפי אותנטיות זו">${icon(AUTH_ICON[e.authenticity]||"real")}${esc(label("authenticity",e.authenticity))}</button>
-        <button type="button" class="badge robot" data-filter="f-robot" data-value="${esc(e.robot_type)}" title="הצג רק ${esc(label("robot_type",e.robot_type))}">${icon(e.robot_type)}${esc(label("robot_type",e.robot_type))}</button>${e.investigation?`<span class="badge inv">${esc(INV_LABELS[e.investigation.status]||"תחקיר")}</span>`:""}
+        <button type="button" class="badge robot" data-filter="f-robot" data-value="${esc(e.robot_type)}" title="הצג רק ${esc(label("robot_type",e.robot_type))}">${icon(e.robot_type)}${esc(label("robot_type",e.robot_type))}</button>${e.hog_primary_class?`<button type="button" class="badge hog" data-filter="f-hog" data-value="${esc(e.hog_primary_class)}" title="סנן לפי טקסונומיית הוניג–אורון־גלעד">${esc(HOG_LABELS[e.hog_primary_class]||e.hog_primary_class)}</button>`:""}${e.investigation?`<span class="badge inv">${esc(INV_LABELS[e.investigation.status]||"תחקיר")}</span>`:""}
       </div>
       <h2>${esc(e.title_he)}</h2><p>${esc(e.summary_he)}</p>
       <div class="badges">${(e.failure_modes||[]).slice(0,3).map(v=>`<button type="button" class="badge" data-filter="f-failure" data-value="${esc(v)}" title="סנן לפי כשל זה">${esc(label("failure_modes",v))}</button>`).join("")}</div>
@@ -202,9 +204,10 @@ async function init(){
   fillSelect("#f-severity","severity",Object.keys(LABELS.severity));
   fillSelect("#f-verification","verification",Object.keys(LABELS.verification));
   $("#f-autonomy").innerHTML=`<option value="">הכול</option>`+counts("aut",e=>[e.autonomy_level]).map(([v,n])=>`<option value="${esc(v)}">${esc(AUTONOMY_LABELS[v]||v)} (${n})</option>`).join("");
+  $("#f-hog").innerHTML=`<option value="">הכול</option>`+counts("hog",e=>e.hog_failure_classes||[]).map(([v,n])=>`<option value="${esc(v)}">${esc(HOG_LABELS[v]||v)} (${n})</option>`).join("");
   $("#f-hfe").innerHTML=`<option value="">הכול</option>`+counts("hfe",e=>(e.hfe_aspects||[]).map(a=>a.aspect)).map(([v,n])=>`<option value="${esc(v)}">${esc(HFE_LABELS[v]||v)} (${n})</option>`).join("");
   renderStats();renderCharts();render();
-  for(const id of ["#q","#f-robot","#f-failure","#f-auth","#f-severity","#f-verification","#f-platform","#f-hfe","#f-autonomy","#f-sort"])
+  for(const id of ["#q","#f-robot","#f-failure","#f-auth","#f-severity","#f-verification","#f-platform","#f-hfe","#f-autonomy","#f-hog","#f-sort"])
     $(id).addEventListener("input",render);
   document.querySelectorAll("[data-quick]").forEach(b=>b.addEventListener("click",()=>{
     const k=b.dataset.quick;

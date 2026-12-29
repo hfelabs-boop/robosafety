@@ -62,3 +62,13 @@ from the facts). The two are never blended. Key cross-case patterns:
 re-activation by a coworker while a worker is still in the cell (industrial),
 absence of any official investigation for humanoid public demos, and
 company-statement-only "investigations" in public-space delivery/service.
+
+## טקסונומיית הוניג–אורון־גלעד (2018)
+
+כל אירוע מסווג גם לפי הטקסונומיה של Honig & Oron-Gilad, "Understanding and Resolving Failures in Human-Robot Interaction", Frontiers in Psychology 9:861 (2018), אוניברסיטת בן־גוריון בנגב: https://pmc.ncbi.nlm.nih.gov/articles/PMC6013580/
+
+- **כשלים טכניים** — חומרה; תוכנה: תכנון, תקשורת, עיבוד.
+- **כשלי אינטראקציה** — סביבה וסוכנים אחרים; הפרת נורמה חברתית; טעויות אנוש (Reason: החלקות, שכחות, טעויות, הפרות).
+- תכונות: חומרה פונקציונלית (לא־קריטי/ניתן לשיקום/סופני), חומרה חברתית, רלוונטיות, תדירות, תנאי הקשר ותסמינים.
+
+המיפוי במאגר נגזר מסוגי הכשל והיבטי הנדסת האנוש של כל אירוע (`hog_failure_classes`, `hog_primary_class`, `hog_functional_severity`, `hog_social_severity`) וניתן לסינון בדפדפן.
