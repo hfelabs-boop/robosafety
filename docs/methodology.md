@@ -1,19 +1,19 @@
 # Methodology / מתודולוגיה
 
 ## What this is
-An open, growing atlas of **videos** of robot safety failures found on Facebook and YouTube.
+An open, growing atlas of **videos** of robot safety failures found on Facebook, YouTube, Instagram, LinkedIn and TikTok.
 The unit of record is the **event**, not the video: reposts of the same incident are grouped
 under one event with all source URLs. Videos are linked/embedded only — never downloaded or re-hosted.
 
 ## Inclusion
 Included: a robot (industrial arm, cobot, AMR/AGV, humanoid, quadruped, delivery, service,
-security, surgical, agricultural, consumer, non-military drone) involved in harm, damage,
+security, military/security, surgical, agricultural, consumer, drone) involved in harm, damage,
 a near miss, a notable disruption, or a public failure (fall, uncontrolled motion, failure to stop).
 Clearly separated non-real material is also included and labeled: staged demos, CGI reenactments,
 simulations/AI clips, and compilations — because they shape public and professional understanding
 of robot risk, but they must never be counted as real incidents.
 
-Excluded: self-driving cars/robotaxis, military weapons, generic machinery and forklifts with no
+Excluded: self-driving cars/robotaxis, generic machinery and forklifts with no
 robot involved, pure software failures with no physical system, vandalism against robots with no
 safety failure, and deliberate misuse.
 
@@ -41,7 +41,7 @@ single chain), `unverified` (social post only), `disputed` (evidence conflicts, 
 presented as an accident that also appears as a staged demo).
 
 ## Known limits
-- Facebook/YouTube have no complete public index; coverage is systematic-search based, not exhaustive.
+- The platforms have no complete public index; coverage is systematic-search based, not exhaustive.
 - Viral CCTV often lacks place, date, model and medical outcome; those fields stay empty rather than guessed.
 - The same event may still appear twice if reposts share no URL and descriptions differ; duplicates
   found later are merged and the merge is visible in git history.

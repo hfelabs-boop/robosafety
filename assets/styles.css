@@ -171,3 +171,5 @@ button.badge:hover{border-color:var(--accent);color:var(--accent)}
 .card-embed{aspect-ratio:16/9}
 .thumb.aspect-tall .card-embed{aspect-ratio:9/16;max-height:560px}
 .thumb.playing{aspect-ratio:auto}
+
+.doc{max-width:860px}.doc h2{margin-top:34px;color:var(--accent)}.doc li{margin:6px 0}
