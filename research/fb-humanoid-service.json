@@ -1,0 +1,1556 @@
+[
+  {
+    "id": "aidol-moscow-debut-fall-2025",
+    "title_he": "AIDOL נופל בהשקה במוסקבה",
+    "summary_he": "ההומנואיד הרוסי AIDOL איבד שיווי משקל ונפל פנים־קדימה על הבמה בהצגתו הראשונה, והצוות כיסה אותו בווילון ופינה אותו.",
+    "robot_type": "humanoid",
+    "robot_model": "AIDOL",
+    "manufacturer": "IDOL",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "Russia",
+    "incident_date": "2025-11-11",
+    "upload_date": "2025-11-12",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1354346988867939/",
+        "publisher": "Futurism",
+        "title": "AIDOL debut fall Moscow"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1352377039710642/",
+        "publisher": "Tg1",
+        "title": "AIDOL presentation Moscow 11 Nov 2025"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1717703102230410/",
+        "publisher": "Luiz Bacci",
+        "title": "IDOL robot falls on stage"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "השקה חיה דורשת רצועת בטיחות, אזור נפילה נקי מאנשים ותוכנית פינוי שלא מסתירה את הכשל.",
+    "confidence": "high",
+    "notes": "Many reposts of same event merged."
+  },
+  {
+    "id": "tesla-optimus-miami-fall-2025",
+    "title_he": "Optimus קורס בדמו במיאמי",
+    "summary_he": "Optimus של טסלה עמד מאחורי שולחן בקבוקים, הרים ידיים לראשו וקרס קדימה על השולחן במהלך הדגמה ציבורית.",
+    "robot_type": "humanoid",
+    "robot_model": "Optimus",
+    "manufacturer": "Tesla",
+    "failure_modes": [
+      "balance_fall",
+      "software_control_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2025-12-07",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1585672562635348/",
+        "publisher": "Electrek.co",
+        "title": "Tesla Optimus crashes out during demo in Miami"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1208367914521997/",
+        "publisher": "Futurism",
+        "title": "Optimus falls at Tesla store Miami"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1411829677169132/",
+        "publisher": "Jianchun Xu",
+        "title": "Optimus falls behind bottle table"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גם דמו סטטי לכאורה צריך מרחק בטיחות מהקהל וניתוק מהיר; נפילה קדימה על שולחן היא סיכון לחפצים ולאנשים קרובים.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "xpeng-iron-shenzhen-fall-2026",
+    "title_he": "XPeng Iron נופל בקניון בשנג'ן",
+    "summary_he": "Iron של XPeng איבד שיווי משקל ונפל במהלך הופעתו הציבורית הראשונה בקניון בשנג'ן ב־31 בינואר 2026.",
+    "robot_type": "humanoid",
+    "robot_model": "Iron",
+    "manufacturer": "XPeng",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": "2026-01-31",
+    "upload_date": "2026-01-31",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1561449671628759/",
+        "publisher": "The MES Times",
+        "title": "XPeng Iron falls at Shenzhen mall"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1153146283386225/",
+        "publisher": "ShenzhenStory",
+        "title": "IRON debut Shenzhen Bay MixC 31 Jan 2026"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/881811324719587/",
+        "publisher": "AI Insider",
+        "title": "XPeng Iron live demonstration"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מרחב ציבורי צפוף אינו במה מבוקרת: צריך מחסום פיזי ומרחק נפילה מלא מהקהל.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "neura-4ne1-computex-collapse",
+    "title_he": "NEURA 4NE-1 קורס על במת Computex",
+    "summary_he": "ה־4NE-1 של NEURA קרס על הבמה במהלך מצגת Qualcomm Dragonwing IQ10 בטאיפיי, ליד המציג.",
+    "robot_type": "humanoid",
+    "robot_model": "4NE-1",
+    "manufacturer": "NEURA Robotics",
+    "failure_modes": [
+      "balance_fall",
+      "power_battery_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "Taiwan",
+    "incident_date": null,
+    "upload_date": "2026-07-25",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1067699835602505/",
+        "publisher": "Isiah Carey",
+        "title": "NEURA 4NE-1 collapses at Computex 2026"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/27664066696581531/",
+        "publisher": "Digital Trends",
+        "title": "NEURA robot loses balance mid-presentation"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/4465857283703405/",
+        "publisher": "El programador senior",
+        "title": "NEURA robot Qualcomm event"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קריסה פתאומית ליד מציג מחייבת מרחק מינימלי מאדם ומצב כשל בטוח שמקפל את הרובוט בלי ליפול על אנשים.",
+    "confidence": "high",
+    "notes": "Upload summaries disagree on exact event date (late July vs 6 Aug 2026); incident_date left null."
+  },
+  {
+    "id": "agility-digit-promat-collapse",
+    "title_he": "Digit קורס בהדגמת ProMat",
+    "summary_he": "Digit של Agility Robotics קרס במהלך הדגמת העברת ארגזים חוזרת בתערוכת ProMat בשיקגו, מול קהל מאחורי מחסום.",
+    "robot_type": "humanoid",
+    "robot_model": "Digit",
+    "manufacturer": "Agility Robotics",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2025-03-27",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2217242892537478/",
+        "publisher": "CTO Robotics Media",
+        "title": "Digit demonstration ProMat"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2543377212749115/",
+        "publisher": "Omega Kunst",
+        "title": "Digit trade show Chicago"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1073235952373905/",
+        "publisher": "TechBuxing Creation",
+        "title": "Digit demo likely ProMat 2023"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מחסום ומרחק מהקהל עבדו: הכשל נשאר בתוך אזור ההדגמה.",
+    "confidence": "medium",
+    "notes": "One source says likely ProMat 2023; exact incident date not in evidence."
+  },
+  {
+    "id": "unitree-h1-tethered-flailing-workshop",
+    "title_he": "Unitree H1 משתולל כשהוא תלוי בסדנה",
+    "summary_he": "H1 תלוי ממנוף החל לנופף בזרועותיו באלימות ליד שני מטפלים בסדנה; אחד מהם נאלץ לסגת.",
+    "robot_type": "humanoid",
+    "robot_model": "H1",
+    "manufacturer": "Unitree Robotics",
+    "failure_modes": [
+      "unexpected_motion",
+      "software_control_failure",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-05-02",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/DigitalTrends/videos/1227929622177603/",
+        "publisher": "Digital Trends",
+        "title": "Humanoid robot goes nuts, nearly injuring handlers"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1052981820857509/",
+        "publisher": "Techie Sapien",
+        "title": "Unitree H1 suspended in lab Camera 01"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/dannyburage/videos/9615028325285472/",
+        "publisher": "Olen Daniel Burage",
+        "title": "Unitree H1-2 swings arms in workshop"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בדיקת רובוט תלוי היא מצב מחוץ להתפלגות הבקרה: אין לעמוד בטווח הזרועות, וצריך עצירת חירום מרחוק בהישג יד.",
+    "confidence": "high",
+    "notes": "Cause (tether/balance loop) not stated in FB summaries; not asserted here."
+  },
+  {
+    "id": "urumqi-humanoid-kicks-boy-2026",
+    "title_he": "רובוט מופע בועט בילד באורומצ'י",
+    "summary_he": "הומנואיד עם פאה כחולה ביצע ריקוד/אמנויות לחימה על מזרן בפארק שעשועים ובעט בילד שעמד בקצה אזור ההופעה; הילד נסוג ולא נראתה פציעה בסרטון.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "motion_planning_failure",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-06-04",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/991154140216839/",
+        "publisher": "USA Daily",
+        "title": "Humanoid robot kicks child Urumqi"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1015013161036034/",
+        "publisher": "Fossbytes",
+        "title": "Robot dance martial arts kicks child China"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1237795251611460/",
+        "publisher": "Tawanda Denise",
+        "title": "Urumqi robot performance NBC News"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טווח הבעיטה חייב להיות מחוץ להישג הקהל, במיוחד ילדים; מזרן בלי מחסום אינו אזור בטיחות.",
+    "confidence": "high",
+    "notes": "Model/manufacturer and injury outcome not in FB evidence."
+  },
+  {
+    "id": "beijing-wrc-humanoid-thrashing-2026",
+    "title_he": "הומנואיד מתפרע על הרצפה בתערוכה בבייג'ין",
+    "summary_he": "הומנואיד לבן נפל בתערוכת רובוטים בבייג'ין והמשיך לבעוט ולנופף בגפיו על הרצפה עד שטכנאים החזיקו אותו בכוח.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "unexpected_motion",
+      "failure_to_stop",
+      "communication_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-08-21",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1376545225531236/",
+        "publisher": "NouLive",
+        "title": "Robot malfunction Beijing exhibition thrashing"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1114045227664668/",
+        "publisher": "The Scottish Sun",
+        "title": "Humanoid malfunction World Robot Conference Beijing"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/895813100174744/",
+        "publisher": "Akasimo news",
+        "title": "Robot flailing Beijing 2026"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אחרי נפילה הרובוט חייב לעבור למצב בטוח ולכבות מנועים; החזקה ידנית של רובוט מתפרע מסכנת את הצוות.",
+    "confidence": "high",
+    "notes": "On-screen ticker claims remote-control failure; unverified root cause."
+  },
+  {
+    "id": "beijing-exhibition-humanoid-fall-recover",
+    "title_he": "הומנואיד נופל וקם בתערוכה בבייג'ין",
+    "summary_he": "הומנואיד לבן עם תצוגה ירוקה נפל קדימה בהדגמה בבייג'ין, קם בעצמו והמשיך למדרגות מול קהל מאחורי מחסומים.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-08-24",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1098841499485824/",
+        "publisher": "China Xinhua Sci-Tech",
+        "title": "Humanoid falls and recovers Beijing exhibition"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "התאוששות עצמית מרשימה, אבל נפילה קדימה לא מתוכננת ליד קהל עדיין דורשת אזור חיץ.",
+    "confidence": "medium",
+    "notes": "May be same conference as thrashing incident; different robot/clip, kept separate."
+  },
+  {
+    "id": "stage-dance-humanoid-falls-steps",
+    "title_he": "רובוט רוקד נופל על מדרגות הבמה",
+    "summary_he": "הומנואיד קטן בחולצה לבנה מעד במהלך ריקוד על במה מוארת בסגול ונפל על פניו במדרגות; איש צוות גרר אותו החוצה.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "motion_planning_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-20",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2032974430945833/",
+        "publisher": "KevOnStage",
+        "title": "Humanoid dancer falls on stage steps"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/824984076997685/",
+        "publisher": "Interesting Engineering",
+        "title": "Robot fallen on steps assisted off"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1525865746000218/",
+        "publisher": "Anik Singal",
+        "title": "Humanoid stage performance purple lights"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מדרגות במה הן מכשול ניווט: כוריאוגרפיה חייבת לכלול שולי בטיחות מקצה הבמה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "banquet-hall-humanoid-double-collapse",
+    "title_he": "הומנואיד קורס פעמיים באולם אירועים",
+    "summary_he": "הומנואיד שחור־לבן נפל על גבו במעבר אולם אירועים, וכשניסו להעמידו קרס שוב מיד.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "software_control_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-02-21",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1329262682575689/",
+        "publisher": "Fossbytes",
+        "title": "Humanoid falls in banquet hall twice"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קריסה חוזרת אחרי הרמה ידנית מעידה שאין להפעיל מחדש לפני אבחון; פינוי על עגלה בטוח יותר.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "engineai-t800-lab-fall",
+    "title_he": "ENGINEAI T800 נופל במעבדה ומפיל רובוט כלב",
+    "summary_he": "T800 איבד שיווי משקל אחרי רצף ריקוד במעבדה, נפל קדימה והתנגש/הפיל רובוט ארבע־רגלי קטן סמוך.",
+    "robot_type": "humanoid",
+    "robot_model": "T800",
+    "manufacturer": "ENGINEAI",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-07-05",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1353462710256316/",
+        "publisher": "Humanoid robot",
+        "title": "ENGINEAI T800 falls in lab"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אזור בדיקה צריך להיות נקי מרובוטים ואנשים אחרים בטווח הנפילה.",
+    "confidence": "medium",
+    "notes": "Environment is a lab/showroom; no exact 'lab' enum, mapped to other."
+  },
+  {
+    "id": "unitree-h1-arm-hits-child-demo",
+    "title_he": "זרוע H1 פוגעת בילד בהדגמה",
+    "summary_he": "H1 רוקד מול קהל מאחורי מחסום נמוך הניף זרוע ופגע בפלג גופו העליון/ראשו של ילד בשורה הראשונה.",
+    "robot_type": "humanoid",
+    "robot_model": "H1",
+    "manufacturer": "Unitree Robotics",
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "motion_planning_failure",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-08-14",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1357206942706938/",
+        "publisher": "Nerdy Marc",
+        "title": "Unitree H1 arm swings into child at demo"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מחסום נמוך אינו מספיק אם טווח הזרוע חוצה אותו; ילדים בשורה ראשונה הם תרחיש חובה בתכנון.",
+    "confidence": "low",
+    "notes": "Single repost; injury not stated."
+  },
+  {
+    "id": "unitree-h1-glitch-midshow-fall",
+    "title_he": "H1 מתקלקל ונופל באמצע מופע",
+    "summary_he": "הומנואיד שזוהה כ־H1 החל לנוע בצורה חריגה באמצע הופעה, מעד, נפל על גבו והמשיך לרעוד ולנופף בגפיים.",
+    "robot_type": "humanoid",
+    "robot_model": "H1",
+    "manufacturer": "Unitree Robotics",
+    "failure_modes": [
+      "unexpected_motion",
+      "balance_fall",
+      "failure_to_stop"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-10-30",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/3110856922590757/",
+        "publisher": "AI Postas",
+        "title": "Unitree H1 glitches out mid-show"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גם אחרי נפילה צריך כיבוי מנועים אוטומטי, לא המשך תנועה על הרצפה ליד קהל.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "macau-g1-elderly-woman-report",
+    "title_he": "דיווח: G1 הפחיד קשישה במקאו ונלקח על ידי המשטרה",
+    "summary_he": "סרטון חדשותי מעורב בצילום אמיתי ובדימויי AI מספר על G1 שהתקרב לקשישה בלילה במקאו, היא צעקה עליו, ושוטרים החזירו אותו לבעליו במרכז חינוכי.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree Robotics",
+    "failure_modes": [
+      "navigation_failure",
+      "supervision_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-07",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1338458535005612/",
+        "publisher": "Ron Gives",
+        "title": "Humanoid robot reportedly arrested in Macau"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט שמסתובב לבדו בלילה בלי זיהוי בעלים ובלי התנהגות נסיגה ברורה יוצר אירוע בטיחותי־חברתי גם בלי מגע.",
+    "confidence": "medium",
+    "notes": "Macau; mixed real + AI imagery, so not counted as pure footage."
+  },
+  {
+    "id": "russian-store-humanoid-kick-explainer",
+    "title_he": "רובוט 'בועט חזרה' בחנות ברוסיה — הסבר איזון",
+    "summary_he": "סרטון הסבר מציג CCTV מחנות אלקטרוניקה ברוסיה שבה הומנואיד דחוף צעד והניף רגל, וצילומי REK של רובוט דוחף/בועט בצוות בבדיקה בהפעלה מרחוק.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "balance_fall",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "Russia",
+    "incident_date": null,
+    "upload_date": "2026-09-13",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1065700569544662/",
+        "publisher": "Interesting Engineering Explains",
+        "title": "Why humanoid robots appear to kick customers"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תגובת איזון לדחיפה נראית כתקיפה: צריך מרחק מהקהל והסבר מראש, כי הצעד המתקן עצמו מסוכן.",
+    "confidence": "medium",
+    "notes": "Explainer compilation of two clips; REK clip was teleoperated per narration."
+  },
+  {
+    "id": "pushed-humanoid-durability-demo",
+    "title_he": "דוחפים ובועטים בהומנואיד כהדגמת עמידות",
+    "summary_he": "בהדגמה מתוכננת אדם דחף ובעט בהומנואיד קטן עד שנפל, והרובוט קם והמשיך ללכת.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-05",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/29512923088335058/",
+        "publisher": "Daniel Novaes",
+        "title": "Man pushes and kicks humanoid, it recovers"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמת התעללות מלמדת קהל שמגע עם רובוט בטוח; צריך לסמן גבולות מגע ברורים.",
+    "confidence": "medium",
+    "notes": "Deliberate staged abuse test, not an accident."
+  },
+  {
+    "id": "cafe-humanoid-falls-patio",
+    "title_he": "הומנואיד נופל ליד שולחן בית קפה",
+    "summary_he": "הומנואיד כסוף־שחור התקרב לסועד בפטיו, איבד שיווי משקל ונפל על הרצפה, ואז קם והתרחק.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "navigation_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "restaurant",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-01-17",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1414445110337730/",
+        "publisher": "Vergin90",
+        "title": "Humanoid falls at outdoor cafe patio"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ניווט בין שולחנות עם אנשים יושבים דורש עצירה בטוחה לפני נפילה לתוך מרחב הסועד.",
+    "confidence": "low",
+    "notes": "Viral clip; authenticity not established in evidence."
+  },
+  {
+    "id": "beijing-marathon-2025-falls-compilation",
+    "title_he": "נפילות בחצי מרתון ההומנואידים בבייג'ין 2025",
+    "summary_he": "לקט מהמרתון הראשון בבייג'ין: רובוטים מאבדים שיווי משקל, נופלים על הפנים, מתגלגלים ומפונים על אלונקות.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "power_battery_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "street",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-10-09",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2558314774673287/",
+        "publisher": "Fossbytes",
+        "title": "First humanoid half-marathon falls compilation"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/XinhuaSciTech/videos/1211641017185727/",
+        "publisher": "China Xinhua Sci-Tech",
+        "title": "2025 Beijing E-Town Half Marathon"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ריצה ארוכה חושפת כשלי חום, סוללה ומפרקים; צריך נתיב פינוי שלא חוצה רצים אנושיים.",
+    "confidence": "medium",
+    "notes": "Compilation of multiple robots, counted once."
+  },
+  {
+    "id": "beijing-marathon-2026-honor-collapse",
+    "title_he": "רובוט HONOR קורס ליד קו הסיום בבייג'ין",
+    "summary_he": "רובוט HONOR אדום רץ יציב בחצי מרתון בייג'ין 2026 אך קרס על צדו סמוך לקו הסיום והורם על ידי הצוות.",
+    "robot_type": "humanoid",
+    "robot_model": "HONOR",
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-04-19",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2153073022201458/",
+        "publisher": "Coherencia Por Favor",
+        "title": "HONOR robot collapses near marathon finish"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1328358735833134/",
+        "publisher": "The Verge",
+        "title": "HONOR robot Beijing race"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קריסה בסוף מאמץ ארוך היא תרחיש צפוי: אזור סיום צריך להיות נקי מאנשים בטווח נפילה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "beijing-marathon-robot-shatters-start",
+    "title_he": "רובוט מתרסק ומתפרק בזינוק מרתון",
+    "summary_he": "הומנואיד לבן עם כיסוי ראש אדום מעד צעדים ספורים אחרי הזינוק, התרסק על האספלט והתפרק לחלקים.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-04-22",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2357281758017715/",
+        "publisher": "New York Post Video",
+        "title": "Robot meets brutal end during marathon"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "התפרקות מבנית בנפילה יוצרת שברים חדים; שלמות מעטפת היא דרישת בטיחות, לא רק ביצועים.",
+    "confidence": "medium",
+    "notes": "Year from upload context (2026 race coverage); incident date not explicit."
+  },
+  {
+    "id": "lion-dance-bipedal-collapse-erko",
+    "title_he": "רובוט דו־רגלי קורס במופע ריקוד אריות",
+    "summary_he": "במופע עם כלבי רובוט של Unitree בתחפושות אריה, רובוט דו־רגלי שחור איבד שיווי משקל וקרס על הבמה; אדם מהקהל רץ לעזור.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": "Unitree Robotics",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-11-16",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2696168770775522/",
+        "publisher": "Erko Jun",
+        "title": "Bipedal robot collapses during lion dance demo"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קהל לא צריך להיות צוות החילוץ: צריך מפעיל עם עצירת חירום בתוך האזור.",
+    "confidence": "low",
+    "notes": "Bipedal model not identified; Unitree attribution is for the robot dogs."
+  },
+  {
+    "id": "tallinn-starship-bus-red-light-2026",
+    "title_he": "רובוט Starship חוצה באדום ומתנגש באוטובוס בטאלין",
+    "summary_he": "רובוט משלוחים של Starship נכנס למעבר חצייה באור אדום בטאלין, אוטובוס בלם/פגע בו, ודווח על תשעה פצועים באוטובוס.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Starship Technologies",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure",
+      "failure_to_stop"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "Estonia",
+    "incident_date": "2026-10-26",
+    "upload_date": "2026-10-28",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/4447695465489422/",
+        "publisher": "AnewZ",
+        "title": "Delivery robot runs red light Tallinn 26 Oct 2026"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2528620137630059/",
+        "publisher": "Kurt \"CyberGuy\" Knutsson",
+        "title": "Starship robot bus accident Tallinn"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1136686395616825/",
+        "publisher": "Miguel Rivera Tech",
+        "title": "Starship robot red light 9 injuries Oct 26"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ציות לרמזור הוא פונקציית בטיחות קריטית; כשל אחד מסכן נוסעי תחבורה ציבורית, לא רק את הרובוט.",
+    "confidence": "high",
+    "notes": "Injury count from one explainer source; severity kept minor_injury as reported."
+  },
+  {
+    "id": "chicago-delivery-robot-bus-shelter-glass-2026",
+    "title_he": "רובוט משלוחים מנפץ זכוכית תחנת אוטובוס בשיקגו",
+    "summary_he": "רובוט משלוחים ירוק־לבן נסע לתוך תחנת אוטובוס בשיקגו וניפץ את פאנל הזכוכית; שברים כיסו את המדרכה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure",
+      "failure_to_stop"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": "2026-03-22",
+    "upload_date": "2026-03-23",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/951603513980361/",
+        "publisher": "Chicago Critter",
+        "title": "Delivery robot shattered glass bus shelter Chicago"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1946302772925795/",
+        "publisher": "Secret Chicago",
+        "title": "Chicago delivery robot drives into bus shelter"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2292637594896383/",
+        "publisher": "Mindwired.AI",
+        "title": "Chicago delivery robot mishap 22 Mar 2026"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זכוכית שקופה היא מכשול קלאסי לחיישנים; צריך זיהוי משטחים שקופים ועצירה לפני מגע.",
+    "confidence": "high",
+    "notes": "Manufacturer not named in FB evidence."
+  },
+  {
+    "id": "avride-robot-run-over-crosswalk",
+    "title_he": "טנדר דורס רובוט Avride במעבר חצייה",
+    "summary_he": "רובוט Avride חצה מעבר חצייה בצומת רטוב וטנדר שחור נסע מעליו; הרובוט המשיך לנוע אחר כך.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Avride",
+    "failure_modes": [
+      "navigation_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-22",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1283382360677000/",
+        "publisher": "San Luis Today",
+        "title": "Avride robot driven over at crosswalk"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חציית כביש היא הנקודה המסוכנת ביותר לרובוט מדרכה; נראות לנהגים ותזמון חצייה קריטיים.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "serve-robot-mobility-scooter-la",
+    "title_he": "רובוט Serve חותך ומתנגש בקלנועית בלוס אנג'לס",
+    "summary_he": "רובוט Serve לבן־ירוק חתך שוב ושוב משתמש קלנועית על מדרכה בלוס אנג'לס ולבסוף התנגש בקלנועית.",
+    "robot_type": "delivery_robot",
+    "robot_model": "IVR82",
+    "manufacturer": "Serve Robotics",
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2025-09-18",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2274123739699692/",
+        "publisher": "UNILAD",
+        "title": "Uber delivery robot IVR82 collides with mobility scooter"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/962946939642942/",
+        "publisher": "LADbible Australia",
+        "title": "Serve robot crashed into mobility scooter Los Angeles"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2015375805942139/",
+        "publisher": "Manny Michael",
+        "title": "Serve robot Patrick cut me off mobility scooter"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "משתמשי עזרי ניידות הם משתמשי מדרכה לגיטימיים: הרובוט חייב לזהות קלנועית כהולך רגל ולתת זכות קדימה.",
+    "confidence": "high",
+    "notes": "Three reposts merged as one event; model number from UNILAD summary."
+  },
+  {
+    "id": "coco-robot-blocks-west-hollywood-sidewalk",
+    "title_he": "רובוט Coco חוסם מדרכה בווסט הוליווד",
+    "summary_he": "רובוט Coco צהוב של Uber Eats עמד באמצע מדרכה בווסט הוליווד והולכי רגל נאלצו לעקוף אותו; הסרטון מסומן כהפרת נגישות.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Coco",
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-06-27",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1688038482253192/",
+        "publisher": "Eugenio Plummer Park",
+        "title": "Coco robot ADA violations West Hollywood"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עצירה במקום חוסם היא כשל בטיחות לנגישות; הרובוט צריך לזוז הצידה כשהוא תקוע.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "uber-eats-robot-blocks-wheelchair",
+    "title_he": "רובוט משלוחים חוסם משתמש כיסא גלגלים",
+    "summary_he": "רובוט Uber Eats לבן־ירוק נתקע בין סלעים לקיר וחסם לחלוטין את דרכו של משתמש כיסא גלגלים על המדרכה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-07-16",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1012537038322596/",
+        "publisher": "Everyday Advocates",
+        "title": "Delivery robot blocks wheelchair path"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מדרכה צרה + רובוט תקוע = חסימה מלאה; צריך זיהוי חסימה ופינוי נתיב נגיש.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "serve-robots-stuck-curb-ramp",
+    "title_he": "שני רובוטי Serve תקועים ליד רמפת מדרכה",
+    "summary_he": "שני רובוטי Serve עמדו תקועים ליד רמפת שפת מדרכה בצומת, בלי להתקדם.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Serve Robotics",
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-03-03",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1997931867501716/",
+        "publisher": "Robert Immler",
+        "title": "Serve robots stuck at curb ramp"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רמפות הן נקודת כשל חוזרת; תקיעה שם חוסמת בדיוק את נתיב הנגישות.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "delivery-robot-wheel-fire-los-angeles",
+    "title_he": "רובוט משלוחים עולה באש בלוס אנג'לס",
+    "summary_he": "גלגל קדמי של רובוט משלוחים בער ועישן ברחוב בלילה; כבאי לוס אנג'לס כיבו אותו במים.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "power_battery_failure",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-11-14",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2968401243507024/",
+        "publisher": "U Naung Gyi",
+        "title": "Delivery robot wheel flames Los Angeles firefighters"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כשל סוללה/מנוע במרחב ציבורי דורש ניתוק אוטומטי והתרעה למפעיל ולסביבה.",
+    "confidence": "medium",
+    "notes": "City inferred from LAFD engine in summary."
+  },
+  {
+    "id": "quadruped-delivery-porch-tumble",
+    "title_he": "רובוט משלוחים ארבע־רגלי מתגלגל ממדרגות מרפסת",
+    "summary_he": "רובוט משלוחים ארבע־רגלי עם ארגז ירוק עלה למרפסת, ניסה לרדת אחורה, איבד שיווי משקל והתגלגל למדרכה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-11-20",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1903465660383552/",
+        "publisher": "UNILAD Tech",
+        "title": "Four-legged delivery robot tumbles off porch"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/ladbibleireland/videos/2081228625964660/",
+        "publisher": "LADbible Ireland",
+        "title": "Oney delivery robot brick steps"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2216986212368644/",
+        "publisher": "GOODLAD",
+        "title": "Veho quadruped delivery robot porch"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מדרגות בית הן סביבה לא מובנית; ירידה אחורה בלי חישת קצה מסוכנת גם לחבילה וגם למי שמתחת.",
+    "confidence": "medium",
+    "notes": "Quadruped-form delivery robot; multiple reposts with different brand captions merged."
+  },
+  {
+    "id": "coco-robot-tumbles-stairs-night",
+    "title_he": "רובוט משלוחים מתגלגל במדרגות בלילה",
+    "summary_he": "רובוט משלוחים קטן ניסה לרדת מדרגות בטון בלילה, התגלגל ראש־מטה ונחת על צדו, ואז התיישר חלקית.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-12-15",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1346421103626051/",
+        "publisher": "Jordan Lee",
+        "title": "Delivery robot tumbles down stairs at night"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זיהוי מדרגות בלילה הוא תנאי בסיסי; אחרת הרובוט הופך למכשול נופל.",
+    "confidence": "low",
+    "notes": "Voice asks 'Coco, are you okay?' but brand not confirmed."
+  },
+  {
+    "id": "traffic-cam-truck-destroys-delivery-robot",
+    "title_he": "משאית מרסקת רובוט משלוחים במעבר חצייה (מצלמת תנועה)",
+    "summary_he": "סרטון בסגנון מצלמת תנועה מתוארך 24 בינואר 2025 מראה רובוט משלוחים חוצה ומשאית נוסעת מעליו ומרסקת אותו.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": "2025-01-24",
+    "upload_date": "2026-12-14",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1818917449394762/",
+        "publisher": "Marco Markitos Caprarulo",
+        "title": "City traffic cam delivery robot truck 24 Jan 2025"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/992269020361419/",
+        "publisher": "Evan Era",
+        "title": "Traffic cam delivery robot destroyed by truck"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אם אמיתי, זה כשל חצייה קטלני־פוטנציאלי; אם מזויף, זה מדגים למה צריך אימות מקור לפני שימוש בנתונים.",
+    "confidence": "low",
+    "notes": "Authenticity not established; possible AI/staged traffic-cam clip."
+  },
+  {
+    "id": "living-streets-starship-accessibility",
+    "title_he": "Starship ונגישות: עיוור, כלב נחייה ומשתמש כיסא גלגלים",
+    "summary_he": "סרטון הסברה בריטי מראה רובוט Starship עובר ליד אדם עיוור עם כלב נחייה, ומשתמש כיסא גלגלים מתאר תנועה בלתי צפויה של הרובוט.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Starship Technologies",
+    "failure_modes": [
+      "navigation_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United Kingdom",
+    "incident_date": null,
+    "upload_date": "2026-09-16",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2114056622558378/",
+        "publisher": "Living Streets",
+        "title": "Starship robots pavements accessibility campaign"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תנועה בלתי צפויה מסוכנת במיוחד למי שלא רואה את הרובוט; צפיות תנועה היא דרישת נגישות.",
+    "confidence": "medium",
+    "notes": "Advocacy compilation, not a single incident."
+  },
+  {
+    "id": "seoul-robot-waiter-soup-spill",
+    "title_he": "מלצר רובוטי בסיאול מתנגש בכיסא ושופך מרק",
+    "summary_he": "הומנואיד מלצר במסעדה בסיאול התנגש בכיסא בזמן נשיאת מגש מרק, נטה קדימה ושפך את כל המגש על הרצפה.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure",
+      "object_handling_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "restaurant",
+    "country": "South Korea",
+    "incident_date": null,
+    "upload_date": "2025-08-30",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2167773843692284/",
+        "publisher": "To Catch a Cheater",
+        "title": "Seoul robotic waiter collides chair spills soup"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נשיאת נוזל חם מעל רצפת מסעדה דורשת עצירה לפני מכשול, לא התנגשות.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "cupertino-service-robot-uncontrolled-dance",
+    "title_he": "רובוט שירות רוקד בלי שליטה במסעדה בקופרטינו",
+    "summary_he": "רובוט שירות של Zogotek בסינר כתום החל לרקוד בצורה חריגה ליד שולחן במסעדה סינית בקופרטינו, ושתי עובדות ניסו להחזיק אותו.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": "Zogotek",
+    "failure_modes": [
+      "unexpected_motion",
+      "software_control_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "restaurant",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-03-19",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/942645048413719/",
+        "publisher": "Ku Egenti",
+        "title": "Zogotek service robot dances uncontrollably Cupertino"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "צוות לא צריך לרסן רובוט בידיים; צריך כפתור עצירה נגיש והרחקת סועדים.",
+    "confidence": "medium",
+    "notes": "Restaurant not named in FB summary; not asserted as Haidilao."
+  },
+  {
+    "id": "servi-robot-tray-detaches-restaurant",
+    "title_he": "מגש ניתק מרובוט SERVI ושופך משקאות",
+    "summary_he": "רובוט SERVI 04 נשא שלושה משקאות בין שולחנות, המגש ניתק ונפל, והמשקאות נשפכו; אדם הרים את הרובוט ופינה אותו.",
+    "robot_type": "service_robot",
+    "robot_model": "SERVI",
+    "manufacturer": null,
+    "failure_modes": [
+      "object_handling_failure",
+      "mechanical_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "restaurant",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-04-20",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1225760289637308/",
+        "publisher": "Scarlet Vas",
+        "title": "SERVI 04 tray detaches spills drinks"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חיבור מגש הוא נקודת כשל מכנית; נשיאת משקאות מעל סועדים דורשת נעילה מאובטחת.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "tesla-diner-robot-spill",
+    "title_he": "רובוט קטן שופך נוזל ב־Tesla Diner",
+    "summary_he": "רובוט גלילי צהוב־כחול שחרר לפתע כמות גדולה של נוזל חום באמצע מסעדה ופיזר שברי פלסטיק.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "object_handling_failure",
+      "mechanical_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "restaurant",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-09-18",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1109925734588051/",
+        "publisher": "FailArmy",
+        "title": "Meanwhile at the Tesla Diner robot spill"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שפך פתאומי יוצר סכנת החלקה; הרובוט צריך לעצור ולהתריע במקום להמשיך.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "coby-persin-robot-server-tips-sodas",
+    "title_he": "רובוט מלצר מפיל שלוש כוסות שתייה",
+    "summary_he": "רובוט שרת מדורג ניסה להגיש שלוש כוסות, איבד שיווי משקל ליד השולחן והמשקאות נשפכו על הרצפה.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "object_handling_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "restaurant",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-12-06",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/850310780916703/",
+        "publisher": "Coby Persin",
+        "title": "Robot server tips sodas restaurant"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הגשה לשולחן היא רגע המגע הקרוב ביותר לסועדים; יציבות בעצירה קריטית.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "knightscope-k5-fountain-2017-reenactment",
+    "title_he": "Knightscope K5 נפל למזרקה בוושינגטון (שחזור מונפש)",
+    "summary_he": "סרטונים מונפשים מספרים מחדש את אירוע יולי 2017 שבו רובוט אבטחה K5 בשם Steve נפל למזרקה ב־Washington Harbour.",
+    "robot_type": "security_robot",
+    "robot_model": "K5",
+    "manufacturer": "Knightscope",
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "reenactment_cgi",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "United States",
+    "incident_date": "2017-07-17",
+    "upload_date": "2026-11-03",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1146711207802133/",
+        "publisher": "The Hidden Glitches",
+        "title": "Knightscope K5 fell into fountain 2017 animated"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/4661027524156299/",
+        "publisher": "Rob Ot's Workshop",
+        "title": "Security robot vs fountain Steve K5"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2240735326876003/",
+        "publisher": "Histórias da IA",
+        "title": "Knightscope K5 fountain 17 July 2017"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קצה מים/מדרגה הוא גבול ניווט קשיח: גיאופנס וחישת קצה מונעים נפילה למים.",
+    "confidence": "high",
+    "notes": "FB sources are animated retellings, not original footage."
+  },
+  {
+    "id": "quadruped-kicked-recovery-demo",
+    "title_he": "בועטים ברובוט כלב והוא קם",
+    "summary_he": "אדם בעט ברובוט ארבע־רגלי לבן בחוץ והפיל אותו על צדו; הרובוט התיישר והמשיך, ואז הופל שוב בדחיפה וקם.",
+    "robot_type": "quadruped",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-05-02",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1029462751961257/",
+        "publisher": "Nkiruka Abel",
+        "title": "Quadruped robot kicked, rights itself"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמות בעיטה מנרמלות אלימות כלפי רובוטים במרחב ציבורי ומסכנות את הבועט אם הרובוט מגיב.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "unitree-go2-aframe-fall-home",
+    "title_he": "Go2 נופל בבית בניסיון לעבור מתחת למסגרת",
+    "summary_he": "Go2 בהפעלת שלט ניסה לעבור מתחת למסגרת A בבית, מעד ונפל על צדו וגבו עם רגליים באוויר.",
+    "robot_type": "quadruped",
+    "robot_model": "Go2",
+    "manufacturer": "Unitree Robotics",
+    "failure_modes": [
+      "balance_fall",
+      "motion_planning_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-09-07",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2152189858671918/",
+        "publisher": "Brandon Farris",
+        "title": "Unitree Go2 falls under A-frame indoors"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גם רובוט צרכני קטן צריך גבולות גובה/מעבר ברורים בבית עם ילדים וחיות.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "spot-banana-peel-slip-demo",
+    "title_he": "Spot מחליק על קליפת בננה בהדגמה",
+    "summary_he": "Spot צעד על קליפת בננה בבדיקה פנימית, החליק ונפל על צדו וגבו, ואז קם והלך.",
+    "robot_type": "quadruped",
+    "robot_model": "Spot",
+    "manufacturer": "Boston Dynamics",
+    "failure_modes": [
+      "balance_fall",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-11-21",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/957349743924470/",
+        "publisher": "PRO Robots",
+        "title": "Spot slips on banana peel test"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "משטח חלקלק הוא כשל תפיסה/אחיזה קלאסי גם לרובוט בוגר.",
+    "confidence": "low",
+    "notes": "Staged indoor test."
+  },
+  {
+    "id": "hebei-quadruped-stairs-crate-fall",
+    "title_he": "רובוט כלב עם ארגז נופל אחורה במדרגות",
+    "summary_he": "רובוט ארבע־רגלי כסוף נשא ארגז צהוב גדול וניסה לעלות מדרגות אבן מול קהל; המשקל הפיל אותו אחורה על גבו.",
+    "robot_type": "quadruped",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "object_handling_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-11-14",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1205686072122659/",
+        "publisher": "Hebei Moment",
+        "title": "Robotic dog fell backward stairs crate"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מטען גבוה מזיז מרכז כובד; עליית מדרגות עם מטען דורשת מגבלת משקל ומרחק מקהל.",
+    "confidence": "medium",
+    "notes": ""
+  }
+]

@@ -1,0 +1,953 @@
+[
+  {
+    "event_id": "amazon-robbinsville-bear-repellent-2018",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "OSHA",
+        "Robbinsville Township",
+        "Amazon"
+      ],
+      "status": "regulator_action",
+      "findings_he": "מכונה אוטומטית ניקבה מיכל דוחה־דובים בן 9 אונקיות; 54 עובדים נחשפו, 24 פונו לבתי חולים, אחד במצב קריטי. OSHA פתחה בדיקת הפניה ב-6.12.2018 וסגרה בפברואר 2019 ללא הפרות וללא קנס לפי רשומת האכיפה שפורסמה; לא פורסם דוח סיבתי מלא. אמזון אמרה שחקירה מלאה מתנהלת.",
+      "root_causes_he": [
+        "מיכל אירוסול מסוכן/פגום הגיע לנתיב טיפול רובוטי ללא זיהוי תוכן וסיכון",
+        "אין ראיה פומבית למנגנון שהיה עוצר את הטיפול או מבודד שחרור כימי מאזור מאויש"
+      ],
+      "citations": [
+        {
+          "title": "Robot Punctures Can Of Bear Repellent At Amazon Warehouse",
+          "url": "https://www.wcbe.org/2018-12-06/robot-punctures-can-of-bear-repellent-at-amazon-warehouse-sickening-workers",
+          "publisher": "NPR/WCBE",
+          "type": "media"
+        },
+        {
+          "title": "Amazon Fulfillment Services Robbinsville OSHA inspections",
+          "url": "https://safetyrecord.org/company/amazon-fulfillment-services-robbinsville-nj",
+          "publisher": "SafetyRecord (DOL OSHA data)",
+          "type": "regulator"
+        },
+        {
+          "title": "Incident Analysis: Warehouse Robots and the Missing Behavioral Layer",
+          "url": "https://holomime.com/blog/incident-analysis-warehouse-robots/",
+          "publisher": "holomime",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "situation_awareness",
+        "basis": "cited",
+        "evidence_he": "ניתוח האירוע קובע שלמערכת לא הייתה מודעות הקשרית לכך שהחפץ מכיל אירוסול מגרה בלחץ, ולא מדיניות המבחינה בינו לבין ספר.",
+        "citation_url": "https://holomime.com/blog/incident-analysis-warehouse-robots/"
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "analyzed",
+        "evidence_he": "אזור עבודה משותף צפוף: שחרור נקודתי אחד חשף עשרות עובדים בקומה שלישית; ההפרדה בין טיפול אוטומטי בחומרים מסוכנים לאנשים לא הייתה מספקת.",
+        "citation_url": "https://www.wcbe.org/2018-12-06/robot-punctures-can-of-bear-repellent-at-amazon-warehouse-sickening-workers"
+      },
+      {
+        "aspect": "feedback_alarms",
+        "basis": "analyzed",
+        "evidence_he": "אין תיעוד פומבי של גילוי כימי/אזעקה שעצר את הקו ובודד את האזור לפני חשיפה רחבה; הפינוי והאוורור היו תגובתיים.",
+        "citation_url": "https://www.wcbe.org/2018-12-06/robot-punctures-can-of-bear-repellent-at-amazon-warehouse-sickening-workers"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "OSHA חקרה על רקע ביקורת על בטיחות מחסנים, אך בדיקת ההפניה נסגרה ללא הפרות — פער בין חומרת התוצאה לממצא הרגולטורי הפומבי.",
+        "citation_url": "https://safetyrecord.org/company/amazon-fulfillment-services-robbinsville-nj"
+      }
+    ],
+    "standards": [
+      {
+        "name": "OSHA 29 CFR 1910.132 / hazard assessment",
+        "relevance_he": "הערכת סיכוני טיפול בחומרים מסוכנים במרחב משותף"
+      },
+      {
+        "name": "ANSI/RIA R15.06 / ISO 10218",
+        "relevance_he": "בטיחות רובוטים תעשייתיים והערכת סיכונים של יישום"
+      }
+    ],
+    "controls_recommended_he": [
+      "סיווג וניתוב אוטומטי של אירוסולים/חומרים מסוכנים למסלול נפרד עם אריזת מגן",
+      "חיישן דליפה/כימיקלים ועצירת קו ובידוד HVAC אוטומטיים",
+      "מגבלת כוח/אחיזה ובדיקת שלמות אריזה לפני טיפול רובוטי"
+    ]
+  },
+  {
+    "event_id": "tesla-giga-texas-robot-2021",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Travis County (injury report)",
+        "Federal regulators (injury report)"
+      ],
+      "status": "media_only",
+      "findings_he": "ב-10.11.2021 מהנדס תכנת שני רובוטים מושבתים; רובוט שלישי נשאר פעיל בשוגג, הצמיד אותו וגרם חתכים ביד/גב/זרוע. עובד אחר לחץ עצירת חירום. דוח הפציעה של טסלה ציין אפס ימי היעדרות; לא נמצא דוח חקירת OSHA פומבי ספציפי לאירוע, וטסלה לא הגיבה לפניות התקשורת.",
+      "root_causes_he": [
+        "רובוט אחד בתא לא הושבת/ננעל בעת עבודת תוכנה בקרבתו",
+        "אי־התאמה בין תיאור עדי ראייה לחומרה לבין רישום אפס ימי היעדרות"
+      ],
+      "citations": [
+        {
+          "title": "Tesla robot attacks engineer at Texas factory",
+          "url": "https://www.themorning.lk/articles/Ypz8DUDYhvQs6OJqBEjz",
+          "publisher": "DailyMail via The Morning",
+          "type": "media"
+        },
+        {
+          "title": "A Robot at a Tesla Factory in Texas Allegedly Injured an Engineer",
+          "url": "https://airisk.mit.edu/ai-incidents/620-a-robot-at-a-tesla-factory-in-texas-allegedly-injured",
+          "publisher": "MIT AI Risk Repository",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "lockout_tagout_maintenance",
+        "basis": "cited",
+        "evidence_he": "ניתוח MIT מציין במפורש פרשנות חלופית: כשל בטיחות תעשייתי/LOTO קלאסי — הרובוט פשוט נשאר דולק וביצע תוכנית רגילה.",
+        "citation_url": "https://airisk.mit.edu/ai-incidents/620-a-robot-at-a-tesla-factory-in-texas-allegedly-injured"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "analyzed",
+        "evidence_he": "המהנדס פעל במודל מנטלי של 'הרובוטים מושבתים', בעוד מצב המערכת בפועל היה מעורב: שניים כבויים, אחד חי. אין חיווי מצב בולט לכל יחידה בתא.",
+        "citation_url": "https://www.themorning.lk/articles/Ypz8DUDYhvQs6OJqBEjz"
+      },
+      {
+        "aspect": "emergency_stop_accessibility",
+        "basis": "cited",
+        "evidence_he": "העצירה בוצעה בידי עובד אחר שלחץ כפתור חירום — הנפגע עצמו, כשהוא מוצמד, לא יכול היה לעצור.",
+        "citation_url": "https://www.themorning.lk/articles/Ypz8DUDYhvQs6OJqBEjz"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "עורכת דין של עובדי קבלן טענה לתת־דיווח פציעות; הדוח נדרש גם לשמירת הטבות מס, מה שיוצר תמריץ ארגוני לרישום מינימלי.",
+        "citation_url": "https://www.themorning.lk/articles/Ypz8DUDYhvQs6OJqBEjz"
+      }
+    ],
+    "standards": [
+      {
+        "name": "OSHA 29 CFR 1910.147 (LOTO)",
+        "relevance_he": "נעילת אנרגיה מסוכנת בעת תחזוקה/תכנות"
+      },
+      {
+        "name": "ANSI/RIA R15.06 / ISO 10218-2",
+        "relevance_he": "אינטגרציית תא רובוטי, מצבי הפעלה מופחתת מהירות"
+      }
+    ],
+    "controls_recommended_he": [
+      "נעילת LOTO קבוצתית לכל התא עם אימות אפס־אנרגיה לפני כניסה",
+      "חיווי מצב חי/כבוי גדול לכל רובוט + אינטרלוק שער",
+      "מצב תחזוקה במהירות מופחתת עם מתג אחיזה (enabling device)"
+    ]
+  },
+  {
+    "event_id": "ocado-andover-fire-2019",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Hampshire Fire and Rescue Service",
+        "Ocado",
+        "FM Global (insurers)"
+      ],
+      "status": "official_report",
+      "findings_he": "תקלה חשמלית ביחידת טעינה מדור ראשון הציתה מכסה פלסטיק של רובוט; האש בערה 4 ימים והמבנה אבד. דוח זמני של מפקד הכבאות: גילוי אוטומטי לא עבד כמתוכנן, הצוות ניסה לכבות בעצמו, עברו 60 דקות עד קריאת 999, והמתזים כובו ל-5 דקות — גורם משמעותי. Ocado הוסיפה גלאי עשן מקומיים, הסירה מכסים ותכננה חיישני חום.",
+      "root_causes_he": [
+        "תקלת טעינה + חומר דליק על הרובוט בתוך גריד צפוף",
+        "כשל גילוי אוטומטי ועיכוב אנושי בקריאה לכבאות",
+        "כיבוי מתזים ידני ל-5 דקות",
+        "מבנה שתוכנן למכונות, קשה לגישת כבאים לגובה"
+      ],
+      "citations": [
+        {
+          "title": "Fire destroys Ocado robotic warehouse in Andover",
+          "url": "https://roboincidents.com/incidents/2019-02-05-ocado-andover-robotic-warehouse-fire/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Ocado warehouse fire: the questions that need answers",
+          "url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/",
+          "publisher": "IFSEC Global",
+          "type": "media"
+        },
+        {
+          "title": "Electrical Fault in Battery Caused Huge Blaze at Ocado",
+          "url": "https://www.insurancejournal.com/news/international/2019/04/29/524970.htm",
+          "publisher": "Insurance Journal/Reuters",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "human_error_slip_lapse_mistake",
+        "basis": "cited",
+        "evidence_he": "דוח הכבאות קבע ש'כשל מערכת וגורמי אנוש' שניהם מרכזיים: ניסיון כיבוי עצמי, עיכוב שעה בקריאה, כיבוי מתזים.",
+        "citation_url": "https://roboincidents.com/incidents/2019-02-05-ocado-andover-robotic-warehouse-fire/"
+      },
+      {
+        "aspect": "feedback_alarms",
+        "basis": "cited",
+        "evidence_he": "מערכת גילוי שאיפת־אוויר לא גילתה כמתוכנן; מהנדס הבחין באש כ-34 דקות אחרי ההצתה המשוערת.",
+        "citation_url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "analyzed",
+        "evidence_he": "ההחלטה לכבות מתזים ולנסות לטפל לבד מעידה על נוהל/הדרכת חירום שלא הטמיע 'קריאה מיידית ואי־התערבות במערכת כיבוי'.",
+        "citation_url": "https://www.ifsecglobal.com/fire-news/ocado-warehouse-fire-the-questions-that-need-answers/"
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "cited",
+        "evidence_he": "הבניין לא תוכנן לעבודה אנושית ליד הגריד; כבאים נאלצו לחתוך חורים בגג — תכנון למכונות בלי תכנון להתערבות אנושית בחירום.",
+        "citation_url": "https://roboincidents.com/incidents/2019-02-05-ocado-andover-robotic-warehouse-fire/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "UK Regulatory Reform (Fire Safety) Order 2005",
+        "relevance_he": "חובות בטיחות אש במבנה תעסוקתי"
+      },
+      {
+        "name": "BS EN 12845 / NFPA 13",
+        "relevance_he": "תכנון מתזים, כולל אחסון צפוף/ASRS"
+      },
+      {
+        "name": "FM Global Property Loss Prevention Data Sheets",
+        "relevance_he": "הגנת מחסנים אוטומטיים"
+      }
+    ],
+    "controls_recommended_he": [
+      "גילוי עשן/חום בתוך הגריד עצמו, לא רק בתקרה",
+      "איסור/אינטרלוק על כיבוי מתזים ידני ללא אישור כבאות",
+      "קריאת חירום אוטומטית עם גילוי, בלי שיקול דעת מקומי",
+      "נתיבי גישת כבאים ותרגילי חירום למבנה רובוטי"
+    ]
+  },
+  {
+    "event_id": "ocado-erith-robot-collision-fire-2021",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Ocado",
+        "London Fire Brigade (response)"
+      ],
+      "status": "company_statement",
+      "findings_he": "שלושה רובוטים התנגשו על הגריד ופרצה אש; פינוי ומתזים הופעלו, אין נפגעים, נזק לפחות מ-1% מהגריד, כ-35 מיליון ליש\"ט הכנסות אבודות. Ocado אמרה שנעשו שינויים ברובוטים ושהסיבה ניתנת לחיסול, אך לא פרסמה למה התנגשו; לא נמצא דוח רשמי של כבאות לונדון על הסיבה.",
+      "root_causes_he": [
+        "התנגשות רב־סוכנת על גריד צפוף במהירות גבוהה — מנגנון הכשל לא פורסם",
+        "אמצעי בלימת האש שלאחר Andover עבדו וצמצמו נזק"
+      ],
+      "citations": [
+        {
+          "title": "Robot collision starts fire at Ocado warehouse in Erith",
+          "url": "https://roboincidents.com/incidents/2021-07-16-ocado-erith-warehouse-robot-collision-fire/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Impromptu game of Robot Wars sparks fire at Ocado",
+          "url": "https://www.theregister.com/2021/07/19/ocado_robot_crash/",
+          "publisher": "The Register",
+          "type": "media"
+        },
+        {
+          "title": "Risk classification of AIID Incident 126: Ocado Erith",
+          "url": "https://airisk.mit.edu/ai-incidents/126-three-robots-collided-sparking-fire-in-a-grocer-s",
+          "publisher": "MIT AI Risk Repository",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "cited",
+        "evidence_he": "ניתוח MIT מסווג כסיכון רב־סוכנים: שלושה רובוטים מתואמים על גריד צפוף חושפים גבול פיקוח/תיאום בזמן אמת.",
+        "citation_url": "https://airisk.mit.edu/ai-incidents/126-three-robots-collided-sparking-fire-in-a-grocer-s"
+      },
+      {
+        "aspect": "speed_force_limits",
+        "basis": "cited",
+        "evidence_he": "הרובוטים נעים כ-4 מ'/שנייה ובמרחק מילימטרים זה מזה ב'משחק צ'יקן' מתוכנן — מרווח בטיחות תפעולי זעיר.",
+        "citation_url": "https://www.engadget.com/ocado-robot-collision-fire-114027027.html"
+      },
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "analyzed",
+        "evidence_he": "אחרי Andover הושקע בבלימת אש, אך סיבת ההתנגשות עצמה לא פורסמה — אמון ציבורי נשען על הצהרת חברה בלבד.",
+        "citation_url": "https://roboincidents.com/incidents/2021-07-16-ocado-erith-warehouse-robot-collision-fire/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 3691-4 (driverless industrial trucks)",
+        "relevance_he": "בטיחות כלי רכב תעשייתיים ללא נהג"
+      },
+      {
+        "name": "BS EN 12845 / NFPA 13",
+        "relevance_he": "מתזים ובלימת אש באחסון אוטומטי"
+      }
+    ],
+    "controls_recommended_he": [
+      "פרסום תחקיר סיבתי ותיקוני תוכנה לאחר התנגשות רב־רובוטית",
+      "הגדלת מרווחי הפרדה/האטה אוטומטית בצפיפות גבוהה",
+      "גילוי התנגשות ועצירת אזור מיידית עם בידוד סוללות"
+    ]
+  },
+  {
+    "event_id": "knightscope-k5-toddler-stanford-2016",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Stanford Shopping Center",
+        "Knightscope"
+      ],
+      "status": "company_statement",
+      "findings_he": "ילד בן 16 חודשים נפצע קל (שריטה/נפיחות). המשפחה: הרובוט פגע בו, הפיל אותו ועבר על רגלו. Knightscope: הילד רץ לעבר המכונה, היא סטתה שמאלה, הילד רץ אחורה לתוכה ועצרה; חיישנים לא רשמו רעידה/תקלת מנוע. הקניון השבית את הרובוטים וחקר; לא דווח על חקירת רשות ממשלתית, ותוצאת חקירת הקניון לא פורסמה.",
+      "root_causes_he": [
+        "גרסאות סותרות ללא ממצא עצמאי",
+        "ייתכן אי־זיהוי/אי־רישום של מגע עם ילד קטן ונמוך"
+      ],
+      "citations": [
+        {
+          "title": "Mall Suspends Security Robot After It Clobbered a Toddler",
+          "url": "https://gizmodo.com/mall-suspends-security-robot-after-it-clobbered-a-toddl-1783662510",
+          "publisher": "Gizmodo",
+          "type": "media"
+        },
+        {
+          "title": "Knightscope K5 robot knocks down toddler at Palo Alto mall",
+          "url": "https://roboincidents.com/incidents/2016-07-07-knightscope-k5-stanford-shopping-center-toddler/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "vulnerable_users_children_elderly",
+        "basis": "cited",
+        "evidence_he": "פעוט בן 16 חודשים במרחב קניות משפחתי: משתמש צפוי, נמוך, תנועה בלתי צפויה — לא מקרה קצה.",
+        "citation_url": "https://gizmodo.com/mall-suspends-security-robot-after-it-clobbered-a-toddl-1783662510"
+      },
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "analyzed",
+        "evidence_he": "ילד בגובה נמוך קרוב לגוף הרובוט עלול להיות מחוץ לשדה חיישנים/מצלמות או מתחת לסף סיווג; החברה עצמה דיווחה על אפס רישום מגע.",
+        "citation_url": "https://roboincidents.com/incidents/2016-07-07-knightscope-k5-stanford-shopping-center-toddler/"
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "analyzed",
+        "evidence_he": "רובוט פטרול שקט בלי איתות כיוון/עצירה מובן לילדים ולהורים; ההורים לא יכלו לחזות את סטיית ההימנעות.",
+        "citation_url": "https://gizmodo.com/mall-suspends-security-robot-after-it-clobbered-a-toddl-1783662510"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "אין חקירת רשות; הבדיקה נשארה בידי הקניון והחברה, והתוצאה לא פורסמה.",
+        "citation_url": "https://roboincidents.com/incidents/2016-07-07-knightscope-k5-stanford-shopping-center-toddler/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 13482 (personal care robots)",
+        "relevance_he": "רובוטים במרחב ציבורי/אישי"
+      },
+      {
+        "name": "ANSI/CAN/UL 3300",
+        "relevance_he": "רובוטי שירות/אבטחה במרחב ציבורי"
+      }
+    ],
+    "controls_recommended_he": [
+      "זיהוי ילדים נמוכים ועצירה במרחק בטוח, עם רישום מגע רגיש",
+      "איתות קולי/חזותי של כיוון ותנועה במרחב משפחתי",
+      "דיווח חובה לרשות ושימור לוגים לבדיקה עצמאית"
+    ]
+  },
+  {
+    "event_id": "starship-bus-collision-tallinn-2026",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Estonian Police and Border Guard Board",
+        "Starship Technologies",
+        "Tallinn Transport (TLT)"
+      ],
+      "status": "regulator_action",
+      "findings_he": "רובוט Starship נכנס למעבר חצייה באדום בחושך; נהג אוטובוס בלם חירום, 8-9 נוסעים עומדים נפלו ונפצעו. Starship פתחה חקירה פנימית, שינתה מסלולים ופנתה למשטרה; הסבירה שהרובוט קרא לא נכון את הרמזור בגלל שלט מואר מאחוריו, רמזורים מיושרים בקו ראייה ורגישות אור שהשתנתה, ולא ראה רכבים מתקרבים. מחלוקת אם 'ברח' או המתין כ-10 דקות בצד.",
+      "root_causes_he": [
+        "סיווג שגוי של מצב רמזור בתנאי תאורה/רקע מבלבלים",
+        "החלטת חצייה גם על בסיס היעדר רכב נראה, בלי אימות רמזור חיובי",
+        "נהג אנושי נאלץ לבלימת חירום עם נוסעים עומדים"
+      ],
+      "citations": [
+        {
+          "title": "Up to Nine Injured After Bus Brakes for Delivery Robot in Tallinn",
+          "url": "https://robotics.world/news/starship-diverts-tallinn-robots-after-bus-crash",
+          "publisher": "Robotics.World/ERR",
+          "type": "media"
+        },
+        {
+          "title": "Several injured after delivery robot runs red light in Tallinn",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/several-injured-after-delivery-robot-runs-red-light-public-transport-company-alleges-it-left-the-scene-before-police-arrived-robot-operator-says-after-the-incident-it/articleshow/135661292.cms",
+          "publisher": "Times of India",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "cited",
+        "evidence_he": "החברה ציטטה חושך, שלט פרסום מואר מאחורי הרמזורים ויישור רמזור הולכי רגל ורכב בקו ראייה אחד — בלבול חזותי קלאסי.",
+        "citation_url": "https://timesofindia.indiatimes.com/technology/tech-news/several-injured-after-delivery-robot-runs-red-light-public-transport-company-alleges-it-left-the-scene-before-police-arrived-robot-operator-says-after-the-incident-it/articleshow/135661292.cms"
+      },
+      {
+        "aspect": "situation_awareness",
+        "basis": "cited",
+        "evidence_he": "הרובוט החליט לחצות כשלא זיהה רכבים מתקרבים; מודעות מצב חלקית החליפה ציות לרמזור.",
+        "citation_url": "https://timesofindia.indiatimes.com/technology/tech-news/several-injured-after-delivery-robot-runs-red-light-public-transport-company-alleges-it-left-the-scene-before-police-arrived-robot-operator-says-after-the-incident-it/articleshow/135661292.cms"
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "analyzed",
+        "evidence_he": "מעבר חצייה הוא ממשק בין רובוט מדרכה, אוטובוס ונוסעים עומדים פגיעים לבלימה; כשל קטן של הרובוט מתורגם לפציעות בתוך רכב אחר.",
+        "citation_url": "https://robotics.world/news/starship-diverts-tallinn-robots-after-bus-crash"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "חוק התנועה האסטוני מטיל אחריות על בעל הרובוט כנהג, אך רשות התחבורה לא רשמה עד אז תאונת רובוט עם פציעות — פער רישום/למידה.",
+        "citation_url": "https://robotics.world/news/starship-diverts-tallinn-robots-after-bus-crash"
+      }
+    ],
+    "standards": [
+      {
+        "name": "Estonian Traffic Act (delivery robot provisions)",
+        "relevance_he": "מעמד רובוט משלוחים ואחריות בעלים"
+      },
+      {
+        "name": "ISO 13482 / UL 3300",
+        "relevance_he": "רובוטי שירות במרחב ציבורי"
+      }
+    ],
+    "controls_recommended_he": [
+      "חצייה רק על אימות חיובי כפול של רמזור ירוק להולכי רגל, ברירת מחדל עצירה בספק",
+      "מיפוי צמתים בעייתיים תאורתית והימנעות/פיקוח אנושי בהם",
+      "פרוטוקול עצירה ודיווח מיידי לאחר מגע, עם שימור טלמטריה למשטרה"
+    ]
+  },
+  {
+    "event_id": "serve-robot-mobility-scooter-la",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Serve Robotics",
+        "LA County Sheriff (aware, not investigating)"
+      ],
+      "status": "company_statement",
+      "findings_he": "בספטמבר 2025 בווסט הוליווד רובוט Serve חסם שוב ושוב משתמש קלנועית עם שיתוק מוחין ולבסוף היה מגע. Serve הודתה: מערכת בטיחות החוזה כוונות הולכי רגל ומוותרת על זכות קדימה גרמה הפוך — הרובוט נכנס לדרכו, ואז עצר עצירה מלאה כ'מצב בטוח', והמשתמש התנגש בו. השריף לא חקר כי אין עבירה; אין בדיקה עצמאית.",
+      "root_causes_he": [
+        "חיזוי כוונה/ויתור שלא כויל לתנועת קלנועית",
+        "עצירה מלאה כמצב בטוח בנתיב צר יצרה מכשול פתאומי"
+      ],
+      "citations": [
+        {
+          "title": "A Delivery Robot Collided With A Man With Cerebral Palsy",
+          "url": "https://www.disabilityscoop.com/2025/09/30/a-delivery-robot-collided-with-a-man-with-cerebral-palsy-the-aftermath-is-getting-ugly/31653/",
+          "publisher": "Disability Scoop/LA Times",
+          "type": "media"
+        },
+        {
+          "title": "Serve robot blocks mobility scooter user in West Hollywood",
+          "url": "https://roboincidents.com/incidents/2025-09-12-serve-robotics-west-hollywood-mobility-scooter/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Pluriversal Approach to Co-Designing Delivery Robots with People with Disabilities (HRI 2026)",
+          "url": "https://aboadiag.github.io/pdfs/HRI_2026__camera-ready_v3_accessible_final.pdf",
+          "publisher": "ACM/IEEE HRI",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "accessibility_disability",
+        "basis": "cited",
+        "evidence_he": "הנפגע והחברה שניהם ציטטו נגישות: הוא דרש מועצת נגישות ואמר 'אם לא נהיה בחדר, זה לא נבנה עבורנו'; החברה התחייבה לא להוות מכשול לבעלי מוגבלויות.",
+        "citation_url": "https://www.disabilityscoop.com/2025/09/30/a-delivery-robot-collided-with-a-man-with-cerebral-palsy-the-aftermath-is-getting-ugly/31653/"
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "analyzed",
+        "evidence_he": "הרובוט לא אותת למשתמש שהוא עומד לוותר/לעצור; תנועות החיתוך נקראו כמכוונות ומאיימות.",
+        "citation_url": "https://www.disabilityscoop.com/2025/09/30/a-delivery-robot-collided-with-a-man-with-cerebral-palsy-the-aftermath-is-getting-ugly/31653/"
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "cited",
+        "evidence_he": "מחקר HRI מציין שרובוטי מדרכה מרחיבים פערי נגישות ומתקשים לזהות מקלות לבנים; מדרכה צרה היא משאב משותף מוגבל.",
+        "citation_url": "https://aboadiag.github.io/pdfs/HRI_2026__camera-ready_v3_accessible_final.pdf"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "analyzed",
+        "evidence_he": "'עצירה מלאה = בטוח' נכון לרובוט אך לא למערכת המשותפת: למשתמש קלנועית מאיץ לעקוף, עצירה פתאומית היא סכנה.",
+        "citation_url": "https://roboincidents.com/incidents/2025-09-12-serve-robotics-west-hollywood-mobility-scooter/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ADA / Section 504 (sidewalk accessibility)",
+        "relevance_he": "נגישות מרחב ציבורי"
+      },
+      {
+        "name": "ANSI/CAN/UL 3300",
+        "relevance_he": "רובוטי שירות במרחב ציבורי"
+      }
+    ],
+    "controls_recommended_he": [
+      "בדיקות עם משתמשי קלנועית/כיסא גלגלים/מקל לבן לפני פריסה ושדרוג",
+      "ויתור מוקדם עם יציאה מהנתיב, לא עצירה בנתיב",
+      "איתות כוונה קולי/חזותי ומועצת נגישות קבועה"
+    ]
+  },
+  {
+    "event_id": "chicago-delivery-robot-bus-shelter-glass-2026",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Serve Robotics",
+        "Chicago BACP/CDOT (pilot oversight)"
+      ],
+      "status": "company_statement",
+      "findings_he": "רובוט Serve סטה לתוך פאנל זכוכית של תחנת אוטובוס בווסט טאון ושבר אותו; אין נפגעים. יומיים אחר כך רובוט Coco שבר תחנה שנייה. Serve אמרה שהיא בודקת, ניקתה ושילמה תיקון; העיר אישרה אחריות חברות לעלות. אף חברה לא הסבירה פומבית למה הרובוט לא נמנע מהזכוכית.",
+      "root_causes_he": [
+        "סטייה מנתיב מדרכה לתוך מבנה שקוף — סיבה לא פורסמה",
+        "שני אירועים דומים של שתי חברות באותו שבוע מרמזים על בעיית תפיסה/מיפוי משותפת של זכוכית"
+      ],
+      "citations": [
+        {
+          "title": "Food Delivery Robots Shatter Bus Shelters in Chicago",
+          "url": "https://www.govtech.com/transportation/food-delivery-robots-shatter-bus-shelters-in-chicago",
+          "publisher": "GovTech/Chicago Tribune",
+          "type": "media"
+        },
+        {
+          "title": "Delivery robots keep crashing into bus shelters",
+          "url": "https://www.popsci.com/technology/delivery-robots-crash-bus-shelters/",
+          "publisher": "Popular Science",
+          "type": "media"
+        },
+        {
+          "title": "Serve delivery robot shatters CTA bus shelter in Chicago",
+          "url": "https://roboincidents.com/incidents/2026-03-22-serve-robotics-chicago-west-town-bus-shelter/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "analyzed",
+        "evidence_he": "זכוכית שקופה היא מכשול קשה לחיישנים אופטיים/לייזר; היעדר הסבר פומבי משאיר חשד לכשל תפיסת משטח שקוף.",
+        "citation_url": "https://www.popsci.com/technology/delivery-robots-crash-bus-shelters/"
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "cited",
+        "evidence_he": "הרובוטים פועלים בפיילוט עירוני על מדרכות משותפות; תושבים ועירייה דרשו ניטור ובטיחות ציבורית, ונוספה קטגוריית דיווח 311.",
+        "citation_url": "https://www.govtech.com/transportation/food-delivery-robots-shatter-bus-shelters-in-chicago"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "הפיילוט מסתיים במאי 2027 ללא פעולת מועצה; האחריות שהוטלה הייתה עלות תיקון, בלי פרסום סיבה.",
+        "citation_url": "https://www.govtech.com/transportation/food-delivery-robots-shatter-bus-shelters-in-chicago"
+      }
+    ],
+    "standards": [
+      {
+        "name": "Chicago Personal Delivery Device pilot permit",
+        "relevance_he": "היתר פיילוט עירוני לרובוטי משלוחים"
+      },
+      {
+        "name": "ANSI/CAN/UL 3300",
+        "relevance_he": "רובוטי שירות במרחב ציבורי"
+      }
+    ],
+    "controls_recommended_he": [
+      "מיפוי תחנות/זכוכית כמכשול קשיח עם אזור הרחקה",
+      "בדיקת תפיסת זכוכית בתנאי שמש/לילה לפני חידוש פיילוט",
+      "פרסום סיבת שורש כתנאי היתר"
+    ]
+  },
+  {
+    "event_id": "haidilao-dancing-robot-table-california-2026",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Haidilao"
+      ],
+      "status": "company_statement",
+      "findings_he": "רובוט רוקד הובא קרוב לשולחן לבקשת אורח, חבט בכלי אוכל; שלושה עובדים ריסנו וגררו אותו כשהוא ממשיך לנוע. Haidilao הכחישה תקלה: תנועות מתוכנתות, מרחב מוגבל השפיע. עובד אמר שמישהו הפעיל מצב ריקוד נמרץ יותר בטעות ושזו טעות אנוש. לא דווח על רגולטור שבדק; דגם/יצרן לא אושרו (נראה AgiBot X2).",
+      "root_causes_he": [
+        "הפעלת שגרת תנועה רחבה במרחב צר ליד סועדים",
+        "צוות לא ידע/לא הצליח לעצור במהירות במתג כיבוי"
+      ],
+      "citations": [
+        {
+          "title": "Employees had to restrain a dancing humanoid robot at Haidilao",
+          "url": "https://techcrunch.com/2026/03/19/restaurant-dancing-robot-went-wild-hot-pot-cupertino-haidilao-agibot/?utm_source=newsletter&utm_medium=web&utm_campaign=IAWAI%20Insights",
+          "publisher": "TechCrunch",
+          "type": "media"
+        },
+        {
+          "title": "Dancing robot knocks tableware off table at Haidilao",
+          "url": "https://roboincidents.com/incidents/2026-haidilao-cupertino-dancing-humanoid-robot-tableware/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "emergency_stop_accessibility",
+        "basis": "cited",
+        "evidence_he": "TechCrunch/NBC ציינו שייתכן שיש מתג כיבוי אך הצוות לא ידע להפעיל אותו; שלושה אנשים נאבקו פיזית ברובוט.",
+        "citation_url": "https://techcrunch.com/2026/03/19/restaurant-dancing-robot-went-wild-hot-pot-cupertino-haidilao-agibot/?utm_source=newsletter&utm_medium=web&utm_campaign=IAWAI%20Insights"
+      },
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "cited",
+        "evidence_he": "החברה עצמה אמרה שהרובוט הובא קרוב מהרגיל לשולחן והמרחב המוגבל השפיע — מעטפת תנועת זרועות חרגה למרחב הסועדים.",
+        "citation_url": "https://techcrunch.com/2026/03/19/restaurant-dancing-robot-went-wild-hot-pot-cupertino-haidilao-agibot/?utm_source=newsletter&utm_medium=web&utm_campaign=IAWAI%20Insights"
+      },
+      {
+        "aspect": "human_error_slip_lapse_mistake",
+        "basis": "cited",
+        "evidence_he": "עובד תיאר הפעלת מצב ריקוד נמרץ בטעות במרחב צר כטעות אנוש.",
+        "citation_url": "https://roboincidents.com/incidents/2026-haidilao-cupertino-dancing-humanoid-robot-tableware/"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "analyzed",
+        "evidence_he": "אין נוהל מרחק מינימלי משולחנות, בחירת מצב לפי מרחב, או הדרכת עצירת חירום לצוות משמרת.",
+        "citation_url": "https://roboincidents.com/incidents/2026-haidilao-cupertino-dancing-humanoid-robot-tableware/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 13482 (personal care robots)",
+        "relevance_he": "רובוטי שירות/בידור ליד אנשים"
+      },
+      {
+        "name": "ISO/TS 15066 (collaborative robots)",
+        "relevance_he": "מגבלות כוח/מהירות במגע עם אדם, כהשראה"
+      }
+    ],
+    "controls_recommended_he": [
+      "אזור הופעה מסומן ומרחק מינימלי משולחנות, נעול בתוכנה",
+      "מתג עצירה בולט אחד + הדרכת כל משמרת ותרגול",
+      "מצבי תנועה מוגבלי־משרעת כשחיישנים מזהים קרבה לאנשים"
+    ]
+  },
+  {
+    "event_id": "ig-jersey-city-delivery-robot-cyclist",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Civil lawsuit (planned/filed per reports)"
+      ],
+      "status": "court",
+      "findings_he": "רוכב אופניים בן 32 טוען שרובוט Avride/Uber Eats זינק לנתיב האופניים ב-Varick Street ב-22.10.2025, העיף אותו מעל הכידון וגרם זעזוע מוח ושבר עצם בריח; עדה עצמאית תמכה וטענה שהרובוט ניסה להמשיך עד שחסמה אותו. עורך דינו נע לתבוע את Avride ו-Uber בטענת 'מבחן בטא על רחובות העיר'. Avride אישרה שהתאונה קרתה וסירבה להגיב בזמן ליטיגציה; אין פסק דין או טלמטריה פומבית.",
+      "root_causes_he": [
+        "לפי הטענה: כניסה פתאומית לנתיב אופניים ללא ויתור/איתות",
+        "לאחר מגע: אי־עצירה ודיווח מיידיים לפי עדה"
+      ],
+      "citations": [
+        {
+          "title": "Cyclist alleges Avride robot caused crash and tried to flee",
+          "url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/",
+          "publisher": "Vibe Graveyard (Newsweek/News12 based)",
+          "type": "media"
+        },
+        {
+          "title": "Delivery robot incidents registry",
+          "url": "https://themachinerecord.com/stats/delivery-robot-incidents",
+          "publisher": "The Machine Record",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "situation_awareness",
+        "basis": "analyzed",
+        "evidence_he": "כניסה לנתיב אופניים מול רוכב מתקרב מרמזת על כשל בזיהוי/חיזוי משתמש דרך מהיר יחסית לרובוט מדרכה.",
+        "citation_url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/"
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "analyzed",
+        "evidence_he": "רוכב לא קיבל איתות כוונה לפני החיתוך; בנתיב אופניים זמן התגובה קצר והציפייה היא שרובוט לא ייכנס.",
+        "citation_url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "עורך הדין מסגר ככשל הנדסי וממשלי: פריסת מערכת בניסוי במרחב ציבורי ללא הוכחת בטיחות מספקת.",
+        "citation_url": "https://vibegraveyard.ai/story/avride-delivery-robot-jersey-city-cyclist-collision/"
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "analyzed",
+        "evidence_he": "ממשק מדרכה/נתיב אופניים הוא נקודת חיכוך קבועה; תכנון מסלול החוצה נתיבי אופניים דורש כללי ויתור כמו במעבר חצייה.",
+        "citation_url": "https://themachinerecord.com/stats/delivery-robot-incidents"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ANSI/CAN/UL 3300",
+        "relevance_he": "רובוטי שירות במרחב ציבורי"
+      },
+      {
+        "name": "State/local personal delivery device laws",
+        "relevance_he": "היתרי רובוטי משלוחים מדרכה"
+      }
+    ],
+    "controls_recommended_he": [
+      "איסור כניסה לנתיב אופניים בלי עצירה, סריקה ואיתות",
+      "עצירה ודיווח אוטומטיים לאחר כל מגע, עם שימור וידאו/טלמטריה",
+      "פרסום נתוני תאונות כתנאי היתר עירוני"
+    ]
+  },
+  {
+    "event_id": "fb-korea-serving-robot-child-collision-lawsuit",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Criminal complaint (reported)",
+        "Restaurant insurer (negotiation)"
+      ],
+      "status": "court",
+      "findings_he": "ב-14.11.2026 בפוצ'ון רובוט הגשה עם מרק גלביטנג חם התנגש בילד; מרק נשפך על זרועו וגרם כווייה דרגה שנייה, אשפוז וטיפול חוץ צפוי כשנה לפי המשפחה. המשפחה טוענת: מזון חם היה צריך להיות במדף תחתון ומכוסה/מגודר. מתנהל משא ומתן עם מבטחת המסעדה ותלונה פלילית; עמדת המסעדה/יצרן לא פורסמה.",
+      "root_causes_he": [
+        "נשיאת נוזל רותח פתוח בגובה זרוע ילד",
+        "התנגשות במעבר מסעדה עם ילד שהסתובב, ללא עצירה מוקדמת מספקת"
+      ],
+      "citations": [
+        {
+          "title": "Child burned after collision with serving robot carrying hot soup",
+          "url": "https://biz.heraldcorp.com/article/10953037",
+          "publisher": "Herald Business/JTBC",
+          "type": "media"
+        },
+        {
+          "title": "Serving robot spills hot soup on child in Pocheon",
+          "url": "https://roboincidents.com/incidents/2026-11-14-pocheon-restaurant-serving-robot-child-soup-burn/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "vulnerable_users_children_elderly",
+        "basis": "cited",
+        "evidence_he": "הילד לא רץ/שיחק לפי המשפחה; גובה המגש תאם גובה זרוע/גוף ילד, כך שהסיכון היה צפוי במרחב משפחתי.",
+        "citation_url": "https://roboincidents.com/incidents/2026-11-14-pocheon-restaurant-serving-robot-child-soup-burn/"
+      },
+      {
+        "aspect": "guarding_interlock_design",
+        "basis": "cited",
+        "evidence_he": "המשפחה ציטטה במפורש היעדר מכסה/מגן בטיחות למזון חם ומיקום במדף עליון במקום תחתון.",
+        "citation_url": "https://biz.heraldcorp.com/article/10953037"
+      },
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "analyzed",
+        "evidence_he": "ילד שהסתובב חזרה לנתיב הרובוט בפינה/מעבר: שדה ראייה הדדי מוגבל וזמן תגובה קצר לשני הצדדים.",
+        "citation_url": "https://biz.heraldcorp.com/article/10953037"
+      },
+      {
+        "aspect": "speed_force_limits",
+        "basis": "analyzed",
+        "evidence_he": "גם מהירות נמוכה מסוכנת כשמטען הוא נוזל רותח; גבול הסיכון נקבע על ידי המטען, לא רק אנרגיית התנועה.",
+        "citation_url": "https://roboincidents.com/incidents/2026-11-14-pocheon-restaurant-serving-robot-child-soup-burn/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 13482 (personal care robots)",
+        "relevance_he": "רובוטי שירות ליד אנשים"
+      },
+      {
+        "name": "Korean product liability / food-service safety rules",
+        "relevance_he": "אחריות מוצר ובטיחות הסעדה"
+      }
+    ],
+    "controls_recommended_he": [
+      "מזון חם רק במכל סגור במדף תחתון עם מגן שפיכה",
+      "האטה/עצירה ליד ילדים ופינות עיוורות, איתות קולי",
+      "נתיבי רובוט מסומנים נפרדים מתנועת לקוחות"
+    ]
+  },
+  {
+    "event_id": "fb-amazon-prime-air-huntington-woods-crash",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "FAA",
+        "NTSB (gathering information)",
+        "Amazon"
+      ],
+      "status": "regulator_action",
+      "findings_he": "ב-20.11.2026 רחפן MK30 לאחר מסירת שמפו פגע בכבל סיב אופטי בהמראה, איבד מדחף, הסתבך בקו חשמל ונחת על גג מוסך שכנים; נזק לרעפים, אין נפגעים. FAA חוקרת, NTSB אספה מידע והחליטה אם לפתוח חקירה; אמזון אמרה שהיא חוקרת ומכסה תיקון. סיבה סופית לא פורסמה.",
+      "root_causes_he": [
+        "אי־זיהוי/אי־הימנעות מכבל דק בנתיב טיפוס אנכי לאחר מסירה",
+        "אובדן מדחף והסתבכות משנית בקו חשמל"
+      ],
+      "citations": [
+        {
+          "title": "Amazon Drone Drops Off Shampoo, Then Crashes Onto a Garage Roof",
+          "url": "https://www.supplychain247.com/article/amazon-drone-crash-huntington-woods-faa-investigation",
+          "publisher": "SupplyChain247/CNBC",
+          "type": "media"
+        },
+        {
+          "title": "Amazon MK30 Michigan Garage Power Line Incident",
+          "url": "https://skyydrones.com/amazon-mk30-drone-garage-power-lines-michigan/",
+          "publisher": "Skyy Drones",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "analyzed",
+        "evidence_he": "כבל סיב דק על רקע שמיים/גג הוא מטרה חזותית קשה לחיישני הימנעות, במיוחד בטיפוס אנכי לאחר שחרור מטען.",
+        "citation_url": "https://www.supplychain247.com/article/amazon-drone-crash-huntington-woods-faa-investigation"
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "analyzed",
+        "evidence_he": "נקודת מסירה בחצר פרטית צמודה לכבלי שירות ולגגות שכנים; מעטפת הטיפוס חורגת ממרחב הלקוח למרחב צד שלישי.",
+        "citation_url": "https://skyydrones.com/amazon-mk30-drone-garage-power-lines-michigan/"
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "analyzed",
+        "evidence_he": "הפעלה מרוחקת בקנה מידה של מאות ערים דורשת פיקוח שיתפוס חריגת מסלול מקומית לפני פגיעה בכבל.",
+        "citation_url": "https://www.supplychain247.com/article/amazon-drone-crash-huntington-woods-faa-investigation"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "FAA חוקרת ו-NTSB שוקלת חקירה מקבילה — מסגרת רגולטורית קיימת, בניגוד לרובוטי מדרכה.",
+        "citation_url": "https://www.supplychain247.com/article/amazon-drone-crash-huntington-woods-faa-investigation"
+      }
+    ],
+    "standards": [
+      {
+        "name": "14 CFR Part 135 / Part 107 waivers (FAA)",
+        "relevance_he": "הפעלת רחפני משלוחים מסחריים"
+      },
+      {
+        "name": "ASTM F38 UAS standards",
+        "relevance_he": "בטיחות מערכות אוויריות לא מאוישות"
+      }
+    ],
+    "controls_recommended_he": [
+      "מיפוי כבלי שירות וסריקת נתיב טיפוס לפני כל מסירה",
+      "ביטול מסירה כשמכשול דק בתוך מעטפת הטיפוס",
+      "נחיתת חירום מבוקרת הרחק מגגות/קווי חשמל"
+    ]
+  },
+  {
+    "event_id": "coco-brightline-train-miami",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Coco Robotics",
+        "U.S. Rep. letter to NTSB (inquiry)"
+      ],
+      "status": "company_statement",
+      "findings_he": "ב-15.1.2026 רובוט Coco עצר על פסי Brightline במיאמי כ-15 דקות לפי צופה, ואז רכבת נוסעים פגעה והרסה אותו; אין נפגעים. Coco אמרה תקלת חומרה נדירה, לא היה במשלוח, רובוטים מנוטרים בזמן אמת בידי 'טייסי בטיחות' אנושיים. חבר קונגרס שאל את NTSB על חובות דיווח/חקירה; לא נמצאה תשובה. לא ידוע למה לא הוזז לפני הרכבת.",
+      "root_causes_he": [
+        "תקלת חומרה על מפגש מסילה",
+        "כשל פינוי/התראה במשך כ-15 דקות למרות ניטור אנושי מוצהר"
+      ],
+      "citations": [
+        {
+          "title": "Brightline train destroys Coco delivery robot in Miami",
+          "url": "https://roboincidents.com/incidents/2026-01-15-coco-robotics-miami-brightline-train-strike/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Delivery robot accidents: hit by a train, a bus and cars",
+          "url": "https://roboincidents.com/blog/delivery-robot-accidents/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "cited",
+        "evidence_he": "החברה ציטטה ניטור זמן־אמת בידי טייסי בטיחות, ובכל זאת הרובוט נשאר על הפסים כ-15 דקות — פער בין מודל הפיקוח המוצהר לביצוע.",
+        "citation_url": "https://roboincidents.com/incidents/2026-01-15-coco-robotics-miami-brightline-train-strike/"
+      },
+      {
+        "aspect": "feedback_alarms",
+        "basis": "analyzed",
+        "evidence_he": "אין תיעוד של אזעקת 'תקוע על מסילה' שהסלימה לפינוי ידני או התראה למפעיל הרכבת.",
+        "citation_url": "https://roboincidents.com/blog/delivery-robot-accidents/"
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "analyzed",
+        "evidence_he": "חציית מסילה פעילה היא נקודת ממשק קיצונית לרובוט מדרכה איטי; תקלה אחת הופכת למכשול לרכבת נוסעים.",
+        "citation_url": "https://roboincidents.com/incidents/2026-01-15-coco-robotics-miami-brightline-train-strike/"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "שאלת חבר הקונגרס ל-NTSB חושפת אי־ודאות: האם חלות חובות דיווח תאונת מסילה על רובוט משלוחים.",
+        "citation_url": "https://roboincidents.com/incidents/2026-01-15-coco-robotics-miami-brightline-train-strike/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "FRA railroad crossing safety / 49 CFR Part 225 reporting",
+        "relevance_he": "דיווח תאונות במפגשי מסילה"
+      },
+      {
+        "name": "ANSI/CAN/UL 3300",
+        "relevance_he": "רובוטי שירות במרחב ציבורי"
+      }
+    ],
+    "controls_recommended_he": [
+      "איסור חציית מסילה בלי אימות פנוי + יכולת יציאה מובטחת גם בתקלה",
+      "אזעקת תקיעה מיידית וצוות פינוי עם זמן תגובה מוגדר",
+      "תיאום/התראה למפעיל מסילה כשמכשול על הפסים"
+    ]
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "yt-surgical-robot-adverse-events-compilation",
+    "title_he": "אירועים חריגים ברובוטים כירורגיים — סיכום",
+    "summary_he": "הרצאת ניהול סיכונים המצטטת 10,624 אירועים חריגים, 144 מוות, 1,391 פציעות, 334 הפעלות מחדש ו-780 המרות לניתוח פתוח.",
+    "robot_type": "surgical_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "software_control_failure",
+      "mechanical_failure"
+    ],
+    "severity": "fatal",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "hospital",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=k6RQFLAqF9Y",
+        "publisher": null,
+        "title": "Medical risk-management talk on robotic surgery adverse events"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מעקב שיטתי אחר אירועים חריגים ויכולת המרה מהירה לניתוח ידני הם שכבת בטיחות קריטית.",
+    "confidence": "medium",
+    "notes": "סיכום/הרצאה, לא צילום אירוע יחיד; המספרים כפי שצוטטו בסרטון."
+  },
+  {
+    "id": "yt-davinci-insulation-burns-allegation",
+    "title_he": "טענות לבידוד לקוי בזרועות da Vinci",
+    "summary_he": "סרטון עורך דין הטוען שדיווחי FDA קישרו בידוד לקוי לכוויות, קרעים ונזק לאיברים.",
+    "robot_type": "surgical_robot",
+    "robot_model": "da Vinci",
+    "manufacturer": "Intuitive Surgical",
+    "failure_modes": [
+      "mechanical_failure",
+      "safeguarding_failure"
+    ],
+    "severity": "serious_injury",
+    "authenticity": "compilation_mixed",
+    "verification": "disputed",
+    "environment": "hospital",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=XugNvsvUn74",
+        "publisher": null,
+        "title": "DAVINCI ROBOTIC SURGERY ATTORNEY"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בידוד חשמלי ובדיקות תקופתיות של מכשירים הם נקודת כשל שקטה בחדר ניתוח.",
+    "confidence": "low",
+    "notes": "טענות משפטיות/שיווקיות, לא ממצא מאומת בסרטון."
+  },
+  {
+    "id": "yt-davinci-endowrist-countdown-chip",
+    "title_he": "שבב ספירה משבית מכשירי EndoWrist",
+    "summary_he": "מכשירי EndoWrist נחסמים אחרי כ-10 שימושים גם אם תקינים; נושא תביעת הגבלים.",
+    "robot_type": "surgical_robot",
+    "robot_model": "da Vinci EndoWrist",
+    "manufacturer": "Intuitive Surgical",
+    "failure_modes": [
+      "software_control_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "hospital",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=Dq6DsEYy63E",
+        "publisher": null,
+        "title": "The $450 Million Countdown Chip Inside a Surgical Robot"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "השבתה מתוכננת בתוכנה חייבת להיות שקופה ובטוחה קלינית, לא רק מסחרית.",
+    "confidence": "medium",
+    "notes": "לא אירוע פציעה; כשל זמינות/נעילה תוכנתית."
+  },
+  {
+    "id": "yt-robot-vacuum-fires-korea-compilation",
+    "title_he": "שריפות שואבי רובוט — כ-40 מקרים",
+    "summary_he": "תחקיר קוריאני על שריפות, ריקולים, בריחה תרמית ודחיפת תנורים בידי שואבים.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "power_battery_failure",
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "home",
+    "country": "South Korea",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=o5gbY-GBvEw",
+        "publisher": null,
+        "title": "Korean investigation of robot vacuum fires"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סוללה, עמדת טעינה ומכשולים דליקים בבית הם מערכת סיכון אחת.",
+    "confidence": "medium",
+    "notes": "אוסף מקרים, לא אירוע יחיד."
+  },
+  {
+    "id": "yt-apgujeong-vacuum-fire-misattribution",
+    "title_he": "שריפת דירה שיוחסה בטעות לשואב רובוט",
+    "summary_he": "שריפה באפגוג'ונג יוחסה תחילה לשואב; חקירה מאוחרת שללה את המטען וייחסה לשקע.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "disputed",
+    "environment": "home",
+    "country": "South Korea",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=J7tc7jHlRl0",
+        "publisher": null,
+        "title": "Apgujeong apartment fire robot vacuum investigation"
+      }
+    ],
+    "corroboration_urls": [
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008780946"
+    ],
+    "lesson_he": "ייחוס ראשוני לרוּבוט אינו הוכחה; חקירת סיבת אש חייבת להקדים כותרת.",
+    "confidence": "high",
+    "notes": "דוגמה לייחוס שגוי."
+  },
+  {
+    "id": "yt-roomba-cliff-sensor-black-carpet",
+    "title_he": "חיישן מצוק של Roomba נכשל על שטיח כהה",
+    "summary_he": "חיישני מצוק מפרשים שטיח שחור כתהום ומשביתים/מבלבלים את השואב.",
+    "robot_type": "consumer_robot",
+    "robot_model": "Roomba",
+    "manufacturer": "iRobot",
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=MJDTyNdmMRA",
+        "publisher": null,
+        "title": "Roomba cliff sensor black carpet failure"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חיישן בטיחות שרגיש לצבע משטח יוצר כשלי שווא ומעודד עקיפות מסוכנות.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "yt-roomba-cliff-sensor-bypass-mod",
+    "title_he": "עקיפת חיישן מצוק ב-Roomba",
+    "summary_he": "משתמשים עוקפים חיישני מצוק כדי לעבוד על שטיח כהה, במחיר סיכון נפילה במדרגות.",
+    "robot_type": "consumer_robot",
+    "robot_model": "Roomba",
+    "manufacturer": "iRobot",
+    "failure_modes": [
+      "safeguarding_failure",
+      "perception_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=h8fZLDuQbE4",
+        "publisher": null,
+        "title": "Roomba cliff sensor bypass modification"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כשל שווא חוזר דוחף משתמשים לבטל הגנה אמיתית.",
+    "confidence": "medium",
+    "notes": "הדגמת שינוי, לא תאונה."
+  },
+  {
+    "id": "yt-xiaomi-s40-chewed-usb-cable",
+    "title_he": "שואב Xiaomi לעס כבל USB",
+    "summary_he": "Xiaomi S40 לא זיהה כבל וגרר/לעס אותו.",
+    "robot_type": "consumer_robot",
+    "robot_model": "S40",
+    "manufacturer": "Xiaomi",
+    "failure_modes": [
+      "perception_failure",
+      "object_handling_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=52TYEvpVWXM",
+        "publisher": null,
+        "title": "Xiaomi S40 chewed USB cable"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זיהוי כבלים דקים הוא דרישת בטיחות, לא רק נוחות.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "yt-ecovacs-deebot-stuck-sock-cord",
+    "title_he": "Deebot נתקע על גרב/כבל",
+    "summary_he": "שואב Ecovacs נתקע ונזקק לחילוץ.",
+    "robot_type": "consumer_robot",
+    "robot_model": "Deebot",
+    "manufacturer": "Ecovacs",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=2yiLfLcywyg&t=116s",
+        "publisher": null,
+        "title": "Ecovacs Deebot stuck on sock/cord"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עצירה בטוחה ודיווח עדיפים על מאבק שמלפף כבל.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "yt-tcl-sweeva-stuck-furniture",
+    "title_he": "שואב TCL נתקע מתחת לרהיט",
+    "summary_he": "TCL Sweeva נתקע מתחת לרהיט ונזקק לחילוץ.",
+    "robot_type": "consumer_robot",
+    "robot_model": "Sweeva",
+    "manufacturer": "TCL",
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=G8QC8SDE-6A",
+        "publisher": null,
+        "title": "TCL Sweeva stuck under furniture"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מרווח גובה ומפת מכשולים חייבים להתעדכן בזמן אמת.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "yt-husqvarna-automower-hill-lost",
+    "title_he": "מכסחת רובוט איבדה אחיזה במדרון רטוב",
+    "summary_he": "Husqvarna Automower 435X AWD אבד פעמיים בשיפוע צידי רטוב ובתעלת ניקוז.",
+    "robot_type": "consumer_robot",
+    "robot_model": "Automower 435X AWD",
+    "manufacturer": "Husqvarna",
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=SHBXyQ_ywVE",
+        "publisher": null,
+        "title": "Husqvarna Automower 435X AWD hill test"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גבולות שיפוע ולחות חייבים להיאכף בתוכנה, לא רק במפרט.",
+    "confidence": "medium",
+    "notes": "מבחן שטח."
+  },
+  {
+    "id": "yt-yarbo-mower-stump-track",
+    "title_he": "מכסחת Yarbo נתפסה בגדם",
+    "summary_he": "גדם 8 אינץ' נתפס בזחל; הזזה מרחוק נכשלה.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": "Yarbo",
+    "failure_modes": [
+      "mechanical_failure",
+      "navigation_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=16Z_9KDPYYk",
+        "publisher": null,
+        "title": "Yarbo mower track slipping stump caught"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חילוץ מרחוק צריך מומנט וזיהוי היתקעות, לא רק שלט.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "yt-anthbot-m9-stuck-edge",
+    "title_he": "מכסחת Anthbot נתקעת בקצוות",
+    "summary_he": "Anthbot M9 נתקע ומתקשה בכיסוח קצוות.",
+    "robot_type": "consumer_robot",
+    "robot_model": "M9",
+    "manufacturer": "Anthbot",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZAfz99fl8tM",
+        "publisher": null,
+        "title": "Anthbot M9 getting stuck edge mowing"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קצוות גינה הם אזור הכשל העיקרי, לא מרכז המדשאה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "yt-dreame-a1-stuck-thick-grass",
+    "title_he": "מכסחת Dreame נתקעה בדשא עבה",
+    "summary_he": "Dreame A1 נתקע בדשא עבה/גלי.",
+    "robot_type": "consumer_robot",
+    "robot_model": "A1",
+    "manufacturer": "Dreame",
+    "failure_modes": [
+      "navigation_failure",
+      "mechanical_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/QkXgbV3jeI8",
+        "publisher": null,
+        "title": "Dreame A1 stuck in thick grass"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עומס חיתוך וגובה דשא משנים את מעטפת הבטיחות.",
+    "confidence": "low",
+    "notes": "סרטון קצר."
+  },
+  {
+    "id": "yt-three-mowers-faceoff-stuck",
+    "title_he": "שלוש מכסחות רובוט — היתקעויות והתנגשויות",
+    "summary_he": "מבחן השוואה: Yardcare נתקע שלוש פעמים; התנגשויות במכשולים.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=2LUX77Fwebo",
+        "publisher": null,
+        "title": "Three robot mowers face-off"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מבחני מכשולים סטנדרטיים חושפים פערים שלא נראים במפרט.",
+    "confidence": "medium",
+    "notes": "מבחן מושווה."
+  },
+  {
+    "id": "yt-ocado-erith-warehouse-fire",
+    "title_he": "שריפת מחסן Ocado ב-Erith",
+    "summary_he": "סרטונים דנים בשריפות Erith ו-Andover במחסני רובוטים אוטומטיים.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "Ocado",
+    "failure_modes": [
+      "power_battery_failure",
+      "supervision_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": "United Kingdom",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=uKVXroj00nw",
+        "publisher": null,
+        "title": "Ocado Erith warehouse fire discussion"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=VL61QPBwEXM",
+        "publisher": null,
+        "title": "Ocado warehouse fires discussion"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "במחסן צפוף רובוטים, גילוי אש ופינוי הם מערכת אחת.",
+    "confidence": "medium",
+    "notes": "שני סרטוני דיון; לא צילום CCTV של רגע ההצתה."
+  },
+  {
+    "id": "yt-knightscope-dubbot-dublin-removed",
+    "title_he": "רובוט אבטחה DubBot הוסר בדבלין אוהיו",
+    "summary_he": "Knightscope K5 הוסר אחרי 10 חודשים ללא מעצרים/דוחות.",
+    "robot_type": "security_robot",
+    "robot_model": "K5",
+    "manufacturer": "Knightscope",
+    "failure_modes": [
+      "supervision_failure",
+      "other"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/3FgG0ER0-u0",
+        "publisher": null,
+        "title": "Dublin Ohio Knightscope K5 DubBot removed"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נוכחות רובוטית בלי סמכות/תגובה אינה אבטחה.",
+    "confidence": "medium",
+    "notes": "כשל תועלת, לא פיזי."
+  },
+  {
+    "id": "yt-ai-rice-planting-robot-falls",
+    "title_he": "רובוט שתילת אורז נופל — AI/CGI",
+    "summary_he": "סרטון קצר מסומן כ-AI/CGI של רובוט חקלאי נופל.",
+    "robot_type": "agricultural_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/CQls4ariBnQ",
+        "publisher": null,
+        "title": "AI CGI rice planting robot falls"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "יש להפריד הדמיות חקלאיות מתיעוד שטח.",
+    "confidence": "high",
+    "notes": "מסומן AI במפורש."
+  },
+  {
+    "id": "yt-harvest9-fictional-restoration",
+    "title_he": "HARVEST 9 — רובוט חקלאי בדיוני",
+    "summary_he": "סרטון שחזור בדיוני של רובוט חקלאי.",
+    "robot_type": "agricultural_robot",
+    "robot_model": "HARVEST 9",
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=EnfgLb481Uo",
+        "publisher": null,
+        "title": "HARVEST 9 fictional restoration"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תוכן בדיוני חייב סימון ברור באטלס.",
+    "confidence": "high",
+    "notes": "בדיוני במפורש."
+  },
+  {
+    "id": "yt-unitree-go2-stairs-fall-ces",
+    "title_he": "Unitree Go2 נופל במדרגות",
+    "summary_he": "Go2 עולה מדרגות אך מתקשה בירידה, נופל וקם לפעמים.",
+    "robot_type": "quadruped",
+    "robot_model": "Go2",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "balance_fall",
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=613JCha77GY",
+        "publisher": null,
+        "title": "Go2 Robot - Falls & Gets Back Up"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ירידת מדרגות קשה מעלייה ודורשת בקרה נפרדת.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "yt-dlr-human-robot-collision-study",
+    "title_he": "מחקר התנגשות אדם-רובוט DLR",
+    "summary_he": "הדגמות התנגשות מבוקרות לפרוטוקול crash-test לרובוטים.",
+    "robot_type": "cobot",
+    "robot_model": null,
+    "manufacturer": "DLR",
+    "failure_modes": [
+      "unexpected_motion",
+      "safeguarding_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "Germany",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=R5Gx8jpwyQ0",
+        "publisher": null,
+        "title": "Human-Robot Collision Study"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מדידת כוח פגיעה סטנדרטית היא בסיס לסף בטיחות קובוטים.",
+    "confidence": "high",
+    "notes": "מחקר/הדגמה, לא תאונה."
+  },
+  {
+    "id": "yt-creature-lab-robot-fall-simulation",
+    "title_he": "סימולציית נפילת רובוט מדחיפה",
+    "summary_he": "Creature Lab: אותה דחיפת 400N, בקר אחד נופל ואחר ממשיך.",
+    "robot_type": "other_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/OyK5tYPgLQQ",
+        "publisher": null,
+        "title": "Creature Lab: Why Did the Robot Fall?"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סימולציה טובה להשוואת בקרים, לא הוכחת חומרה.",
+    "confidence": "high",
+    "notes": "סימולציה במפורש."
+  },
+  {
+    "id": "yt-quadruped-lidar-loss-simulation",
+    "title_he": "אובדן LiDAR באמצע פטרול — סימולציה",
+    "summary_he": "רובוט ארבע-רגלי מאבד LiDAR, מאט ועובר למצב זהיר בסימולציית ROS2.",
+    "robot_type": "quadruped",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "communication_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "simulation_ai",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=m5qTH3oMhwk",
+        "publisher": null,
+        "title": "Robot Dog Loses Its Lidar Mid Mission and Keeps Going"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הידרדרות חיננית וסימון ביטחון נמוך עדיפים על המשך עיוור.",
+    "confidence": "high",
+    "notes": "פרויקט סימולציה."
+  },
+  {
+    "id": "yt-pepper-replace-humans-failure",
+    "title_he": "Pepper נכשל כתחליף לעובדים",
+    "summary_he": "כ-27,000 יחידות, ביקוש נחלש והייצור הופסק ב-2020.",
+    "robot_type": "service_robot",
+    "robot_model": "Pepper",
+    "manufacturer": "SoftBank",
+    "failure_modes": [
+      "communication_failure",
+      "supervision_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "Japan",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/5afIGJH92Fc",
+        "publisher": null,
+        "title": "Why Pepper the Robot Failed to Replace Humans"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מראה אנושי אינו תחליף ליכולת משימה ואמינות.",
+    "confidence": "medium",
+    "notes": "כשל פריסה, לא פיזי."
+  },
+  {
+    "id": "yt-ai-robots-epic-fails-compilation",
+    "title_he": "אוסף כשלי רובוטי שירות",
+    "summary_he": "Fabio בסופרמרקט, Scout, Knightscope במזרקה ועוד.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "communication_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=h5oVIc0bYs8",
+        "publisher": null,
+        "title": "AI Robots: Big Promises, Epic Fails"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כשלי אינטראקציה חוזרים על עצמם בין תחומים.",
+    "confidence": "medium",
+    "notes": "כולל אירועים שכבר באטלס בנפרד; נשמר כאוסף."
+  },
+  {
+    "id": "yt-roomba-e5-dog-poop",
+    "title_he": "Roomba e5 מרח צואת כלב",
+    "summary_he": "בעלים מפרק ומנקה Roomba e5 אחרי מפגש עם צואה.",
+    "robot_type": "consumer_robot",
+    "robot_model": "Roomba e5",
+    "manufacturer": "iRobot",
+    "failure_modes": [
+      "perception_failure",
+      "object_handling_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=UzLyHPoHWlQ",
+        "publisher": null,
+        "title": "Roomba dog poop incident e5 cleaning"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זיהוי מכשולים רכים/ביולוגיים הוא דרישת היגיינה ובטיחות.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "yt-roomba-660-dog-poop",
+    "title_he": "Roomba 660 מרח צואת חיית מחמד",
+    "summary_he": "ניקוי עמוק של שעה אחרי אירוע צואה.",
+    "robot_type": "consumer_robot",
+    "robot_model": "Roomba 660",
+    "manufacturer": "iRobot",
+    "failure_modes": [
+      "perception_failure",
+      "object_handling_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=5nzNUzV62_M",
+        "publisher": null,
+        "title": "Full Guide to Cleaning Poop from a Roomba 660"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עצירה מיידית במגע חריג מונעת פיזור זיהום.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "yt-roomba-florida-dog-poop-2014",
+    "title_he": "Roomba מרח צואה בכל הבית, פלורידה 2014",
+    "summary_he": "כלבה עשתה צרכים בגשם; Roomba מרח בכל הקומה.",
+    "robot_type": "consumer_robot",
+    "robot_model": "Roomba",
+    "manufacturer": "iRobot",
+    "failure_modes": [
+      "perception_failure",
+      "supervision_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "home",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=oeSyAOMx0ho",
+        "publisher": null,
+        "title": "Funny Dog Video - Roomba Runs Over Dog Poop"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הפעלה ללא השגחה בבית עם חיות מחמד היא סיכון מוכר.",
+    "confidence": "medium",
+    "notes": "מאי 2014 לפי התיאור."
+  },
+  {
+    "id": "yt-dog-drags-vacuum-stairs-compilation",
+    "title_he": "כלב גורר שואב רובוט במדרגות — אוסף מצלמות",
+    "summary_he": "אוסף מצלמות דלת הכולל כלב גורר שואב.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=TNR2_GCxbVo",
+        "publisher": null,
+        "title": "Porch Panic Episode 25"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חיות מחמד הן שחקן בטיחות בבית חכם.",
+    "confidence": "low",
+    "notes": "קליפ אחד בתוך אוסף."
+  },
+  {
+    "id": "yt-panasonic-hospi-simulated-exception",
+    "title_he": "HOSPI בבית חולים — חריג מדומה",
+    "summary_he": "סרטון AI/שחזור עם סגירת מסלול מדומה ובקשת עזרת צוות.",
+    "robot_type": "service_robot",
+    "robot_model": "HOSPI",
+    "manufacturer": "Panasonic",
+    "failure_modes": [
+      "navigation_failure",
+      "communication_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "simulation_ai",
+    "verification": "unverified",
+    "environment": "hospital",
+    "country": "Japan",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=oEI2A-J6Idw",
+        "publisher": null,
+        "title": "Inside Panasonic HOSPI: Real Hospital Workflow Explained"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חריג מדומה חייב סימון, לא להציג כתאונה.",
+    "confidence": "high",
+    "notes": "AI-generated visuals לפי גילוי הסרטון."
+  },
+  {
+    "id": "yt-robot-dog-stairs-steep-simulation",
+    "title_he": "כמה תלולות מדרגות לרובוט-כלב — סימולציה",
+    "summary_he": "Webots: הצלחה יורדת מ-10/10 ב-18 ס\"מ ל-0 ב-24 ס\"מ.",
+    "robot_type": "quadruped",
+    "robot_model": "Spot (simulated)",
+    "manufacturer": "Boston Dynamics",
+    "failure_modes": [
+      "balance_fall",
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=S6KMn7tW5XA",
+        "publisher": null,
+        "title": "Robot Dog vs Stairs: How Steep Is Too Steep?"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סף גיאומטרי חד דורש מרווח בטיחות, לא גבול מפרט.",
+    "confidence": "high",
+    "notes": "סימולציה, לא Spot אמיתי."
+  },
+  {
+    "id": "yt-henn-na-hotel-robots-nuisance",
+    "title_he": "מלון Henn na — רובוטים כמטרד",
+    "summary_he": "מלון רובוטים ביפן; בוטים הפכו למטרד והוחלפו חלקית באנשים.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": "Henn na Hotel",
+    "failure_modes": [
+      "communication_failure",
+      "supervision_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "other",
+    "country": "Japan",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=O8BiybHXd50",
+        "publisher": null,
+        "title": "Kyoto's Robotic Revolution Henn na Hotel"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אוטומציית שירות בלי חריגים אנושיים יוצרת עומס צוות.",
+    "confidence": "medium",
+    "notes": "סיכום, לא אירוע יחיד."
+  },
+  {
+    "id": "yt-vacuum-obstacle-avoidance-limits",
+    "title_he": "גבולות הימנעות ממכשולים בשואבים",
+    "summary_he": "כבלים, גרביים וצואה: מה עדיין מתפספס, לפי מפרטים וביקורות.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=XNsem2ZP86g",
+        "publisher": null,
+        "title": "Robot Vacuum Obstacle Avoidance: Can It Really Dodge Cords, Socks and Pet Waste?"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טענת הימנעות חייבת תנאי תאורה וגודל מכשול.",
+    "confidence": "medium",
+    "notes": "לא בדיקה עצמאית של היוצר."
+  }
+]

@@ -1,0 +1,1345 @@
+[
+  {
+    "id": "fb-mall-security-robot-children-close",
+    "title_he": "רובוט אבטחה בקניון מוקף ילדים",
+    "summary_he": "רובוט אבטחה אוטונומי לבן־שחור עם מסך CCTV עומד במרחב מסחרי, וילדים קטנים מתקרבים אליו ונוגעים בו בזמן שהוא פועל.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "perception_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-03-13",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/bangbanglive8888/videos/618265471259732/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט סיור במרחב עם ילדים צריך עצירת מגע, מהירות זחילה ואזור חיץ.",
+    "confidence": "low",
+    "notes": "No collision shown in summary; proximity risk only."
+  },
+  {
+    "id": "fb-davinci-xi-system-stop-protocol",
+    "title_he": "תרחיש: da Vinci Xi נעצר באמצע ניתוח",
+    "summary_he": "אחות חדר ניתוח מציגה פרוטוקול למקרה שרובוט כירורגי da Vinci Xi נעצר באמצע ניתוח, עם גרפיקת Robot Error / SYSTEM STOPPED.",
+    "robot_type": "surgical_robot",
+    "robot_model": "da Vinci Xi",
+    "manufacturer": "Intuitive",
+    "failure_modes": [
+      "software_control_failure",
+      "supervision_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "hospital",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-10-23",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2116926622518377/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עצירת מערכת בניתוח דורשת פרוטוקול צוות מתורגל: עצירה, בדיקת מטופל, תקשורת ותיעוד.",
+    "confidence": "medium",
+    "notes": "Educational scenario, not a documented patient incident."
+  },
+  {
+    "id": "fb-patient-attacks-surgical-robot-ai",
+    "title_he": "מטופל תוקף רובוט כירורגי — סרטון חשוד כ־AI",
+    "summary_he": "סרטון מראה מטופל זועם קורע זרועות של רובוט כירורגי דמוי da Vinci עד חשיפת חוטים וניצוצות, בזמן שצוות רפואי צופה.",
+    "robot_type": "surgical_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "supervision_failure",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "simulation_ai",
+    "verification": "disputed",
+    "environment": "hospital",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-07-20",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1058355720081241/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אין להסיק מאירוע מבוים/מלאכותי על בטיחות קלינית; נדרש סימון AI ברור.",
+    "confidence": "low",
+    "notes": "Dramatic destruction; authenticity not established, treated as AI/staged."
+  },
+  {
+    "id": "fb-wandercraft-atalante-exoskeleton-fall",
+    "title_he": "נפילה בשלד חיצוני Wandercraft Atalante",
+    "summary_he": "אישה משותקת עשר שנים מאבדת שיווי משקל במהלך שימוש בשלד חיצוני רובוטי ונתפסת בידי מלווים, כחלק מתהליך התאמה ושיקום.",
+    "robot_type": "other_robot",
+    "robot_model": "Atalante",
+    "manufacturer": "Wandercraft",
+    "failure_modes": [
+      "balance_fall",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "hospital",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-10-10",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1693103714694353/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2022085608587978/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1480952153196604/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2009424879923508/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בשלד חיצוני שיקומי, מלווים ורתמת בטיחות הם חלק ממערכת הבטיחות, לא תוספת.",
+    "confidence": "medium",
+    "notes": "Multiple reposts of same fall; no injury reported in summaries."
+  },
+  {
+    "id": "fb-irmo-exoskeleton-deliberate-fall-test",
+    "title_he": "מבחן נפילה מכוון בשלד חיצוני IRMO",
+    "summary_he": "מפגין נופל בכוונה שוב ושוב על מזרן בזמן לבישת שלד חיצוני תחתון IRMO, כהדגמת בטיחות.",
+    "robot_type": "other_robot",
+    "robot_model": null,
+    "manufacturer": "IRMO",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-29",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/989487267170579/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מבחני נפילה מבוקרים חושפים גבולות שיווי משקל לפני שימוש במטופלים.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-robot-vacuum-fire-turkish-warning",
+    "title_he": "שואב רובוטי מעשן ושריפת דירה — אזהרה טורקית",
+    "summary_he": "סרטון אזהרה טורקי מציג שואב רובוטי פולט עשן סמיך בסלון ולאחריו חדרים שרופים וקירות מפויחים, עם כיתוב שהשואב התפוצץ.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-11-06",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1698873354906328/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1140900818490423/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טעינת שואב רובוטי בלי השגחה וסוללה פגומה הם סיכון שריפה ביתי ממשי.",
+    "confidence": "low",
+    "notes": "Compilation; same smoking-vacuum opening in both posts, incident details unverified."
+  },
+  {
+    "id": "fb-robot-vacuum-recall-psa-spanish",
+    "title_he": "אזהרת ריקול קטלני לשואבים רובוטיים",
+    "summary_he": "מגיש בספרדית מזהיר מריקול של שואבים רובוטיים בגלל סכנת שריפה, עם גרפיקת אזהרה ותמונות שואב בוער.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "power_battery_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "disputed",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-04-25",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1290901179840139/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אזהרות ריקול ויראליות דורשות בדיקת מקור רשמי לפני פעולה.",
+    "confidence": "low",
+    "notes": "Sensational PSA; recall claim not corroborated in evidence."
+  },
+  {
+    "id": "fb-roomba-stairs-shatter-film",
+    "title_he": "Roomba נופל במדרגות ומתרסק — סרט קצר",
+    "summary_he": "שואב רובוטי דמוי Roomba נוסע מראש מדרגות בטון חיצוניות, נופל ומתפרק לשניים, כחלק מסרט קומי קצר.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure",
+      "balance_fall"
+    ],
+    "severity": "property_damage",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-08-02",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/912162891313334/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חיישן מצוק שלא עוצר בקצה מדרגות הופך שואב ביתי למטען נופל.",
+    "confidence": "medium",
+    "notes": "Staged short film, not a spontaneous incident."
+  },
+  {
+    "id": "fb-cyber-pug-toy-robot-fall",
+    "title_he": "כלב רובוט צעצוע Cyber Pug נופל על צדו",
+    "summary_he": "כלב רובוט צעצוע קטן מנסה לזוז בשלט, מרים רגל קדמית, מאבד שיווי משקל ונשאר שוכב על צדו.",
+    "robot_type": "consumer_robot",
+    "robot_model": "Cyber Pug",
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-09-05",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1827330061759698/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גם צעצועים רובוטיים צריכים התאוששות מנפילה או כיבוי בטוח.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-dji-spray-drone-propulsion-failure",
+    "title_he": "רחפן ריסוס DJI נופל בשדה סויה",
+    "summary_he": "רחפן ריסוס חקלאי גדול של DJI נפל הפוך בשדה לאחר שגיאות מערכת הנעה ותקשורת ESC ואזהרת קווי חשמל; זרועות פחמן נשברו.",
+    "robot_type": "agricultural_robot",
+    "robot_model": null,
+    "manufacturer": "DJI",
+    "failure_modes": [
+      "mechanical_failure",
+      "communication_failure",
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-07-07",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2508962009566384/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שגיאת הנעה ברחפן כבד מחייבת נחיתת חירום מבוקרת הרחק מאנשים וקווי חשמל.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-agri-drone-tree-collision-seed-spill",
+    "title_he": "רחפן חקלאי מתנגש בענפי עץ ושופך זרעים",
+    "summary_he": "רחפן רב־רוטורי גדול טס נמוך מעל שדה, פוגע בענפי עץ חשופים, מתהפך לקרקע ושופך חומר זרעים מהמכל.",
+    "robot_type": "agricultural_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-12",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/984087534336327/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מכשולים דקים כמו ענפים הם נקודת עיוורון קלאסית לרחפני ריסוס נמוכים.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-agri-industrial-drone-crash-montage",
+    "title_he": "מונטאז׳ התרסקויות רחפנים חקלאיים ותעשייתיים",
+    "summary_he": "לקט מהיר של רחפנים גדולים נופלים על מכונית, פוגעים במשאית, מסתבכים בקווי חשמל ועץ, ושרידים בוערים בעשב.",
+    "robot_type": "agricultural_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure",
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-09-13",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2136241946923904/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "לקטי התרסקויות מראים דפוסי כשל חוזרים: מכשולים, קווי חשמל ואש סוללה.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "fb-amazon-prime-air-huntington-woods-crash",
+    "title_he": "רחפן Amazon Prime Air מתרסק על גג במישיגן",
+    "summary_he": "רחפן משלוחים MK30 של אמזון פגע בקו תקשורת לאחר משלוח שמפו ב־Huntington Woods, איבד מדחף ונחת על גג בית; צוות חילץ אותו בלילה.",
+    "robot_type": "drone",
+    "robot_model": "MK30",
+    "manufacturer": "Amazon Prime Air",
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": "2026-11-20",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1142676858635591/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1623808168839509/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1468238642101306/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2068186823883892/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קווי תקשורת דקים מעל בתים הם סיכון מרכזי לרחפני משלוחים כבדים.",
+    "confidence": "high",
+    "notes": "Many news reposts of same crash; date from summaries (Nov 20)."
+  },
+  {
+    "id": "fb-amazon-prime-air-richardson-yard-crash",
+    "title_he": "רחפן Amazon מתרסק בחצר בטקסס",
+    "summary_he": "רחפן Prime Air תקול התרסק בחצר מגורים ב־Richardson, טקסס, בתיעוד מתוך בית דרך חלון.",
+    "robot_type": "drone",
+    "robot_model": null,
+    "manufacturer": "Amazon Prime Air",
+    "failure_modes": [
+      "software_control_failure",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-02-05",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/25562647903426613/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2767405976937992/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תקלה מעל שכונת מגורים מחייבת אזור נפילה בטוח וניתוק מנועים.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-zipline-drone-highway-crash-texas",
+    "title_he": "רחפן Zipline נוחת על כביש מהיר בטקסס",
+    "summary_he": "דיווח חדשותי: רחפן משלוחי מזון של Zipline התרסק על כביש באזור Cypress במהלך תנועת בוקר, בתיעוד מצלמת דרך.",
+    "robot_type": "drone",
+    "robot_model": null,
+    "manufacturer": "Zipline",
+    "failure_modes": [
+      "navigation_failure",
+      "mechanical_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-09-04",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1110774138554882/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נחיתת חירום על כביש פעיל מסכנת נהגים גם בלי פגיעה ישירה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-delivery-drone-legal-ad-staged-hit",
+    "title_he": "פרסומת עורך דין: רחפן מפיל הולכת רגל",
+    "summary_he": "פרסומת שירותים משפטיים מבוימת מציגה רחפן משלוחים טס לעבר אישה בפארק ומפיל אותה, כדי להסביר אחריות משפטית.",
+    "robot_type": "drone",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "perception_failure"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-08",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2555731388247463/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פרסומת מבוימת אינה ראיה לשכיחות פגיעות רחפנים.",
+    "confidence": "medium",
+    "notes": "Staged advertisement."
+  },
+  {
+    "id": "fb-korea-serving-robot-child-collision-lawsuit",
+    "title_he": "רובוט הגשה פוגע בילד במסעדה בקוריאה — תביעה",
+    "summary_he": "מצלמת אבטחה בכתבת JTBC: רובוט הגשה רב־קומתי נע במסעדה ופוגע בילד קטן ליד כניסה; ההורים תבעו את המסעדה.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "crowd_proximity_failure",
+      "failure_to_stop"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "restaurant",
+    "country": "South Korea",
+    "incident_date": null,
+    "upload_date": "2026-11-28",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/3727941387362430/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט הגשה חייב לזהות ילדים נמוכים ולעצור לפני מגע, במיוחד בפתחים.",
+    "confidence": "medium",
+    "notes": "Injury outcome not in summary."
+  },
+  {
+    "id": "fb-ai-robot-waiter-spills-drinks",
+    "title_he": "מלצר רובוטי AI מפיל משקאות",
+    "summary_he": "קליפ שנוצר ב־AI מציג מלצר רובוטי הומנואידי מאבד שיווי משקל ומפיל משקאות קלים מול סועדים מופתעים.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "object_handling_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "simulation_ai",
+    "verification": "reported",
+    "environment": "restaurant",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-02-07",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1426786145775419/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סרטון AI על שפיכת משקאות אינו מדד לסיכון אמיתי במסעדות.",
+    "confidence": "medium",
+    "notes": "Explicitly AI-crafted per summary."
+  },
+  {
+    "id": "fb-tug-hospital-elevator-stuck",
+    "title_he": "רובוט TUG תקוע במעלית בית חולים",
+    "summary_he": "רובוט משלוחים אוטונומי TUG עומד לבדו במעלית בית חולים עם דלתות פתוחות ואינו יוצא, בזמן שצופה מעודדת אותו.",
+    "robot_type": "service_robot",
+    "robot_model": "TUG",
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure",
+      "communication_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "hospital",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-12-17",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1200632694731824/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט לוגיסטי תקוע במעלית חוסם נתיב קריטי בבית חולים.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-uconn-pharmacy-robot-corridor",
+    "title_he": "רובוט בית מרקחת UConn במסדרון בית חולים",
+    "summary_he": "רובוט משלוחי תרופות שחור מכריז Excuse me / Coming through, נע במסדרון בית חולים ונכנס למעלית.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "communication_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "hospital",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-11-15",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1127975753418119/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אזהרות קוליות ונראות גבוהה מפחיתות הפתעה במסדרונות עמוסים.",
+    "confidence": "medium",
+    "notes": "Normal operation; included as near-miss context, no failure shown."
+  },
+  {
+    "id": "fb-amr-rack-collapse-planned-test",
+    "title_he": "קריסת מדף מתוכננת ליד AMR במחסן",
+    "summary_he": "במחסן עם מדפי משטחים, מדף מתכת קורס בכוונה ושופך ארגזים על מסוע ורצפה בזמן ש־AMR חולף ושישה גברים צופים וצוחקים.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "safeguarding_failure",
+      "object_handling_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-11-03",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/4694262014139309/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מבחן קריסה מתוכנן חייב אזור סטרילי, גם כשה־AMR עצמו תקין.",
+    "confidence": "medium",
+    "notes": "Appears planned engineering test."
+  },
+  {
+    "id": "fb-agv-rice-pile-collapse",
+    "title_he": "AGV דוחף ערימת שקי אורז ומפיל אותה",
+    "summary_he": "רכב AGV כתום המסומן AGV-204 נוסע לתוך ערימת שקי אורז גבוהה, השקים נקרעים ואורז נשפך לאורך המעבר.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure",
+      "object_handling_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "simulation_ai",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-14",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2238132440412492/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מטען לא יציב במעבר הוא מכשול שה־AGV חייב לזהות כחסום.",
+    "confidence": "low",
+    "notes": "Voiceover clip; authenticity uncertain, likely AI/staged."
+  },
+  {
+    "id": "fb-delivery-robot-cliff-fireball",
+    "title_he": "רובוט משלוחים נוסע מצוק ומתפוצץ",
+    "summary_he": "רובוט משלוחים כחול קטן נוסע ישר מעבר לקצה צוק, מתגלגל במורד ומתפוצץ בכדור אש גדול עם עשן שחור.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure",
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "simulation_ai",
+    "verification": "disputed",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-09-09",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2809113236141787/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פיצוץ מוגזם מרמז על סרטון מלאכותי; אין להסיק על סוללות אמיתיות.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "fb-coco-robot-truck-drag-los-angeles",
+    "title_he": "טנדר פוגע וגורר רובוט Coco בלוס אנג׳לס",
+    "summary_he": "טנדר Ford פוגע ברובוט משלוחים צהוב Coco מול תיאטרון Orpheum, מפיל אותו ודוחף אותו לאורך הכביש.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Coco",
+    "failure_modes": [
+      "navigation_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-06-14",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2013664045917747/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט מדרכה שנכנס לנתיב רכב חשוף לפגיעה גם במהירות נמוכה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-avride-robot-red-light-philadelphia",
+    "title_he": "רובוט Avride חוצה באדום ונפגע מטנדר",
+    "summary_he": "רובוט משלוחים לבן חוצה צומת בפילדלפיה באור אדום לתנועה, טנדר פונה פוגע בו, והרובוט נעצר לרגע ואז ממשיך.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Avride",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-05-21",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/967113262873657/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ציות לרמזורים וזיהוי רכב פונה הם תנאי בסיס לחציית כביש.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-delivery-robot-pier-water-fall",
+    "title_he": "רובוט משלוחים נופל מקצה מזח למים",
+    "summary_he": "רובוט משלוחים כחול־שחור נוסע לאורך מזח עץ ארוך, אינו עוצר בקצה ונופל למים בהתזה גדולה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure",
+      "localization_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-08-05",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1383726350560426/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גבול מים/מצוק חייב להיות אזור אסור במפה, לא רק מכשול חזותי.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "fb-miami-delivery-robot-train-tracks",
+    "title_he": "רובוט משלוחים תקוע על פסי רכבת במיאמי",
+    "summary_he": "רובוט משלוחי מזון נתקע כ־15 דקות על פסי רכבת פעילים במיאמי בערב 15 בינואר 2026, ורכבת מתקרבת ופוגעת בו.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure",
+      "failure_to_stop"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": "2026-01-15",
+    "upload_date": "2026-01-22",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/736616525842778/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פסי רכבת הם אזור סכנה מוחלט לרובוטי מדרכה; נדרש גיאופנס קשיח.",
+    "confidence": "medium",
+    "notes": "May overlap round-1 Coco Brightline event; different source/date details, flagged for merge review."
+  },
+  {
+    "id": "fb-lesen-firefighting-robot-furnace-test",
+    "title_he": "רובוט כיבוי LESEN בתנור 1000 מעלות",
+    "summary_he": "הדגמה סינית: רובוט כיבוי שהה 30 דקות בתנור ב־1000°C, יצא עם זחלים לוהטים והמשיך לנסוע על רצפה רטובה.",
+    "robot_type": "other_robot",
+    "robot_model": "LESEN",
+    "manufacturer": null,
+    "failure_modes": [
+      "power_battery_failure",
+      "mechanical_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-11-20",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1147374144694000/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טענות עמידות בחום קיצוני דורשות אימות עצמאי לפני שימוש מבצעי.",
+    "confidence": "medium",
+    "notes": "Company claim per summary."
+  },
+  {
+    "id": "fb-tianlang-quadruped-fire-suit-test",
+    "title_he": "רובוט ארבע־רגלי Tianlang בחליפת אש",
+    "summary_he": "רובוט ארבע־רגלי סיני בחליפה כסופה חסינת אש הולך דרך להבות ונכנס למבנה מלא עשן, כמבחן סיור אזורי שריפה.",
+    "robot_type": "quadruped",
+    "robot_model": "Tianlang",
+    "manufacturer": "Wuba Intelligent",
+    "failure_modes": [
+      "perception_failure",
+      "communication_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-09-16",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1114029714516978/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סיור רובוטי לפני כבאים מפחית חשיפה, אם התקשורת שורדת עשן וחום.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-kitchen-fire-robot-suppresses-pan",
+    "title_he": "רובוט מטבח מכבה מחבת בוערת",
+    "summary_he": "רובוט אדום קטן עם זרוע נע לעבר כיריים, מתיז חומר כיבוי על מחבת בוערת ומכבה את האש מול בעל הבית.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "object_handling_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-11-17",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1613226680554674/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כיבוי אוטומטי במטבח חייב למנוע התזת מים על שמן בוער.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "fb-warehouse-lithium-battery-fire-cctv",
+    "title_he": "שריפת סוללות ליתיום במחסן במצלמת אבטחה",
+    "summary_he": "מצלמת אבטחה במחסן לוגיסטי מתעדת מעבר מעשן לפיצוץ ושריפה גדולה בין ארגזים ומשטחים.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-07-19",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/27307769952255799/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1171640874416711/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אחסון סוללות ליתיום במחסן אוטומטי דורש הפרדה, גילוי מוקדם וכיבוי ייעודי.",
+    "confidence": "low",
+    "notes": "Robot involvement not established; warehouse battery fire context."
+  },
+  {
+    "id": "fb-surabaya-warehouse-fire-firefighting-robot",
+    "title_he": "רובוט כיבוי בשריפת מחסן בסורבאיה",
+    "summary_he": "דיווח Al Jazeera על שריפת מחסן ענקית בסורבאיה, אינדונזיה, עם רובוט כיבוי אדום קטן שנשלח לאזורים מסוכנים מדי לכבאים.",
+    "robot_type": "other_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "communication_failure",
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": "Indonesia",
+    "incident_date": "2026-12-05",
+    "upload_date": "2026-12-09",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1734408168268232/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1876683906664638/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט כיבוי מרחוק מפחית חשיפת כבאים בשריפות מחסן גדולות.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-hotel-robot-elevator-family-encounter",
+    "title_he": "משפחה פוגשת רובוט משלוחים במעלית מלון בסין",
+    "summary_he": "משפחה עם שני ילדים פוגשת רובוט משלוחים זהוב־לבן שנכנס למעלית מלון בסין, במרחב סגור וצפוף.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "communication_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-10-20",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1512359797588028/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט במעלית עם ילדים צריך עצירה מיידית במגע ומרחב יציאה פנוי.",
+    "confidence": "low",
+    "notes": "No collision in summary; proximity in confined elevator."
+  },
+  {
+    "id": "fb-keeno-hotel-robot-elevator-demo",
+    "title_he": "הדגמת רובוט מלון Keenon במעלית",
+    "summary_he": "מפגין מציג רובוט משלוחים Keenon ממתין למעלית, נכנס לבדו ונע במסדרון מלון תוך הימנעות מאנשים.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": "Keenon",
+    "failure_modes": [
+      "navigation_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-08-11",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1190794709920568/",
+        "publisher": null,
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2165629467348622/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמת מעלית מוצלחת אינה מבחן לעומס אורחים, ילדים ועגלות.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-window-cleaning-robot-highrise-demo",
+    "title_he": "רובוט ניקוי חלונות 73 ק״ג על חזית מגדל",
+    "summary_he": "הדגמה שיווקית של רובוט ניקוי חלונות במשקל 73 ק״ג מטפס על חזית זכוכית של בניין גבוה, עם צופים מתחתיו.",
+    "robot_type": "other_robot",
+    "robot_model": null,
+    "manufacturer": "X-Human",
+    "failure_modes": [
+      "mechanical_failure",
+      "safeguarding_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-11-27",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1880241993323919/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט כבד על חזית מחייב כבל בטיחות ואזור נפילה סגור מתחתיו.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "fb-agri-drone-crash-travis-gidley",
+    "title_he": "התרסקות רחפן ריסוס חקלאי בשדה מרעה",
+    "summary_he": "תיעוד עובר מהפעלה להתרסקות של רחפן ריסוס חקלאי שחור גדול מעל שדה מרעה ירוק.",
+    "robot_type": "agricultural_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/travis.gidley.3/posts/pfbid0coqgpRjwm3RfuedHDCtPMkDREA54oYKmFiVMAowQe4yWaSvuDDLxbcf3oVY7K4VGl",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רחפן ריסוס כבד שנופל בשדה מסכן עובדים ובעלי חיים בקרבתו.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "fb-amazon-drone-golf-course-crash",
+    "title_he": "רחפן Amazon מרוסק במגרש גולף",
+    "summary_he": "אדם מצלם את עצמו ליד רחפן Prime Air לבן־כחול מרוסק במגרש גולף שטוף שמש וטוען שהתרסק שם.",
+    "robot_type": "drone",
+    "robot_model": null,
+    "manufacturer": "Amazon Prime Air",
+    "failure_modes": [
+      "navigation_failure",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-08-19",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/berto.marquez.175045/posts/pfbid0bfSL2ZPGSBZcaWGKUhAvasPZkfGvS91EBeVptZpcVeQ85qdjdwyqKxj9cxiYDE6Nl",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נפילת רחפן במרחב פנאי פתוח מסכנת אנשים בלי כיסוי.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "fb-serving-robot-failarmy-compilation",
+    "title_he": "לקט FailArmy של כשלי רובוטים",
+    "summary_he": "לקט לילי/פנימי של כשלי רובוטים קומיים, נפתח ברובוט משלוחי מזון קטן חוצה רחוב בלילה.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "balance_fall"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "restaurant",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-09-18",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1856379358834970/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "לקטים קומיים מערבבים אירועים ואינם בסיס לניתוח סיכון.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "fb-exoskeleton-leg-brace-street-demo",
+    "title_he": "שלד חיצוני לרגל בהליכה ברחוב",
+    "summary_he": "אדם הולך ברחוב עם שלד חיצוני שחור לברך־קרסול, רצועות ומפרקים מכניים, בהדגמה חיצונית.",
+    "robot_type": "other_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-10-19",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1587839863088949/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שלד חיצוני ברחוב חייב כשל בטוח שלא נועל מפרק באמצע צעד.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "fb-milking-robot-cow-down-lely",
+    "title_he": "פרה שוכבת בתוך רובוט חליבה Lely",
+    "summary_he": "תיעוד מקרה קדחת חלב: פרה חומה שוכבת על הרצפה בתוך מערכת חליבה רובוטית Lely Astronaut ברפת.",
+    "robot_type": "agricultural_robot",
+    "robot_model": "Astronaut",
+    "manufacturer": "Lely",
+    "failure_modes": [
+      "perception_failure",
+      "supervision_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-11",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/BAC.ashley.turner/posts/pfbid02Y6A7ArCN9yJzRjnojmjnqT3tgSGS7M3k8K76kcP3KEQ2qDxUF96WmDJ3G6RMwtupl",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט חליבה חייב לזהות בעל חיים במצוקה ולהזעיק אדם מיד.",
+    "confidence": "medium",
+    "notes": "Animal health incident inside robot, not robot-caused per summary."
+  },
+  {
+    "id": "fb-farmer-run-over-worksafer-nz",
+    "title_he": "חקלאי נדרס — הודעת WorkSafe ניו זילנד",
+    "summary_he": "סרטון טקסט של WorkSafe New Zealand מ־27 בינואר 2026 מדווח על חקלאי שמת לאחר שנדרס, על רקע אורות חירום.",
+    "robot_type": "agricultural_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "supervision_failure"
+    ],
+    "severity": "fatal",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "other",
+    "country": "New Zealand",
+    "incident_date": "2026-01-27",
+    "upload_date": "2026-01-27",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1702276190745793/",
+        "publisher": null,
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "דיווח רשמי בלי פרטי מכונה אינו מספיק לסיווג כשל רובוטי.",
+    "confidence": "low",
+    "notes": "Robot involvement not established in summary; flagged."
+  }
+]

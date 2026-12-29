@@ -1,0 +1,1066 @@
+[
+  {
+    "event_id": "urumqi-humanoid-kicks-boy-2026",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "משטרת אורומצ'י (דיווח משפחה)",
+        "הנהלת גן החיות הבוטני/פארק השעשועים אורומצ'י"
+      ],
+      "status": "media_only",
+      "findings_he": "1.6.2026: רובוט במופע אמנויות לחימה בעט בבטנו של ילד שעמד קרוב; פציעה קלה, ההורה אמר שהוא בסדר ודווח למשטרה. הפארק השעה את המופעים ופרסם סרטון התנצלות עם שלט על הרובוט. לא נמצא ממצא סיבה רשמי; דגם G1 לא אושר בידי החברה או הפארק. מקור סיני אחד ציין שלא היה מחסום/קו הפרדה בין הרובוט לקהל.",
+      "root_causes_he": [
+        "הפעלת רוטינת בעיטות מהירות בתוך טווח הגעה של ילדים ללא מחסום",
+        "פיקוח/עצירה שלא מנעו את המגע (לפי ניתוח אחד: מפעיל מרוחק יכול היה לעצור בלחיצה ולא עשה זאת)"
+      ],
+      "citations": [
+        {
+          "title": "Humanoid robot incidents: what has gone wrong so far",
+          "url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/",
+          "publisher": "Physical AI Handbook",
+          "type": "academic"
+        },
+        {
+          "title": "AIID Incident 1536 risk classification",
+          "url": "https://airisk.mit.edu/ai-incidents/1536-humanoid-robot-identified-as-likely-unitree-g1",
+          "publisher": "MIT AI Risk Repository",
+          "type": "academic"
+        },
+        {
+          "title": "Maybe the Worst Humanoid Accident Ever: A Safety Case Study",
+          "url": "https://www.linkedin.com/posts/jens-peder-kristensen-0116b2_maybe-the-worst-humanoid-accident-ever-a-activity-7468042444895412224-3Fvx",
+          "publisher": "Jens Peder Kristensen (LinkedIn)",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "cited",
+        "evidence_he": "ילדים עמדו קרוב, בתוך טווח הבעיטה; נטען שלא היה מחסום או קו הפרדה",
+        "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+      },
+      {
+        "aspect": "vulnerable_users_children_elderly",
+        "basis": "cited",
+        "evidence_he": "הנפגע ילד; האירוע ביום הילד במופע משפחתי",
+        "citation_url": "https://airisk.mit.edu/ai-incidents/1536-humanoid-robot-identified-as-likely-unitree-g1"
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "cited",
+        "evidence_he": "ניתוח מקרה טוען שהרובוט היה בשליטה מרחוק, הרוטינה הופעלה במכוון, והמפעיל לא עצר אף שיכול היה בלחיצה אחת",
+        "citation_url": "https://www.linkedin.com/posts/jens-peder-kristensen-0116b2_maybe-the-worst-humanoid-accident-ever-a-activity-7468042444895412224-3Fvx"
+      },
+      {
+        "aspect": "speed_force_limits",
+        "basis": "cited",
+        "evidence_he": "סיווג הסיכון של MIT מדגיש רובוט חזק במרחב צפוף ללא מחסומים",
+        "citation_url": "https://airisk.mit.edu/ai-incidents/1536-humanoid-robot-identified-as-likely-unitree-g1"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "analyzed",
+        "evidence_he": "הקהל והמשפחה לא יכלו לדעת אם הרובוט אוטונומי, מתוסרט או מופעל מרחוק — מצב הבקרה לא הובהר גם בדיעבד",
+        "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "אין ממצא סיבה רשמי באף אחד מתשעת האירועים ברשומה; ההסברים מגיעים מהמפעילים",
+        "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      },
+      {
+        "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+        "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+      }
+    ],
+    "controls_recommended_he": [
+      "מחסום פיזי במרחק טווח-הגעה מרבי + מרווח נפילה, לא קו על הרצפה",
+      "איסור רוטינות בעיטה/אמנויות לחימה ליד קהל, ובפרט ילדים בשורה ראשונה",
+      "מפעיל ייעודי עם עצירת חירום ביד וקו ראייה מלא, ותרגול עצירה",
+      "הגבלת מהירות/כוח במצב מופע ציבורי (speed and separation monitoring)"
+    ]
+  },
+  {
+    "event_id": "unitree-h1-tethered-flailing-workshop",
+    "investigation": {
+      "exists": false,
+      "bodies": [],
+      "status": "media_only",
+      "findings_he": "סרטון ממתקן בדיקה בסין (מאי 2025): H1 תלוי/קשור מהראש למסגרת החל להשתולל ולכמעט לפגוע בשני טכנאים. ההסבר הנפוץ בתקשורת: הרצועה לא נלקחה בחשבון באלגוריתם האיזון, החיישנים פירשו התנגדות כנפילה מתמדת ונוצר לולאת משוב של תיקונים גוברים. Unitree לא אישרה רשמית את ההסבר לכתבים שפנו אליה; טענות מאוחרות על עדכון תוכנה אינן מתועדות במקור ראשוני.",
+      "root_causes_he": [
+        "אילוץ פיזי (רצועת ראש) שלא מודל בבקר האיזון — לפי הסבר תקשורתי, לא ממצא רשמי",
+        "טכנאים בתוך מעטפת התנועה של רובוט מופעל"
+      ],
+      "citations": [
+        {
+          "title": "Humanoid robot malfunctions, sparks viral panic",
+          "url": "https://wp.timesamerica.net/humanoid-robot-malfunctions-sparks-viral-panic/",
+          "publisher": "CyberGuy/Times America",
+          "type": "media"
+        },
+        {
+          "title": "Viral video shows humanoid robot malfunctioning at public event",
+          "url": "https://humanoidrobots.space/viral-video-shows-humanoid-robot-malfunctioning-at-public-event/",
+          "publisher": "Humanoid Robots Space",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "cited",
+        "evidence_he": "הצופים פירשו כ'רובוט משתולל/מתמרד'; ההסבר הוא לולאת בקרה, לא כוונה — פער מודל מנטלי קלאסי",
+        "citation_url": "https://wp.timesamerica.net/humanoid-robot-malfunctions-sparks-viral-panic/"
+      },
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "analyzed",
+        "evidence_he": "שני טכנאים עמדו בטווח זרועות של רובוט בגודל אדם בעת הפעלה",
+        "citation_url": "https://humanoidrobots.space/viral-video-shows-humanoid-robot-malfunctioning-at-public-event/"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "analyzed",
+        "evidence_he": "שיטת האבטחה עצמה (קשירה מהראש) יצרה את הסיכון — נוהל בדיקה שלא תואם את מערכת הבקרה",
+        "citation_url": "https://wp.timesamerica.net/humanoid-robot-malfunctions-sparks-viral-panic/"
+      },
+      {
+        "aspect": "emergency_stop_accessibility",
+        "basis": "analyzed",
+        "evidence_he": "אחד הטכנאים נאלץ לזנק אל מתג הכוח; אין עדות לעצירה מרחוק ביד",
+        "citation_url": "https://wp.timesamerica.net/humanoid-robot-malfunctions-sparks-viral-panic/"
+      },
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "cited",
+        "evidence_he": "התקשורת מדגישה ששקיפות יצרן מהירה מונעת פאניקה ומידע שגוי",
+        "citation_url": "https://wp.timesamerica.net/humanoid-robot-malfunctions-sparks-viral-panic/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      },
+      {
+        "name": "ISO 10218-1/-2:2025",
+        "relevance_he": "רובוטים תעשייתיים ותאי עבודה — רלוונטי לבדיקות במתקן"
+      }
+    ],
+    "controls_recommended_he": [
+      "אזור בדיקה מגודר/מסומן במרחק מעטפת תנועה מלאה בעת הפעלה ראשונה",
+      "רצועות אבטחה שמותאמות לבקר (חיישן מתח/מצב 'קשור' בתוכנה) או מסגרת שאינה מפריעה לאיזון",
+      "עצירת חירום אלחוטית בידי צופה שני מחוץ למעטפת"
+    ]
+  },
+  {
+    "event_id": "unitree-h1-lantern-festival-lunge",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "מארגני האירוע",
+        "Unitree Robotics (תגובה לתקשורת)"
+      ],
+      "status": "company_statement",
+      "findings_he": "פברואר 2025: H1 במופע פסטיבל זינק/מעד לעבר מחסום הקהל והוחזר בידי מטפלים; לא דווח מגע או פציעה. Unitree כינתה זאת 'תאונה' שכנראה נגרמה מהגדרת תוכנה שגויה או חיישן תקול. המיקום המדויק שנוי במחלוקת (טיינג'ין מול טאישאן/טאנגשאן) ואין ממצא טכני רשמי.",
+      "root_causes_he": [
+        "תקלת תוכנה/הגדרה או חיישן — לפי החברה, ללא בירור עצמאי",
+        "קרבת קהל למחסום שאפשרה כמעט-מגע"
+      ],
+      "citations": [
+        {
+          "title": "Unitree H1 lurched toward festival spectators",
+          "url": "https://registry.deploy.report/incidents/unitree-h1-festival-crowd-lunge-2025",
+          "publisher": "DEPLOY Registry",
+          "type": "media"
+        },
+        {
+          "title": "Humanoid Robot Turns Aggressive Toward Humans During Festival?",
+          "url": "https://www.itechguides.com/humanoid-robot-turns-aggressive-toward-humans-during-festival-what-the-video-shows/",
+          "publisher": "iTechGuides",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "cited",
+        "evidence_he": "הרובוט הגיע עד מחסום הקהל; צופה הושיט יד ללחיצה — הקהל ציפה לאינטראקציה קרובה",
+        "citation_url": "https://www.itechguides.com/humanoid-robot-turns-aggressive-toward-humans-during-festival-what-the-video-shows/"
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "analyzed",
+        "evidence_he": "אין סימון לקהל שהרובוט עלול לזנק; הושטת היד מעידה על ציפיית בטיחות שגויה",
+        "citation_url": "https://www.itechguides.com/humanoid-robot-turns-aggressive-toward-humans-during-festival-what-the-video-shows/"
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "cited",
+        "evidence_he": "מטפלים/אבטחה משכו את הרובוט חזרה פיזית — הבקרה האנושית הייתה קו ההגנה האחרון",
+        "citation_url": "https://registry.deploy.report/incidents/unitree-h1-festival-crowd-lunge-2025"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "cited",
+        "evidence_he": "כותרות 'תקף את הקהל' מול ראיות לתנועה לא צפויה; מצב הבקרה לא אומת",
+        "citation_url": "https://www.itechguides.com/humanoid-robot-turns-aggressive-toward-humans-during-festival-what-the-video-shows/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      },
+      {
+        "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+        "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+      }
+    ],
+    "controls_recommended_he": [
+      "מרחק מחסום = טווח הגעה + צעד זינוק אחד לפחות",
+      "איסור הושטת ידיים/מגע קהל במהלך רוטינה נעה",
+      "מטפל עם עצירה מרחוק, לא משיכה פיזית של רובוט 47 ק\"ג"
+    ]
+  },
+  {
+    "event_id": "aidol-moscow-debut-fall-2025",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Idol (החברה המפתחת)"
+      ],
+      "status": "company_statement",
+      "findings_he": "11.11.2025 (חלק מהדיווחים 10.11): AIdol נפל על פניו שניות אחרי שעלה לבמה ונופף. מנכ\"ל Idol ייחס לכיול אלגוריתמי איזון/תנועה ולרגישות מצלמות סטריאו לתאורת האולם. לא פורסם בירור עצמאי; לא ברור אם ההליכה הייתה אוטונומית או מונחית. שותף בפרויקט הזהיר מראש שההליכה היא החוליה החלשה.",
+      "root_causes_he": [
+        "כיול איזון/מצלמות שלא עמד בתנאי במה שונים מהמעבדה — לפי החברה",
+        "השקעה לא מאוזנת: פנים אקספרסיביות על חשבון ניידות, לפי שותף בפרויקט"
+      ],
+      "citations": [
+        {
+          "title": "Russian humanoid AIdol falls on stage at Moscow debut",
+          "url": "https://roboincidents.com/incidents/2025-11-11-idol-aidol-humanoid-moscow-debut-stage-fall/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Humanoid robot incidents",
+          "url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/",
+          "publisher": "Physical AI Handbook",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "production_pressure",
+        "basis": "cited",
+        "evidence_he": "השקה ציבורית למרות אזהרה מוקדמת שההליכה בעייתית",
+        "citation_url": "https://roboincidents.com/incidents/2025-11-11-idol-aidol-humanoid-moscow-debut-stage-fall/"
+      },
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "cited",
+        "evidence_he": "מצלמות סטריאו רגישות לתאורת אולם — תנאי סביבה שלא נבדקו",
+        "citation_url": "https://roboincidents.com/incidents/2025-11-11-idol-aidol-humanoid-moscow-debut-stage-fall/"
+      },
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "analyzed",
+        "evidence_he": "מראה אנושי משכנע (פנים מסיליקון) יוצר ציפיית יכולת שהניידות לא עמדה בה",
+        "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "cited",
+        "evidence_he": "לא הובהר לציבור אם הרובוט הלך אוטונומית או בהנחיית מפעיל",
+        "citation_url": "https://roboincidents.com/incidents/2025-11-11-idol-aidol-humanoid-moscow-debut-stage-fall/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      }
+    ],
+    "controls_recommended_he": [
+      "חזרה מלאה בתנאי במה זהים (תאורה, רצפה) לפני קהל",
+      "רצועת אבטחה/מסגרת תמיכה בהשקות ראשונות",
+      "גילוי מצב בקרה (אוטונומי/טלופרציה) בהדגמות"
+    ]
+  },
+  {
+    "event_id": "tesla-optimus-miami-fall-2025",
+    "investigation": {
+      "exists": false,
+      "bodies": [],
+      "status": "media_only",
+      "findings_he": "6.12.2025, אירוע 'Future of Autonomy Visualized' במיאמי: Optimus הפיל בקבוקי מים, הרים ידיים לפנים בתנועה הדומה להסרת קסדת VR ונפל לאחור. Tesla לא ענתה לשאלות אם הופעל מרחוק. ההסבר המוביל בתקשורת הוא טלופרציה שבה המפעיל הסיר קסדה לפני ניתוק, אך אין אישור רשמי ואין לוגים.",
+      "root_causes_he": [
+        "לא נקבע; חשד לניתוק טלופרציה לא מבוקר ששידר תנועת מפעיל לרובוט",
+        "אובדן איזון בעת טיפול בחפצים ליד שולחן וקהל"
+      ],
+      "citations": [
+        {
+          "title": "Tesla Optimus robot takes a suspicious tumble in new demo",
+          "url": "https://electrek.co/2025/12/07/tesla-optimus-robot-takes-suspicious-tumble-in-new-demo/",
+          "publisher": "Electrek",
+          "type": "media"
+        },
+        {
+          "title": "Elon Musk's Optimus Robot Collapses in a Hilariously Suspicious Way",
+          "url": "https://gizmodo.com/elon-musks-optimus-robot-collapses-in-a-hilariously-suspicious-way-2000696760",
+          "publisher": "Gizmodo",
+          "type": "media"
+        },
+        {
+          "title": "Humanoid robot incidents",
+          "url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/",
+          "publisher": "Physical AI Handbook",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "cited",
+        "evidence_he": "האירוע שווק כ'אוטונומיה' בעוד הראיות מצביעות על טלופרציה שלא גולתה — בלבול מצב מובנה",
+        "citation_url": "https://electrek.co/2025/12/07/tesla-optimus-robot-takes-suspicious-tumble-in-new-demo/"
+      },
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "cited",
+        "evidence_he": "אי-גילוי טלופרציה בהדגמות קודמות פוגע בכיול האמון של הציבור והמשקיעים",
+        "citation_url": "https://electrek.co/2025/12/07/tesla-optimus-robot-takes-suspicious-tumble-in-new-demo/"
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "analyzed",
+        "evidence_he": "אם אכן טלופרציה, הסרת קסדה בלי נוהל ניתוק בטוח היא כשל פיקוח/נוהל",
+        "citation_url": "https://gizmodo.com/elon-musks-optimus-robot-collapses-in-a-hilariously-suspicious-way-2000696760"
+      },
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "cited",
+        "evidence_he": "דווח שהמפעיל מתקשה לראות מתחת לרובוט, מה שמקשה הנחת בקבוק על שולחן",
+        "citation_url": "https://gizmodo.com/elon-musks-optimus-robot-collapses-in-a-hilariously-suspicious-way-2000696760"
+      },
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "analyzed",
+        "evidence_he": "חלוקת מים לקהל מציבה אנשים בטווח נפילה של רובוט מאזן",
+        "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      }
+    ],
+    "controls_recommended_he": [
+      "גילוי מפורש של טלופרציה בהדגמות ציבוריות",
+      "נוהל ניתוק: עצירה מבוקרת/התיישבות לפני הסרת קסדה, עם אינטרלוק תוכנה",
+      "מרחק קהל מטווח נפילה גם במשימות 'אירוח'"
+    ]
+  },
+  {
+    "event_id": "agility-digit-promat-collapse",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Agility Robotics"
+      ],
+      "status": "company_statement",
+      "findings_he": "ProMat 2023, שיקגו: Digit קרס באמצע הרמת מיכל בתא מחסן מדומה. Agility פרסמה בעצמה את הסרטון, דיווחה על כ-99% הצלחה בכ-20 שעות הדגמות וכמה נפילות, וייחסה לבאג תוכנה/שגיאת חיישן; רשומת DEPLOY מציינת באג אנקודר זרוע שלא נראה קודם ותיקון שמקפיא את הזרוע ומשאיר את הרובוט זקוף. לא דווחו פציעות; לא הייתה חקירת רגולטור.",
+      "root_causes_he": [
+        "באג תוכנה/אנקודר זרוע — לפי החברה",
+        "נפילה כמצב כשל צפוי של רובוט דו-רגלי מאזן (fail-passive gap)"
+      ],
+      "citations": [
+        {
+          "title": "Agility's Digit humanoid collapses at ProMat demo",
+          "url": "https://roboincidents.com/incidents/2023-03-agility-robotics-digit-promat-chicago-demo-fall/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Agility Digit collapsed mid-pick during ProMat 2023 demo",
+          "url": "https://registry.deploy.report/incidents/agility-digit-promat-collapse-2023",
+          "publisher": "DEPLOY Registry",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "cited",
+        "evidence_he": "החברה פרסמה את הנפילה בעצמה והזהירה מהאנשה ומייחוס כוונה למכונה",
+        "citation_url": "https://roboincidents.com/incidents/2023-03-agility-robotics-digit-promat-chicago-demo-fall/"
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "cited",
+        "evidence_he": "ההדגמה בתא מחסן מדומה מופרד מהקהל; בפריסה אמיתית Digit פועל מאחורי מחסומים",
+        "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+      },
+      {
+        "aspect": "normalization_of_deviance_safety_culture",
+        "basis": "analyzed",
+        "evidence_he": "'נפילות הן חלק נורמלי מטכנולוגיה חדשה' — מסגור שעלול לנרמל כשל אם לא מלווה בנתוני חשיפה",
+        "citation_url": "https://roboincidents.com/incidents/2023-03-agility-robotics-digit-promat-chicago-demo-fall/"
+      },
+      {
+        "aspect": "situation_awareness",
+        "basis": "analyzed",
+        "evidence_he": "אחוז הצלחה בהדגמה (99%) אינו מדד בטיחות; חסר מכנה של שעות-אדם בקרבה",
+        "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      },
+      {
+        "name": "ANSI/A3 R15.08",
+        "relevance_he": "רובוטים ניידים תעשייתיים — רלוונטי ל-Digit במחסן"
+      }
+    ],
+    "controls_recommended_he": [
+      "המשך הפרדה פיזית בפריסה עד נתוני נפילה-ליד-אדם",
+      "פרסום שיעורי כשל עם מכנה חשיפה, לא רק אחוז הצלחת הדגמה",
+      "מצב כשל בטוח: הקפאת זרוע/התיישבות מבוקרת במקום קריסה"
+    ]
+  },
+  {
+    "event_id": "figure-refrigerator-dent-allegation",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "בית המשפט הפדרלי, המחוז הצפוני של קליפורניה (Gruendel v. Figure AI, 5:25-cv-10094)"
+      ],
+      "status": "court",
+      "findings_he": "תביעת ראש בטיחות מוצר לשעבר (21.11.2025) טוענת ש-Figure 02 תקל במקרר ליד עובד והשאיר חריץ בעומק רבע אינץ', שניסוי פגיעה הפיק כוחות של כפי 20 מסף הכאב ב-ISO 15066, שפרויקט אישור עצירת חירום בוטל ושכמעט-תאונות לא תועדו. Figure מכחישה, טוענת לפיטורים על ביצועים, הגישה תביעות נגדיות; נכון לנובמבר 2026 אין הכרעה לגופו של עניין ולא זוהתה חקירת רגולטור. כל האמור טענות, לא עובדות מוכחות.",
+      "root_causes_he": [
+        "נטען: כוחות פגיעה חורגים בהרבה מספי מגע בטוח לצד בני אדם",
+        "נטען: ביטול אישור עצירת חירום והיעדר מעקב כמעט-תאונות — תרבות בטיחות מול לחץ לוח זמנים"
+      ],
+      "citations": [
+        {
+          "title": "Suit alleges Figure AI humanoid punched fridge near worker",
+          "url": "https://roboincidents.com/incidents/2025-11-21-figure-ai-lawsuit-alleges-humanoid-struck-refrigerator-near-worker/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Humanoid robot incidents",
+          "url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/",
+          "publisher": "Physical AI Handbook",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "speed_force_limits",
+        "basis": "cited",
+        "evidence_he": "התביעה משווה כוחות ניסוי לספי ISO 15066 ומעריכה מעל כפול מכוח שבירת גולגולת",
+        "citation_url": "https://roboincidents.com/incidents/2025-11-21-figure-ai-lawsuit-alleges-humanoid-struck-refrigerator-near-worker/"
+      },
+      {
+        "aspect": "emergency_stop_accessibility",
+        "basis": "cited",
+        "evidence_he": "נטען שפרויקט אישור פונקציית עצירת חירום הופסק; החברה הודתה בבית משפט שהפרויקט הופסק",
+        "citation_url": "https://roboincidents.com/incidents/2025-11-21-figure-ai-lawsuit-alleges-humanoid-struck-refrigerator-near-worker/"
+      },
+      {
+        "aspect": "normalization_of_deviance_safety_culture",
+        "basis": "cited",
+        "evidence_he": "נטען שכמעט-תאונות התרחשו בלי מעקב — מנגנון למידה ארגוני חסר",
+        "citation_url": "https://roboincidents.com/incidents/2025-11-21-figure-ai-lawsuit-alleges-humanoid-struck-refrigerator-near-worker/"
+      },
+      {
+        "aspect": "production_pressure",
+        "basis": "cited",
+        "evidence_he": "התובע טוען לפיטורים כנקמה על אזהרות בטיחות לפני גיוס גדול; החברה מכחישה",
+        "citation_url": "https://roboincidents.com/incidents/2025-11-21-figure-ai-lawsuit-alleges-humanoid-struck-refrigerator-near-worker/"
+      },
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "cited",
+        "evidence_he": "עובד עמד לצד הרובוט בעת הפגיעה הנטענת במקרר",
+        "citation_url": "https://roboincidents.com/incidents/2025-11-21-figure-ai-lawsuit-alleges-humanoid-struck-refrigerator-near-worker/"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "אין חקירת רגולטור מזוהה; הבירור מתנהל רק כליטיגציה אזרחית",
+        "citation_url": "https://roboincidents.com/incidents/2025-11-21-figure-ai-lawsuit-alleges-humanoid-struck-refrigerator-near-worker/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO/TS 15066",
+        "relevance_he": "ספי כאב/פגיעה במגע רובוט שיתופי — מוזכר במפורש בתביעה"
+      },
+      {
+        "name": "ISO 10218-1/-2:2025",
+        "relevance_he": "בטיחות רובוטים תעשייתיים ועצירת חירום"
+      },
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים"
+      }
+    ],
+    "controls_recommended_he": [
+      "הגבלת כוח/מהירות מאומתת במדידה לפני עבודה לצד אדם",
+      "עצירת חירום מאושרת ונגישה כתנאי להדגמות",
+      "מערכת דיווח כמעט-תאונות מוגנת ובלתי תלויה בהנהלת המוצר"
+    ]
+  },
+  {
+    "event_id": "unitree-g1-startles-woman-macau-2026",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "משטרת מקאו",
+        "מרכז החינוך המפעיל (הצהרה ל-TDM)"
+      ],
+      "status": "regulator_action",
+      "findings_he": "מרץ 2026, פטאנה, מקאו: G1 בהפעלה מרחוק למטרת קידום עמד מאחורי אישה בת 70 שעצרה לבדוק טלפון; היא נבהלה, הובאה לבדיקה בבית חולים ושוחררה, ללא מגע פיזי. שוטרים ליוו את הרובוט מהמקום, הזהירו את המפעיל בן ה-50 לנהוג בזהירות במרחב ציבורי והחזירו לו את הרובוט; לא הוגשה תלונה. המרכז אמר שהרובוט חיכה כי לא יכול היה לעקוף.",
+      "root_causes_he": [
+        "המתנה שקטה מאחורי הולכת רגל בלי איתות כוונה/נוכחות",
+        "הפעלה מרחוק במרחב ציבורי בלי ליווי נראה ובלי התראה לסביבה"
+      ],
+      "citations": [
+        {
+          "title": "Why Macau police arrested this Chinese robot",
+          "url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking",
+          "publisher": "Financial Express",
+          "type": "media"
+        },
+        {
+          "title": "Bot harasses woman, led away by cops",
+          "url": "https://tollbit.theregister.com/2026/03/13/china_bot_berated_woman_freaking_crazy/",
+          "publisher": "The Register",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "cited",
+        "evidence_he": "הרובוט עמד מאחוריה בשקט; לא היה איתות קולי/חזותי לנוכחות או לכוונת המתנה",
+        "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+      },
+      {
+        "aspect": "vulnerable_users_children_elderly",
+        "basis": "cited",
+        "evidence_he": "אישה בת 70 נבהלה עד כדי בדיקה בבית חולים, בלי כל מגע",
+        "citation_url": "https://tollbit.theregister.com/2026/03/13/china_bot_berated_woman_freaking_crazy/"
+      },
+      {
+        "aspect": "situation_awareness",
+        "basis": "analyzed",
+        "evidence_he": "המפעיל המרוחק לא צפה את תגובת ההולכת רגל כשתסתובב ותגלה רובוט מאחוריה",
+        "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+      },
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "analyzed",
+        "evidence_he": "עמידה צמודה מאחורי אדם במרחב אישי, בלילה, במדרכה צרה",
+        "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "analyzed",
+        "evidence_he": "הציבור לא ידע שיש מפעיל אנושי; הרובוט נתפס כעוקב אוטונומי",
+        "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "למקאו אין חוק ייעודי להומנואידים במרחב ציבורי; המשטרה הסתפקה באזהרה",
+        "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      },
+      {
+        "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+        "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+      }
+    ],
+    "controls_recommended_he": [
+      "איתות נוכחות/כוונה קולי וחזותי בעצירה ליד אדם, ושמירת מרחק אישי מינימלי",
+      "מלווה אנושי נראה בהפעלה ציבורית וזיהוי מפעיל",
+      "איסור 'המתנה מאחורי אדם' — עצירה בצד או נסיגה"
+    ]
+  },
+  {
+    "event_id": "humanoid-knocks-down-streamer-westcol-2026",
+    "investigation": {
+      "exists": false,
+      "bodies": [],
+      "status": "media_only",
+      "findings_he": "אוקטובר 2026, מדיין, קולומביה: בשידור Kick, רובוט (דווח כ-Unitree G1, אך מקורות אחרים מזהים EngineAI T800) פגע בזרוע מתנדנדת בראש הסטרימר Westcol מאחור והפילו, שבר ויטרינת זכוכית וקרס. לא דווחה פציעה קשה. ההסבר בתקשורת: רוטינת ריקוד מתוכנתת עם מודעות מרחבית לא מספקת בקרבה. לא נמצאה חקירה או תגובת יצרן רשמית; זהות הדגם שנויה במחלוקת.",
+      "root_causes_he": [
+        "רוטינה מתוכנתת בלי חישת קרבה/עצירה ליד אנשים וחפצים",
+        "הפעלה בידי משתמשים לא מאומנים בחדר צפוף, למטרת בידור/קרבות רובוטים"
+      ],
+      "citations": [
+        {
+          "title": "Shenzhen's EngineAI T800 Punched a Streamer",
+          "url": "https://robotbelt.com/shenzhen-robotics-engineai-t800-humanoid-safety-standard-22/",
+          "publisher": "RobotBelt/OFweek",
+          "type": "media"
+        },
+        {
+          "title": "Incident Record",
+          "url": "https://thelastcontrol.org/incident-record",
+          "publisher": "The Last Control",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "cited",
+        "evidence_he": "הסטרימר עמד בתוך מעטפת זרוע הריקוד, בגבו לרובוט",
+        "citation_url": "https://robotbelt.com/shenzhen-robotics-engineai-t800-humanoid-safety-standard-22/"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "cited",
+        "evidence_he": "רובוט בעל מומנט גבוה נרכש לקרבות והופעל בידי יוצרי תוכן בלי הכשרת בטיחות מדווחת",
+        "citation_url": "https://robotbelt.com/shenzhen-robotics-engineai-t800-humanoid-safety-standard-22/"
+      },
+      {
+        "aspect": "situation_awareness",
+        "basis": "cited",
+        "evidence_he": "מודעות מרחבית לא מספקת בקרבה צוינה כהסבר לפגיעות באדם ובויטרינה",
+        "citation_url": "https://thelastcontrol.org/incident-record"
+      },
+      {
+        "aspect": "normalization_of_deviance_safety_culture",
+        "basis": "analyzed",
+        "evidence_he": "האירוע שודר כבידור והמשיך לקרב רובוטים מתוכנן — נרמול סיכון",
+        "citation_url": "https://thelastcontrol.org/incident-record"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "נטען שלסין אין תקן בטיחות חובה ייעודי למופעי הומנואיד ציבוריים (אוקטובר 2026)",
+        "citation_url": "https://robotbelt.com/shenzhen-robotics-engineai-t800-humanoid-safety-standard-22/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      },
+      {
+        "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+        "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+      }
+    ],
+    "controls_recommended_he": [
+      "מצב הדגמה מוגבל כוח/מהירות כברירת מחדל ללקוחות פרטיים",
+      "חישת קרבה ועצירה אוטומטית לפני מגע",
+      "אזור הפעלה נקי מחפצים שבירים ואנשים מאחורי הרובוט"
+    ]
+  },
+  {
+    "event_id": "humanoid-slap-boy-shaanxi",
+    "investigation": {
+      "exists": false,
+      "bodies": [],
+      "status": "media_only",
+      "findings_he": "21.3.2026, שאאנשי: רובוט רוקד (מזוהה ככל הנראה כ-Unitree G1) הסתובב בזרועות פרושות לעבר שפת אזור מגודר וסטר לילד בפניו; מטפלים משכו את הרובוט בעודו ממשיך ברוטינה. הילד נראה עוזב בלי פציעה קשה; לא דווחה הצהרת חברה או רשות.",
+      "root_causes_he": [
+        "רוטינת סיבוב בזרועות פרושות שחרגה אל מעבר לגידור",
+        "גידור חלש/קרוב מדי וילד בשורה ראשונה בטווח זרוע"
+      ],
+      "citations": [
+        {
+          "title": "Chinese Humanoid Robot Slaps Child in Viral Demo Mishap",
+          "url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/",
+          "publisher": "eWeek",
+          "type": "media"
+        },
+        {
+          "title": "Shaanxi dance show case record",
+          "url": "https://themachinerecord.com/case/during-a-public-robot-dance-show-in-shaanxi-china-a-humanoid-robot-performing-a--0218",
+          "publisher": "The Machine Record",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "cited",
+        "evidence_he": "הזרוע הפרושה חצתה את שפת האזור המגודר והגיעה לפני הילד",
+        "citation_url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/"
+      },
+      {
+        "aspect": "guarding_interlock_design",
+        "basis": "cited",
+        "evidence_he": "המחסום תואר כלא יציב; הוא סימן גבול אך לא מנע הגעה",
+        "citation_url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/"
+      },
+      {
+        "aspect": "vulnerable_users_children_elderly",
+        "basis": "cited",
+        "evidence_he": "ילד קטן בשורה ראשונה בגובה פנים של זרוע הרובוט",
+        "citation_url": "https://themachinerecord.com/case/during-a-public-robot-dance-show-in-shaanxi-china-a-humanoid-robot-performing-a--0218"
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "cited",
+        "evidence_he": "מטפלים נאלצו למשוך פיזית רובוט שממשיך ברוטינה — אין עצירה מיידית מדווחת",
+        "citation_url": "https://themachinerecord.com/case/during-a-public-robot-dance-show-in-shaanxi-china-a-humanoid-robot-performing-a--0218"
+      },
+      {
+        "aspect": "speed_force_limits",
+        "basis": "analyzed",
+        "evidence_he": "סיבוב מהיר בזרועות פרושות מגדיל מהירות קצה ואנרגיית פגיעה",
+        "citation_url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      },
+      {
+        "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+        "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+      }
+    ],
+    "controls_recommended_he": [
+      "גידור קשיח במרחק טווח-זרוע + סחף רוטינה מרבי",
+      "ילדים לא בשורה ראשונה במופעי תנועה מהירה",
+      "עצירת חירום ביד מטפל ועצירה אוטומטית בחריגה מגבול וירטואלי"
+    ]
+  },
+  {
+    "event_id": "neura-4ne1-computex-collapse",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Qualcomm (הצהרת דובר)"
+      ],
+      "status": "company_statement",
+      "findings_he": "Computex 2026, טייפה: 4NE-1 נשא מגש עם לוח Dragonwing IQ10, מסר אותו וקרס בקול ליד המנחה; צוות כיסה והוציא אותו. Qualcomm אמרה שתקלת תקשורת קצרה הפעילה כיבוי מבוקר ורצף 'קריסה בטוחה' מתוכנן לברכיים, ושהמערכות פעלו כמתוכנן. תיאורי עדים חלוקים (נפילה לאחור/לפנים מול ירידה לברכיים); NEURA לא פרסמה הצהרה בדיווחים; מצב הבקרה לא דווח.",
+      "root_causes_he": [
+        "תקלת תקשורת שהפעילה כיבוי — לפי Qualcomm",
+        "פער fail-passive: כיבוי של רובוט מאזן עלול להיראות כקריסה גם אם תוכנן כירידה בטוחה"
+      ],
+      "citations": [
+        {
+          "title": "NEURA 4NE-1 humanoid collapses on stage at Computex 2026",
+          "url": "https://roboincidents.com/incidents/2026-06-neura-robotics-4ne-1-qualcomm-computex-stage-collapse/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Humanoid robot incidents",
+          "url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/",
+          "publisher": "Physical AI Handbook",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "feedback_alarms",
+        "basis": "analyzed",
+        "evidence_he": "אין חיווי חיצוני שמבחין בין 'ירידה בטוחה מתוכננת' לקריסה — הקהל והמנחה לא קיבלו אות מצב",
+        "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+      },
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "cited",
+        "evidence_he": "טענת 'המערכות פעלו כמתוכנן' בלי בדיקה חיצונית מקשה כיול אמון",
+        "citation_url": "https://roboincidents.com/incidents/2026-06-neura-robotics-4ne-1-qualcomm-computex-stage-collapse/"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "cited",
+        "evidence_he": "לא דווח אם הרובוט היה אוטונומי, מתוסרט או מופעל מרחוק",
+        "citation_url": "https://roboincidents.com/incidents/2026-06-neura-robotics-4ne-1-qualcomm-computex-stage-collapse/"
+      },
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "analyzed",
+        "evidence_he": "קריסה ליד מנחה על במה — טווח נפילה לא נשמר",
+        "citation_url": "https://roboincidents.com/incidents/2026-06-neura-robotics-4ne-1-qualcomm-computex-stage-collapse/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      }
+    ],
+    "controls_recommended_he": [
+      "חיווי מצב חיצוני (אור/קול) לירידה בטוחה מול תקלה",
+      "מרחק מנחה מטווח נפילה מלא",
+      "פרסום לוג אירוע קצר אחרי כשל בהדגמה"
+    ]
+  },
+  {
+    "event_id": "xpeng-iron-shenzhen-fall-2026",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "XPeng (הצהרת חברה ומנכ\"ל)"
+      ],
+      "status": "company_statement",
+      "findings_he": "31.1.2026, קניון MixC שנג'ן: Iron נפל לפנים בהדגמה ציבורית ראשונה אחרי כמה הליכות תקינות, לא הצליח לקום ונישא החוצה. המנכ\"ל השווה לילד לומד ללכת; החברה אמרה שהצוות מודע וילמד מהאירוע. למחרת הרובוט הוצג קשור למסגרת תמיכה. סיבה טכנית לא פורסמה; מצב בקרה לא הובהר. סגן נשיא אמר שהנפילה הפיגה חשד למפעיל אנושי מוסתר.",
+      "root_causes_he": [
+        "אובדן איזון בעמידה/סיבוב — סיבה טכנית לא פורסמה",
+        "הדגמה ציבורית ראשונה בלי מסגרת אבטחה, שתוקנה למחרת"
+      ],
+      "citations": [
+        {
+          "title": "Xpeng Iron humanoid falls at first public demo in Shenzhen",
+          "url": "https://roboincidents.com/incidents/2026-01-31-xpeng-iron-humanoid-shenzhen-mall-debut-fall/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Humanoid robot incidents",
+          "url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/",
+          "publisher": "Physical AI Handbook",
+          "type": "academic"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "cited",
+        "evidence_he": "הליכה דמוית-אדם עוררה חשד לאדם בתחפושת/טלופרציה; החברה השתמשה בנפילה כהוכחת אותנטיות",
+        "citation_url": "https://roboincidents.com/incidents/2026-01-31-xpeng-iron-humanoid-shenzhen-mall-debut-fall/"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "cited",
+        "evidence_he": "לא הובהר אם ההליכה אוטונומית או בסיוע מרוחק",
+        "citation_url": "https://roboincidents.com/incidents/2026-01-31-xpeng-iron-humanoid-shenzhen-mall-debut-fall/"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "cited",
+        "evidence_he": "למחרת נוספה מסגרת תמיכה — בקרת סיכון שהייתה אפשרית מראש",
+        "citation_url": "https://roboincidents.com/incidents/2026-01-31-xpeng-iron-humanoid-shenzhen-mall-debut-fall/"
+      },
+      {
+        "aspect": "anthropometry_posture",
+        "basis": "analyzed",
+        "evidence_he": "רובוט 70 ק\"ג שלא קם בעצמו דורש נשיאה ידנית בידי צוות ליד קהל",
+        "citation_url": "https://physicalaihandbook.com/blog/humanoid-robot-incidents/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      },
+      {
+        "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+        "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+      }
+    ],
+    "controls_recommended_he": [
+      "מסגרת/רצועת אבטחה בהדגמות ראשונות בקניון",
+      "תכנית חילוץ לרובוט שנפל בלי נשיאה ידנית ליד קהל",
+      "גילוי מצב בקרה בהדגמות"
+    ]
+  },
+  {
+    "event_id": "engineai-t800-kicks-ceo-2025",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "EngineAI (סרטון חברה)"
+      ],
+      "status": "company_statement",
+      "findings_he": "דצמבר 2025: EngineAI פרסמה סרטון שבו המנכ\"ל Zhao Tongyang, במיגון כבד ועל מזרן, נבעט בידי T800 ונפל לאחור, כדי להפריך טענות שהדגמות קודמות היו CGI. המנכ\"ל אמר שללא מיגון איש לא היה עומד בכך ועלול לשבור עצם. זו הדגמה מבוימת בהסכמה, לא תאונה; לא פורסמו מדידות כוח או פרוטוקול בדיקה עצמאי.",
+      "root_causes_he": [
+        "לא כשל: הפעלת כוח מכוונת לצורכי שיווק/הוכחת אותנטיות",
+        "נרמול מגע בעל אנרגיה גבוהה עם אדם ככלי פרסומי"
+      ],
+      "citations": [
+        {
+          "title": "China's T800 humanoid robot kicks CEO in wild combat demo",
+          "url": "https://www.dexerto.com/entertainment/real-life-terminator-chinas-t800-humanoid-robot-kicks-ceo-in-wild-combat-demo-3292417/",
+          "publisher": "Dexerto",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "speed_force_limits",
+        "basis": "cited",
+        "evidence_he": "המנכ\"ל עצמו הזהיר שללא מיגון הבעיטה עלולה לשבור עצם",
+        "citation_url": "https://www.dexerto.com/entertainment/real-life-terminator-chinas-t800-humanoid-robot-kicks-ceo-in-wild-combat-demo-3292417/"
+      },
+      {
+        "aspect": "normalization_of_deviance_safety_culture",
+        "basis": "analyzed",
+        "evidence_he": "שימוש בגוף המנכ\"ל כהוכחת כוח מנרמל מגע מסוכן ומעודד חיקוי",
+        "citation_url": "https://www.dexerto.com/entertainment/real-life-terminator-chinas-t800-humanoid-robot-kicks-ceo-in-wild-combat-demo-3292417/"
+      },
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "cited",
+        "evidence_he": "ההדגמה נועדה לשקם אמון אחרי חשד CGI, אך בלי מדידות או ביקורת עצמאית",
+        "citation_url": "https://www.dexerto.com/entertainment/real-life-terminator-chinas-t800-humanoid-robot-kicks-ceo-in-wild-combat-demo-3292417/"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "analyzed",
+        "evidence_he": "מיגון ומזרן היו הבקרות היחידות הנראות; אין פרוטוקול בטיחות מפורסם",
+        "citation_url": "https://www.dexerto.com/entertainment/real-life-terminator-chinas-t800-humanoid-robot-kicks-ceo-in-wild-combat-demo-3292417/"
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 12100",
+        "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+      },
+      {
+        "name": "ISO 13482:2014",
+        "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+      },
+      {
+        "name": "ISO 25785-1 (טיוטה)",
+        "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+      },
+      {
+        "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+        "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+      },
+      {
+        "name": "ISO/TS 15066",
+        "relevance_he": "ספי מגע — הבעיטה חורגת במכוון מכל מגע שיתופי בטוח"
+      }
+    ],
+    "controls_recommended_he": [
+      "הוכחת כוח על מטרת מדידה מכוילת, לא על אדם",
+      "פרסום כוח/אנרגיית פגיעה מדודים ופרוטוקול",
+      "אזהרה מפורשת נגד חיקוי ומגע ללא מיגון"
+    ]
+  }
+]

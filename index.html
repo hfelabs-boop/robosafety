@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אטלס סרטוני בטיחות רובוטים | Robot Safety Video Atlas</title>
+<meta name="description" content="מאגר פתוח וגדל של סרטוני כשלי בטיחות של רובוטים מפייסבוק ומיוטיוב, מסווגים לפי סוג רובוט, סוג כשל, חומרה, אותנטיות ורמת אימות.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="kicker">מאגר פתוח · Open dataset</div>
+    <h1>אטלס סרטוני בטיחות רובוטים</h1>
+    <p class="subtitle">כל אירוע פעם אחת — עם כל הסרטונים שלו מפייסבוק ומיוטיוב, מסווג לפי סוג הרובוט, סוג הכשל, החומרה, האותנטיות ורמת האימות. שחזורים, הדגמות וסימולציות מסומנים בנפרד ולא מתערבבים עם צילום אמיתי.</p>
+    <div class="stats" id="stats"></div>
+    <div class="hero-links">
+      <a href="data/incidents.json" download>הורדת הנתונים (JSON)</a>
+      <a href="data/incidents.csv" download>הורדת הנתונים (CSV)</a>
+      <a href="docs/methodology.md">מתודולוגיה וקריטריוני הכללה</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="חיפוש וסינון">
+    <input id="q" type="search" placeholder="חיפוש חופשי: דגם, חברה, מדינה, כשל, מילה בתיאור…" autocomplete="off">
+    <div class="filter-grid">
+      <label>סוג רובוט<select id="f-robot"></select></label>
+      <label>סוג כשל<select id="f-failure"></select></label>
+      <label>אותנטיות<select id="f-auth"></select></label>
+      <label>חומרה<select id="f-severity"></select></label>
+      <label>אימות<select id="f-verification"></select></label>
+      <label>היבט הנדסת אנוש<select id="f-hfe"></select></label>
+        <label>פלטפורמה<select id="f-platform">
+        <option value="">הכול</option><option value="facebook">Facebook</option><option value="youtube">YouTube</option><option value="instagram">Instagram</option>
+      </select></label>
+      <label>מיון<select id="f-sort">
+        <option value="severity">חומרה (גבוהה תחילה)</option>
+        <option value="date_desc">תאריך אירוע (חדש תחילה)</option>
+        <option value="date_asc">תאריך אירוע (ישן תחילה)</option>
+        <option value="sources">מספר סרטונים</option>
+      </select></label>
+    </div>
+    <div class="quick">
+      <button data-quick="real">רק צילום אמיתי</button>
+      <button data-quick="harm">רק פגיעה באדם</button>
+      <button data-quick="humanoid">הומנואידים</button>
+      <button data-quick="amr">AMR / מחסנים</button>
+      <button data-quick="reset">איפוס</button>
+      <span id="result-count" class="result-count"></span>
+    </div>
+  </section>
+
+  <section class="charts" id="charts" aria-label="התפלגויות"></section>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>לא נמצאו אירועים שמתאימים לסינון.</p>
+</main>
+
+<footer>
+  <p>הסרטונים מוצגים בהטמעה או בקישור למקור בפייסבוק/יוטיוב ואינם מאוחסנים כאן. התיאורים והסיווגים הם עבודת המאגר; טענה בכותרת סרטון אינה עובדה מאומתת — ראו שדות האותנטיות והאימות בכל כרטיס.</p>
+  <p id="generated"></p>
+</footer>
+
+<dialog id="detail"></dialog>
+<script src="assets/app.js"></script>
+</body>
+</html>

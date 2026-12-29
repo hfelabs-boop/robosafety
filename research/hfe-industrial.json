@@ -1,0 +1,926 @@
+[
+  {
+    "event_id": "robert-williams-ford-1979",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Michigan courts (jury verdict 1983; Court of Appeals 1987; Supreme Court 1989)"
+      ],
+      "status": "court",
+      "findings_he": "חבר מושבעים מצא את Litton, ספקית מערכת האחסון/אחזור, אחראית לרשלנות ולהפרת אחריות משתמעת ופסק 10 מיליון דולר (בהמשך דווח על 15 מיליון, והצדדים התפשרו בלי הודאה ברשלנות). התביעה טענה תכנון/אספקה רשלניים ואי־אזהרה מפני סכנות העבודה בתוך אזור האחסון. Litton טענה מנגד ש־Ford לא שלחה את ויליאמס להדרכתה ואפשרה כניסה בלי הפעלת מערכת ה־lockout; תביעת השיפוי נדחתה. לא נמצא דוח חקירה רגולטורי פומבי.",
+      "root_causes_he": [
+        "כניסת עובד למרחב התנועה של מערכת אוטומטית פעילה לצורך בדיקת תקלה/מלאי ידנית",
+        "היעדר אמצעי בטיחות מספיקים ואזהרה מפני סכנות בתוך אזור האחסון, לפי פסק הדין",
+        "מחלוקת על הדרכה ועל אי־שימוש ב־lockout"
+      ],
+      "citations": [
+        {
+          "title": "Ford worker killed by parts-retrieval robot, Flat Rock 1979",
+          "url": "https://roboincidents.com/incidents/1979-01-26-ford-flat-rock-casting-plant-storage-robot-fatality/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Robert Williams (robot fatality)",
+          "url": "https://en.wikipedia.org/wiki/Robert_Williams_%28robot_fatality%29",
+          "publisher": "Wikipedia",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "guarding_interlock_design",
+        "basis": "cited",
+        "evidence_he": "חבר המושבעים הסיק שלא היו די אמצעי בטיחות למניעת התאונה; התביעה טענה אי־אזהרה מפני סכנות בתוך אזור האחסון.",
+        "citation_url": "https://roboincidents.com/incidents/1979-01-26-ford-flat-rock-casting-plant-storage-robot-fatality/"
+      },
+      {
+        "aspect": "lockout_tagout_maintenance",
+        "basis": "cited",
+        "evidence_he": "Litton טענה ש־Ford אפשרה כניסה למדפים בלי להפעיל את מערכת ה־lockout שמכבה את המכונה.",
+        "citation_url": "https://en.wikipedia.org/wiki/Robert_Williams_%28robot_fatality%29"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "cited",
+        "evidence_he": "Litton טענה ש־Ford לא שלחה את ויליאמס להדרכה שהיא סיפקה.",
+        "citation_url": "https://en.wikipedia.org/wiki/Robert_Williams_%28robot_fatality%29"
+      },
+      {
+        "aspect": "situation_awareness",
+        "basis": "analyzed",
+        "evidence_he": "העובד נכנס לבדוק תקלה בתוך מרחב שבו רכב ההעברה נע; פגיעה מאחור מרמזת על היעדר מודעות/אזהרה לקרבת המכונה.",
+        "citation_url": null
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "analyzed",
+        "evidence_he": "משימת בדיקה ידנית תוכננה בתוך אותו נפח שבו המערכת האוטומטית נעה, בלי הפרדה פיזית או זיהוי אדם.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      },
+      {
+        "name": "OSHA 29 CFR 1910.147",
+        "relevance_he": "בקרת אנרגיה מסוכנת: נעילה/תיוג, נהלים ייעודיים לציוד, הדרכה ובדיקות תקופתיות."
+      }
+    ],
+    "controls_recommended_he": [
+      "אינטרלוק כניסה שעוצר ומנטרל אנרגיה לפני גישה למדפים",
+      "זיהוי נוכחות אדם באזור האחסון ועצירה אוטומטית",
+      "נהל LOTO + הדרכה מוסמכת לפני כל כניסה",
+      "אזעקת קרבה/תנועה בתוך התא"
+    ]
+  },
+  {
+    "event_id": "kenji-urada-kawasaki-1981",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Hyōgo Labour Standards Bureau",
+        "Japan Labour Ministry (Industrial Safety division)"
+      ],
+      "status": "regulator_action",
+      "findings_he": "חקירת לשכת תקני העבודה בהיוגו הסתיימה לפני פרסום המקרה בדצמבר 1981. החקירה קבעה שהעובדים לא היו בקיאים דיים במכונות ושהמכונות לא היו מוסדרות דיים בתקנות. אוראדה עבר מעל מחסום בטיחות במקום להיכנס בכניסה שמנתקת חשמל, והפעיל כנראה את הרובוט בשוגג; עמיתיו לא ידעו לעצור את המכונה. Kawasaki הסירה את הרובוט והקימה גדרות בגובה אדם סביב הרובוטים האחרים.",
+      "root_causes_he": [
+        "עקיפת מחסום/אינטרלוק כניסה",
+        "הפעלה בשוגג במצב ידני בתוך מרחב הזרוע",
+        "חוסר בקיאות של עובדים בתפעול ובעצירת חירום",
+        "פער רגולטורי למכונות חדשות"
+      ],
+      "citations": [
+        {
+          "title": "Kenji Urada",
+          "url": "https://en.wikipedia.org/wiki/Kenji_Urada",
+          "publisher": "Wikipedia",
+          "type": "media"
+        },
+        {
+          "title": "A Kawasaki robot arm crushed Kenji Urada in 1981",
+          "url": "https://killedbyrobots.com/incidents/kbr-19810704-inc-s01-a-kawasaki-robot-arm-crushed-kenji-urada-in-1981-and-the",
+          "publisher": "Killed by Robots",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "guarding_interlock_design",
+        "basis": "cited",
+        "evidence_he": "הכניסה התקנית הייתה מנתקת חשמל בפתיחתה, אך המחסום היה ניתן לעקיפה בקפיצה מעליו; לאחר מכן הוקמו גדרות בגובה אדם.",
+        "citation_url": "https://en.wikipedia.org/wiki/Kenji_Urada"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "cited",
+        "evidence_he": "החקירה קבעה שהעובדים לא היו בקיאים דיים במכונות, ועובדים אחרים לא יכלו לעצור את המכונה כי לא הכירו את תפעולה.",
+        "citation_url": "https://en.wikipedia.org/wiki/Kenji_Urada"
+      },
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "cited",
+        "evidence_he": "פקיד לשכת העבודה אמר שהייתה נטייה לדחוק הצידה את תקנות חוק תקני העבודה מול המכונות החדשות, וחוסר ההיכרות של העובדים תרם לתאונה.",
+        "citation_url": "https://killedbyrobots.com/incidents/kbr-19810704-inc-s01-a-kawasaki-robot-arm-crushed-kenji-urada-in-1981-and-the"
+      },
+      {
+        "aspect": "affordance_signifier",
+        "basis": "analyzed",
+        "evidence_he": "מחסום נמוך/ניתן־לקפיצה מאותת 'גבול רך' ומזמין קיצור דרך, בניגוד לגדר מלאה שמסמנת איסור מוחלט.",
+        "citation_url": null
+      },
+      {
+        "aspect": "emergency_stop_accessibility",
+        "basis": "analyzed",
+        "evidence_he": "העמיתים לא ידעו כיצד לעצור; עצירת חירום נגישה ואינטואיטיבית מחוץ לתא הייתה מקצרת את משך המעיכה.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      },
+      {
+        "name": "Japan Industrial Safety and Health Act",
+        "relevance_he": "המסגרת הרגולטורית שפקידי החקירה ציינו כלא־מיושמת דיים למכונות החדשות."
+      }
+    ],
+    "controls_recommended_he": [
+      "גידור מלא בגובה אדם שלא ניתן לעקיפה",
+      "שער אינטרלוק עם ניטור מצב ונטרול אנרגיה",
+      "הדרכת עצירת חירום לכל עובדי האזור, לא רק למפעילים",
+      "בקרת הפעלה במצב ידני: מהירות מופחתת + deadman switch"
+    ]
+  },
+  {
+    "event_id": "volkswagen-baunatal-contractor-2015",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Kassel public prosecutor",
+        "Regierungspräsidium (regional administration, per trade press)"
+      ],
+      "status": "regulator_action",
+      "findings_he": "קבלן בן 22 שהתקין/כיוון רובוט נייח לקו מנועים חשמליים נלכד ונמעך כנגד לוח מתכת בתוך כלוב הבטיחות. דובר Volkswagen אמר שמסקנות ראשוניות מצביעות על טעות אנוש ולא על תקלה ברובוט, וסירב לפרט בשל החקירה. התביעה בקאסל בחנה רשלנות ואפשרות לאישומים; לא נמצא פרסום של תוצאת החקירה או הכרעה משפטית. לכן 'טעות אנוש' היא עמדת חברה מוקדמת, לא ממצא רשמי.",
+      "root_causes_he": [
+        "נוכחות מתקין בתוך מרחב התנועה של רובוט במהלך התקנה/כיוון",
+        "סיבת ההפעלה המדויקת לא פורסמה"
+      ],
+      "citations": [
+        {
+          "title": "Contractor killed by robot at Volkswagen's Baunatal plant",
+          "url": "https://roboincidents.com/incidents/2015-06-29-volkswagen-baunatal-robot-contractor-fatality/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Robot kills man at Volkswagen plant in Germany",
+          "url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece",
+          "publisher": "The Hindu (AP)",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "human_error_slip_lapse_mistake",
+        "basis": "cited",
+        "evidence_he": "דובר החברה ייחס במסקנות ראשוניות את התאונה לטעות אנוש ולא לתקלה ברובוט — בלי לפרט מי טעה ובמה.",
+        "citation_url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece"
+      },
+      {
+        "aspect": "lockout_tagout_maintenance",
+        "basis": "analyzed",
+        "evidence_he": "שלב התקנה/כיוון הוא שלב סיכון קלאסי: מערכות ההגנה טרם הושלמו/אומתו, והעבודה נעשית בתוך התא.",
+        "citation_url": null
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "analyzed",
+        "evidence_he": "עבודת קבלן חיצוני בתוך מפעל מארח יוצרת פער אחריות: מי מאשר כניסה לתא ומי שולט בהפעלה.",
+        "citation_url": null
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "analyzed",
+        "evidence_he": "בכיוון רובוט חדש המודל המנטלי של מצבי ההפעלה (ידני/אוטומטי/מהירות) טרם התייצב אצל הצוות.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      },
+      {
+        "name": "EU Machinery Directive 2006/42/EC",
+        "relevance_he": "חובות יצרן/משלב מערכת להערכת סיכונים ולהגנה גם בשלב ההתקנה והכיוון."
+      }
+    ],
+    "controls_recommended_he": [
+      "מצב כיוון במהירות מופחתת עם deadman ואישור נוכחות",
+      "נהל כניסה לתא משותף למארח ולקבלן עם בעל שליטה יחיד בהפעלה",
+      "אימות אינטרלוקים לפני הפעלה ראשונה עם אדם בתא"
+    ]
+  },
+  {
+    "event_id": "ajin-regina-elsea-2016",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "OSHA",
+        "U.S. Department of Justice (criminal plea 2020)",
+        "Occupational Safety and Health Review Commission (affirmed 2023)"
+      ],
+      "status": "regulator_action",
+      "findings_he": "OSHA חקרה ומצאה שרג'ינה אלסי, עובדת זמנית בת 20, נכנסה עם שלושה עמיתים לתא רובוטי לפנות תקלת חיישן; הרובוט הופעל מחדש בפתאומיות ומעך אותה. הוצאו 23 ציטוטים ל־Ajin USA, כולל 19 הפרות willful חמורות: אי־שימוש בנהלי בקרת אנרגיה, כניסה לתא בלי כיבוי ונטרול אנרגיה אגורה, אי־אספקת מנעולי בטיחות וגידור לא תקין; גם שתי סוכנויות כוח האדם צוטטו. בהמשך הורשעה החברה בהפרת OSHA מכוונת, שילמה קנס ופיצוי של מיליון דולר לעיזבון, והציטוטים אושרו ב־2023. OSHA גם קשרה את המקרה ללחץ יעדי הייצור של Hyundai/Kia על ספקיהן.",
+      "root_causes_he": [
+        "כניסה לתא רובוטי בלי LOTO ונטרול אנרגיה אגורה",
+        "היעדר מנעולים ונהלי בקרת אנרגיה",
+        "גידור מכונות לא תקין",
+        "העסקה זמנית דרך סוכנויות בלי הדרכת בטיחות מספקת",
+        "לחץ יעדי ייצור בשרשרת האספקה"
+      ],
+      "citations": [
+        {
+          "title": "Alabama auto parts supplier face $2.5M in fines after robot fatally crushes young bride-to-be",
+          "url": "https://www.dol.gov/newsroom/releases/osha/osha20161214-0",
+          "publisher": "U.S. Department of Labor / OSHA",
+          "type": "regulator"
+        },
+        {
+          "title": "Hyundai supplier to pay $1.3M in penalties for 2016 worker death",
+          "url": "https://www.manufacturingdive.com/news/ajin-usa-joon-OSHA-hyundai-supplier-safety-penalty/644590/",
+          "publisher": "Manufacturing Dive",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "lockout_tagout_maintenance",
+        "basis": "cited",
+        "evidence_he": "OSHA ציטטה אי־שימוש בנהלי בקרת אנרגיה למניעת הפעלה במהלך תחזוקה, וכניסה לתא בלי כיבוי ונטרול אנרגיה אגורה.",
+        "citation_url": "https://www.dol.gov/newsroom/releases/osha/osha20161214-0"
+      },
+      {
+        "aspect": "guarding_interlock_design",
+        "basis": "cited",
+        "evidence_he": "OSHA ציטטה חשיפת עובדים לסכנות מעיכה וקטיעה בשל גידור מכונות לא תקין.",
+        "citation_url": "https://www.dol.gov/newsroom/releases/osha/osha20161214-0"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "cited",
+        "evidence_he": "סוכנויות כוח האדם צוטטו על אי־שימוש בנהלי בטיחות ייעודיים לבקרת אנרגיה ועל אי־אספקת מנעולים; העובדת הייתה זמנית.",
+        "citation_url": "https://www.dol.gov/newsroom/releases/osha/osha20161214-0"
+      },
+      {
+        "aspect": "production_pressure",
+        "basis": "cited",
+        "evidence_he": "OSHA אמרה שיעדי הייצור של Hyundai/Kia גבוהים עד כדי עבודה 6–7 ימים בשבוע אצל ספקים, והספק חסך בבטיחות על חשבון חיי עובדים.",
+        "citation_url": "https://www.dol.gov/newsroom/releases/osha/osha20161214-0"
+      },
+      {
+        "aspect": "normalization_of_deviance_safety_culture",
+        "basis": "analyzed",
+        "evidence_he": "19 הפרות willful 'instance-by-instance' מרמזות על דפוס שיטתי של כניסה לתאים בלי LOTO, לא על חריגה חד־פעמית.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "OSHA 29 CFR 1910.147",
+        "relevance_he": "בקרת אנרגיה מסוכנת: נעילה/תיוג, נהלים ייעודיים לציוד, הדרכה ובדיקות תקופתיות."
+      },
+      {
+        "name": "OSHA 29 CFR 1910.212",
+        "relevance_he": "גידור מכונות כללי מפני סכנות לכידה, פגיעה ומעיכה."
+      },
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      }
+    ],
+    "controls_recommended_he": [
+      "LOTO מלא לפני כניסה לתא, עם מנעול אישי לכל נכנס",
+      "אינטרלוק שער עם ניטור ומניעת הפעלה מחדש כשאדם בפנים",
+      "הדרכת בטיחות מתועדת לעובדים זמניים לפני משמרת ראשונה",
+      "ביקורת בטיחות בשרשרת אספקה ולא רק אצל היצרן"
+    ]
+  },
+  {
+    "event_id": "south-korea-pepper-packing-robot-2023",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Goseong Police Station",
+        "related agencies (per police)"
+      ],
+      "status": "regulator_action",
+      "findings_he": "משטרת גוסונג חקרה אם המכונה הייתה פגומה או מתוכננת לא־בטיחותית, בשיתוף סוכנויות קשורות. ראיות מוקדמות הצביעו לדברי המשטרה יותר על טעות אנוש מאשר על תקלת מכונה: צילומי אבטחה הראו שהטכנאי, עובד חברת התקנת רובוטים שבדק את פעולת החיישנים לפני ריצת מבחן, התקרב לרובוט עם ארגז בידיו, מה שכנראה הפעיל את תגובת המכונה. המשטרה הדגישה שלא מדובר ברובוט AI שבלבל אדם עם ארגז, אלא במכונת pick-and-place פשוטה. לא נמצא דוח סופי פומבי.",
+      "root_causes_he": [
+        "טכנאי בתוך מרחב העבודה של רובוט פעיל בזמן בדיקת חיישנים",
+        "החזקת ארגז בידיים בתוך אזור החישה הפעילה כנראה את מחזור ההרמה",
+        "בדיקה לפני ריצת מבחן בלי הפרדה/נטרול אנרגיה"
+      ],
+      "citations": [
+        {
+          "title": "Industrial Robot Crushed Worker to Death at Vegetable Packing Plant in South Korea",
+          "url": "https://www.manufacturing.net/print/content/22878823",
+          "publisher": "Manufacturing.net (AP)",
+          "type": "media"
+        },
+        {
+          "title": "Industrial robot crushes worker to death in South Korea vegetable packing plant",
+          "url": "https://cebudailynews.inquirer.net/538879/industrial-robot-crushes-worker-to-death-in-south-korea-vegetable-packing-plant",
+          "publisher": "Cebu Daily News (AP)",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "human_error_slip_lapse_mistake",
+        "basis": "cited",
+        "evidence_he": "המשטרה אמרה שראיות מוקדמות מצביעות יותר על טעות אנוש מאשר על בעיות במכונה עצמה.",
+        "citation_url": "https://www.manufacturing.net/print/content/22878823"
+      },
+      {
+        "aspect": "affordance_signifier",
+        "basis": "cited",
+        "evidence_he": "לפי המשטרה, חיישני הרובוט מתוכננים לזהות ארגזים, והאיש נע ליד הרובוט עם ארגז בידיו — מה שכנראה הפעיל את תגובת המכונה.",
+        "citation_url": "https://www.manufacturing.net/print/content/22878823"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "analyzed",
+        "evidence_he": "הטכנאי כנראה הניח שהמערכת במצב בדיקה בטוח, בעוד מחזור ההרמה האוטומטי היה חמוש ומופעל מגירוי חיישן.",
+        "citation_url": null
+      },
+      {
+        "aspect": "shared_workspace_design",
+        "basis": "analyzed",
+        "evidence_he": "משימת בדיקת חיישנים מחייבת קרבה, אך לא הייתה הפרדה בין אזור הבדיקה למרחב התנועה/המעיכה מול המסוע.",
+        "citation_url": null
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "analyzed",
+        "evidence_he": "מכונת pick-and-place פשוטה אינה מאותתת על כוונת תנועה או על כך שגירוי חיישן נקלט ומחזור עומד להתחיל.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      },
+      {
+        "name": "Korea Serious Accidents Punishment Act",
+        "relevance_he": "אחריות פלילית של הנהלה בתאונות עבודה קטלניות; המשטרה בחנה רשלנות מנהלי בטיחות."
+      }
+    ],
+    "controls_recommended_he": [
+      "מצב בדיקה ייעודי במהירות/כוח מופחתים עם deadman",
+      "איסור החזקת מטען־מטרה בתוך אזור החישה בזמן בדיקה",
+      "גידור/וילון אור סביב נקודת המעיכה מול המסוע",
+      "איתות קולי/חזותי לפני תחילת מחזור"
+    ]
+  },
+  {
+    "event_id": "palermo-pizza-palletizer-2025",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "West Milwaukee Police",
+        "OSHA (notified)",
+        "Milwaukee County Medical Examiner"
+      ],
+      "status": "regulator_action",
+      "findings_he": "עובד בן 45 נמעך למוות בידי מכונה רובוטית במפעל Palermo's ב־17 בספטמבר 2025. המשטרה חקרה בסיוע הבוחן הרפואי ו־OSHA עודכנה; החברה אמרה שהאירוע נחקר במלואו ושהיא משתפת פעולה. סוג המכונה המדויק, תפקידה בקו והאם הייתה בייצור או בטיפול לא פורסמו בדיווחים שנבדקו, ולא נמצאו ממצאי OSHA, ציטוטים או קנסות. טענות ברשת על כשל וילון אור אינן ממצא רשמי.",
+      "root_causes_he": [
+        "לא נקבע בפומבי"
+      ],
+      "citations": [
+        {
+          "title": "Palermo's Pizza worker crushed by robotic machine",
+          "url": "https://roboincidents.com/incidents/2025-09-17-palermos-pizza-west-milwaukee-robotic-machine-fatality/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Fatal Workplace Incident: Robotic Machine Crushes Manager",
+          "url": "https://www.foodmanufacturing.com/safety/news/22951095/fatal-workplace-incident-robotic-machine-crushes-manager",
+          "publisher": "Food Manufacturing",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "organizational_regulatory",
+        "basis": "analyzed",
+        "evidence_he": "היעדר פרסום ממצאים מקשה על למידה מערכתית; זהו פער שקיפות, לא ממצא על סיבת התאונה.",
+        "citation_url": null
+      },
+      {
+        "aspect": "reach_envelope_proxemics",
+        "basis": "analyzed",
+        "evidence_he": "מעיכה קטלנית מרמזת שהעובד היה בתוך מעטפת התנועה/נקודת צביטה של המכונה, אך הנסיבות לא פורסמו.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "OSHA 29 CFR 1910.147",
+        "relevance_he": "בקרת אנרגיה מסוכנת: נעילה/תיוג, נהלים ייעודיים לציוד, הדרכה ובדיקות תקופתיות."
+      },
+      {
+        "name": "OSHA 29 CFR 1910.212",
+        "relevance_he": "גידור מכונות כללי מפני סכנות לכידה, פגיעה ומעיכה."
+      },
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      }
+    ],
+    "controls_recommended_he": [
+      "פרסום ממצאי חקירה ותיקונים לאחר סיום בדיקת OSHA",
+      "ביקורת גידור ואינטרלוקים בכל תאי הרובוט במפעל חדש"
+    ]
+  },
+  {
+    "event_id": "ig-bacardi-palletizer-davis-2012",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "OSHA"
+      ],
+      "status": "regulator_action",
+      "findings_he": "OSHA חקרה וציטטה את Bacardi Bottling ב־12 הפרות לאחר שלורנס דייוויס, עובד זמני בן 21 ביום עבודתו הראשון, נמעך למוות בפלטייזר בג'קסונוויל באוגוסט 2012. הוא ניקה זכוכית מתחת למנוף הפלטייזר כשעובד אחר הפעיל את המכונה מחדש. החברה לא הדריכה עובדים זמניים בשימוש במנעולים/תגים ולא הבטיחה שעובדיה מיישמים LOTO; הוצאו שני ציטוטי willful על אי־פיתוח/תיעוד/יישום נהלי LOTO ואי־הדרכת עובדים זמניים, ועוד תשע הפרות חמורות. הקנס המוצע היה 192,000 דולר; בהמשך דווח על תשלום 110,000 דולר וכניסה לתוכנית מפרי־חוק חמורים.",
+      "root_causes_he": [
+        "הפעלה מחדש בידי עמית בזמן שעובד מתחת למנוף",
+        "אי־הדרכת עובד זמני ביום ראשון ב־LOTO",
+        "נהלי LOTO לא מפותחים/מתועדים/מיושמים",
+        "מחסור באמצעי נעילה ובביקורת תקופתית"
+      ],
+      "citations": [
+        {
+          "title": "OSHA cites Bacardi Bottling following death of temporary worker on 1st day",
+          "url": "https://www.dol.gov/newsroom/releases/osha/osha20130211",
+          "publisher": "U.S. Department of Labor / OSHA",
+          "type": "regulator"
+        },
+        {
+          "title": "Tragic Jacksonville death drives Bacardi Rum safety shakeup",
+          "url": "https://www.beveragedaily.com/Article/2014/01/31/Tragic-Jacksonville-death-drives-Bacardi-Rum-safety-shakeup/",
+          "publisher": "Beverage Daily",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "lockout_tagout_maintenance",
+        "basis": "cited",
+        "evidence_he": "OSHA: החברה לא הדריכה עובדים זמניים במנעולים/תגים למניעת הפעלה בשוגג ולא הבטיחה שעובדיה מיישמים LOTO.",
+        "citation_url": "https://www.dol.gov/newsroom/releases/osha/osha20130211"
+      },
+      {
+        "aspect": "procedure_training",
+        "basis": "cited",
+        "evidence_he": "OSHA הדגישה שעובדים לא־מוכשרים, רבים מהם זמניים, נהרגים זמן קצר לאחר תחילת עבודה, ויש להדריך לפני תחילת העבודה.",
+        "citation_url": "https://www.dol.gov/newsroom/releases/osha/osha20130211"
+      },
+      {
+        "aspect": "situation_awareness",
+        "basis": "analyzed",
+        "evidence_he": "המפעיל שהפעיל מחדש כנראה לא ידע שעובד נמצא מתחת למנוף — כשל מודעות מצבית בין־אישית בתא משותף.",
+        "citation_url": null
+      },
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "analyzed",
+        "evidence_he": "עמדת ניקוי מתחת למנוף מוסתרת מעמדת ההפעלה; בלי נוכחות־חישה או אישור פינוי, ההפעלה עיוורת.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "OSHA 29 CFR 1910.147",
+        "relevance_he": "בקרת אנרגיה מסוכנת: נעילה/תיוג, נהלים ייעודיים לציוד, הדרכה ובדיקות תקופתיות."
+      },
+      {
+        "name": "OSHA 29 CFR 1910.212",
+        "relevance_he": "גידור מכונות כללי מפני סכנות לכידה, פגיעה ומעיכה."
+      },
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      }
+    ],
+    "controls_recommended_he": [
+      "מנעול אישי + תג לכל עובד, כולל זמניים, לפני משמרת ראשונה",
+      "אישור פינוי אזור לפני הפעלה מחדש (presence sensing / trapped key)",
+      "איסור ניקוי מתחת למטען/מנוף בלי נטרול אנרגיה ואימות"
+    ]
+  },
+  {
+    "event_id": "gimje-auto-parts-robot-2025",
+    "investigation": {
+      "exists": false,
+      "bodies": [],
+      "status": "media_only",
+      "findings_he": "דיווח חדשותי קוריאני מיום האירוע (23 ביולי 2025) מסר שעובד בשנות ה־40 נלכד במכונה במפעל חלקי רכב בבקסאן־מיון, גימג'ה, ומת בבית החולים; לפי המשטרה הוא בדק את פנים מכונת עיבוד מכסי מיסב. סרטון הבטיחות במאגר ממסגר זאת כפגיעת רובוט נע ו'נקודת עיוורון', אך הדיווח החדשותי שנמצא מדבר על מכונה ולא מאשר רובוט, ולא נמצא דוח חקירה או ממצא רגולטורי פומבי. יש לסמן את סיווג ה'רובוט' כלא־מאומת.",
+      "root_causes_he": [
+        "בדיקת פנים מכונה פעילה/לא־מנוטרלת — לפי דיווח ראשוני בלבד"
+      ],
+      "citations": [
+        {
+          "title": "김제 자동차부품 공장서 기계에 끼인 40대 근로자 사망",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2025/07/23/2025072390156.html",
+          "publisher": "TV Chosun",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "lockout_tagout_maintenance",
+        "basis": "analyzed",
+        "evidence_he": "בדיקת פנים מכונה היא משימת תחזוקה המחייבת נטרול אנרגיה; לא ידוע אם בוצע.",
+        "citation_url": null
+      },
+      {
+        "aspect": "visibility_occlusion",
+        "basis": "analyzed",
+        "evidence_he": "מסגור ה'נקודה העיוורת' בסרטון הבטיחות הוא פרשנות, לא ממצא חקירה.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      },
+      {
+        "name": "Korea Serious Accidents Punishment Act",
+        "relevance_he": "מסגרת האחריות לתאונות קטלניות בקוריאה; לא נמצא פרסום על יישומה במקרה זה."
+      }
+    ],
+    "controls_recommended_he": [
+      "אימות מקור ראשוני לפני סיווג כרובוט",
+      "נהל בדיקת פנים מכונה עם LOTO ואישור כניסה"
+    ]
+  },
+  {
+    "event_id": "stellantis-dundee-robot-2025",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "MIOSHA",
+        "Wayne County Circuit Court (wrongful-death suit)"
+      ],
+      "status": "court",
+      "findings_he": "רונלד אדמס, איש מקצוע מיומן בן 63, נלכד בין זרוע רובוטית למסוע בעת עבודה על מכונת שטיפת חלקים תעשייתית במהלך הסבת המפעל, ומת מפגיעות מעיכה וחנק טראומטי. MIOSHA פתחה חקירה ביום המוות; לפי דיווח מאוגוסט 2026 התיק עדיין היה פתוח ולא פורסמו ממצאים או ציטוטים. תביעת מוות־ברשלנות של אלמנתו טוענת שאינטרלוק הבטיחות נעקף במפתח מיוחד, שביטל מצב עבודה־בטוחה שהיה אמור לעצור את הרובוט כשאדם מושיט יד פנימה, ושעמית דיווח יומיים קודם על תנועה בלתי צפויה במצב אבחון. אלה טענות תביעה שטרם הוכרעו; יצרנית המכונה טענה מנגד שאנשי Stellantis לא פעלו לפי נהלי עבודה בטוחה.",
+      "root_causes_he": [
+        "לפי התביעה: עקיפת אינטרלוק במפתח ואפשרות פעולה במהירות ייצור מלאה עם אדם במרחב",
+        "עבודה לבד בתוך התא בזמן שעמיתים יצאו להפסקה",
+        "דיווח מוקדם על תנועה בלתי צפויה במצב אבחון — לפי התביעה"
+      ],
+      "citations": [
+        {
+          "title": "Worker killed by robotic arm at Stellantis Dundee plant",
+          "url": "https://roboincidents.com/incidents/2025-04-07-stellantis-dundee-engine-plant-robotic-arm-fatality/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Stellantis Robot Death: A Bypass Key, Not a Robot, Is the Real Story",
+          "url": "https://theautowire.com/2026/08/18/a-robot-didnt-kill-this-stellantis-mechanic-a-bypass-key-did-and-osha-predicted-it-decades-ago/",
+          "publisher": "The Auto Wire",
+          "type": "media"
+        },
+        {
+          "title": "3 Stellantis worker deaths outpace Ford and GM",
+          "url": "https://www.usatoday.com/story/cars/news/2026/08/20/stellantis-workplace-deaths-two-years/91375829007/",
+          "publisher": "USA Today",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "guarding_interlock_design",
+        "basis": "cited",
+        "evidence_he": "התביעה טוענת שהאינטרלוק נעקף במפתח מיוחד, וביטל מצב עבודה־בטוחה שהיה אמור לעצור את הרובוט כשאדם מושיט יד למכונה.",
+        "citation_url": "https://theautowire.com/2026/08/18/a-robot-didnt-kill-this-stellantis-mechanic-a-bypass-key-did-and-osha-predicted-it-decades-ago/"
+      },
+      {
+        "aspect": "speed_force_limits",
+        "basis": "cited",
+        "evidence_he": "לפי התביעה, עקיפת האינטרלוק אפשרה פעולה במהירות ייצור מלאה במקום מצב ידני איטי הנדרש כשאדם במרחב.",
+        "citation_url": "https://roboincidents.com/incidents/2025-04-07-stellantis-dundee-engine-plant-robotic-arm-fatality/"
+      },
+      {
+        "aspect": "normalization_of_deviance_safety_culture",
+        "basis": "analyzed",
+        "evidence_he": "אם מפתח עקיפה היה זמין ושגרתי, זהו דפוס של נרמול סטייה: עקיפת הגנה הופכת לפרקטיקה מקובלת בלחץ הסבה/ייצור.",
+        "citation_url": null
+      },
+      {
+        "aspect": "supervision_span_of_control",
+        "basis": "analyzed",
+        "evidence_he": "עבודה לבד בתא בשעות לילה, כשעמיתים בהפסקה, מסירה את שכבת הגילוי והחילוץ האנושית.",
+        "citation_url": null
+      },
+      {
+        "aspect": "feedback_alarms",
+        "basis": "analyzed",
+        "evidence_he": "דיווח על תנועה בלתי צפויה יומיים קודם, אם נכון, הוא אות חלש שלא תורגם לעצירת עבודה ובדיקה.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      },
+      {
+        "name": "OSHA 29 CFR 1910.147",
+        "relevance_he": "בקרת אנרגיה מסוכנת: נעילה/תיוג, נהלים ייעודיים לציוד, הדרכה ובדיקות תקופתיות."
+      },
+      {
+        "name": "OSHA 29 CFR 1910.212",
+        "relevance_he": "גידור מכונות כללי מפני סכנות לכידה, פגיעה ומעיכה."
+      }
+    ],
+    "controls_recommended_he": [
+      "מפתחות עקיפה מבוקרים: רישום, הרשאה, התראה והגבלת זמן",
+      "ניטור מצב אינטרלוק עם אזעקה על עקיפה",
+      "איסור עבודה יחיד בתא רובוטי פעיל",
+      "טיפול מחייב בדיווחי 'תנועה בלתי צפויה' ככמעט־תאונה"
+    ]
+  },
+  {
+    "event_id": "fb-ottogi-palletizer-death-south-korea",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "Goseong Police Station",
+        "Ministry of Employment and Labor"
+      ],
+      "status": "regulator_action",
+      "findings_he": "במפעל Ottogi SF בגוסונג, שני עובדים נכנסו לבדוק פלטייזר רובוטי תקול במהלך מבחן העמסה. לפי גילוי החברה, העובד שיצא חשב שגם עמיתו יצא ולחץ על כפתור האיפוס; הרובוט הופעל מחדש כשהעובד השני עדיין בפנים, והוא נלכד בין הזרוע למשטח ומת ארבעה ימים לאחר ניתוח, מאלח דם ואי־ספיקת כליות. המשטרה ומשרד העבודה חקרו רשלנות והפרות חוק הבטיחות וחוק ענישת תאונות חמורות, הורו על עצירת עבודה, והחברה השביתה את הציוד עד סיום החקירה ואימות בטיחות. לא נמצא ממצא סופי פומבי.",
+      "root_causes_he": [
+        "הפעלה מחדש בלי לוודא שכל העובדים יצאו מהאזור",
+        "היעדר נעילת אנרגיה/בקרת נוכחות בזמן בדיקה",
+        "הנחת עמית שגויה על מיקום העובד"
+      ],
+      "citations": [
+        {
+          "title": "Ottogi Affiliate Reports Fatal Industrial Accident as Worker Dies in Robot Incident",
+          "url": "https://en.infomaxai.com/news/articleView.html?idxno=140915",
+          "publisher": "Yonhap Infomax",
+          "type": "media"
+        },
+        {
+          "title": "Worker Crushed to Death by Industrial Robot at Goseong Food Plant",
+          "url": "https://www.chosun.com/english/national-en/2026/09/28/KV4VQJOCIRCCHEMLPHP7W7V6JE",
+          "publisher": "Chosun",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "situation_awareness",
+        "basis": "cited",
+        "evidence_he": "העובד שיצא האמין שגם העובד השני יצא ולחץ על כפתור האיפוס, בעוד עמיתו עדיין בתוך אזור העבודה.",
+        "citation_url": "https://en.infomaxai.com/news/articleView.html?idxno=140915"
+      },
+      {
+        "aspect": "lockout_tagout_maintenance",
+        "basis": "analyzed",
+        "evidence_he": "בדיקת תקלה בתוך תא בלי מנעול אישי לכל נכנס מאפשרת הפעלה מחדש בידי אחר — אותו דפוס כמו Bacardi ו־St. Augustine.",
+        "citation_url": null
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "analyzed",
+        "evidence_he": "לא הייתה תקשורת חיובית 'אני בחוץ/אני בפנים' או אישור פינוי לפני איפוס.",
+        "citation_url": null
+      },
+      {
+        "aspect": "guarding_interlock_design",
+        "basis": "analyzed",
+        "evidence_he": "איפוס מבחוץ בלי חישת נוכחות בתא הוא כשל תכנון הגנה, לא רק טעות עמית.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      },
+      {
+        "name": "Korea Serious Accidents Punishment Act",
+        "relevance_he": "המשטרה ומשרד העבודה בחנו הפרות של החוק ושל חוק הבטיחות והבריאות התעסוקתית."
+      }
+    ],
+    "controls_recommended_he": [
+      "מנעול אישי לכל נכנס; איפוס אפשרי רק לאחר הסרת כל המנעולים",
+      "חישת נוכחות בתא שמונעת הפעלה מחדש",
+      "נהל אישור פינוי קולי/חתום לפני איפוס"
+    ]
+  },
+  {
+    "event_id": "fb-st-augustine-robot-cell-reset-2024",
+    "investigation": {
+      "exists": true,
+      "bodies": [
+        "OSHA"
+      ],
+      "status": "regulator_action",
+      "findings_he": "ב־2 בדצמבר 2024 נכנס מפעיל בן 18 לתא רובוטי בסנט אוגוסטין, פלורידה, לנקות חיישן; חיישני הכניסה עצרו את הזרוע. עמית בלוח הבקרה איפס את הציוד בלי לדעת שהמפעיל עדיין בפנים, והזרוע הופעלה, פגעה בו והרגה אותו. OSHA חקרה ומצאה ליקויים בתוכנית בקרת האנרגיה המסוכנת: עובדים ביצעו טיפול בלי נהלי בקרת אנרגיה ייעודיים לציוד. החברה צוטטה לפי 29 CFR 1910.147(c)(1); תשע הפרות ראשוניות צומצמו בהסדר לחמש, בקנס סופי של 40,650 דולר, ותיקון ציטוט בקרת האנרגיה הושלם באוגוסט 2025. תצורת האינטרלוק המדויקת לא נקבעה במקורות שנבדקו.",
+      "root_causes_he": [
+        "הסתמכות על עצירת חיישן במקום נטרול אנרגיה",
+        "איפוס בידי עמית שלא ידע שעובד בפנים",
+        "היעדר נהלי בקרת אנרגיה ייעודיים לציוד והדרכה"
+      ],
+      "citations": [
+        {
+          "title": "Robotic Arm Unexpectedly Activates and Fatally Strikes Employee in Florida — 2024",
+          "url": "https://thesafetybriefing.substack.com/p/robotic-arm-unexpectedly-activates",
+          "publisher": "The Safety Briefing (summarizing OSHA records)",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "lockout_tagout_maintenance",
+        "basis": "cited",
+        "evidence_he": "OSHA ציטטה לפי 1910.147(c)(1) על אי־הקמת תוכנית בקרת אנרגיה עם נהלים, הדרכה ובדיקות תקופתיות; עובדים טיפלו בציוד בלי נהלים ייעודיים.",
+        "citation_url": "https://thesafetybriefing.substack.com/p/robotic-arm-unexpectedly-activates"
+      },
+      {
+        "aspect": "mental_model_mode_confusion",
+        "basis": "cited",
+        "evidence_he": "הניתוח מדגיש: מכונה עצורה אינה מכונה מנוטרלת; חיישני בטיחות ועצירת לוח בקרה אינם תחליף ל־LOTO.",
+        "citation_url": "https://thesafetybriefing.substack.com/p/robotic-arm-unexpectedly-activates"
+      },
+      {
+        "aspect": "situation_awareness",
+        "basis": "cited",
+        "evidence_he": "העובד המטפל והעמית בלוח הבקרה לא חלקו הבנה משותפת של מיקום העובד.",
+        "citation_url": "https://thesafetybriefing.substack.com/p/robotic-arm-unexpectedly-activates"
+      },
+      {
+        "aspect": "affordance_signifier",
+        "basis": "analyzed",
+        "evidence_he": "כפתור איפוס נגיש מבחוץ בלי חיווי 'אדם בפנים' מזמין הפעלה שגרתית ומסתיר את מצב התא.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "OSHA 29 CFR 1910.147",
+        "relevance_he": "בקרת אנרגיה מסוכנת: נעילה/תיוג, נהלים ייעודיים לציוד, הדרכה ובדיקות תקופתיות."
+      },
+      {
+        "name": "OSHA 29 CFR 1910.212",
+        "relevance_he": "גידור מכונות כללי מפני סכנות לכידה, פגיעה ומעיכה."
+      },
+      {
+        "name": "ISO 10218-1/-2",
+        "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+      },
+      {
+        "name": "ANSI/A3 R15.06",
+        "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+      }
+    ],
+    "controls_recommended_he": [
+      "LOTO + אימות 'Lock, Tag, Try, Verify' לפני כניסה לתא",
+      "חיווי נוכחות בתא בלוח הבקרה וחסימת איפוס כשאדם בפנים",
+      "נהלים ייעודיים לכל ציוד והדרכה מתועדת"
+    ]
+  },
+  {
+    "event_id": "chess-robot-moscow-finger-2022",
+    "investigation": {
+      "exists": false,
+      "bodies": [],
+      "status": "media_only",
+      "findings_he": "בטורניר Moscow Chess Open ביולי 2022 סגרה זרוע רובוט שחמט את התופסן על אצבעו של ילד בן 7 ושברה אותה; הילד סיים את הטורניר עם גבס. נשיא פדרציית השחמט של מוסקבה אמר שהילד מיהר ולא נתן לרובוט זמן להגיב, שהרובוט הושכר והוצג במקומות רבים עם מומחים, ושעל המפעילים לחזק הגנות; סגן נשיא הפדרציה הרוסית כינה את הרובוט 'בטוח לחלוטין' וטען שהילד הפר כללי בטיחות. ההורים פנו לתביעה לפי הדיווחים, אך לא נמצאה חקירה רשמית, אישום או הסבר מפעיל מדוע התופסן נסגר על אצבע.",
+      "root_causes_he": [
+        "יד ילד נכנסה למרחב התנועה לפני סיום תור הרובוט",
+        "היעדר חישת מגע/כוח או עצירה על התנגדות בתופסן — לא הוכח רשמית",
+        "הפעלה מול ילדים בלי הפרדה פיזית"
+      ],
+      "citations": [
+        {
+          "title": "Chess robot breaks a boy's finger: what happened in Moscow",
+          "url": "https://roboincidents.com/blog/chess-robot-breaks-finger/",
+          "publisher": "Robo Incidents",
+          "type": "media"
+        },
+        {
+          "title": "Chess-Playing Robot Breaks Boy's Finger",
+          "url": "https://www.silicon.co.uk/e-innovation/artificial-intelligence/chess-robot-finger-break-468083",
+          "publisher": "Silicon UK",
+          "type": "media"
+        }
+      ]
+    },
+    "hfe_aspects": [
+      {
+        "aspect": "vulnerable_users_children_elderly",
+        "basis": "cited",
+        "evidence_he": "הנפגע היה ילד בן 7; בכירי הפדרציה ייחסו את האירוע לכך שמיהר ולא המתין לתור הרובוט.",
+        "citation_url": "https://www.silicon.co.uk/e-innovation/artificial-intelligence/chess-robot-finger-break-468083"
+      },
+      {
+        "aspect": "intent_signaling_communication",
+        "basis": "analyzed",
+        "evidence_he": "לא היה איתות ברור 'תורי/תורך' שילד יכול לפרש, ולא מנגנון שמונע כניסת יד בזמן תנועת הזרוע.",
+        "citation_url": null
+      },
+      {
+        "aspect": "speed_force_limits",
+        "basis": "analyzed",
+        "evidence_he": "תופסן ששובר אצבע ילד חורג מגבולות כוח בטוחים למגע עם ציבור, במיוחד ילדים.",
+        "citation_url": null
+      },
+      {
+        "aspect": "trust_reliance_calibration",
+        "basis": "analyzed",
+        "evidence_he": "הצגת הרובוט כ'בטוח לחלוטין' לאחר שימושים קודמים בלי תקלה יצרה כיול אמון יתר אצל מארגנים והורים.",
+        "citation_url": null
+      }
+    ],
+    "standards": [
+      {
+        "name": "ISO 13482",
+        "relevance_he": "רובוטים לטיפול אישי/שירות בסביבת ציבור: הגבלת כוח, מהירות ומגע עם אנשים לא־מוכשרים."
+      },
+      {
+        "name": "ISO/TS 15066",
+        "relevance_he": "גבולות כוח ולחץ למגע אדם־רובוט שיתופי; רלוונטי כנקודת ייחוס לכוח תופסן."
+      }
+    ],
+    "controls_recommended_he": [
+      "הפרדה פיזית או חיישן נוכחות יד שעוצר תנועה",
+      "הגבלת כוח תופסן ושחרור אוטומטי על התנגדות",
+      "איתות תור חזותי ברור והדרכת ילדים/הורים",
+      "מפעיל עם עצירת חירום נגישה בכל משחק"
+    ]
+  }
+]

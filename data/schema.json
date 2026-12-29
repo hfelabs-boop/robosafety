@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Robot safety video event",
+  "type": "object",
+  "required": ["id","title_he","summary_he","robot_type","failure_modes","severity","authenticity","verification","environment","sources","lesson_he"],
+  "properties": {
+    "id": {"type":"string","pattern":"^[a-z0-9-]+$"},
+    "title_he": {"type":"string"},
+    "summary_he": {"type":"string"},
+    "robot_type": {"enum":["amr_agv","industrial_arm","cobot","humanoid","quadruped","delivery_robot","service_robot","security_robot","surgical_robot","agricultural_robot","consumer_robot","drone","other_robot"]},
+    "robot_model": {"type":["string","null"]},
+    "manufacturer": {"type":["string","null"]},
+    "failure_modes": {"type":"array","items":{"enum":["perception_failure","navigation_failure","localization_failure","motion_planning_failure","balance_fall","unexpected_motion","failure_to_stop","emergency_stop_failure","safeguarding_failure","lockout_tagout_failure","human_entry_hazard_zone","communication_failure","power_battery_failure","mechanical_failure","software_control_failure","supervision_failure","crowd_proximity_failure","object_handling_failure","other"]}},
+    "severity": {"enum":["fatal","serious_injury","minor_injury","property_damage","near_miss","disruption","no_harm","unknown"]},
+    "authenticity": {"enum":["real_verified","real_unverified","demo_staged","reenactment_cgi","simulation_ai","compilation_mixed"]},
+    "verification": {"enum":["confirmed","reported","unverified","disputed"]},
+    "environment": {"enum":["warehouse","factory","public_space","restaurant","hospital","home","stage_demo","street","other","unknown"]},
+    "country": {"type":["string","null"]},
+    "incident_date": {"type":["string","null"],"pattern":"^\\d{4}-\\d{2}-\\d{2}$"},
+    "upload_date": {"type":["string","null"]},
+    "sources": {"type":"array","minItems":1,"items":{"type":"object","required":["platform","url"],"properties":{"platform":{"enum":["facebook","youtube","instagram","other"]},"url":{"type":"string","format":"uri"},"publisher":{"type":["string","null"]},"title":{"type":["string","null"]}}}},
+    "corroboration_urls": {"type":"array","items":{"type":"string"}},
+    "lesson_he": {"type":"string"},
+    "confidence": {"enum":["high","medium","low"]},
+    "notes": {"type":["string","null"]}
+  }
+}

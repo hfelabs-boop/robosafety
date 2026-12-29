@@ -1,0 +1,1158 @@
+[
+  {
+    "id": "bacardi-day-davis-palletizer-2012",
+    "title_he": "עובד זמני נמחץ בפלטייזר בבקארדי ביום הראשון (2012)",
+    "summary_he": "דיי דייוויס, עובד זמני בן 21, נכנס לנקות זכוכית מתחת לפלטייזר במפעל בקארדי בג'קסונוויל; המכונה הופעלה מחדש ללא נעילה/תיוג והוא נמחץ למוות כ־90 דקות לתוך המשמרת הראשונה.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "lockout_tagout_failure",
+      "safeguarding_failure",
+      "supervision_failure",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "fatal",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "factory",
+    "country": "USA",
+    "incident_date": "2012-08-16",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=cNcsTRQNZLE",
+        "publisher": "ProPublica (via search result)",
+        "title": "First Day on the Job Was His Last: What Happened to Day Davis"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1945288906185324/",
+        "publisher": "mrballen",
+        "title": "Day Davis story"
+      }
+    ],
+    "corroboration_urls": [
+      "https://www.tempfilm.com/_files/ugd/ad276f_069a81ff82c34bc28126d9d1d8fec991.pdf"
+    ],
+    "lesson_he": "עובד זמני ביום הראשון לא נכנס מתחת למכונה בלי LOTO, הדרכה ופיקוח; הפעלה מחדש חייבת לוודא שאזור הסכנה ריק.",
+    "confidence": "high",
+    "notes": "סרט תיעודי/סיפור, לא צילום התאונה עצמה. תאריך 2012-08-16 לפי מקורות החיפוש."
+  },
+  {
+    "id": "ocado-erith-robot-collision-fire-2021",
+    "title_he": "שלושה רובוטי מחסן התנגשו וגרמו לשריפה באוקאדו ארית' (2021)",
+    "summary_he": "אוקאדו דיווחה כי התנגשות שלושה בוטים על גריד האחסון במרכז ארית' בלונדון גרמה לשריפה ב־16 ביולי 2021; הבניין פונה, כ־100 כבאים הוזעקו, איש לא נפגע והנזק הוגבל לפחות מ־1% מהגריד.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "Ocado",
+    "failure_modes": [
+      "navigation_failure",
+      "communication_failure",
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": "United Kingdom",
+    "incident_date": "2021-07-16",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=GHz9Q9cKxXA",
+        "publisher": "YouTube (cited by Failure-First)",
+        "title": "Ocado Erith warehouse fire footage"
+      }
+    ],
+    "corroboration_urls": [
+      "https://roboincidents.com/incidents/2021-07-16-ocado-erith-warehouse-robot-collision-fire/",
+      "https://www.theregister.com/2021/07/19/ocado_robot_crash/"
+    ],
+    "lesson_he": "בצי רובוטים צפוף, כשל תיאום תנועה + סוללה יכול להפוך התנגשות קטנה לשריפת מחסן; צריך הפרדת אש וזיהוי מוקדם.",
+    "confidence": "high",
+    "notes": "שונה משריפת אנדובר 2019 שכבר במאגר. סרטון ה־YouTube צוטט במקור חיצוני; לא אומת תוכנו ישירות."
+  },
+  {
+    "id": "hunan-zhou-impaled-spikes-2018",
+    "title_he": "זרוע רובוט נפלה ושיפדה עובד בעשרה מוטות פלדה בחונאן (2018)",
+    "summary_he": "עובד בן 49 במפעל חרסינה בחונאן נפגע מזרוע מכנית שנפלה, ועשרה מוטות פלדה חדרו לזרועו, כתפו וחזהו; הוא שרד לאחר ניתוח בבית חולים.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "mechanical_failure",
+      "unexpected_motion",
+      "safeguarding_failure"
+    ],
+    "severity": "serious_injury",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "factory",
+    "country": "China",
+    "incident_date": "2018-12-04",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/embed/k3thMS7m3xc/?rel=0&autoplay=0",
+        "publisher": "YouTube (embedded in search result)",
+        "title": "Factory robot impales worker with spikes"
+      }
+    ],
+    "corroboration_urls": [
+      "https://newsinfo.inquirer.net/1062955/p2fb-factory-worker-survives-being-impaled-by-10-steel-spikes"
+    ],
+    "lesson_he": "כלי קצה חד וזרוע כבדה חייבים תמיכה/בלימה מפני נפילה, והרחקת עובדים ממסלול הנפילה האפשרי.",
+    "confidence": "medium",
+    "notes": "ה־URL כפי שהופיע מוטמע בתוצאת חיפוש. תאריך לפי דיווח Inquirer."
+  },
+  {
+    "id": "abb-arm-crushed-by-press-vietnam-fb",
+    "title_he": "זרוע ABB נמחצה במכבש בגלל שגיאת תזמון (קליפ פייסבוק)",
+    "summary_he": "צילום CCTV לכאורה מראה זרוע ABB לבנה עובדת בסנכרון עם מכבש צהוב; שגיאת אות גרמה למכבש לרדת כשהזרוע עדיין באזור התבנית והזרוע נמחצה.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "ABB",
+    "failure_modes": [
+      "communication_failure",
+      "motion_planning_failure",
+      "safeguarding_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-28",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1370913891788640/",
+        "publisher": "Dũng Datyso",
+        "title": "ĐỪNG TIN MÁY MÓC QUÁ"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סנכרון רובוט־מכבש חייב אינטרלוק חומרה, לא רק אות תוכנה; סטיית תזמון אחת הורסת זרוע ועלולה להרוג.",
+    "confidence": "medium",
+    "notes": "קריינות וייטנאמית; מדינה/מיקום לא אומתו ולכן country=null."
+  },
+  {
+    "id": "sunny-welding-fanuc-tree-paint-fb",
+    "title_he": "זרוע FANUC צובעת עץ חג מלאכותי בעוצמה מוגזמת",
+    "summary_he": "קליפ מראה זרוע FANUC צובעת עץ חג מלאכותי בריסוס חזק מדי באופן קומי/חריג.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "FANUC",
+    "failure_modes": [
+      "motion_planning_failure",
+      "object_handling_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-01-13",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1562611218107160/",
+        "publisher": "Sunny Welding",
+        "title": "FANUC arm painting artificial Christmas tree"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כיול מהירות/לחץ בתהליך צביעה הוא גם בטיחות: ריסוס חריג מעיד על תוכנית שלא נבדקה על החומר בפועל.",
+    "confidence": "low",
+    "notes": "תקציר חיפוש חלקי; תוצאה/נזק לא אומתו."
+  },
+  {
+    "id": "warehouse-collapse-lab-agv204-rice-fb",
+    "title_he": "AGV-204 מתקרב למשטח שקי אורז גבוה במיוחד",
+    "summary_he": "קליפ מראה AGV כתום המסומן AGV-204 מתקרב למשטח עמוס בשקי אורז לגובה חריג במחסן.",
+    "robot_type": "amr_agv",
+    "robot_model": "AGV-204",
+    "manufacturer": null,
+    "failure_modes": [
+      "object_handling_failure",
+      "navigation_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "simulation_ai",
+    "verification": "disputed",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-14",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2238132440412492/",
+        "publisher": "Warehouse Collapse Lab",
+        "title": "AGV-204 rice pallet"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עומס גבוה ולא יציב על AMR הוא סיכון התהפכות; גבולות גובה/מרכז כובד חייבים להיאכף במערכת.",
+    "confidence": "low",
+    "notes": "אותנטיות לא ברורה; ייתכן תוכן AI/מבוים של ערוץ קריסות מחסן."
+  },
+  {
+    "id": "lux-lucky-cctv-worker-machinery-fb",
+    "title_he": "עובד במדים כחולים ליד מכונה גדולה בצילום CCTV",
+    "summary_he": "קליפ CCTV לכאורה מראה עובד במדים כחולים עם צווארון אדום עובד על/ליד מכונה גדולה במפעל.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "human_entry_hazard_zone",
+      "safeguarding_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-02",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1502386558441064/",
+        "publisher": "Lux Lucky",
+        "title": "CCTV factory worker machinery"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קרבה למכונה פעילה בלי גידור/אינטרלוק היא דפוס התאונות החוזר ביותר בתעשייה.",
+    "confidence": "low",
+    "notes": "תקציר חיפוש קטוע; לא ידוע אם אירעה פגיעה."
+  },
+  {
+    "id": "padam-vyas-cctv-large-machine-fb",
+    "title_he": "עובד ליד מכונה גדולה בצילום CCTV מפעל",
+    "summary_he": "קליפ CCTV לכאורה מראה עובד מפעל לצד מכונה גדולה.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "human_entry_hazard_zone",
+      "safeguarding_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-04-16",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1324009339620816/",
+        "publisher": "Padam Vyas",
+        "title": "CCTV factory worker large machine"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אזורי סכנה חייבים סימון וגידור פיזי, לא הסתמכות על ערנות העובד.",
+    "confidence": "low",
+    "notes": "תקציר חלקי; תוצאה לא ידועה."
+  },
+  {
+    "id": "indonesia-safety-cctv-repair-large-equipment-fb",
+    "title_he": "עובד הנדסה מתקן מכונה כפוף ליד ציוד גדול",
+    "summary_he": "דף בטיחות אינדונזי פרסם CCTV מפעל שבו עובד כפוף מתקן מכונה ליד ציוד גדול.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "lockout_tagout_failure",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-07-29",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/27706188562383792/",
+        "publisher": "Info Keselamatan Kesehatan Kerja",
+        "title": "CCTV factory repair"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תיקון בתוך אזור תנועה דורש בידוד אנרגיה מאומת לפני כניסה.",
+    "confidence": "low",
+    "notes": "מדינה לא אומתה מהקליפ עצמו."
+  },
+  {
+    "id": "thai-white-arm-restricted-entry-2024-fb",
+    "title_he": "עובד נכנס לאזור מוגבל של זרוע לבנה מאחורי גדר צהובה",
+    "summary_he": "CCTV מפעל עם תאריך 2024-08 לכאורה מראה זרוע לבנה בתוך גידור צהוב ועובד במדים אפורים נכנס לאזור המוגבל.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "human_entry_hazard_zone",
+      "safeguarding_failure",
+      "lockout_tagout_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-31",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1505688018005123/",
+        "publisher": "แมว เหมียว",
+        "title": "White robot arm yellow fencing worker enters"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גדר בלי אינטרלוק שמפסיק תנועה בפתיחה היא רק סימון, לא הגנה.",
+    "confidence": "low",
+    "notes": "שם הדף תאילנדי אך מיקום האירוע לא אומת; תאריך על הצילום לא אומת כתאריך אירוע."
+  },
+  {
+    "id": "md-rasel-white-machine9-arm-close-fb",
+    "title_he": "עובד קרוב מדי לזרוע אוטומטית מעל מכונה 9",
+    "summary_he": "סרטון בטיחות מפוצל מראה CCTV של מכונה לבנה מסומנת 9 וזרוע עילית, ועובד עומד קרוב לציוד הנע.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "human_entry_hazard_zone",
+      "safeguarding_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-10-10",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/974743045674236/",
+        "publisher": "MD Rasel Miah",
+        "title": "WATCH THE ARM... SOMETHING CHANGES FAST"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מרחק בטיחות ואינטרלוקים מאומתים הם ההבדל בין כמעט־תאונה לפגיעה.",
+    "confidence": "low",
+    "notes": "לא ברור מהתקציר אם הייתה פגיעה; סווג כמעט־תאונה בזהירות."
+  },
+  {
+    "id": "susmita-bw-arm-strikes-worker-fb",
+    "title_he": "זרוע מפילה עובד בצילום אבטחה שחור־לבן",
+    "summary_he": "סרטון הסברה מפוצל מראה CCTV שחור־לבן שבו עובד מתקרב לזרוע גדולה, נפגע ומתמוטט לרצפה.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "human_entry_hazard_zone",
+      "failure_to_stop",
+      "safeguarding_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-12",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1492921059467876/",
+        "publisher": "Susmita",
+        "title": "Robot Machine Safety: Never Work Too Close"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט לא 'רואה' עובד שנכנס למסלולו אלא אם תוכנן לכך; צריך גידור/חיישני נוכחות.",
+    "confidence": "low",
+    "notes": "חומרת פגיעה לא ידועה מהתקציר."
+  },
+  {
+    "id": "safety1st-agv-transports-man-in-crate-fb",
+    "title_he": "AGV מסיע אדם יושב בתוך ארגז עץ (הדגמה מסוכנת)",
+    "summary_he": "מלגזת משטחים אוטונומית צהובה־שחורה מרימה ומסיעה ארגז עץ שבתוכו יושב אדם עם מחשב נייד במחסן.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "supervision_failure",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-13",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/29721169924180106/",
+        "publisher": "Safety 1st Forklift Training",
+        "title": "Autonomous pallet jack transports crate with man"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "AGV לא אמור להסיע אנשים; הדגמות כאלה מנרמלות שימוש אסור ומסוכן.",
+    "confidence": "medium",
+    "notes": "הדגמה מבוימת לכאורה; לא תאונה."
+  },
+  {
+    "id": "tech-master-fanuc-loto-training-fb",
+    "title_he": "הדגמת LOTO מלאה לזרוע FANUC",
+    "summary_he": "סרטון הדרכה מדגים שישה שלבי נעילה/תיוג לזרוע FANUC: עצירה, בידוד, מנעול ותג, אימות אפס אנרגיה, תחזוקה והפעלה מבוקרת.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "FANUC",
+    "failure_modes": [
+      "lockout_tagout_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-09-30",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1647734320195719/",
+        "publisher": "TECH Master",
+        "title": "FANUC LOTO procedure"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זהו הסטנדרט שרוב תאונות הזרוע מפרות: בידוד + מנעול אישי + אימות לפני כניסה.",
+    "confidence": "medium",
+    "notes": "הדרכה, לא אירוע כשל; נכלל כהפרדה ברורה מסוג הדגמה."
+  },
+  {
+    "id": "borunte-welding-men-close-snack-money-fb",
+    "title_he": "שני גברים צמודים לזרוע ריתוך Borunte פעילה",
+    "summary_he": "בהדגמת מכירות, שני גברים עומדים ליד שולחן ריתוך בזמן שזרוע Borunte אדומה מרתכת בניצוצות, עם חטיף וכסף על השולחן.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "Borunte",
+    "failure_modes": [
+      "supervision_failure",
+      "safeguarding_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-26",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/997324029899114/",
+        "publisher": "Borunte Robot",
+        "title": "Welding demonstration close to workers"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמות מכירות בלי גידור/ציוד מגן מלמדות הרגלים מסוכנים; ריתוך רובוטי דורש מרחק ומיגון עיניים.",
+    "confidence": "medium",
+    "notes": "לא דווחה פגיעה."
+  },
+  {
+    "id": "borunte-mobile-welding-cobot-demo-fb",
+    "title_he": "קובוט ריתוך נייד מופעל אחרי לימוד ידני",
+    "summary_he": "אדם מלמד ידנית מסלול לקובוט ריתוך נייד ואז הרובוט מרתך אוטונומית בניצוצות ועשן.",
+    "robot_type": "cobot",
+    "robot_model": null,
+    "manufacturer": "Borunte",
+    "failure_modes": [
+      "supervision_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-28",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1644394227014587/",
+        "publisher": "Borunte robots Mike",
+        "title": "Mobile Welding Cobot"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קובוט ריתוך עדיין פולט קרינה וניצוצות; 'שיתופי' לא מבטל מיגון תהליך.",
+    "confidence": "medium",
+    "notes": "הדגמת מוצר."
+  },
+  {
+    "id": "moncee-agv-lidar-scanning-zones-demo-fb",
+    "title_he": "הדגמת אזורי סריקת LiDAR ל־AGV",
+    "summary_he": "הדגמה מראה AGV עוצר כשאדם נכנס לאזור הסריקה המוגדר, כולל זיהוי רגליים ליד מכונה.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "MONCEE",
+    "failure_modes": [
+      "perception_failure",
+      "failure_to_stop"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-11-11",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1145549567941402/",
+        "publisher": "moncee sensor",
+        "title": "Intelligent AGV Safety Sensors"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אזורי סריקה מוגדרים נכון הם שכבת ההגנה המרכזית של AGV ליד אנשים.",
+    "confidence": "medium",
+    "notes": "הדגמת יצרן; שונה מהדגמת קצה־המגע שכבר במאגר."
+  },
+  {
+    "id": "hikvision-agv-lidar-navigation-demo-fb",
+    "title_he": "הדגמת LiDAR לניווט והימנעות ממכשולים ב־AGV/AMR",
+    "summary_he": "סרטון קידום של Hikvision מציג חיישני LiDAR על AGV כתומים/צהובים עם גרפיקת אזורי זיהוי וטענת 'אין סיכון התנגשות'.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "Hikvision",
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-04",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1956480825332448/",
+        "publisher": "Hikvision",
+        "title": "Warehouse chaos? Not anymore"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טענות שיווק של 'אפס התנגשויות' חייבות אימות בתנאי אתר אמיתיים, כולל עיוורון חיישן ולכלוך.",
+    "confidence": "medium",
+    "notes": "אנימציה/קידום, לא אירוע."
+  },
+  {
+    "id": "hyundai-agv-amr-animation-fb",
+    "title_he": "אנימציית יונדאי: AGV עוצר למכשול, AMR מחשב מסלול מחדש",
+    "summary_he": "אנימציית 3D של Hyundai מסבירה AGV במסלול קבוע שעוצר למכשול ו־AMR שמזהה עובד ומחשב מסלול חלופי.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "Hyundai",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-06-12",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/HyundaiMotorGroupNewsroom/videos/1235599724882786/",
+        "publisher": "Hyundai Motor Group",
+        "title": "Core Robotics Powering the Smart Factory: AGV & AMR"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ההבדל AGV/AMR הוא גם הבדל סיכון: מסלול קבוע צפוי מול תכנון דינמי ליד אנשים.",
+    "confidence": "high",
+    "notes": "אנימציית הסברה."
+  },
+  {
+    "id": "lyncuan-cobot-palletizer-force-stop-demo-fb",
+    "title_he": "פלטייזר קובוטי עם חישת כוח ועצירה במגע",
+    "summary_he": "הדגמה של פלטייזר קובוטי שחור־לבן מערים ארגזים; היצרן טוען חישת כוח שעוצרת מיד במגע ומאפשרת עבודה בלי גדר.",
+    "robot_type": "cobot",
+    "robot_model": null,
+    "manufacturer": "Lyncuan",
+    "failure_modes": [
+      "object_handling_failure",
+      "failure_to_stop"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-28",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/28093480233683556/",
+        "publisher": "Lyncuan Palletizing Robots",
+        "title": "Cobot palletizer force sensing"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עצירה במגע לא מספיקה כשהמטען כבד/חד; הערכת סיכונים היא ליישום כולו, לא לזרוע בלבד.",
+    "confidence": "medium",
+    "notes": "טענות יצרן בהדגמה."
+  },
+  {
+    "id": "lnc-robot-collision-detection-retreat-demo-fb",
+    "title_he": "זרוע LNC עוצרת ונסוגה אחרי מגע/דחיפה",
+    "summary_he": "הדגמה במעבדה: אדם נוגע ודוחף זרוע תעשייתית לבנה בתנועה, והרובוט עוצר ונסוג בעצמו.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "LNC",
+    "failure_modes": [
+      "failure_to_stop",
+      "unexpected_motion"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-22",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/groups/2355840171906275/permalink/2393680144788944/",
+        "publisher": "LNC Philippines",
+        "title": "Collision detection on a real LNC robot"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זיהוי התנגשות ונסיגה מפחיתים נזק, אך אינם תחליף לגידור במהירויות/מטענים גבוהים.",
+    "confidence": "medium",
+    "notes": "הדגמה מבוקרת."
+  },
+  {
+    "id": "readyon-cobot-welding-observers-demo-fb",
+    "title_he": "עובדים צופים בקובוט ריתוך ReadyOn",
+    "summary_he": "שני עובדים בקסדות ואפודים צופים בזרוע לבנה־ירוקה מרתכת חלקי מתכת במבחן באתר.",
+    "robot_type": "cobot",
+    "robot_model": null,
+    "manufacturer": "ReadyOn (NODHA)",
+    "failure_modes": [
+      "supervision_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-28",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1933188154371700/",
+        "publisher": "Jeff Huang",
+        "title": "Cobot Welding"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גם בקובוט ריתוך צריך מרחק, מיגון עיניים ובקרת ניצוצות.",
+    "confidence": "medium",
+    "notes": "הדגמת מוצר."
+  },
+  {
+    "id": "abb-gofa-press-brake-demo-fb",
+    "title_he": "קובוט ABB GoFa עובד עם מכבש כיפוף",
+    "summary_he": "סרטון מקרה של ABB מציג GoFa מטפל בחלקי מתכת עם מכבש כיפוף RPC MULTI S במפעל Sial Safety.",
+    "robot_type": "cobot",
+    "robot_model": "GoFa",
+    "manufacturer": "ABB",
+    "failure_modes": [
+      "object_handling_failure",
+      "safeguarding_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-04",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1711949630270943/",
+        "publisher": "ABBRobotics",
+        "title": "GoFa helps Sial Safety"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שילוב קובוט עם מכבש מחייב הערכת סיכון משותפת: המכבש, לא הזרוע, הוא לרוב הסכנה הגדולה.",
+    "confidence": "medium",
+    "notes": "סרטון קידום/מקרה."
+  },
+  {
+    "id": "dobot-nova5-caged-cobot-dip-demo-fb",
+    "title_he": "קובוט DOBOT Nova 5 בתוך כלוב בטיחות",
+    "summary_he": "זרוע DOBOT Nova 5 בתוך כלוב טובלת מוטות נחושת בתהליך חוזר, ועובד נראה מאחורי זכוכית.",
+    "robot_type": "cobot",
+    "robot_model": "Nova 5",
+    "manufacturer": "DOBOT",
+    "failure_modes": [
+      "safeguarding_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-28",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/4839226306308196/",
+        "publisher": "ALTEM",
+        "title": "Copper Rod Dip Coating Automation"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כלוב סביב קובוט מעיד שהיישום/התהליך, לא הזרוע, קובע את רמת ההגנה הנדרשת.",
+    "confidence": "medium",
+    "notes": "הדגמת מוצר."
+  },
+  {
+    "id": "koza-agv-pallet-amr-demo-fb",
+    "title_he": "AGV של KOZA מובילים משטחים גבוהים במחסן מזון",
+    "summary_he": "הדגמה מראה AGV כחולים מובילים משטחי שקי Samyang וארגזים גבוהים במחסן, עם גרפיקת זיהוי חיישנים.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "KOZA Robotics",
+    "failure_modes": [
+      "object_handling_failure",
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-26",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2228509324728676/",
+        "publisher": "KOZA Robot",
+        "title": "Autonomous Pallet AMR"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "משטחים גבוהים על AMR דורשים גבולות יציבות ומהירות לפי עומס.",
+    "confidence": "medium",
+    "notes": "הדגמת יצרן."
+  },
+  {
+    "id": "southward-aiten-amr-pallet-demo-fb",
+    "title_he": "AMR של AITEN מוביל ערימת משטחים ריקים",
+    "summary_he": "רובוט משטחים אפור־כתום של AITEN מרים ומוביל ערימת משטחי עץ במחסן, עובר מסדרון צר כשצופים באפודים מתבוננים.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "AITEN",
+    "failure_modes": [
+      "navigation_failure",
+      "object_handling_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-22",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1176055808470022/",
+        "publisher": "Southward Warehouse Automation",
+        "title": "AITEN AMR pallet mover"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מעברים צרים + ערימות גבוהות = צורך בהפרדת הולכי רגל ובקרת מהירות.",
+    "confidence": "medium",
+    "notes": "הדגמה באתר."
+  },
+  {
+    "id": "kuka-mobile-forklift-amr-demo-fb",
+    "title_he": "מלגזות ניידות אוטונומיות של KUKA במעבר מחסן",
+    "summary_he": "סרטון KUKA מציג מלגזות AGV שחורות בין מדפים, עם גרפיקת סריקת לייזר וניווט חכם.",
+    "robot_type": "amr_agv",
+    "robot_model": "KMF 1500P series",
+    "manufacturer": "KUKA",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-14",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1771929333900117/",
+        "publisher": "KUKA",
+        "title": "Mobile forklifts"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מלגזה אוטונומית היא רכב תעשייתי לכל דבר: נתיבים, צמתים והולכי רגל חייבים תכנון תנועה.",
+    "confidence": "medium",
+    "notes": "סרטון קידום."
+  },
+  {
+    "id": "borunte-welding-bowl-held-no-ppe-fb",
+    "title_he": "אדם מחזיק קערה ליד ריתוך רובוטי בלי ציוד מגן",
+    "summary_he": "בהדגמת Borunte, אדם בחולצת פולו מחזיק קערה מוזהבת ליד שולחן בזמן שזרוע אדומה מרתכת בניצוצות, בלי ציוד מגן נראה.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "Borunte",
+    "failure_modes": [
+      "supervision_failure",
+      "safeguarding_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-28",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2012081006437335/",
+        "publisher": "Borunte industrial",
+        "title": "Welding robot demonstration"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ידיים בתוך אזור ריתוך פעיל הן כשל הדרכה/הדגמה, גם אם 'רק לדקה'.",
+    "confidence": "medium",
+    "notes": "לא דווחה פגיעה."
+  },
+  {
+    "id": "longen-welding-worker-observer-fb",
+    "title_he": "עובד באפוד וקסדה אדומים צופה בריתוך Longen מקרוב",
+    "summary_he": "זרוע לבנה של Longen מרתכת MIG על שולחן כחול ועובד באפוד/קסדה אדומים עומד סמוך וצופה.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "LONGEN",
+    "failure_modes": [
+      "supervision_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-27",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1167774906165258/",
+        "publisher": "Longen Automation",
+        "title": "Robotic Welding Robot"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "צפייה מקרוב בריתוך דורשת מיגון עיניים/פנים ומרחק, גם עם קסדה.",
+    "confidence": "medium",
+    "notes": "הדגמת מוצר."
+  },
+  {
+    "id": "yt-factory-worker-serviced-arm-compilation",
+    "title_he": "אוסף: 39 אירועי מקום עבודה, כולל שירות זרוע רובוט",
+    "summary_he": "אוסף YouTube של 39 אירועים מצולמים ממפעלים/מחסנים/בנייה עם פרשנות בטיחות; הכותרת מתמקדת בעובד ששירת זרוע רובוט.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=oEI031AGsO0",
+        "publisher": "Stay Safe",
+        "title": "Factory Worker Serviced The Robotic Arm."
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אוספים מערבבים סיכונים שונים; יש לפרק לאירועים בודדים לפני הסקת מסקנות.",
+    "confidence": "low",
+    "notes": "אוסף מעורב, לא אירוע יחיד מזוהה."
+  },
+  {
+    "id": "yt-terrifying-moments-factories-compilation",
+    "title_he": "אוסף: רגעים מפחידים בתוך מפעלים",
+    "summary_he": "אוסף YouTube של מכונות תעשייתיות יוצאות משליטה, רובוטים מתנהגים מוזר, קריסות ושריפות.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=D7uSHophr1g",
+        "publisher": "YouTube",
+        "title": "Terrifying Moments Inside Factories"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כותרות אוסף לא מוכיחות סיבה/תוצאה; נדרש אימות לכל קטע.",
+    "confidence": "low",
+    "notes": "אוסף מעורב."
+  },
+  {
+    "id": "yt-robots-going-wrong-part2-compilation",
+    "title_he": "אוסף: רובוטים משתבשים מול מצלמה, חלק 2",
+    "summary_he": "אוסף YouTube עם פרקים של כשלי רובוטים תעשייתיים והומנואידים.",
+    "robot_type": "other_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=b6xZtNV5ggg",
+        "publisher": "YouTube",
+        "title": "Robots Going Completely Wrong Caught on Camera - Part 2"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אוסף הוא נקודת התחלה לחיפוש, לא מקור אימות.",
+    "confidence": "low",
+    "notes": "אוסף מעורב; ייתכנו כפילויות עם אירועים במאגר."
+  },
+  {
+    "id": "yt-hillarious-robot-arm-malfunction",
+    "title_he": "תקלת זרוע רובוט (כותרת בלבד)",
+    "summary_he": "סרטון YouTube בכותרת 'Hillarious Robot Arm Malfunction' ללא פרטים נוספים בתוצאת החיפוש.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "unknown",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=WdrP3htLGIw",
+        "publisher": "YouTube",
+        "title": "Hillarious Robot Arm Malfunction"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בלי הקשר אי אפשר ללמוד מהקליפ; נדרש צפייה/אימות לפני שימוש.",
+    "confidence": "low",
+    "notes": "רק כותרת נלכדה בחיפוש."
+  },
+  {
+    "id": "yt-workplace-horrors-compilation",
+    "title_he": "אוסף סיפורי אימה במקום העבודה",
+    "summary_he": "אוסף YouTube הכולל את סיפור רוברט ויליאמס ואירועים נוספים.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=fhdLz_2nfqM",
+        "publisher": "YouTube",
+        "title": "Workplace Horrors compilation"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סיפורים היסטוריים באוסף עלולים לערבב עובדות ודרמטיזציה.",
+    "confidence": "low",
+    "notes": "כולל אירועים שכבר במאגר; לא אירוע חדש יחיד."
+  },
+  {
+    "id": "yt-ai-robot-fails-tokyo-explosion-claim",
+    "title_he": "טענה לא מאומתת: פיצוץ רובוט 10 טון בטוקיו 2019",
+    "summary_he": "סרטון כשלים טוען ל'פיצוץ מפעל בטוקיו 2019: תקלת רובוט 10 טון קטלנית' ללא אימות בתוצאת החיפוש.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "disputed",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=7FS8ln3PXCs",
+        "publisher": "YouTube",
+        "title": "AI & Robot Fails: Shocking Mishaps"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טענות סנסציוניות בלי מקור ראשוני מסומנות disputed ולא נספרות כעובדה.",
+    "confidence": "low",
+    "notes": "לא נמצא אישוש עצמאי לטענת טוקיו בחיפוש זה."
+  },
+  {
+    "id": "tj-clark-black-arm-technicians-fb",
+    "title_he": "טכנאים ליד זרוע שחורה גדולה על בסיס צהוב (Camera 01)",
+    "summary_he": "קליפ מראה טכנאים ליד זרוע רובוט שחורה גדולה על בסיס צהוב, עם סימון Camera 01.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "supervision_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-05-04",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/tj.clark.75/videos/954105599963712/",
+        "publisher": "J Larenz OneHunnit",
+        "title": "Technicians near black robotic arm"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עבודה צמוד לזרוע גדולה דורשת בידוד/מצב לימוד מופחת מהירות.",
+    "confidence": "low",
+    "notes": "ייתכן שזהו אותו אירוע השתוללות בסין שכבר במאגר תחת הומנואיד; לבדוק כפילות במיזוג."
+  },
+  {
+    "id": "hikvision-arm-collision-camera-animation-fb",
+    "title_he": "אנימציית Hikvision: מצלמת מניעת התנגשות לזרוע רובוט",
+    "summary_he": "אנימציית 3D של Hikvision מדגימה זיהוי עובדים, אזורי הגנה מדורגים, האטה ועצירת STOP כשעובד נכנס לאזור פנימי.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "Hikvision",
+    "failure_modes": [
+      "perception_failure",
+      "failure_to_stop"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-07-31",
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/27990568507244126/",
+        "publisher": "Hikvision",
+        "title": "Collision Prevention Camera for Robotic Arms"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אזורי הגנה מדורגים (האטה ואז עצירה) טובים מעצירת חירום בלבד, אם אומתו באתר.",
+    "confidence": "medium",
+    "notes": "אנימציית מוצר DS-2DV6805JXB/PLD-RSG לפי התקציר."
+  }
+]

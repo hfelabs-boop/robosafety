@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "neura-4ne1-computex-collapse",
+    "title_he": "NEURA 4NE-1 קורס על במת Computex",
+    "summary_he": "רילס אינסטגרם נוספים של קריסת ה־NEURA 4NE-1 במהלך מצגת Qualcomm ב־Computex.",
+    "robot_type": "humanoid",
+    "robot_model": "4NE-1",
+    "manufacturer": "NEURA Robotics",
+    "failure_modes": [
+      "balance_fall",
+      "software_control_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-08-02",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Dbir-vhDBL7/",
+        "publisher": "@canaltech",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DbUMOzhCY5_/",
+        "publisher": "@digitaltrends",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DbSIoFfyfzB/",
+        "publisher": "@uncover.robotics",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמה חיה צריכה מרחב נפילה וניתוק מהיר מהקהל.",
+    "confidence": "high",
+    "notes": "מקורות אינסטגרם חדשים לאירוע קיים."
+  },
+  {
+    "id": "aidol-moscow-debut-fall-2025",
+    "title_he": "AIDOL נופל בהשקה במוסקבה",
+    "summary_he": "רילס אינסטגרם של נפילת AIDOL בהשקה במוסקבה, 11 בנובמבר 2025.",
+    "robot_type": "humanoid",
+    "robot_model": "AIDOL",
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "Russia",
+    "incident_date": "2025-11-11",
+    "upload_date": "2025-11-13",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DQ_id-wAlRH/",
+        "publisher": "@debora_d_diniz",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DRAog86Dl_9/",
+        "publisher": "@united24.media",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DQ8Ibe0DBZe/",
+        "publisher": "@innovation",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בכורה ציבורית בלי רצועת בטיחות חושפת כשל שיווי משקל בסיסי.",
+    "confidence": "high",
+    "notes": "מקורות אינסטגרם חדשים לאירוע קיים."
+  },
+  {
+    "id": "xpeng-iron-shenzhen-fall-2026",
+    "title_he": "XPeng Iron נופל בקניון בשנג'ן",
+    "summary_he": "ריל אינסטגרם של הופעת הבכורה של XPeng Iron בשנג'ן.",
+    "robot_type": "humanoid",
+    "robot_model": "Iron",
+    "manufacturer": "XPeng",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": "2026-01-31",
+    "upload_date": "2026-02-09",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DUiAg2UATV6/",
+        "publisher": "@straits_times",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמה בקניון דורשת מחסום קהל ומשטח נפילה.",
+    "confidence": "high",
+    "notes": "מקור אינסטגרם חדש לאירוע קיים."
+  },
+  {
+    "id": "unitree-h1-tethered-flailing-workshop",
+    "title_he": "Unitree H1 משתולל כשהוא תלוי בסדנה",
+    "summary_he": "רילס אינסטגרם של H1 תלוי ממנוף המשתולל בסדנה.",
+    "robot_type": "humanoid",
+    "robot_model": "H1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "unexpected_motion",
+      "software_control_failure",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "factory",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2025-05-03",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DJMTtN3KWwQ/",
+        "publisher": "@technology",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DJKYW2evVlj/",
+        "publisher": "@mrbizarro_archivos",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רצועת תלייה חייבת להיכנס למודל הבקרה, אחרת נוצר לולאת תיקון מסוכנת.",
+    "confidence": "high",
+    "notes": "מקורות אינסטגרם חדשים לאירוע קיים."
+  },
+  {
+    "id": "chicago-delivery-robot-bus-shelter-glass-2026",
+    "title_he": "רובוט משלוחים מנפץ זכוכית תחנת אוטובוס בשיקגו",
+    "summary_he": "רילס אינסטגרם נוספים, כולל דיווחי חדשות מקומיים, של התנגשות רובוט Serve בתחנת CTA בשיקגו.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Serve Robotics",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": "2026-03-22",
+    "upload_date": "2026-03-24",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWRo1EPs1YZ/",
+        "publisher": "@404mediaco",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWRe0h0DhMr/",
+        "publisher": "@c_demar",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DXIJl9aEcGM/",
+        "publisher": "@cbschicago",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWPyu7rDVf2/",
+        "publisher": "@centre_construction_group",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWUJfHIkbtS/",
+        "publisher": "@fox32chicago",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זיהוי מכשולים שקופים (זכוכית) הוא נקודת עיוורון קלאסית לחיישנים.",
+    "confidence": "high",
+    "notes": "מקורות אינסטגרם חדשים לאירוע קיים."
+  },
+  {
+    "id": "starship-bus-collision-tallinn-2026",
+    "title_he": "רובוט Starship נכנס למעבר חצייה באדום ואוטובוס בולם בחדות בטאלין",
+    "summary_he": "רילס אינסטגרם של התנגשות האוטובוס ורובוט המשלוחים בטאלין, 26 באוקטובר 2026.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Starship Technologies",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "street",
+    "country": "Estonia",
+    "incident_date": "2026-10-26",
+    "upload_date": "2026-10-30",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DfG_xxXlGVJ/",
+        "publisher": "@official_cybernews",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DfGg45kjbgb/",
+        "publisher": "@anewz.tv",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ציות לרמזור ותזמון חצייה הם דרישת בטיחות, לא נימוס.",
+    "confidence": "high",
+    "notes": "מקורות אינסטגרם חדשים לאירוע קיים."
+  },
+  {
+    "id": "tesla-optimus-miami-fall-2025",
+    "title_he": "Optimus קורס בדמו במיאמי",
+    "summary_he": "רילס אינסטגרם רבים של נפילת Optimus לאחור ליד שולחן בקבוקי מים במיאמי.",
+    "robot_type": "humanoid",
+    "robot_model": "Optimus",
+    "manufacturer": "Tesla",
+    "failure_modes": [
+      "balance_fall",
+      "supervision_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2025-12-08",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DSAwjdEADt2/",
+        "publisher": "@digitaltrends",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DSDY4POj0VX/",
+        "publisher": "@longliveai",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DSAL9AAE2BZ/",
+        "publisher": "@evolving.ai",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DSDelrsjat8/",
+        "publisher": "@official_cybernews",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טלה־אופרציה בלי נפילת־בטיחות (fail-safe) מפילה את הרובוט עם המפעיל.",
+    "confidence": "high",
+    "notes": "מקורות אינסטגרם חדשים לאירוע קיים."
+  },
+  {
+    "id": "coco-brightline-train-miami",
+    "title_he": "רובוט Coco נתקע על פסי רכבת ונפגע מרכבת Brightline במיאמי",
+    "summary_he": "ריל אינסטגרם של רובוט משלוחים על פסי Brightline במיאמי שנמחץ בידי רכבת.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Coco",
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-01-16",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DTjY0v1DhWm/",
+        "publisher": "@onlyindade",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DTuKweMFaJP/",
+        "publisher": "@straits_times",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מעברי רכבת חייבים להיות אזור אסור מוחלט במפת הניווט.",
+    "confidence": "high",
+    "notes": "מקורות אינסטגרם חדשים לאירוע קיים."
+  },
+  {
+    "id": "traffic-cam-truck-destroys-delivery-robot",
+    "title_he": "משאית מרסקת רובוט משלוחים במעבר חצייה (מצלמת תנועה)",
+    "summary_he": "עותקי אינסטגרם נוספים של קליפ מצלמת התנועה החשוד כ־AI.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-12-14",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Dg7MHNKmpfv/",
+        "publisher": "@evanrosenman",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Dg-EfBiyG8G/",
+        "publisher": "@ampski2",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קליפ ויראלי בלי מקור ראשוני אינו ראיה לאירוע.",
+    "confidence": "low",
+    "notes": "מקורות אינסטגרם חדשים; חשד AI נשמר."
+  },
+  {
+    "id": "banquet-hall-humanoid-double-collapse",
+    "title_he": "הומנואיד קורס פעמיים באולם אירועים",
+    "summary_he": "ריל אינסטגרם של הומנואיד שוכב ללא תנועה בין שולחנות באולם אירועים.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-10-30",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DfGdLzQvVnt/",
+        "publisher": "@fionamacpa",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט שנפל בין אורחים צריך פרוטוקול פינוי, לא קהל סביבו.",
+    "confidence": "low",
+    "notes": "ייתכן שזהו אותו אירוע אולם קיים; לא אומת."
+  },
+  {
+    "id": "ig-humanoid-weightlifting-fall-beijing-games",
+    "title_he": "הומנואיד נופל בהרמת משקולות במשחקי הרובוטים בבייג'ין",
+    "summary_he": "רובוט מרים מוט קל מעל הראש, מאבד שיווי משקל, מפיל את המוט ונופל לאחור בזירה.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "object_handling_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-12-01",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DgbG6hQBl8S/",
+        "publisher": "@blakewebber",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Dce-56EPoI9/",
+        "publisher": "@pubity",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עומס בידיים משנה את מרכז הכובד; בקרה חייבת לפצות בזמן אמת.",
+    "confidence": "medium",
+    "notes": "אותו קליפ מופיע בעותקים מתאריכים שונים."
+  },
+  {
+    "id": "ig-engineered-arts-squat-fall-expo",
+    "title_he": "רובוט Engineered Arts נופל בניסיון כריעה בתערוכה",
+    "summary_he": "רובוט מנופף לקהל, מנסה לכרוע, נופל לאחור, ומתהפך שוב כשמנסים להעמידו.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": "Engineered Arts",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-02-08",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DF0YY4SPFwI/",
+        "publisher": "@johnnyknoxville",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מעברי תנוחה הם רגעי הסיכון בהדגמות קרובות לקהל.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-red-dress-dancing-robot-fall-plaza",
+    "title_he": "רובוט רוקד בשמלה אדומה נופל ברחבה ציבורית",
+    "summary_he": "רובוט בתלבושת מסורתית אדומה רוקד בין עצי דובדבן, מסתובב ומאבד שיווי משקל.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-03-19",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWEonTVjw70/",
+        "publisher": "@blakemcgrath",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWg08Y4goa4/",
+        "publisher": "@longliveai",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מופע חוץ על ריצוף לא אחיד דורש בדיקת משטח מוקדמת.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-stage-dancing-robot-collapse-stairs",
+    "title_he": "רובוט רוקד קורס על מדרגות במה ונגרר החוצה",
+    "summary_he": "רובוט בחולצה רוקד באורות סגולים, מועד ליד המדרגות, קורס עליהן ונגרר מהבמה בידי איש צוות.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-20",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYkCvetAILE/",
+        "publisher": "@kevonstage",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYlBu3Hvt5r/",
+        "publisher": "@iamkelmitchell",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מדרגות במה הן מכשול קטלני לכוריאוגרפיה רובוטית.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-beijing-robot-games-malfunctions-compilation",
+    "title_he": "לקט תקלות ממשחקי ההומנואידים בבייג'ין 2026",
+    "summary_he": "דיווח על רובוטים רבים המתקלקלים באירועי משחקי ההומנואידים העולמיים בבייג'ין.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure",
+      "software_control_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-20",
+    "upload_date": "2026-08-20",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DcQoe0ZEkdJ/",
+        "publisher": "@kagan.dunlap",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DcrpHuAvTCp/",
+        "publisher": "@rap",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תחרויות חושפות שיעור כשל אמיתי שמצגות שיווקיות מסתירות.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-beijing-games-runner-waist-break",
+    "title_he": "רובוט רץ שובר מותן ומתרסק למחסום בבייג'ין",
+    "summary_he": "הומנואיד רץ במהירות על מסלול כחול, מאבד שליטה ומתרסק למחסום בטיחות.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-08-21",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DcUCHo7xWOt/",
+        "publisher": "@blakewebber",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DcR2SdQzRCg/",
+        "publisher": "@polymarket",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DcTV1N0D7pm/",
+        "publisher": "@frontofficesports",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מהירות ריצה בלי שלמות מבנית מספקת מסתיימת בשבר.",
+    "confidence": "medium",
+    "notes": "עותקים רבים של אותו רגע."
+  },
+  {
+    "id": "ig-office-martial-arts-humanoid-fall",
+    "title_he": "הומנואיד בתנועות לחימה נופל במשרד",
+    "summary_he": "רובוט מבצע תנועות אגרסיביות דמויות אמנות לחימה בין שולחנות עבודה ונופל על גבו.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "balance_fall",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-09-09",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DdENwfHO3VN/",
+        "publisher": "@yang.changshun",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמת תנועות לחימה ליד עובדים דורשת אזור חיץ.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-bart3-bumped-fall-convention",
+    "title_he": "רובוט BART 3 נופל מדחיפת עובר אורח בכנס",
+    "summary_he": "אדם נתקל ברובוט קטן בקהל; הרובוט נופל, כובעו נופל, והוא קם בעצמו.",
+    "robot_type": "humanoid",
+    "robot_model": "BART 3",
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-07-28",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DbV0c2cOu3T/",
+        "publisher": "@the_greatest_entertainer",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "צפיפות קהל היא סיכון נפילה גם לרובוט יציב.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-unitree-balance-push-kick-demo",
+    "title_he": "הדגמת שיווי משקל: דוחפים ובועטים ב־Unitree",
+    "summary_he": "מציג דוחף רובוט Unitree מכיוונים שונים ולבסוף בועט בו ומפילו; הרובוט קם בעצמו.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-14",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYToZFCujjK/",
+        "publisher": "@trickshotcop",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מבחן דחיפה מבוקר שונה מנפילה לא מבוקרת ליד קהל.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-booster-t1-pushed-fall-expo",
+    "title_he": "Booster T1 נופל מדחיפה בתערוכה וקם",
+    "summary_he": "מבקר דוחף Booster T1 בחזה; הרובוט נופל על השטיח וקם בעצמו.",
+    "robot_type": "humanoid",
+    "robot_model": "T1",
+    "manufacturer": "Booster Robotics",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-01-08",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DElRBTgS3aM/",
+        "publisher": "@richontech",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הזמנת קהל לדחוף רובוט צריכה גבול כוח מוגדר.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-exhibition-humanoid-flailing-floor",
+    "title_he": "הומנואיד קטן משתולל על רצפת תערוכה ומוחזק בידי צוות",
+    "summary_he": "רובוט שוכב ומנופף בגפיים בלי שליטה; שני אנשי צוות כורעים להחזיקו.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "software_control_failure",
+      "failure_to_stop"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-08-21",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DcS_eMQSKE_/",
+        "publisher": "@lincoln_robotics_space",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DcVOR76gFqB/",
+        "publisher": "@asiaonecom",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כפתור עצירה נגיש לצוות חוסך מאבק פיזי עם רובוט משתולל.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-dji-booth-humanoid-flip-crash",
+    "title_he": "רובוט בדוכן DJI מתרסק בניסיון סלטה",
+    "summary_he": "רובוט קטן מנסה תרגיל אקרובטי על מזרן בדוכן DJI, מאבד שיווי משקל באוויר ומתרסק.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "motion_planning_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2025-07-26",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DMlkROGxY8U/",
+        "publisher": "@kweyb",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DMiXo7-xSgH/",
+        "publisher": "@shanghaiobserved",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אקרובטיקה ליד קהל דורשת מזרן ומרחק, לא רק ביטחון עצמי.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-blue-wig-robot-kicks-child-ai-suspect",
+    "title_he": "קליפ חשוד כ־AI: רובוט בועט בילד מול קהל",
+    "summary_he": "רובוט בפאה כחולה בועט לכאורה בילד שנופל על מזרן; על הקליפ סימן AI.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "crowd_proximity_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "simulation_ai",
+    "verification": "disputed",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-06-04",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DZK1lPOMeRe/",
+        "publisher": "@nachingon",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סימן AI על קליפ אלים מחייב סיווג כסינתטי עד הוכחה אחרת.",
+    "confidence": "low",
+    "notes": "חשד סינתטי מפורש בסיכום המקור."
+  },
+  {
+    "id": "ig-office-robot-malfunction-cctv",
+    "title_he": "רובוט משרד משתולל במצלמת אבטחה",
+    "summary_he": "רובוט דו־רגלי נכנס למשרד פתוח, מנופף בזרועות ומתנדנד בלי שליטה.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "software_control_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": "2026-05-26",
+    "upload_date": "2026-07-11",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Daqfo5xsxrP/",
+        "publisher": "@theailadder",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט במרחב עבודה צריך עצירת חירום מרחוק זמינה תמיד.",
+    "confidence": "low",
+    "notes": "ייתכן קליפ מבוים/AI; לא אומת."
+  },
+  {
+    "id": "ig-silver-humanoid-seizure-flail-floor",
+    "title_he": "הומנואיד כסוף מפרכס על רצפה ונופל שוב ושוב",
+    "summary_he": "רובוט שוכב, מנופף בגפיים, מנסה לקום ונופל שוב ושוב ליד עוברי אורח.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "balance_fall",
+      "failure_to_stop"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "public_space",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-08-02",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DbjjUQTEm2l/",
+        "publisher": "@kurtthecyberguy",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מצב כשל צריך להסתיים בעצירה, לא בניסיונות קימה חוזרים.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-cto-stage-dancing-robot-fall",
+    "title_he": "רובוט רוקד נופל על במה מוארת בכחול",
+    "summary_he": "רובוט מסתובב בריקוד על במה, מועד קדימה ונופל ונשאר דומם.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-06-19",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DZyTKXfCCGG/",
+        "publisher": "@ctorobotics",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סיבוב מהיר הוא מבחן שיווי משקל קשה מהליכה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-newsflare-dancing-robot-street-fall-china",
+    "title_he": "רובוט רוקד מאבד שיווי משקל ונופל ברחוב בסין",
+    "summary_he": "רובוט רוקד על רחבה חיצונית, נוטה לאחור ונופל ליד כניסת בניין.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-04-17",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DXOyNBeiAPm/",
+        "publisher": "@newsflare",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מופע רחוב בלי מחסום מסכן גם את הקהל וגם את הרובוט.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-charleston-dance-robot-fall-expo",
+    "title_he": "רובוט קטן נופל בריקוד צ'רלסטון בתערוכה",
+    "summary_he": "רובוט בווסט מנסה ריקוד אנרגטי על מזרן כחול ונופל על גבו מול קהל.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-07-28",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DMq2DbKSdvg/",
+        "publisher": "@futurism",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כוריאוגרפיה אנושית אינה מותאמת אוטומטית לדינמיקת רובוט.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-cafe-humanoid-deliberate-fall-roll",
+    "title_he": "הומנואיד בבית קפה נופל, מתגלגל וקם מול לקוח",
+    "summary_he": "רובוט ניגש לשולחן לקוח, נופל, זוחל ומתגלגל, קם והולך.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "restaurant",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-01-17",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DTm9ud3EVJW/",
+        "publisher": "@win.william",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תנועת רצפה ליד לקוחות יוצרת סיכון מעידה ובהלה.",
+    "confidence": "low",
+    "notes": "ייתכן מופע מכוון."
+  },
+  {
+    "id": "ig-avride-pickup-collision-crosswalk",
+    "title_he": "טנדר פוגע ברובוט Avride במעבר חצייה",
+    "summary_he": "רובוט Avride חוצה במעבר חצייה רטוב וטנדר פונה פוגע בו; הרובוט ממשיך אחר כך.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Avride",
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-19",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYgET1pApuz/",
+        "publisher": "@leonestv_",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYSPbNmKINH/",
+        "publisher": "@757artcart",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חצייה אטית במעבר רטוב מאריכה חשיפה לתנועה פונה.",
+    "confidence": "medium",
+    "notes": "ייתכן אותו אירוע כמו avride קיים; מקום לא אומת."
+  },
+  {
+    "id": "ig-san-luis-delivery-robot-pickup-hit",
+    "title_he": "טנדר פוגע ברובוט משלוחים מאחור בסן לואיס, ארגנטינה",
+    "summary_he": "רובוט משלוחים חוצה מעבר חצייה בצומת רטוב וטנדר שחור פוגע בו מאחור.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "Argentina",
+    "incident_date": null,
+    "upload_date": "2026-05-22",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYnzyJBjvlO/",
+        "publisher": "@sanluistoday",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט נמוך קשה לזיהוי לנהגים, במיוחד בגשם.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-jersey-city-delivery-robot-cyclist",
+    "title_he": "רובוט משלוחים פוגע ברוכב אופניים בג'רזי סיטי",
+    "summary_he": "רובוט נכנס לצומת ולנתיב רוכב אופניים; הרוכב עף ונופל, הרובוט עוצר על המדרכה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-05-20",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYkQr-xxYe2/",
+        "publisher": "@jersey__news",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYcV3z0uFdX/",
+        "publisher": "@chamota2015",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYOi7qEOIqc/",
+        "publisher": "@humansonbikenyc",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כניסה לצומת בלי זיהוי רוכב מהיר היא כשל תפיסה קריטי.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "ig-wanamaker-woman-blocks-delivery-robot",
+    "title_he": "אישה חוסמת רובוט משלוחים במדרכה בניו יורק",
+    "summary_he": "אישה עומדת מול רובוט משלוחים ומסרבת לזוז במחאה על אובדן מקומות עבודה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "supervision_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-09-29",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Dd2f1YbJVO-/",
+        "publisher": "@thelegalbeef",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חסימה אנושית מכוונת היא תרחיש תפעולי שצריך מענה בטוח.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-waymo-hits-delivery-robot-night",
+    "title_he": "רכב Waymo פוגע ברובוט משלוחים במעבר חצייה בלילה",
+    "summary_he": "רובוט אוכל חוצה מעבר חצייה ורכב אוטונומי פונה פוגע בו ומפילו על צדו.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2024-12-30",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DENPvhxoF47/",
+        "publisher": "@theartificialintelligence",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DEYOXAmzjwi/",
+        "publisher": "@futurism",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DEQobjHy4FX/",
+        "publisher": "@californiainjurygroup",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שני מערכות אוטונומיות בלי תקשורת ביניהן עדיין מתנגשות.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-brickell-delivery-robot-near-miss",
+    "title_he": "רובוט משלוחים כמעט פוגע בהולכי רגל בבריקל, מיאמי",
+    "summary_he": "רובוט ורוד עוקב מקרוב אחרי שני הולכי רגל על מדרכה צרה בלי מגע.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-06-04",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DZLHlbeuDv6/",
+        "publisher": "@thewolfofmedellin",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מרחק מעקב בטוח מהולכי רגל חייב להיות מוגדר ומדיד.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-serve-blocks-wheelchair-la-sidewalk",
+    "title_he": "רובוט משלוחים חוסם משתמש כיסא גלגלים בלוס אנג'לס",
+    "summary_he": "מצלם בכיסא גלגלים נתקע מול רובוט על מדרכה צרה עם סלעים וקיר, בלי מעבר.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Serve Robotics",
+    "failure_modes": [
+      "navigation_failure",
+      "supervision_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-07-15",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/Da0n6xbTadK/",
+        "publisher": "@alicoyandkylo",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DO-yw7TEgN-/",
+        "publisher": "@gtid.news",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נגישות מדרכה היא דרישת בטיחות, לא שיקול נוחות.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-serve-repeatedly-bumps-wheelchair",
+    "title_he": "רובוט Serve פוגע שוב ושוב במשתמש כיסא גלגלים",
+    "summary_he": "רובוט עוקב אחרי משתמש כיסא גלגלים ויוצר מגע חוזר מאחור.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Serve Robotics",
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure",
+      "failure_to_stop"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2025-10-15",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DP1uw8Qgcdz/",
+        "publisher": "@statelawfirm",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מגע ראשון חייב לעצור את הרובוט, לא להמשיך לדחוף.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-dc-ups-truck-hits-delivery-robot",
+    "title_he": "משאית UPS פוגעת ברובוט משלוחים בוושינגטון",
+    "summary_he": "אחד משלושה רובוטי משלוחים נכנס לכביש ומשאית פונה מפילה אותו במעבר חצייה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": "2025-11-21",
+    "upload_date": "2025-11-21",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DRVFssPAZ2P/",
+        "publisher": "@dmvhoodzandnewz",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "יציאה לכביש מול רכב פונה היא נקודת הסיכון המרכזית.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-delivery-robot-sedan-contact-curb",
+    "title_he": "מכונית פוגעת ברובוט משלוחים היורד למדרכה בלילה",
+    "summary_he": "רובוט יורד מהמדרכה למעבר חצייה וסדאן חולפת פוגעת בו ודוחפת אותו הצידה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-01-11",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DEqkzqZARaE/",
+        "publisher": "@businessblurbb",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DH7KG9iMmrQ/",
+        "publisher": "@johnnymacjr",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ירידה מהמדרכה דורשת בדיקת תנועה חולפת, לא רק רמזור.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-serve-amba-run-over-la-brea",
+    "title_he": "טנדר דורס רובוט Serve בשם Amba בלוס אנג'לס",
+    "summary_he": "רובוט Serve שוכב הפוך באמצע כביש אחרי דריסה, ואז נראה עומד פגוע.",
+    "robot_type": "delivery_robot",
+    "robot_model": "Amba",
+    "manufacturer": "Serve Robotics",
+    "failure_modes": [
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-05-02",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DX0qUGbtAE6/",
+        "publisher": "@musen.in.la",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט פגוע באמצע כביש הוא מפגע תנועה נוסף.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-campus-van-runs-over-delivery-robot",
+    "title_he": "רכב אוניברסיטה דורס רובוט משלוחים בקמפוס",
+    "summary_he": "רובוט כתום־שחור חוצה כביש בקמפוס ורכב לבן דורס אותו.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2025-09-18",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DOwu4-FknkU/",
+        "publisher": "@barstoolu",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כבישי קמפוס עם הולכי רגל ורכבים מעורבים דורשים זהירות כפולה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-penn-station-robot-falls-tracks-ai-suspect",
+    "title_he": "קליפ חשוד: רובוט משלוחים נופל לפסי רכבת בתחנת פן",
+    "summary_he": "רובוט מתקרב לקצה רציף, נופל לפסים ורכבת נכנסת לתחנה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "public_space",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": "2026-11-28",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DgTYs57kTlD/",
+        "publisher": "@evanrosenman",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קצה רציף חייב להיות גבול קשיח במפת הרובוט.",
+    "confidence": "low",
+    "notes": "חשד קליפ סינתטי בסגנון מצלמת תנועה."
+  },
+  {
+    "id": "ig-optimus-outdoor-dirt-mound-fall",
+    "title_he": "Optimus נופל לאחור מתלולית עפר וקם",
+    "summary_he": "רובוט Optimus עומד על תלולית בחוץ, מאבד שיווי משקל, נופל וקם בעצמו.",
+    "robot_type": "humanoid",
+    "robot_model": "Optimus",
+    "manufacturer": "Tesla",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2025-01-27",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DFVo-LmhER9/",
+        "publisher": "@futurewalt.ai",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "משטח לא אחיד בחוץ קשה בהרבה מרצפת מעבדה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-tesla-show-humanoid-throws-man-ai",
+    "title_he": "קליפ AI: הומנואיד זורק אדם דרך קיר בתערוכה",
+    "summary_he": "רובוט דמוי Optimus אוחז לכאורה אדם בצוואר וזורקו דרך קיר גבס.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion"
+    ],
+    "severity": "unknown",
+    "authenticity": "simulation_ai",
+    "verification": "disputed",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-09-11",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DdJQp78NFKr/",
+        "publisher": "@voidstomper",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פיזיקה בלתי אפשרית היא סימן מובהק לקליפ סינתטי.",
+    "confidence": "low",
+    "notes": "סינתטי כמעט בוודאות."
+  },
+  {
+    "id": "ig-streamer-robot-punch-glass-display",
+    "title_he": "רובוט בשידור חי מניף יד ושובר ויטרינת זכוכית",
+    "summary_he": "רובוט רוקד בחדר סטרימינג, מניף יד לעבר אדם, מאבד יציבות ומתנגש בויטרינה.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "balance_fall",
+      "crowd_proximity_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-10-15",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DeiW5K5hc1G/",
+        "publisher": "@aisources.hub",
+        "title": null
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DeWIbFzRrh3/",
+        "publisher": "@moodmode.ai",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שידור חי ליד זכוכית וקהל בלי מחסום הוא סיכון מיותר.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-engineai-pm01-kicked-collapse-live",
+    "title_he": "EngineAI PM01 קורס מבעיטת כתב בשידור חי",
+    "summary_he": "כתב בועט ב־PM01 בהדגמת שיווי משקל חיה; הרובוט קורס ולא מתאושש בזמן.",
+    "robot_type": "humanoid",
+    "robot_model": "PM01",
+    "manufacturer": "EngineAI",
+    "failure_modes": [
+      "balance_fall",
+      "software_control_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-04-02",
+    "upload_date": "2026-04-04",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DWtG5Sxjjfv/",
+        "publisher": "@gtid.news",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמת עמידות בבעיטה צריכה תוכנית התאוששות מוכחת מראש.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "ig-road-runner-humanoid-shatters",
+    "title_he": "הומנואיד רץ על כביש ומתפרק לחלקים",
+    "summary_he": "רובוט רץ מול קהל, נופל קדימה וגופו מתפרק; צוות אוסף חלקים באלונקה.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-05-17",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DYc5qCqhqN9/",
+        "publisher": "@lpontheleft",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שבר מבני בריצה מסכן צופים מחלקים עפים.",
+    "confidence": "medium",
+    "notes": "ייתכן אירוע מרתון קיים; לא אומת."
+  },
+  {
+    "id": "ig-physical-ai-conference-backflip-crash",
+    "title_he": "שני רובוטים מתרסקים בסלטה לאחור בכנס Physical AI",
+    "summary_he": "רובוט מבצע סלטה לאחור, מתרסק, רובוט שני נופל, ולאחד נראית רגל מנותקת.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": "2026-10-22",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DezGTVjg5MQ/",
+        "publisher": "@stand.for.hk",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אקרובטיקה זוגית מכפילה סיכון התנגשות ונפילה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "ig-humanoid-boxing-mirror-fall",
+    "title_he": "רובוטי אגרוף מחקים לוחמים ואחד נופל",
+    "summary_he": "שני הומנואידים בזירה מחקים קרב אגרוף אנושי; האדום נופל מבעיטה גבוהה.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "unexpected_motion"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": "2026-06-04",
+    "sources": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DZKrvgiNuEE/",
+        "publisher": "@loczniki_official",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חיקוי תנועת לחימה אנושית מעביר גם את הנפילות.",
+    "confidence": "medium",
+    "notes": null
+  }
+]

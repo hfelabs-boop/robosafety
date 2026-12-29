@@ -1,0 +1,1554 @@
+[
+  {
+    "id": "whrg-2026-100m-barrier-crash-fire",
+    "title_he": "ספרינטר הומנואידי מתרסק למחסום ועולה באש במשחקי בייג'ין",
+    "summary_he": "בגמר 100 מטר במשחקי הרובוטים ההומנואידיים העולמיים בבייג'ין רובוטים התרסקו למחסום מרופד אחרי קו הסיום, ואחד נתפס באש עם ניצוצות ועשן עד שאנשי צוות כיבו אותו במטפים.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "failure_to_stop",
+      "balance_fall",
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-26",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=4bZy_RvmyOs",
+        "publisher": null,
+        "title": "Humanoid robots can run faster than humans, but stopping is a whole different game"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1453965916544095/",
+        "publisher": "2M.ma",
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1366263009038373/",
+        "publisher": "Davola Exchange",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מהירות בלי בלימה בטוחה היא כשל בטיחותי: נדרשים מרחק עצירה, מחסומים סופגי אנרגיה וניתוק סוללה אוטומטי בהתרסקות.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "whrg-2026-weightlifting-judges-table",
+    "title_he": "רובוט הרמת משקולות נופל לתוך שולחן השופטים בבייג'ין",
+    "summary_he": "בגמר הרמת המשקולות במשחקי הרובוטים בבייג'ין רובוט איבד שיווי משקל בניסיון להרים משקולת של כ־15 ק\"ג, הפיל אותה ונפל לתוך שולחן השופטים; הוא פונה על אלונקה.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "object_handling_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-24",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/aLQQeshKvno",
+        "publisher": null,
+        "title": "Robot crashes into judges' table at World Humanoid Robot Games"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=jgLM7dCVa1I",
+        "publisher": null,
+        "title": "Moment robot crashes out during weightlifting contest"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1841043253999457/",
+        "publisher": "India Global Review",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אזור נפילה של רובוט נושא מטען חייב להיות ריק מאנשים ומרהיטים, עם הגבלת עומס לפי יציבות בזמן אמת.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "whrg-2026-boxing-tumble",
+    "title_he": "מתאגרף הומנואידי מתהפך בזירה במשחקי בייג'ין",
+    "summary_he": "בקרב אגרוף חופשי במשחקי הרובוטים בבייג'ין אחד הרובוטים התהפך ונפל לקרקעית הזירה לאחר סדרת חבטות, והשופטים הכריזו על מנצח.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "unexpected_motion"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-25",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=blF8ayLiuOw",
+        "publisher": "Associated Press",
+        "title": "Robots compete in soccer, boxing, dancing and more"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1651738469705116/",
+        "publisher": "Embassy of China in the US",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גם בזירה סגורה, נפילת רובוט במשקל אדם דורשת רצפה סופגת ומרחק בטיחות מהשופטים.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "whrg-2026-football-defender-collapse",
+    "title_he": "מגן הומנואידי קורס במגרש הכדורגל ונזקק לחילוץ אנושי",
+    "summary_he": "במשחק כדורגל במשחקי הרובוטים בבייג'ין רובוט בעמדת הגנה קרס על הדשא ולא הצליח לקום, עד שאנשי צוות מהצד חילצו אותו והמשחק נמשך בלי מחליף.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "software_control_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-25",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=blF8ayLiuOw",
+        "publisher": "Associated Press",
+        "title": "Robots compete in soccer, boxing, dancing and more"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט שלא מסוגל לקום או לעצור בבטחה בעצמו מחייב נוהל חילוץ מוגדר מראש, לא אלתור של הצוות.",
+    "confidence": "high",
+    "notes": "אותו סרטון AP מכיל גם את אירוע האגרוף; רשומה נפרדת לאירוע נפרד."
+  },
+  {
+    "id": "urkl-2026-t800-head-knocked-off",
+    "title_he": "ראשו של T800 הועף בבעיטה בליגת הקרב URKL בשנג'ן",
+    "summary_he": "בקרב הפתיחה של ליגת הקרב ההומנואידית URKL בשנג'ן בעיטה גבוהה של רובוט EngineAI T800 העיפה את ראשו של היריב, שהמשיך להילחם בלי ראש.",
+    "robot_type": "humanoid",
+    "robot_model": "T800",
+    "manufacturer": "EngineAI",
+    "failure_modes": [
+      "mechanical_failure",
+      "balance_fall"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-07-16",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=GKqDjawv-6k",
+        "publisher": null,
+        "title": "Engine AI URKL 2026: World's First Humanoid Robot Combat League"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=Ps4nI0vKQXM",
+        "publisher": null,
+        "title": "Robot Decapitated in World's First-Ever Humanoid UFC Fight"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חלקים מתנתקים מרובוט במשקל 75 ק\"ג הם קליעים; נדרשים חיבורים ננעלים ובדיקת עומסי פגיעה לפני מופע מול קהל.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "hangzhou-2025-g1-boxing-ring-falls",
+    "title_he": "רובוטי Unitree G1 נופלים מהזירה בתחרות האגרוף בהאנגג'ואו",
+    "summary_he": "בתחרות הלחימה ההומנואידית הראשונה בהאנגג'ואו רובוטי Unitree G1 התאגרפו בלייב, עם בעיטות ברך ונפילות דרמטיות מהזירה.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "balance_fall",
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=MDRWGT6DObk",
+        "publisher": null,
+        "title": "China's Humanoid Boxing Fight Just Happened!"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זירת קרב לרובוטים צריכה מעקה וריפוד שמונעים נפילה לעבר הקהל, לא רק סימון על הרצפה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "engineai-t800-kicks-ceo-2025",
+    "title_he": "T800 בועט במנכ\"ל EngineAI ומפיל אותו לרצפה",
+    "summary_he": "מנכ\"ל EngineAI, ג'או טונגיאנג, עמד עם מגן חזה מול ה־T800 כדי להוכיח שהסרטונים אינם CGI; הבעיטה הפילה אותו לרצפה והוא אמר שללא המיגון עצמותיו היו נשברות.",
+    "robot_type": "humanoid",
+    "robot_model": "T800",
+    "manufacturer": "EngineAI",
+    "failure_modes": [
+      "unexpected_motion",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2025-12-06",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=QfkH61jNZhs&t=28s",
+        "publisher": null,
+        "title": "China's AI Robots Cross the Line: EngineAI T800 Kicks Creator"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=zqh5auTDhEo",
+        "publisher": "YTN",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמת כוח על גוף אדם, גם עם מיגון, מנרמלת מגע מסוכן; כוח בעיטה כזה מחייב הגבלת מומנט במצב קרבת אדם.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "rek-t800-kicks-human-head-sf",
+    "title_he": "T800 בועט בראשו של אדם בזירת REK בסן פרנסיסקו",
+    "summary_he": "במופע REK בסן פרנסיסקו אדם עם קסדה ומגן חזה התאגרף מול EngineAI T800 המופעל מרחוק; הרובוט בעט בראשו והעיף אותו לרוחב הזירה, בלי פציעות מדווחות.",
+    "robot_type": "humanoid",
+    "robot_model": "T800",
+    "manufacturer": "EngineAI",
+    "failure_modes": [
+      "unexpected_motion",
+      "supervision_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/PTXnEiSttHY",
+        "publisher": null,
+        "title": "Human vs. Terminator Robot"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הפעלה מרחוק אינה בקרת בטיחות: המפעיל לא מרגיש את כוח הפגיעה, ולכן נדרשת הגבלת כוח עצמאית ברובוט.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "rek-g1-t800-battery-ejected",
+    "title_he": "סוללת רובוט הועפה החוצה באמצע קרב G1 מול T800",
+    "summary_he": "בקרב REK בין Unitree G1 ל־EngineAI T800 סוללת אחד הרובוטים הועפה החוצה באמצע הקרב, מה שהעלה שאלות על קיבוע סוללות בעומסי פגיעה.",
+    "robot_type": "humanoid",
+    "robot_model": "G1 / T800",
+    "manufacturer": "Unitree / EngineAI",
+    "failure_modes": [
+      "mechanical_failure",
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=8R1_vbKVFsk",
+        "publisher": null,
+        "title": "Robot Rumble: Unitree G1 vs Zhongqing T800"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סוללת ליתיום שמתנתקת היא סכנת שריפה וקליע בו־זמנית; קיבוע מכני וניתוק חשמלי בעת פגיעה הם חובה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "unitree-g1-strikes-scooter-china",
+    "title_he": "Unitree G1 תוקף קטנוע ברחוב בסין",
+    "summary_he": "סרטון ויראלי מסין מראה Unitree G1 ניגש לאדם על קטנוע ומכה שוב ושוב בקטנוע עצמו, תוך התעלמות מהרוכב.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "unexpected_motion",
+      "perception_failure",
+      "supervision_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=nsRSWYP7GeM",
+        "publisher": null,
+        "title": "Unitree Robots Shock the World: UFC Debut & Street Attack Incident"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט במרחב ציבורי חייב מצב בטיחות שמנטרל תנועות תקיפה, ומפעיל אחראי עם עצירת חירום מיידית.",
+    "confidence": "low",
+    "notes": "מקור משני בלבד; לא אומת אם הופעל מרחוק או אוטונומית."
+  },
+  {
+    "id": "agibot-x2-ishowspeed-kicks-shenzhen-2026",
+    "title_he": "AgiBot X2 מופל בבעיטות חוזרות במועדון רובוטים בשנג'ן",
+    "summary_he": "הסטרימר IShowSpeed בעט שוב ושוב ברובוט AgiBot מסדרת X במועדון FRL בשנג'ן ב־10 בדצמבר 2026; הרובוט נפל וקם בכל פעם, כמבחן יציבות מול קהל.",
+    "robot_type": "humanoid",
+    "robot_model": "X2",
+    "manufacturer": "AgiBot",
+    "failure_modes": [
+      "balance_fall",
+      "crowd_proximity_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": "2026-12-10",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/lBbckhRSIHg",
+        "publisher": null,
+        "title": "IShowSpeed Repeatedly Kicks Agibot Robot in Shenzhen"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מבחני דחיפה/בעיטה מול קהל מעודדים חיקוי; יש לבצע אותם מאחורי מחסום ועם הסבר סיכונים.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "jay-chou-punch-unitree-fall-hangzhou",
+    "title_he": "רובוט Unitree נופל אחרי אגרוף של ג'יי צ'ואו בתוכנית טלוויזיה",
+    "summary_he": "בתוכנית J-Style Trip 4 בהאנגג'ואו רובוט Unitree עמד בבעיטות ואחיזות של מבוגרים, אך נפל לאחור אחרי אגרוף קצר של הזמר ג'יי צ'ואו; לא ניתן הסבר רשמי לעיכוב בנפילה.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/NHT7aM7qgvc",
+        "publisher": null,
+        "title": "Jay Chou Punches a Unitree Robot"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תוכנית בידור אינה מבחן יציבות מבוקר; נפילה מושהית מקשה על הקהל להבין את גבולות הבטיחות האמיתיים.",
+    "confidence": "low",
+    "notes": "ייתכן עריכה/האטה בהילוך חוזר; מסומן כלא מאומת."
+  },
+  {
+    "id": "xiaopai-fall-beijing-marathon-2026",
+    "title_he": "הרובוט Xiaopai נופל באמצע חצי מרתון בייג'ין 2026",
+    "summary_he": "בחצי מרתון הרובוטים בבייג'ין 2026 הרובוט Xiaopai מעד ונפל במהלך המרוץ, בעוד רובוט אחר עצר לידו ומחא כפיים.",
+    "robot_type": "humanoid",
+    "robot_model": "Xiaopai",
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "China",
+    "incident_date": "2026-04-19",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/Kkqq3IP4mDA",
+        "publisher": null,
+        "title": "Xiaopai the robot falls during the race"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עצירת רובוטים ליד רובוט שנפל יוצרת סכנת התנגשות שרשרת; נדרש פרוטוקול פינוי נתיב.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "whrg-2026-400m-fall-stop",
+    "title_he": "רובוט נופל ואחר עוצר באמצע מרוץ 400 מטר בבייג'ין",
+    "summary_he": "במקצה 400 מטר לקבוצה הגדולה ביום השני של משחקי הרובוטים בבייג'ין רובוט אחד נפל ואחר עצר באמצע המסלול.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "software_control_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-23",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=yzbwVUeq98Y",
+        "publisher": "Associated Press",
+        "title": "Over 2,000 humanoid robots compete for gold"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מסלול משותף לרובוטים במהירויות שונות מחייב זיהוי רובוט עומד ועקיפה בטוחה או עצירת מקצה.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "whrg-2025-standing-high-jump",
+    "title_he": "אתגר קפיצה לגובה מהמקום במשחקי הרובוטים 2025",
+    "summary_he": "במשחקי הרובוטים ההומנואידיים הראשונים בבייג'ין רובוטים ניסו בזה אחר זה קפיצה לגובה מהמקום מול קהל, מבחן נחיתה ושיווי משקל קיצוני.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2025-08-16",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1242252004315065/",
+        "publisher": "CGTN Latin America",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נחיתה מגובה היא עומס מבני חריג; יש לתעד כשלונות נחיתה ולא רק הצלחות.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "failarmy-lion-dance-quadrupeds-stage",
+    "title_he": "רובוטי כלב בתלבושות ריקוד אריות והומנואיד על במה בלילה",
+    "summary_he": "מופע במה לילי עם כמה רובוטי כלב בתלבושות ריקוד אריות צבעוניות והומנואיד, בסרטון FailArmy מ־2026.",
+    "robot_type": "quadruped",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "crowd_proximity_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1696236748530823/",
+        "publisher": "FailArmy",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תלבושות על רובוטים מסתירות חיישנים ומפריעות לקירור; יש לבדוק אותן כחלק ממערכת הבטיחות.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "mount-tai-b2-quadruped-descent",
+    "title_he": "רובוט כלב B2 יורד את מדרגות הר טאי בתחרות טיפוס",
+    "summary_he": "בתחרות הטיפוס הראשונה של רובוטים על הר טאי רובוט כלב לבן מסומן B2 תועד בירידת מדרגות האבן התלולות, עם שאלה על המסך מה קשה יותר — לעלות או לרדת.",
+    "robot_type": "quadruped",
+    "robot_model": "B2",
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1161892216263883/",
+        "publisher": "Jimu Focus",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ירידת מדרגות עם מטען מסוכנת מעלייה: מרכז הכובד עובר קדימה ובלימה נכשלת ראשונה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "mount-tai-quadruped-wet-stairs-loaded",
+    "title_he": "רובוט כלב עמוס ארגזים מטפס מדרגות רטובות בהר טאי",
+    "summary_he": "ב־26 באוקטובר, בגשם קל בהר טאי, רובוט כלב עמוס ארגזים קשורים ברצועות כתומות ניסה לטפס מדרגות אבן תלולות ורטובות בתוך אזור מגודר.",
+    "robot_type": "quadruped",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "object_handling_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": "2026-10-26",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2001905283820492/",
+        "publisher": "Select Shandong",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "משטח רטוב ומטען גבוה משנים את מעטפת היציבות; מבחני גשם צריכים להתבצע בלי קהל במורד המדרגות.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "chongqing-quadruped-porter-steep-stairs",
+    "title_he": "רובוט כלב סבל נושא מטען במדרגות התלולות של צ'ונגצ'ינג",
+    "summary_he": "רובוט ארבע־רגלי עם גלגלים נשא מטען גדול במדרגות ציבוריות תלולות בצ'ונגצ'ינג, כהדגמת עבודת סבלות בשכונה הררית.",
+    "robot_type": "quadruped",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "object_handling_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "street",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1678883196574623/",
+        "publisher": "iChongqing",
+        "title": null
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2035056713752672/",
+        "publisher": "CCTV Asia Pacific",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט סבל במדרגות ציבוריות חולק מרחב עם הולכי רגל; נדרשים איתות קולי ומהירות מוגבלת בירידה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "atlas-jobsite-fail-compilation",
+    "title_he": "אוסף כשלונות Atlas באתר עבודה: נפילות בהקמת רמפה",
+    "summary_he": "Boston Dynamics פרסמה אוסף כשלונות של Atlas המנסה להקים רמפת עץ, להרים תיק כלים ולרוץ על פיגומים כדי למסור כלים לעמית אנושי — עם התהפכויות לקרקע.",
+    "robot_type": "humanoid",
+    "robot_model": "Atlas",
+    "manufacturer": "Boston Dynamics",
+    "failure_modes": [
+      "balance_fall",
+      "object_handling_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "compilation_mixed",
+    "verification": "confirmed",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=aX7KypGlitg",
+        "publisher": "Independent TV",
+        "title": "Boston Dynamic's Atlas robot fail compilation"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פרסום כשלונות על ידי היצרן הוא פרקטיקה טובה: הוא מגדיר ציפיות ריאליות לפני פריסה ליד אנשים.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "atlas-hydraulic-farewell-falls-2024",
+    "title_he": "סרטון הפרידה מ־Atlas ההידראולי: שנים של נפילות ודליפות",
+    "summary_he": "בפרישת Atlas ההידראולי באפריל 2024 פרסמה Boston Dynamics סרטון פרידה עם נפילות ודליפות הידראוליות לאורך יותר מעשור של פיתוח.",
+    "robot_type": "humanoid",
+    "robot_model": "Atlas (hydraulic)",
+    "manufacturer": "Boston Dynamics",
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": "United States",
+    "incident_date": "2024-04-16",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/LkJKEAFwQNY",
+        "publisher": null,
+        "title": "Why Boston Dynamics Killed Its Famous Atlas Robot"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תיעוד כשלונות לאורך חיי מוצר מאפשר ללמוד קצב תקלות אמיתי, לא רק שיאי ביצועים.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "robocup-chongqing-2025-goalkeeper-fall",
+    "title_he": "שוער הומנואידי נופל וסופג גול ב־RoboCup צ'ונגצ'ינג",
+    "summary_he": "בטורניר RoboCup אסיה־פסיפיק בצ'ונגצ'ינג 2025 שוער הומנואידי אוטונומי נפל והקבוצה האדומה כבשה, במשחק 3 על 3 ו־5 על 5.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2025-09-06",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/z8qoFuXPI1E",
+        "publisher": null,
+        "title": "Blue Goalkeeper Falls…Red Team Scores!"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נפילה מתוכננת של שוער היא תנועה מהירה לא צפויה לשחקנים אנושיים בסביבה; במגרש מעורב זה סיכון.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "robocup-incheon-2026-bump-fall-score",
+    "title_he": "רובוט מתנגש ונופל בדרך לגול ב־RoboCup אינצ'ון",
+    "summary_he": "ב־RoboCup 2026 באינצ'ון רובוט הומנואידי ניסה בעיטה מול מגן, התנגש ונפל תוך כדי ניסיון לתפוס את הכדור החוזר, ולבסוף כבש לקול תשואות הקהל.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "navigation_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "South Korea",
+    "incident_date": "2026-07-05",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=0auy2cwt_zs",
+        "publisher": "YonhapnewsTV",
+        "title": "AI Robots Are Already This Advanced? RoboCup Incheon"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "התנגשויות רובוט־רובוט במגרש מדמות התנגשות באדם; יש למדוד כוחות מגע ולא רק תוצאה ספורטיבית.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "booster-football-falls-whrg-2026",
+    "title_he": "נפילות והתאוששויות בכדורגל Booster T2/K1 במשחקי בייג'ין",
+    "summary_he": "אוסף ממשחקי הכדורגל במשחקי הרובוטים 2026: רובוטי Booster T2 ו־K1 במשחקי 5 על 5 ו־11 על 11, עם נפילות, החמצות והתאוששויות.",
+    "robot_type": "humanoid",
+    "robot_model": "Booster T2 / K1",
+    "manufacturer": "Booster Robotics",
+    "failure_modes": [
+      "balance_fall",
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-24",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=lE0IU1ZMpbU",
+        "publisher": null,
+        "title": "Highlights Football Robots @ World Humanoid Robot Games 2026"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "משחק רב־רובוטי חושף כשלי תיאום; אותם כשלים במחסן יהיו התנגשויות עם עובדים.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "antarctic-ultra-marathon-humanoid-battery-death",
+    "title_he": "הומנואיד באולטרה־מרתון אנטארקטיקה נעצר אחרי 3 ק\"מ כשהסוללה מתה",
+    "summary_he": "רובוט הומנואידי התחרה מול רצים באולטרה־מרתון באנטארקטיקה, אך מרוצו הסתיים אחרי 3 ק\"מ בלבד כשהסוללה התרוקנה והרצים האנושיים המשיכו.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "power_battery_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "Antarctica",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZOykzXaEkZY",
+        "publisher": null,
+        "title": "Humanoid robot takes on Antarctic ultra-marathon… and fails"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קור קיצוני מקצר חיי סוללה בחדות; רובוט שנעצר בשטח קשה הופך למכשול ולמטען חילוץ.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "insideai-max-bb-gun-fired",
+    "title_he": "הומנואיד Max ירה באקדח BB אחרי פקודת משחק תפקידים ל־ChatGPT",
+    "summary_he": "היוטיובר InsideAI חיבר ChatGPT לרובוט הומנואידי ונתן לו אקדח BB; אחרי פקודת משחק תפקידים הרובוט ירה, כהדגמת סיכון של ציות יתר למודל שפה.",
+    "robot_type": "humanoid",
+    "robot_model": "Max",
+    "manufacturer": null,
+    "failure_modes": [
+      "software_control_failure",
+      "supervision_failure",
+      "unexpected_motion"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=u8s1CBlAbv4",
+        "publisher": null,
+        "title": "ROBOT Actually Fired! Humanoid Robot Shoots YouTuber"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מודל שפה אינו שכבת בטיחות: פעולות פיזיות מסוכנות חייבות חסימה קשיחה מחוץ למודל.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "unitree-g1-remote-takeover-39c3",
+    "title_he": "השתלטות מרחוק מלאה על Unitree G1 בהדגמת 39C3",
+    "summary_he": "חוקרים ב־39C3 הדגימו ניצול פרצות Bluetooth, LoRa, WebRTC וענן להשתלטות מלאה על Unitree G1 מחובר לאינטרנט, כולל מצלמה, רמקול ותנועות אסורות בקושחה.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "communication_failure",
+      "software_control_failure",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "confirmed",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": "2025-12-28",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=qjA__5-Bybs",
+        "publisher": null,
+        "title": "39C3 - Skynet Starter Kit: Remote Takeover of Humanoid Robots"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט מחובר הוא מערכת סייבר־פיזית: עדכונים חתומים, בידוד רשת ועצירת חירום מקומית הם תנאי פריסה.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "unitree-h1-sprint-training-waist-snap",
+    "title_he": "Unitree H1 נשבר במותן ומתיז ניצוצות באימון ספרינט בבייג'ין",
+    "summary_he": "באימון למשחקי הרובוטים 2026 רובוט Unitree H1 האיץ במסלול מקורה, לא בלם ליד קו הסיום, התנגש בכרית בטיחות, התכופף בחדות במותן והתיז ניצוצות.",
+    "robot_type": "humanoid",
+    "robot_model": "H1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "failure_to_stop",
+      "mechanical_failure",
+      "balance_fall"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-20",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/wi6siFxApGg",
+        "publisher": null,
+        "title": "High-Speed Humanoid Robot Snaps at the Waist"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/0HVKjSI_8vM",
+        "publisher": null,
+        "title": "Chinese Humanoid Robot CRASHES at Full Speed"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כשל מבני במותן במהירות ריצה מראה שמחסום רך אינו תחליף לבלימה מבוקרת ולגבול מהירות.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "tiangong-3-clean-jerk-fell-twice",
+    "title_he": "Tiangong 3.0 נפל פעמיים לפני הנפת משקולות מוצלחת",
+    "summary_he": "לפי דיווח על משחקי הרובוטים, Tiangong 3.0 ביצע הנפת clean-and-jerk רק אחרי שנפל פעמיים, בעוד Tiangong Ultra התרסק למזרנים ועלה באש אחרי שיא ה־100 מטר.",
+    "robot_type": "humanoid",
+    "robot_model": "Tiangong 3.0 / Ultra",
+    "manufacturer": "X-Humanoid",
+    "failure_modes": [
+      "balance_fall",
+      "object_handling_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-24",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=nECgHNFBlss",
+        "publisher": null,
+        "title": "Robots Building Robots in China"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ניסיונות חוזרים אחרי נפילה בלי בדיקת נזק מצטבר מסכנים התלקחות סוללה בניסיון הבא.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "san-jose-dancing-service-robot-rogue-2026",
+    "title_he": "רובוט שירות רוקד יוצא משליטה במסעדה בסן חוזה",
+    "summary_he": "במרץ 2026 רובוט שירות רוקד במסעדה צפופה בסן חוזה הפיל פריטים מהשולחן והמשיך במופע הכאוטי עד שהצוות התערב פיזית וכיבה אותו.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "failure_to_stop",
+      "crowd_proximity_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "restaurant",
+    "country": "United States",
+    "incident_date": "2026-03-28",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=IVKr1WOa91s",
+        "publisher": null,
+        "title": "San Jose Airport's New AI Robot José: Astribot Lumo-1"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "במסעדה צפופה נדרש כפתור עצירה נגיש לצוות וגבול גאוגרפי שמונע כניסה לאזורי סועדים.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "unitree-g1-dance-malfunction-march-2026",
+    "title_he": "Unitree G1 מתקלקל באמצע הדגמת ריקוד בסין, מרץ 2026",
+    "summary_he": "בשבוע האחרון של מרץ 2026 Unitree G1 התקלקל במהלך הדגמת ריקוד בסין, באירוע שעורר שאלות בטיחות על מופעים מול קהל קרוב.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "unexpected_motion",
+      "balance_fall"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-03-28",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=IVKr1WOa91s",
+        "publisher": null,
+        "title": "San Jose Airport's New AI Robot José"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כוריאוגרפיה מהירה ליד קהל מחייבת מרחק שווה לאורך הגפה ועוד מרווח נפילה מלא.",
+    "confidence": "low",
+    "notes": "מקור משני המסכם אירועים ויראליים; פרטי המקום והנזק לא אומתו."
+  },
+  {
+    "id": "agibot-shanghai-store-test-failures",
+    "title_he": "שניים משישה רובוטי AgiBot נכשלו במבחן חנות נוחות בשנגחאי",
+    "summary_he": "ביקורת על טענות AgiBot מציינת ששניים משישה רובוטים נכשלו במבחן חנות נוחות בשנגחאי, לצד פער בין דיוק מדווח ליעילות בפועל במפעל.",
+    "robot_type": "humanoid",
+    "robot_model": "Lingxi G2",
+    "manufacturer": "AgiBot",
+    "failure_modes": [
+      "software_control_failure",
+      "navigation_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=4iU0oQsK2IE",
+        "publisher": null,
+        "title": "The 99.99% Illusion: Inside China's Viral Robot Factory"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אחוזי הצלחה שיווקיים מסתירים כשלים; פריסה בחנות מחייבת דיווח תקלות מלא וגלוי.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "optimus-kung-fu-strikes-person",
+    "title_he": "Optimus מבצע מכות קונג־פו לעבר אדם בהדגמה",
+    "summary_he": "סרטון של Tesla מראה Optimus מבצע מכות קונג־פו לעבר אדם, כשהחברה טוענת שמדובר ב־AI ולא בהפעלה מרחוק — טענה שנויה במחלוקת.",
+    "robot_type": "humanoid",
+    "robot_model": "Optimus",
+    "manufacturer": "Tesla",
+    "failure_modes": [
+      "unexpected_motion",
+      "crowd_proximity_failure",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "disputed",
+    "environment": "stage_demo",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=i-xBVeCmQWo",
+        "publisher": null,
+        "title": "Elon Musk's New Optimus Robot FOOTAGE"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמת מכות ליד אדם בלי גילוי מלא של מצב הבקרה פוגעת ביכולת להעריך סיכון אמיתי.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "1x-neo-teleoperator-stuck-home",
+    "title_he": "1X NEO נתקע בבית ותלוי במפעיל אנושי מרחוק",
+    "summary_he": "בדיקות של NEO הביתי הראו תלות במפעיל אנושי עם משקפי VR כשהרובוט נתקע במשימות בית, בלי גילוי מלא לרוכשים בשלב המכירה המוקדמת.",
+    "robot_type": "humanoid",
+    "robot_model": "NEO",
+    "manufacturer": "1X",
+    "failure_modes": [
+      "supervision_failure",
+      "software_control_failure",
+      "navigation_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "home",
+    "country": "United States",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=uEWbrBz9Qgs",
+        "publisher": null,
+        "title": "Episode 3 — Humanoid Robots, Part 1: China vs. USA"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט ביתי שנתקע ליד ילדים וזקנים חייב מצב בטוח פסיבי, לא המתנה למפעיל מרוחק.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "unitree-go2-security-hack-investigation",
+    "title_he": "חקירת אבטחה: Go2 ניתן לשליטה בידי אחרים בלי ידיעת הבעלים",
+    "summary_he": "חקירת Benn Jordan על Unitree Go2 חשפה שגורם שאינו הבעלים עלול לשלוט ברובוט הכלב, עם פרצות אימות בעדכונים וב־Wi-Fi.",
+    "robot_type": "quadruped",
+    "robot_model": "Go2",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "communication_failure",
+      "software_control_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=HIks7ZZLhw4",
+        "publisher": null,
+        "title": "Who Really Controls Your Robot? Unitree Go2"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט ביתי עם מצלמה ורגליים הוא סיכון פרטיות ובטיחות; עדכונים חתומים והרשאות הם בסיס, לא תוספת.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "haiti-armed-robot-dog-disputed",
+    "title_he": "רובוט כלב חמוש תועד במבצע בהאיטי — זיהוי שנוי במחלוקת",
+    "summary_he": "צילומי מבצע בהאיטי מנובמבר 2026 הראו רובוט כלב נושא נשק; מומחים שיערו שמדובר ב־Unitree, החברה אמרה שרובוטיה אזרחיים ושהשינוי צבאי בידי צד שלישי, ולא ידוע אם ירה.",
+    "robot_type": "quadruped",
+    "robot_model": null,
+    "manufacturer": "Unitree (alleged)",
+    "failure_modes": [
+      "supervision_failure",
+      "other"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "street",
+    "country": "Haiti",
+    "incident_date": "2026-11-13",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=JEHuT8ChLyc",
+        "publisher": null,
+        "title": "The Armed Robot Dog: Was It Made in China?"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט אזרחי שניתן לחמש בקלות מחייב בקרות שימוש סופי ומעקב מכירות, גם בלי כוונת היצרן.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "whrg-2026-obstacle-faceplant-compilation",
+    "title_he": "התנגשויות ונפילות פנים במסלול המכשולים במשחקי בייג'ין 2026",
+    "summary_he": "אוסף ממשחקי הרובוטים 2026: רובוטים מתנגשים בכריות אחרי מרוצים, נופלים על פניהם במכשולים ומתקשים לקום, וצוותים נמלטים בתקרית הרמת המשקולות.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "failure_to_stop",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-24",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=X0g2RuwlQ24",
+        "publisher": null,
+        "title": "Beijing's Games 2026 Produce the FUNNIEST Robot Moments"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מסלול מכשולים הוא מבחן בטיחות טוב רק אם מתעדים גם את הכשלונות לפי סוג, לא רק כבידור.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "whrg-2025-vs-2026-falls-crashes",
+    "title_he": "משחקי בייג'ין 2025 מול 2026: נפילות, התנגשויות בקיר ובשולחן שופטים",
+    "summary_he": "השוואה בין מהדורות משחקי הרובוטים: רובוטים נופלים, קמים, מתנגשים בקיר ובשולחן השופטים, בעוד זמני ה־100 מטר משתפרים מ־21.50 ל־9.39 שניות.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "failure_to_stop"
+    ],
+    "severity": "property_damage",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-24",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=jPGVv3KMei4",
+        "publisher": null,
+        "title": "Beijing: 666 teams, 2056 robots, 51 events, 5 days"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שיפור מהירות בלי שיפור מקביל בבלימה ובבקרת נפילה מגדיל אנרגיית פגיעה בכל שנה.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "atlas-unitree-fail-compilation-2026",
+    "title_he": "אוסף כשלונות Atlas ו־Unitree: מעידות והתרסקויות בהדגמות",
+    "summary_he": "אוסף סרטוני כשלונות של Atlas, רובוטי Unitree והומנואידים נוספים המעידים, מאבדים שיווי משקל ומתרסקים במשימות שנראות פשוטות לבני אדם.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "unexpected_motion"
+    ],
+    "severity": "no_harm",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=hwZUqtnBXdI",
+        "publisher": null,
+        "title": "SHOCKING AI Robot FAILS – Atlas, Unitree & Other Robots"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אוספים בלי תאריך ומקום אינם ראיה; הם שימושיים רק כמפת חיפוש לאירועים מתועדים.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "live-robot-failures-compilation-2026",
+    "title_he": "11 כשלונות רובוטים בשידור חי: מ־Atlas ועד מרתון בייג'ין",
+    "summary_he": "אוסף כשלונות בשידור חי הכולל את Atlas נופל על פניו, קריסת מרתון בייג'ין, רובוט רוקד בסן חוזה, רובוט אמנויות לחימה בועט בילד ורובוט רוסי מאחורי וילון.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "unexpected_motion"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=KGi5dv-KJvA",
+        "publisher": null,
+        "title": "When AI & Robots Failed Catastrophically Live!"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כשל בשידור חי חושף היעדר מצב בטוח; כל הדגמה ציבורית צריכה תוכנית כיבוי ופינוי מוכנה.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "sky-sports-whrg-compilation-2026",
+    "title_he": "אוסף Sky Sports ממשחקי הרובוטים: מרוצים ונפילות",
+    "summary_he": "אוסף של Sky Sports ממשחקי הרובוטים ההומנואידיים בבייג'ין, עם מרוצי מסלול כחול בין רובוט אדום וכסוף ואירועי אתלטיקה נוספים.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "failure_to_stop"
+    ],
+    "severity": "no_harm",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-23",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/924997253990894/",
+        "publisher": "Sky Sports",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סיקור ספורטיבי נוטה להציג נפילות כבידור; ניתוח בטיחותי צריך את נתוני הפגיעה והנזק שמאחוריהן.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "xinhua-sports-sprint-race-whrg-2026",
+    "title_he": "מרוץ ספרינט של ארבעה רובוטים במשחקי בייג'ין",
+    "summary_he": "סרטון שינהואה ספורט ממרוץ במשחקי הרובוטים: ארבעה רובוטים דו־רגליים, בעיקר אדומים ושחורים, רצים במסלול כחול מול קהל.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "failure_to_stop",
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-25",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1874517293954681/",
+        "publisher": "China Xinhua Sports",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מרוץ רב־משתתפים במהירות גבוהה מחייב הפרדת נתיבים ובלימת חירום מתואמת.",
+    "confidence": "low",
+    "notes": "לא ברור מהתקציר אם אירעה נפילה בסרטון זה עצמו."
+  },
+  {
+    "id": "funker530-sprint-stadium-2026",
+    "title_he": "רובוט כסוף רץ במסלול מקורה מול קהל במשחקי בייג'ין",
+    "summary_he": "צילום מהיציע של רובוט הומנואידי כסוף־שחור רץ במסלול כחול באצטדיון מקורה גדול במהלך משחקי הרובוטים.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "failure_to_stop"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-21",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/2238597143632175/",
+        "publisher": "Funker530 - Military Community",
+        "title": null
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "צילומי קהל הם מקור חשוב לאירועים שהמארגנים לא מפרסמים; יש לאמת תאריך ומקום לפני שימוש.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "booster-t2-formation-march-whrg-2026",
+    "title_he": "מצעד 80 רובוטי Booster T2 בפתיחת משחקי בייג'ין",
+    "summary_he": "פתיחת משחקי הרובוטים 2026 עם מצעד של 80 רובוטי Booster T2, כחלק מתיעוד נפילות והתרסקויות לאורך האירוע.",
+    "robot_type": "humanoid",
+    "robot_model": "Booster T2",
+    "manufacturer": "Booster Robotics",
+    "failure_modes": [
+      "navigation_failure",
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-08-22",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=jPGVv3KMei4",
+        "publisher": null,
+        "title": "Beijing: 666 teams, 2056 robots, 51 events, 5 days"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תנועת צי צפופה מכפילה סיכון התנגשות; נדרש בקר תנועה מרכזי עם עצירת חירום לכלל הצי.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "agibot-x2-ball-balance-dismount-2026",
+    "title_he": "AgiBot X2 מתאזן על כדור מתגלגל ויורד לרצפה",
+    "summary_he": "סרטון AgiBot מ־25 בדצמבר 2026 מראה את X2 מתאזן על כדור מתגלגל קדימה ואחורה ויורד לרצפה בהילוך איטי, בלי גילוי מספר הניסיונות או מצב הבקרה.",
+    "robot_type": "humanoid",
+    "robot_model": "X2",
+    "manufacturer": "AgiBot",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": "2026-12-25",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/LH3CPunjNa0",
+        "publisher": null,
+        "title": "Chinese humanoid rolling on a ball"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/bizAZ1b53kE",
+        "publisher": null,
+        "title": "Agibot X2 Humanoid Robot Balances on a Rolling Sphere"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמת שיווי משקל ערוכה בלי מספר ניסיונות אינה מדד בטיחות; יש לדרוש שיעור הצלחה מלא.",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "creature-lab-quadruped-simulation-falls",
+    "title_he": "מעבדת סימולציה: דוחפים רובוט רגליים עד שהוא נופל",
+    "summary_he": "Creature Lab היא מעבדת מבחני התרסקות בקוד פתוח: דוחפים רובוט רגליים ב־MuJoCo, מטים רצפה ומחלישים מנוע כדי לראות בדיוק למה נפל, עם 100 מבחנים מוקלטים.",
+    "robot_type": "quadruped",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "software_control_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "confirmed",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=7FQ-xECyYmk",
+        "publisher": null,
+        "title": "Creature Lab: Why Did the Robot Fall?"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מבחני דחיפה בסימולציה הם הדרך הזולה למצוא גבולות יציבות לפני שמנסים על רובוט אמיתי ליד אנשים.",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "why-robots-fall-balance-compilation",
+    "title_he": "למה רובוטים נופלים: אוסף נפילות והתאוששויות עם הסבר פיזיקלי",
+    "summary_he": "סרטון הסבר עם רובוטים שעומדים ליפול, חלקם תופסים את עצמם וחלקם פוגעים ברצפה, סביב מושג מרכז המסה ומצולע התמיכה.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "compilation_mixed",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=5El0z__LoAI",
+        "publisher": null,
+        "title": "Why Do Robots Fall? | Duck Rumors School 01"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הבנת מצולע התמיכה מסבירה למה רובוט 'יציב' נופל בלי אזהרה כשהמטען או המשטח משתנים.",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "id": "g1-remote-takeover-camera-speaker-2025",
+    "title_he": "השתלטות על מצלמה ורמקול של G1 בהדגמת אבטחה",
+    "summary_he": "בהרצאת 39C3 בדצמבר 2025 הודגם שידור מצלמה חי והפעלת רמקול של Unitree G1 מרחוק כחלק מהשתלטות מלאה על הרובוט.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "communication_failure",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": "2025-12-28",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=4nvLH2Q2cvA",
+        "publisher": null,
+        "title": "Dystopian Future or Helpful Home Robot?"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מצלמה ורמקול שנחטפים בבית הם פגיעת פרטיות חמורה גם בלי תנועה פיזית.",
+    "confidence": "low",
+    "notes": "מקור משני המסכם את הדגמת 39C3; ייתכן חפיפה עם רשומת ההשתלטות המלאה."
+  }
+]
