@@ -145,3 +145,8 @@ html{scroll-behavior:smooth;scroll-padding-top:64px}
 .cover-label{font-weight:800;font-size:1.05rem;text-shadow:0 2px 8px rgba(0,0,0,.5)}
 .cover-fail{font-size:.85rem;color:rgba(255,255,255,.82);background:rgba(0,0,0,.32);padding:3px 12px;border-radius:999px}
 .thumb img{width:100%;height:100%;object-fit:cover}
+
+button.badge{cursor:pointer;font-family:inherit}
+button.badge:hover{border-color:var(--accent);color:var(--accent)}
+.bar-btn{width:100%;background:none;border:0;color:var(--text);cursor:pointer;font-family:inherit;text-align:start;padding:3px 4px;border-radius:8px}
+.bar-btn:hover{background:var(--panel2)}

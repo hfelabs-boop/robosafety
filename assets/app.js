@@ -58,7 +58,7 @@ function thumb(e){
   const fail=label("failure_modes",(e.failure_modes||[])[0]);
   return `<div class="cover" style="background:radial-gradient(420px 220px at 80% 0%,hsla(${hue},75%,55%,.45),transparent 65%),linear-gradient(135deg,hsl(${hue},45%,20%),hsl(${(hue+40)%360},50%,12%))" role="img" aria-label="תמונה מייצגת: ${esc(label("robot_type",e.robot_type))}">
     <span class="cover-icon">${icon(e.robot_type,"cover-svg")}</span>
-    <span class="cover-label">${esc(label("robot_type",e.robot_type))}</span>
+    <span class="cover-label">${esc(label("robot_type",e.robot_type))}</button>
     <span class="cover-fail">${esc(fail)}</span>
   </div>`;
 }
@@ -81,7 +81,7 @@ function renderCharts(){
   const defs=[["סוג רובוט","robot_type",e=>[e.robot_type]],["אותנטיות","authenticity",e=>[e.authenticity]],["חומרה","severity",e=>[e.severity]],["סוג כשל (מובילים)","failure_modes",e=>e.failure_modes||[]]];
   $("#charts").innerHTML=defs.map(([title,group,fn])=>{
     const rows=counts(group,fn).slice(0,7);const max=rows[0]?.[1]||1;
-    return `<div class="chart"><h3>${title}</h3>${rows.map(([v,n])=>`<div class="bar-row"><span>${esc(label(group,v))}</span><div class="bar"><i style="width:${Math.round(n/max*100)}%"></i></div><span>${n}</span></div>`).join("")}</div>`;
+    return `<div class="chart"><h3>${title}</h3>${rows.map(([v,n])=>`<button type="button" class="bar-row bar-btn" data-chart-group="${group}" data-value="${esc(v)}" title="סנן לפי ${esc(label(group,v))}"><span>${esc(label(group,v))}</span><div class="bar"><i style="width:${Math.round(n/max*100)}%"></i></div><span>${n}</span></button>`).join("")}</div>`;
   }).join("");
 }
 function filtered(){
@@ -116,12 +116,12 @@ function render(){
     <div class="thumb">${thumb(e)}<span class="play" aria-hidden="true">${icon("play","ic play-ic")}</span><span class="plat">${platforms(e).map(p=>p==="youtube"?"YouTube":p==="instagram"?"Instagram":p==="linkedin"?"LinkedIn":p==="tiktok"?"TikTok":"Facebook").join(" + ")} · ${e.sources?.length||0} סרטונים</span></div>
     <div class="card-body">
       <div class="badges">
-        <span class="badge sev-${esc(e.severity)}">${icon(SEV_ICON[e.severity]||"warn")}${esc(label("severity",e.severity))}</span>
-        <span class="badge auth-${esc(e.authenticity)}">${icon(AUTH_ICON[e.authenticity]||"real")}${esc(label("authenticity",e.authenticity))}</span>
-        <span class="badge robot">${icon(e.robot_type)}${esc(label("robot_type",e.robot_type))}</span>${e.investigation?`<span class="badge inv">${esc(INV_LABELS[e.investigation.status]||"תחקיר")}</span>`:""}
+        <button type="button" class="badge sev-${esc(e.severity)}" data-filter="f-severity" data-value="${esc(e.severity)}" title="סנן לפי חומרה זו">${icon(SEV_ICON[e.severity]||"warn")}${esc(label("severity",e.severity))}</button>
+        <button type="button" class="badge auth-${esc(e.authenticity)}" data-filter="f-auth" data-value="${esc(e.authenticity)}" title="סנן לפי אותנטיות זו">${icon(AUTH_ICON[e.authenticity]||"real")}${esc(label("authenticity",e.authenticity))}</button>
+        <button type="button" class="badge robot" data-filter="f-robot" data-value="${esc(e.robot_type)}" title="הצג רק ${esc(label("robot_type",e.robot_type))}">${icon(e.robot_type)}${esc(label("robot_type",e.robot_type))}</button>${e.investigation?`<span class="badge inv">${esc(INV_LABELS[e.investigation.status]||"תחקיר")}</span>`:""}
       </div>
       <h2>${esc(e.title_he)}</h2><p>${esc(e.summary_he)}</p>
-      <div class="badges">${(e.failure_modes||[]).slice(0,3).map(v=>`<span class="badge">${esc(label("failure_modes",v))}</span>`).join("")}</div>
+      <div class="badges">${(e.failure_modes||[]).slice(0,3).map(v=>`<button type="button" class="badge" data-filter="f-failure" data-value="${esc(v)}" title="סנן לפי כשל זה">${esc(label("failure_modes",v))}</button>`).join("")}</div>
       <div class="meta"><span>${esc(e.country||"מדינה לא ידועה")}</span><span>${esc(e.incident_date||"תאריך לא ידוע")}</span></div>
     </div>
    </article>`).join("");
@@ -179,7 +179,7 @@ function openDetail(id){
    ["ביטחון בסיווג",e.confidence||"—"],["רמת אוטונומיה",(AUTONOMY_LABELS[e.autonomy_level]||e.autonomy_level||"—")+(e.autonomy_evidence?` (${e.autonomy_evidence})`:"")]];
   $("#detail").innerHTML=`<div class="detail-body">
     <button class="close" onclick="document.querySelector('#detail').close()" aria-label="סגירה">✕</button>
-    <div class="badges"><span class="badge sev-${esc(e.severity)}">${icon(SEV_ICON[e.severity]||"warn")}${esc(label("severity",e.severity))}</span><span class="badge auth-${esc(e.authenticity)}">${icon(AUTH_ICON[e.authenticity]||"real")}${esc(label("authenticity",e.authenticity))}</span></div>
+    <div class="badges"><button type="button" class="badge sev-${esc(e.severity)}" data-filter="f-severity" data-value="${esc(e.severity)}" title="סנן לפי חומרה זו">${icon(SEV_ICON[e.severity]||"warn")}${esc(label("severity",e.severity))}</button><button type="button" class="badge auth-${esc(e.authenticity)}" data-filter="f-auth" data-value="${esc(e.authenticity)}" title="סנן לפי אותנטיות זו">${icon(AUTH_ICON[e.authenticity]||"real")}${esc(label("authenticity",e.authenticity))}</button></div>
     <h2>${esc(e.title_he)}</h2><p>${esc(e.summary_he)}</p>
     ${embedHtml(e)}
     ${e.lesson_he?`<p class="lesson"><strong>לקח בטיחותי:</strong> ${esc(e.lesson_he)}</p>`:""}
@@ -246,3 +246,20 @@ document.querySelectorAll("#nav-filter-btn,#bottom-filter-btn").forEach(b=>b.add
   items.forEach(el=>el.addEventListener("click",()=>setActive(el.dataset.nav)));
   setActive("top");
 })();
+
+// click a subcategory (badge / chart row) to filter
+const GROUP_TO_SELECT={robot_type:"f-robot",failure_modes:"f-failure",authenticity:"f-auth",severity:"f-severity"};
+function applySubFilter(selectId,value){
+  const sel=document.getElementById(selectId);if(!sel)return;
+  sel.value=sel.value===value?"":value;
+  document.body.classList.add("filters-open");
+  render();
+  document.getElementById("grid").scrollIntoView({behavior:"smooth",block:"start"});
+}
+document.addEventListener("click",ev=>{
+  const b=ev.target.closest("[data-filter],[data-chart-group]");
+  if(!b)return;
+  ev.preventDefault();ev.stopPropagation();
+  if(b.dataset.filter)applySubFilter(b.dataset.filter,b.dataset.value);
+  else if(GROUP_TO_SELECT[b.dataset.chartGroup])applySubFilter(GROUP_TO_SELECT[b.dataset.chartGroup],b.dataset.value);
+});
