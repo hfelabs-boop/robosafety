@@ -74,7 +74,7 @@ def validate(e, where):
     for s in e.get("sources") or []:
         if not str(s.get("url","")).startswith("http"):
             errs.append(f"{where}: bad source url {s.get('url')!r}")
-        if s.get("platform") not in ("facebook","youtube","instagram","other"):
+        if s.get("platform") not in ("facebook","youtube","instagram","linkedin","tiktok","other"):
             errs.append(f"{where}: bad platform {s.get('platform')!r}")
     return errs
 
@@ -195,7 +195,7 @@ def main():
     events.sort(key=lambda e: (-sev.get(e["severity"],0), e.get("incident_date") or ""))
     doc = {"meta": {
         "name": "Robot Safety Video Atlas",
-        "version": "0.6.0",
+        "version": "0.7.0",
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "event_count": len(events),
         "video_count": sum(len(e["sources"]) for e in events),

@@ -1,20 +1,24 @@
 {
   "meta": {
     "name": "Robot Safety Video Atlas",
-    "version": "0.6.0",
-    "generated_at": "2026-12-29T04:36:36+00:00",
-    "event_count": 453,
-    "video_count": 731,
+    "version": "0.7.0",
+    "generated_at": "2026-12-29T04:54:06+00:00",
+    "event_count": 511,
+    "video_count": 832,
     "batches": [
       "fb-humanoid-service.json",
       "fb-industrial.json",
       "fb-round2-gaps.json",
       "ig-humanoid-service.json",
       "ig-industrial.json",
+      "linkedin-humanoid.json",
+      "linkedin-industrial.json",
       "military-air-sea.json",
       "military-ground.json",
       "round2-humanoid.json",
       "round2-industrial.json",
+      "tiktok-humanoid.json",
+      "tiktok-industrial.json",
       "yt-humanoid-service.json",
       "yt-industrial.json",
       "yt-round2-gaps.json"
@@ -405,133 +409,6 @@
       "autonomy_level": "autonomous",
       "autonomy_evidence": "undisclosed",
       "autonomy_basis_he": "נטען הנחיית AI, ללא אישור עצמאי"
-    },
-    {
-      "id": "volkswagen-baunatal-contractor-2015",
-      "title_he": "קבלן נהרג מרובוט נייח במפעל פולקסווגן בבאונאטל (2015)",
-      "summary_he": "קבלן בן 22 שהתקין רובוט תעשייתי נייח בתוך כלוב הבטיחות במפעל פולקסווגן בבאונאטל נאחז ונמחץ כנגד לוח מתכת ומת בבית החולים. פולקסווגן טענה שלא היה פגם טכני ושמדובר בטעות אנוש, והדגישה שלא מדובר בקובוט.",
-      "robot_type": "industrial_arm",
-      "robot_model": null,
-      "manufacturer": null,
-      "failure_modes": [
-        "safeguarding_failure",
-        "human_entry_hazard_zone",
-        "supervision_failure"
-      ],
-      "severity": "fatal",
-      "authenticity": "real_unverified",
-      "verification": "reported",
-      "environment": "factory",
-      "country": "Germany",
-      "incident_date": null,
-      "upload_date": null,
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/embed/276QWk993S4",
-          "publisher": null,
-          "title": null
-        }
-      ],
-      "corroboration_urls": [
-        "https://airisk.mit.edu/ai-incidents/24-robot-kills-worker-at-german-volkswagen-plant",
-        "https://www.business-standard.com/article/pti-stories/robot-kills-worker-at-volkswagen-plant-in-germany-115070200787_1.html",
-        "https://www.labroots.com/trending/technology-and-engineering/1328/volkswagen-manufacturing-robot-crushes-worker-to-death"
-      ],
-      "lesson_he": "התקנה וכיול בתוך כלוב הם שלב הסיכון הגבוה ביותר; נדרשים מצב מופחת־מהירות, מתג אישור רציף ונעילת אנרגיה.",
-      "confidence": "high",
-      "notes": "YouTube embed URL found verbatim in the LabRoots article (source AP); video title/publisher not confirmed. Reports from early July 2015 conflict on exact day (Monday/Tuesday), so incident_date is null.",
-      "investigation": {
-        "exists": true,
-        "bodies": [
-          "Kassel public prosecutor",
-          "Regierungspräsidium (regional administration, per trade press)"
-        ],
-        "status": "regulator_action",
-        "findings_he": "קבלן בן 22 שהתקין/כיוון רובוט נייח לקו מנועים חשמליים נלכד ונמעך כנגד לוח מתכת בתוך כלוב הבטיחות. דובר Volkswagen אמר שמסקנות ראשוניות מצביעות על טעות אנוש ולא על תקלה ברובוט, וסירב לפרט בשל החקירה. התביעה בקאסל בחנה רשלנות ואפשרות לאישומים; לא נמצא פרסום של תוצאת החקירה או הכרעה משפטית. לכן 'טעות אנוש' היא עמדת חברה מוקדמת, לא ממצא רשמי.",
-        "root_causes_he": [
-          "נוכחות מתקין בתוך מרחב התנועה של רובוט במהלך התקנה/כיוון",
-          "סיבת ההפעלה המדויקת לא פורסמה"
-        ],
-        "citations": [
-          {
-            "title": "Contractor killed by robot at Volkswagen's Baunatal plant",
-            "url": "https://roboincidents.com/incidents/2015-06-29-volkswagen-baunatal-robot-contractor-fatality/",
-            "publisher": "Robo Incidents",
-            "type": "media"
-          },
-          {
-            "title": "Robot kills man at Volkswagen plant in Germany",
-            "url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece",
-            "publisher": "The Hindu (AP)",
-            "type": "media"
-          }
-        ]
-      },
-      "hfe_aspects": [
-        {
-          "aspect": "human_error_slip_lapse_mistake",
-          "basis": "cited",
-          "evidence_he": "דובר החברה ייחס במסקנות ראשוניות את התאונה לטעות אנוש ולא לתקלה ברובוט — בלי לפרט מי טעה ובמה.",
-          "citation_url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece"
-        },
-        {
-          "aspect": "lockout_tagout_maintenance",
-          "basis": "analyzed",
-          "evidence_he": "שלב התקנה/כיוון הוא שלב סיכון קלאסי: מערכות ההגנה טרם הושלמו/אומתו, והעבודה נעשית בתוך התא.",
-          "citation_url": null
-        },
-        {
-          "aspect": "supervision_span_of_control",
-          "basis": "analyzed",
-          "evidence_he": "עבודת קבלן חיצוני בתוך מפעל מארח יוצרת פער אחריות: מי מאשר כניסה לתא ומי שולט בהפעלה.",
-          "citation_url": null
-        },
-        {
-          "aspect": "mental_model_mode_confusion",
-          "basis": "analyzed",
-          "evidence_he": "בכיוון רובוט חדש המודל המנטלי של מצבי ההפעלה (ידני/אוטומטי/מהירות) טרם התייצב אצל הצוות.",
-          "citation_url": null
-        }
-      ],
-      "standards": [
-        {
-          "name": "ISO 10218-1/-2",
-          "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
-        },
-        {
-          "name": "ANSI/A3 R15.06",
-          "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
-        },
-        {
-          "name": "EU Machinery Directive 2006/42/EC",
-          "relevance_he": "חובות יצרן/משלב מערכת להערכת סיכונים ולהגנה גם בשלב ההתקנה והכיוון."
-        }
-      ],
-      "controls_recommended_he": [
-        "מצב כיוון במהירות מופחתת עם deadman ואישור נוכחות",
-        "נהל כניסה לתא משותף למארח ולקבלן עם בעל שליטה יחיד בהפעלה",
-        "אימות אינטרלוקים לפני הפעלה ראשונה עם אדם בתא"
-      ],
-      "official_refs": [
-        {
-          "database": "Robo Incidents",
-          "title": "Contractor killed by robot during installation at VW Baunatal plant",
-          "url": "https://roboincidents.com/incidents/ (list page; record: Contractor killed by robot during installation at VW Baunatal plant)",
-          "match_basis": "company+place+event",
-          "discrepancies_he": "באטלס התאריך חסר (2015 בכותרת); במאגר 2015-06-29. חומרה זהה (מוות)."
-        },
-        {
-          "database": "DGUV (Germany) via secondary citation",
-          "title": "Kassel prosecutor investigation (outcome unpublished per atlas HFE)",
-          "url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece",
-          "match_basis": "atlas investigation bodies; press reports prosecutor inquiry",
-          "discrepancies_he": "גיל הקורבן 21/22 בדיווחים שונים; תאריך 29.6/1.7.2015; 'טעות אנוש' היא עמדת VW מוקדמת, לא ממצא רגולטור. האטלס חסר incident_date."
-        }
-      ],
-      "autonomy_level": "preprogrammed",
-      "autonomy_evidence": "inferred",
-      "autonomy_basis_he": "זרוע/קובוט תעשייתי במחזור עבודה מתוכנת מראש"
     },
     {
       "id": "yt-surgical-robot-adverse-events-compilation",
@@ -1219,6 +1096,138 @@
       "autonomy_basis_he": "זרוע/קובוט תעשייתי במחזור מתוכנת מראש"
     },
     {
+      "id": "volkswagen-baunatal-contractor-2015",
+      "title_he": "קבלן נהרג מרובוט נייח במפעל פולקסווגן בבאונאטל (2015)",
+      "summary_he": "פוסט LinkedIn על אחריות רובוטים מזכיר: ב־2015 קבלן בבאונאטל נתפס בידי זרוע רובוט ונמחץ ללוח מתכת; הרובוט עשה בדיוק את שתוכנת, האדם היה באזור הלא נכון.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "human_entry_hazard_zone",
+        "safeguarding_failure"
+      ],
+      "severity": "fatal",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "factory",
+      "country": "Germany",
+      "incident_date": "2015",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/antopatrex_a-warehouse-robot-in-an-amazon-facility-pinned-activity-7493743179414798337-3u8v",
+          "publisher": "Anto Patrex",
+          "title": "Autonomous Robot Liability Creates Deployment Deadlock"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/embed/276QWk993S4",
+          "publisher": null,
+          "title": null
+        }
+      ],
+      "corroboration_urls": [
+        "https://airisk.mit.edu/ai-incidents/24-robot-kills-worker-at-german-volkswagen-plant",
+        "https://www.business-standard.com/article/pti-stories/robot-kills-worker-at-volkswagen-plant-in-germany-115070200787_1.html",
+        "https://www.labroots.com/trending/technology-and-engineering/1328/volkswagen-manufacturing-robot-crushes-worker-to-death"
+      ],
+      "lesson_he": "רובוט שפועל כמתוכנן עדיין הורג כשאדם במעטפת — הגידור והנוכחות הם הבקרה.",
+      "confidence": "medium",
+      "notes": "",
+      "investigation": {
+        "exists": true,
+        "bodies": [
+          "Kassel public prosecutor",
+          "Regierungspräsidium (regional administration, per trade press)"
+        ],
+        "status": "regulator_action",
+        "findings_he": "קבלן בן 22 שהתקין/כיוון רובוט נייח לקו מנועים חשמליים נלכד ונמעך כנגד לוח מתכת בתוך כלוב הבטיחות. דובר Volkswagen אמר שמסקנות ראשוניות מצביעות על טעות אנוש ולא על תקלה ברובוט, וסירב לפרט בשל החקירה. התביעה בקאסל בחנה רשלנות ואפשרות לאישומים; לא נמצא פרסום של תוצאת החקירה או הכרעה משפטית. לכן 'טעות אנוש' היא עמדת חברה מוקדמת, לא ממצא רשמי.",
+        "root_causes_he": [
+          "נוכחות מתקין בתוך מרחב התנועה של רובוט במהלך התקנה/כיוון",
+          "סיבת ההפעלה המדויקת לא פורסמה"
+        ],
+        "citations": [
+          {
+            "title": "Contractor killed by robot at Volkswagen's Baunatal plant",
+            "url": "https://roboincidents.com/incidents/2015-06-29-volkswagen-baunatal-robot-contractor-fatality/",
+            "publisher": "Robo Incidents",
+            "type": "media"
+          },
+          {
+            "title": "Robot kills man at Volkswagen plant in Germany",
+            "url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece",
+            "publisher": "The Hindu (AP)",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "human_error_slip_lapse_mistake",
+          "basis": "cited",
+          "evidence_he": "דובר החברה ייחס במסקנות ראשוניות את התאונה לטעות אנוש ולא לתקלה ברובוט — בלי לפרט מי טעה ובמה.",
+          "citation_url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece"
+        },
+        {
+          "aspect": "lockout_tagout_maintenance",
+          "basis": "analyzed",
+          "evidence_he": "שלב התקנה/כיוון הוא שלב סיכון קלאסי: מערכות ההגנה טרם הושלמו/אומתו, והעבודה נעשית בתוך התא.",
+          "citation_url": null
+        },
+        {
+          "aspect": "supervision_span_of_control",
+          "basis": "analyzed",
+          "evidence_he": "עבודת קבלן חיצוני בתוך מפעל מארח יוצרת פער אחריות: מי מאשר כניסה לתא ומי שולט בהפעלה.",
+          "citation_url": null
+        },
+        {
+          "aspect": "mental_model_mode_confusion",
+          "basis": "analyzed",
+          "evidence_he": "בכיוון רובוט חדש המודל המנטלי של מצבי ההפעלה (ידני/אוטומטי/מהירות) טרם התייצב אצל הצוות.",
+          "citation_url": null
+        }
+      ],
+      "standards": [
+        {
+          "name": "ISO 10218-1/-2",
+          "relevance_he": "דרישות בטיחות לרובוטים תעשייתיים ולמערכות/תאי רובוט, כולל גידור, אינטרלוקים ומצבי הפעלה מופחתת־מהירות."
+        },
+        {
+          "name": "ANSI/A3 R15.06",
+          "relevance_he": "התקן האמריקאי המקביל לבטיחות רובוטים תעשייתיים ולשילובם בתא עבודה."
+        },
+        {
+          "name": "EU Machinery Directive 2006/42/EC",
+          "relevance_he": "חובות יצרן/משלב מערכת להערכת סיכונים ולהגנה גם בשלב ההתקנה והכיוון."
+        }
+      ],
+      "controls_recommended_he": [
+        "מצב כיוון במהירות מופחתת עם deadman ואישור נוכחות",
+        "נהל כניסה לתא משותף למארח ולקבלן עם בעל שליטה יחיד בהפעלה",
+        "אימות אינטרלוקים לפני הפעלה ראשונה עם אדם בתא"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Contractor killed by robot during installation at VW Baunatal plant",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Contractor killed by robot during installation at VW Baunatal plant)",
+          "match_basis": "company+place+event",
+          "discrepancies_he": "באטלס התאריך חסר (2015 בכותרת); במאגר 2015-06-29. חומרה זהה (מוות)."
+        },
+        {
+          "database": "DGUV (Germany) via secondary citation",
+          "title": "Kassel prosecutor investigation (outcome unpublished per atlas HFE)",
+          "url": "https://www.thehindu.com/news/international/robot-kills-man-in-germany/article7377580.ece",
+          "match_basis": "atlas investigation bodies; press reports prosecutor inquiry",
+          "discrepancies_he": "גיל הקורבן 21/22 בדיווחים שונים; תאריך 29.6/1.7.2015; 'טעות אנוש' היא עמדת VW מוקדמת, לא ממצא רגולטור. האטלס חסר incident_date."
+        }
+      ],
+      "autonomy_level": "preprogrammed",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "זרוע/קובוט תעשייתי במחזור עבודה מתוכנת מראש"
+    },
+    {
       "id": "ajin-regina-elsea-2016",
       "title_he": "רג'ינה אלסי נמחצה למוות בידי 'רובוט 23' במפעל AJIN (2016)",
       "summary_he": "עובדת זמנית בת 20 נכנסה עם עמיתים לתחנת רובוט באלובמה כדי לטפל בתקלת חיישן, והרובוט הופעל מחדש בפתאומיות ומחץ אותה. OSHA קבעה שלא היו נהלי בקרת אנרגיה, מנעולי בטיחות והכשרה כנדרש.",
@@ -1417,6 +1426,12 @@
           "title": "2023 South Korea robot"
         },
         {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/aderohunmu-abiodun-asm-aicrm-sbde-minstlm-pmp-00a98371_the-accident-happened-in-november-2023-at-activity-7495189553155227648-kfQ0",
+          "publisher": "Abiodun Aderohunmu",
+          "title": "Robot Kills Worker at South Korea Distribution Center"
+        },
+        {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=D1EAr2B6lnk",
           "publisher": null,
@@ -1591,6 +1606,74 @@
       "autonomy_basis_he": "זרוע/קובוט תעשייתי במחזור עבודה מתוכנת מראש"
     },
     {
+      "id": "vandapac-thailand-robotic-arm-2024",
+      "title_he": "עובד נהרג מזרוע רובוטית במפעל Vandapac בתאילנד (2024)",
+      "summary_he": "מרץ 2024, מפעל Vandapac בתאילנד: עובד נלכד ונהרג מזרוע רובוטית במשימה שגרתית; פוסט מקצועי מצביע על פערי גידור והערכת סיכונים מעבר לכפתור עצירת חירום.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "safeguarding_failure",
+        "human_entry_hazard_zone"
+      ],
+      "severity": "fatal",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "factory",
+      "country": "Thailand",
+      "incident_date": "2024-03-01",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/experttrainersacademy_roboticssafety-machineguarding-humanrobotinteraction-activity-7411367858456342528-_9cE",
+          "publisher": "Expert Trainers Academy",
+          "title": "Robotics Safety Beyond Emergency Stops: Vandapac"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/the-safe-side-22_manufacturingengineering-safetystandards-activity-7410483902714322944-Uhc7",
+          "publisher": "The Safe Side",
+          "title": "Robot Safety: Preventing Fatal Accidents with CSA Z434"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "עצירת חירום אינה תחליף לגידור, הערכת סיכונים ובקרת HRI.",
+      "confidence": "medium",
+      "notes": "HFE cited: HRI highest-risk zone, machine guarding/risk assessment gaps."
+    },
+    {
+      "id": "linkedin-automotive-robot-cell-fatal-2024-10-05",
+      "title_he": "עובד נהרג מפגיעת זרוע רובוט בסדנת ייצור רכב (5.10.2024)",
+      "summary_he": "פוסט LinkedIn מדווח על עובד שנהרג מפגיעת זרוע רובוטית בסדנת ייצור של קבוצת רכב גדולה ב־5 באוקטובר 2024; החברה/המקום לא צוינו בתקציר.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "unexpected_motion",
+        "safeguarding_failure"
+      ],
+      "severity": "fatal",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "factory",
+      "country": null,
+      "incident_date": "2024-10-05",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/safety-solution-provider_automotive-robotcell-riskassessment-activity-7503281890942988289-Mlmz",
+          "publisher": "Aaron Cao",
+          "title": "Automotive Robot Cell Safety After Fatal Incident"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מצבי כוונון, לימוד, התאוששות מתקלה ותחזוקה חושפים סיכונים אחרים ממצב אוטומטי.",
+      "confidence": "low",
+      "notes": ""
+    },
+    {
       "id": "fb-st-augustine-robot-cell-reset-2024",
       "title_he": "מפעיל נהרג לאחר איפוס תא רובוט בפלורידה",
       "summary_he": "סרטון תדריך בטיחות מתאר מפעיל בן 18 שנכנס לתא לנקות חיישן, ועמית שלא ידע שהוא בפנים איפס את הציוד מבחוץ והזרוע פגעה בו למוות.",
@@ -1616,6 +1699,12 @@
           "url": "https://www.facebook.com/reel/29287073130952348/",
           "publisher": "The Safety Briefing",
           "title": "St. Augustine robotic cell fatality briefing"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/the-safety-briefing_robotic-arm-fatally-strikes-machine-operator-activity-7533878591168815104-XKid",
+          "publisher": "The Safety Briefing",
+          "title": "Robotic Arm Fatally Strikes Machine Operator in Florida (2024)"
         }
       ],
       "corroboration_urls": [],
@@ -2239,6 +2328,69 @@
       "autonomy_basis_he": "רובוט משלוחים עירוני בפיקוח צי מרחוק, לפי סוג המערכת"
     },
     {
+      "id": "narangba-queensland-robotic-arm-restart",
+      "title_he": "זרוע אריזה רובוטית הופעלה מחדש על עובד בנרנגבה, קווינסלנד",
+      "summary_he": "זרוע אריזה הופעלה מחדש כשעובד בתוך המכונה בנרנגבה, פגעה בו שוב ושוב ודחפה אותו ראש־קדימה למכונת אריזה; שברי צלעות וחבלת ריאה, החברה נקנסה 125,000 דולר בעבירת WHS קטגוריה 2.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "lockout_tagout_failure",
+        "human_entry_hazard_zone",
+        "safeguarding_failure"
+      ],
+      "severity": "serious_injury",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "factory",
+      "country": "Australia",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/safety-jon_the-robot-restarted-while-he-was-inside-activity-7491350048669106176-alwf",
+          "publisher": "Safety Jon",
+          "title": "Worker Injured by Robotic Arm in Narangba Queensland"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הפעלה מחדש עם אדם בפנים היא דפוס קטלני חוזר; נדרש מנעול אישי וחישת נוכחות.",
+      "confidence": "high",
+      "notes": "Professional safety post; court fine reported."
+    },
+    {
+      "id": "shop-floor-double-trap-robot-arm",
+      "title_he": "מלכודת כפולה: עובד נלכד בזרוע רובוט, מחלץ נלכד במכונה שנייה",
+      "summary_he": "סרטון: עובד נכנס לנתיב זרוע רובוט ונלכד במותניים בין מוצרים; מפקח עצר, ועובד שני שרץ לעזור נכנס לאזור מכונה שנייה שננעלה על פלג גופו העליון.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "human_entry_hazard_zone",
+        "safeguarding_failure"
+      ],
+      "severity": "serious_injury",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/jayesh-rathod-8a34aa57_shopfloorsafety-activity-7415428128157675520-umAu",
+          "publisher": "Jayesh Rathod",
+          "title": "Worker Trapped by Robot Arm and Machine"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "בחילוץ מנתקים אנרגיה לכל האזור, לא למכונה אחת.",
+      "confidence": "medium",
+      "notes": "HFE cited: no guarding/presence sensing, not a cobot; unmarked zones, rescue LOTO."
+    },
+    {
       "id": "yt-davinci-insulation-burns-allegation",
       "title_he": "טענות לבידוד לקוי בזרועות da Vinci",
       "summary_he": "סרטון עורך דין הטוען שדיווחי FDA קישרו בידוד לקוי לכוויות, קרעים ונזק לאיברים.",
@@ -2497,6 +2649,36 @@
           "title": "Urumqi robot performance NBC News"
         },
         {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/jens-peder-kristensen-0116b2_maybe-the-worst-humanoid-accident-ever-a-activity-7468042444895412224-3Fvx",
+          "publisher": "Jens Peder Kristensen",
+          "title": "Maybe the Worst Humanoid Accident Ever: A Safety Case Study"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/nik-zanjan_robotics-humanoids-functionalsafety-activity-7488140392043941888-Qyiw",
+          "publisher": "Nik Z.",
+          "title": "Humanoid Robot Safety Concerns After Amusement Park Incident"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/robotcare-app_martial-arts-performing-robot-kicks-boy-in-activity-7470483391654719489-DhYw",
+          "publisher": "RobotCare",
+          "title": "Humanoid Robots and Safety: The Need for HOPS"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@brutamerica/video/7647628504804232461",
+          "publisher": "Brut America",
+          "title": "Humanoid martial-arts robot kicked boy in Xinjiang"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@mothershipsg/video/7647803593910734100",
+          "publisher": "Mothership",
+          "title": "Robot kicked boy during Children's Day event in Xinjiang"
+        },
+        {
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/o9WHOC-S6mQ",
           "publisher": "unknown",
@@ -2666,6 +2848,106 @@
       "autonomy_basis_he": "הדגמה/מבחן מבוים מתועד"
     },
     {
+      "id": "palletizing-cell-operator-trapped-3c-factory",
+      "title_he": "מפעיל נלכד בתא פלטייזר במפעל אלקטרוניקה למרות גדר ווילון אור",
+      "summary_he": "במפעל אלקטרוניקה 3C, מפעיל נכנס לתא לבדוק חבילה; הרובוט חידש תנועה במפתיע ופצע אותו, לכוד 30+ שניות בלי שחרור מהיר. גדר ווילון אור היו מותקנים.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "safeguarding_failure",
+        "human_entry_hazard_zone",
+        "unexpected_motion"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/safety-solution-provider_robot-palletizing-machinesafety-activity-7506632993495658496-tVH3",
+          "publisher": "Aaron Cao",
+          "title": "Palletizing accident highlights gap in safety function validation"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "חומרת בטיחות מותקנת אינה פונקציית בטיחות מאומתת.",
+      "confidence": "medium",
+      "notes": "HFE cited: entry protection, monitored stop, restart prevention, manual reset, safety logic must form one validated function (ISO 13849); root cause premature from footage."
+    },
+    {
+      "id": "industrial-robot-strikes-worker-face-video",
+      "title_he": "רובוט תעשייתי פוגע בפני עובד בסרטון בטיחות",
+      "summary_he": "סרטון ששותף בלינקדאין למטרות חינוך: עובד נפגע בפנים מרובוט תעשייתי במהלך פעולה; לא דווחה פציעה קשה.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "human_entry_hazard_zone",
+        "safeguarding_failure"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/samy-benakcha_safety-ehs-industrialsafety-activity-7459135153836277760-v31L",
+          "publisher": "Samy Benakcha",
+          "title": "Robot-Related accident Caught on Camera"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/fromthefloor_ehsrise-industrialsafety-robotsafety-activity-7460996158556131328-ze6Z",
+          "publisher": "From The Floor",
+          "title": "Robot Safety Failures: Lockout/Tagout and Hazard Prevention"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "LOTO לפני כל התערבות ליד ציוד אוטומטי.",
+      "confidence": "low",
+      "notes": "HFE cited: LOTO, prevention culture; context/date unknown."
+    },
+    {
+      "id": "unitree-dance-slap-child-china-2026",
+      "title_he": "הומנואיד Unitree סטר לכאורה לילד במופע ריקוד בסין",
+      "summary_he": "פוסט לינקדאין: במופע ריקוד ציבורי בסין הומנואיד Unitree סטר בטעות לילד סמוך; מפעיל התערב ועצר בשלט. קליפ ויראלי.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": "Unitree",
+      "failure_modes": [
+        "crowd_proximity_failure",
+        "supervision_failure"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "public_space",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": "2026-11-27",
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/anandlalwani_application-specific-robots-that-do-one-task-activity-7532187667740999680-P_xp",
+          "publisher": "Anand V Lalwani",
+          "title": "Unitree slap child dance performance"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מופעי ריקוד ליד ילדים דורשים היקף ומפעיל עם עצירה מיידית.",
+      "confidence": "low",
+      "notes": "May duplicate shaanxi slap event; flagged for merge check."
+    },
+    {
       "id": "pattani-eod-officer-injured",
       "title_he": "קצין חבלה נפצע בפיצוץ מטען בתחנת דלק בפטאני",
       "summary_he": "מטען שהוסתר בשירותי תחנת PTT התפוצץ במהלך נטרול ופצע קצין EOD.",
@@ -2704,6 +2986,75 @@
       "autonomy_level": "unknown",
       "autonomy_evidence": "undisclosed",
       "autonomy_basis_he": "לא ברור אם רובוט היה מעורב כלל"
+    },
+    {
+      "id": "tiktok-unitree-g1-nosebleed-flail-report",
+      "title_he": "דיווח: G1 נפל, השתולל ופגע באף אדם",
+      "summary_he": "AsiaOne מזכיר אירוע קודם שבו G1 נפל, הניף גפיים וגרם לדימום מאף של אדם.",
+      "robot_type": "humanoid",
+      "robot_model": "G1",
+      "manufacturer": "Unitree",
+      "failure_modes": [
+        "balance_fall",
+        "unexpected_motion"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "unknown",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@asiaone/video/7647920885885635847",
+          "publisher": "AsiaOne",
+          "title": "Unitree G1 fell and flailed, hit man in nose"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "נפילה עם הנפת גפיים מסוכנת כמו תנועה מתוכננת.",
+      "confidence": "medium",
+      "notes": "May overlap existing Shaoxing/operator kick records; check at merge."
+    },
+    {
+      "id": "shaanxi-unitree-dance-slap-child",
+      "title_he": "הומנואיד רוקד סטר לילד בפניו במופע בשאנשי",
+      "summary_he": "במופע ריקוד בשאנשי, סין, הסתובב הומנואיד Unitree בפירואט, התקרב לקהל ופגע בפניו של ילד צעיר בידו המתנופפת. הילד ניסה להתחמק אך לא הצליח.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": "Unitree",
+      "failure_modes": [
+        "crowd_proximity_failure",
+        "motion_planning_failure",
+        "unexpected_motion"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=arWI7HJffAM",
+          "publisher": null,
+          "title": "Moment dancing humanoid robot slaps young boy in the face"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=B9NUDkOvBvI",
+          "publisher": null,
+          "title": "Shocking moment robot slaps boy in the face during dance show in China"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מופע הומנואיד בלי מחסום ומרחק קהל הופך כוריאוגרפיה לסיכון פגיעה בילדים.",
+      "confidence": "medium",
+      "notes": "Second source says machine appears to be a G1; model not asserted. 'Saturday 21 March' without verified year, so date null."
     },
     {
       "id": "knightscope-k5-toddler-stanford-2016",
@@ -2825,21 +3176,34 @@
     {
       "id": "ocado-andover-fire-2019",
       "title_he": "שריפת מחסן אוקאדו באנדובר מרובוט שעלה באש (2019)",
-      "summary_he": "תקלה חשמלית ביחידת טעינת סוללה גרמה לרובוט במחסן האוטומטי של אוקאדו באנדובר לעלות באש בפברואר 2019, והמבנה נשרף ונדרש לבנייה מחדש. לא דווח על נפגעים במקורות שנבדקו.",
+      "summary_he": "ניתוח לינקדאין: תקלת טעינה של רובוט אחד הציתה גריד של 500+ רובוטים באנדובר; גילוי נכשל, עיכוב קריאה לכבאות, ממטרות הופסקו 5 דקות, 4 ימי כיבוי. בארית' 2021 נזק <1% בזכות הכלה.",
       "robot_type": "amr_agv",
       "robot_model": null,
       "manufacturer": "Ocado",
       "failure_modes": [
-        "power_battery_failure"
+        "power_battery_failure",
+        "supervision_failure"
       ],
       "severity": "minor_injury",
-      "authenticity": "compilation_mixed",
+      "authenticity": "real_verified",
       "verification": "confirmed",
       "environment": "warehouse",
       "country": "United Kingdom",
-      "incident_date": "2019-02-05",
+      "incident_date": "2019-02-01",
       "upload_date": null,
       "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/vishal-darak_one-robot-battery-fault-helped-destroy-an-activity-7498275268952948736-Md3v",
+          "publisher": "Vishal Darak",
+          "title": "Ocado warehouse fire highlights containing automation failures"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/alexander-khvostenko-b13a23117_aistrategy-riskmanagement-automation-activity-7485952671158353921-yddu",
+          "publisher": "Alexander Khvostenko",
+          "title": "Ocado's £110m Lesson in Resilience Architecture"
+        },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=VL61QPBwEXM",
@@ -2855,12 +3219,11 @@
       ],
       "corroboration_urls": [
         "https://www.thegrocer.co.uk/news/ocado-robot-collision-causes-fire-at-erith-cfc/658089.article",
-        "https://www.supermarketnews.com/grocery-technology/robot-collision-triggers-fire-at-u-k-ocado-facility",
-        "https://www.retail-insight-network.com/analyst-comment/robot-issues-cause-fire-outbreak/"
+        "https://www.supermarketnews.com/grocery-technology/robot-collision-triggers-fire-at-u-k-ocado-facility"
       ],
-      "lesson_he": "רשת רובוטים צפופה על סוללות ליתיום מחייבת תאי אש, גילוי מוקדם ובידוד טעינה כחלק מתכנון המחסן.",
+      "lesson_he": "המדד הוא גבול ההכלה של כשל, לא היעדר כשלים.",
       "confidence": "high",
-      "notes": "Narrated documentary videos covering both Ocado fires; not raw incident footage. Grid robots designed in-house by Ocado per sources. | Cross-ref catalogues report minor injury alongside property damage.",
+      "notes": "HFE cited: layout built for machines not firefighters; containment boundary design; Erith comparison. | Cross-ref catalogues report minor injury alongside property damage.",
       "investigation": {
         "exists": true,
         "bodies": [
@@ -3141,6 +3504,140 @@
       "autonomy_basis_he": "מערכת לחימה ימית בפיקוח צוות; זיהוי/ירי תחת בקרה אנושית"
     },
     {
+      "id": "humanoid-slap-boy-shaanxi",
+      "title_he": "רובוט רוקד סוטה לקהל ופוגע בפני נער בשאאנשי",
+      "summary_he": "פוסט לינקדאין מסכם: 21 במרץ 2026, Unitree G1 פגע בפני נער בריקוד כושל והמשיך ברצף המתוכנת גם כשמטפלים ניסו להתערב.",
+      "robot_type": "humanoid",
+      "robot_model": "G1",
+      "manufacturer": "Unitree",
+      "failure_modes": [
+        "crowd_proximity_failure",
+        "failure_to_stop"
+      ],
+      "severity": "minor_injury",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "public_space",
+      "country": "China",
+      "incident_date": "2026-03-21",
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/tim-iskhak-a2782a31a_ai-robotics-humanoid-activity-7475411991998758912-z2pg",
+          "publisher": "Tim Iskhak",
+          "title": "Humanoid Robots Injure People as Safety Rules Fall Behind"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=B9NUDkOvBvI",
+          "publisher": "unknown",
+          "title": "unknown"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=arWI7HJffAM",
+          "publisher": "unknown",
+          "title": "unknown"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "רצף מתוכנת חייב להיעצר במגע/התערבות, לא להמשיך.",
+      "confidence": "medium",
+      "notes": "HFE cited: 35kg, >100Nm/joint in crowds of children; standards gap ISO 10218 vs ISO 25785-1 draft; deployment outpacing safety culture.",
+      "investigation": {
+        "exists": false,
+        "bodies": [],
+        "status": "media_only",
+        "findings_he": "21.3.2026, שאאנשי: רובוט רוקד (מזוהה ככל הנראה כ-Unitree G1) הסתובב בזרועות פרושות לעבר שפת אזור מגודר וסטר לילד בפניו; מטפלים משכו את הרובוט בעודו ממשיך ברוטינה. הילד נראה עוזב בלי פציעה קשה; לא דווחה הצהרת חברה או רשות.",
+        "root_causes_he": [
+          "רוטינת סיבוב בזרועות פרושות שחרגה אל מעבר לגידור",
+          "גידור חלש/קרוב מדי וילד בשורה ראשונה בטווח זרוע"
+        ],
+        "citations": [
+          {
+            "title": "Chinese Humanoid Robot Slaps Child in Viral Demo Mishap",
+            "url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/",
+            "publisher": "eWeek",
+            "type": "media"
+          },
+          {
+            "title": "Shaanxi dance show case record",
+            "url": "https://themachinerecord.com/case/during-a-public-robot-dance-show-in-shaanxi-china-a-humanoid-robot-performing-a--0218",
+            "publisher": "The Machine Record",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "reach_envelope_proxemics",
+          "basis": "cited",
+          "evidence_he": "הזרוע הפרושה חצתה את שפת האזור המגודר והגיעה לפני הילד",
+          "citation_url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/"
+        },
+        {
+          "aspect": "guarding_interlock_design",
+          "basis": "cited",
+          "evidence_he": "המחסום תואר כלא יציב; הוא סימן גבול אך לא מנע הגעה",
+          "citation_url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/"
+        },
+        {
+          "aspect": "vulnerable_users_children_elderly",
+          "basis": "cited",
+          "evidence_he": "ילד קטן בשורה ראשונה בגובה פנים של זרוע הרובוט",
+          "citation_url": "https://themachinerecord.com/case/during-a-public-robot-dance-show-in-shaanxi-china-a-humanoid-robot-performing-a--0218"
+        },
+        {
+          "aspect": "supervision_span_of_control",
+          "basis": "cited",
+          "evidence_he": "מטפלים נאלצו למשוך פיזית רובוט שממשיך ברוטינה — אין עצירה מיידית מדווחת",
+          "citation_url": "https://themachinerecord.com/case/during-a-public-robot-dance-show-in-shaanxi-china-a-humanoid-robot-performing-a--0218"
+        },
+        {
+          "aspect": "speed_force_limits",
+          "basis": "analyzed",
+          "evidence_he": "סיבוב מהיר בזרועות פרושות מגדיל מהירות קצה ואנרגיית פגיעה",
+          "citation_url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/"
+        }
+      ],
+      "standards": [
+        {
+          "name": "ISO 12100",
+          "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+        },
+        {
+          "name": "ISO 13482:2014",
+          "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+        },
+        {
+          "name": "ISO 25785-1 (טיוטה)",
+          "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+        },
+        {
+          "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+          "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+        }
+      ],
+      "controls_recommended_he": [
+        "גידור קשיח במרחק טווח-זרוע + סחף רוטינה מרבי",
+        "ילדים לא בשורה ראשונה במופעי תנועה מהירה",
+        "עצירת חירום ביד מטפל ועצירה אוטומטית בחריגה מגבול וירטואלי"
+      ],
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Unitree G1 Robot Strikes Child in Face During Choreographed Dance Performance, Shaanxi Province",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place: Unitree G1 dance performance struck child in face, Shaanxi",
+          "discrepancies_he": "תואם מקום/מנגנון; Failure-First נותן ~2026-03-21 ו־Physical Injury, באטלס בלי תאריך, severity=unknown, וזיהוי ה־G1 לא אומת סופית."
+        }
+      ],
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "undisclosed",
+      "autonomy_basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
+    },
+    {
       "id": "starship-bus-collision-tallinn-2026",
       "title_he": "רובוט Starship נכנס למעבר חצייה באדום ואוטובוס בולם בחדות בטאלין",
       "summary_he": "רילס אינסטגרם של התנגשות האוטובוס ורובוט המשלוחים בטאלין, 26 באוקטובר 2026.",
@@ -3393,6 +3890,12 @@
           "url": "https://www.facebook.com/reel/2357281758017715/",
           "publisher": "New York Post Video",
           "title": "Robot meets brutal end during marathon"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@straitstimes/video/7629551412736806165",
+          "publisher": "The Straits Times",
+          "title": "Humanoid tumbled and fell apart in half-marathon test"
         },
         {
           "platform": "youtube",
@@ -4769,6 +5272,286 @@
       "autonomy_basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
     },
     {
+      "id": "haidilao-dancing-robot-table-california-2026",
+      "title_he": "רובוט רוקד במסעדת Haidilao פוגע בשולחן סועדים",
+      "summary_he": "פוסטי לינקדאין: רובוט Lingxi X2 של Agibot במצב חגיגה הוזז קרוב מדי לשולחן בקופרטינו/סן חוזה, חבט בכלים; שלושה עובדים ריסנו אותו פיזית בעוד אחרת חיפשה כיבוי בטאבלט.",
+      "robot_type": "humanoid",
+      "robot_model": "Lingxi X2",
+      "manufacturer": "Agibot",
+      "failure_modes": [
+        "crowd_proximity_failure",
+        "emergency_stop_failure",
+        "supervision_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "restaurant",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/jonathan-duran-parra_a-robot-waiter-lost-control-at-a-famous-hotpot-activity-7491546815469694976-AlFO",
+          "publisher": "Jonathan Duran Parra",
+          "title": "Robot waiter loses control at Haidilao in San Jose"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/sergei-ponomarev_cupertino-robot-activity-7441803738614439936-bIK0",
+          "publisher": "Sergei Ponomarev",
+          "title": "Haidilao Cupertino Lingxi X2"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/marcocamisanicalzolari_260-robots-need-a-license-plate-activity-7441167611058376704-U4xP",
+          "publisher": "Marco Camisani-Calzolari",
+          "title": "Robots Need a License Plate"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@wired/video/7619035874264698126",
+          "publisher": "WIRED",
+          "title": "Dancing robot restrained at San Jose restaurant"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@apnews/video/7619080955210353933",
+          "publisher": "Associated Press",
+          "title": "Staff restrained dancing robot in Cupertino"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/dkIHhVfLPOM",
+          "publisher": "unknown",
+          "title": "unknown"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Zo2yePEVaHw",
+          "publisher": "unknown",
+          "title": "unknown"
+        }
+      ],
+      "corroboration_urls": [
+        "https://abc7news.com/18736333/"
+      ],
+      "lesson_he": "כפתור עצירת חירום פיזי ונגיש חובה; אפליקציה אינה מנגנון עצירה.",
+      "confidence": "high",
+      "notes": "HFE cited: humans were the failsafe; no e-stop button, shutdown via app search; restaurant said normal operation/human error (moved too close); proposal: visible license plates/accountability for public-space robots.",
+      "investigation": {
+        "exists": true,
+        "bodies": [
+          "Haidilao"
+        ],
+        "status": "company_statement",
+        "findings_he": "רובוט רוקד הובא קרוב לשולחן לבקשת אורח, חבט בכלי אוכל; שלושה עובדים ריסנו וגררו אותו כשהוא ממשיך לנוע. Haidilao הכחישה תקלה: תנועות מתוכנתות, מרחב מוגבל השפיע. עובד אמר שמישהו הפעיל מצב ריקוד נמרץ יותר בטעות ושזו טעות אנוש. לא דווח על רגולטור שבדק; דגם/יצרן לא אושרו (נראה AgiBot X2).",
+        "root_causes_he": [
+          "הפעלת שגרת תנועה רחבה במרחב צר ליד סועדים",
+          "צוות לא ידע/לא הצליח לעצור במהירות במתג כיבוי"
+        ],
+        "citations": [
+          {
+            "title": "Employees had to restrain a dancing humanoid robot at Haidilao",
+            "url": "https://techcrunch.com/2026/03/19/restaurant-dancing-robot-went-wild-hot-pot-cupertino-haidilao-agibot/?utm_source=newsletter&utm_medium=web&utm_campaign=IAWAI%20Insights",
+            "publisher": "TechCrunch",
+            "type": "media"
+          },
+          {
+            "title": "Dancing robot knocks tableware off table at Haidilao",
+            "url": "https://roboincidents.com/incidents/2026-haidilao-cupertino-dancing-humanoid-robot-tableware/",
+            "publisher": "Robo Incidents",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "emergency_stop_accessibility",
+          "basis": "cited",
+          "evidence_he": "TechCrunch/NBC ציינו שייתכן שיש מתג כיבוי אך הצוות לא ידע להפעיל אותו; שלושה אנשים נאבקו פיזית ברובוט.",
+          "citation_url": "https://techcrunch.com/2026/03/19/restaurant-dancing-robot-went-wild-hot-pot-cupertino-haidilao-agibot/?utm_source=newsletter&utm_medium=web&utm_campaign=IAWAI%20Insights"
+        },
+        {
+          "aspect": "reach_envelope_proxemics",
+          "basis": "cited",
+          "evidence_he": "החברה עצמה אמרה שהרובוט הובא קרוב מהרגיל לשולחן והמרחב המוגבל השפיע — מעטפת תנועת זרועות חרגה למרחב הסועדים.",
+          "citation_url": "https://techcrunch.com/2026/03/19/restaurant-dancing-robot-went-wild-hot-pot-cupertino-haidilao-agibot/?utm_source=newsletter&utm_medium=web&utm_campaign=IAWAI%20Insights"
+        },
+        {
+          "aspect": "human_error_slip_lapse_mistake",
+          "basis": "cited",
+          "evidence_he": "עובד תיאר הפעלת מצב ריקוד נמרץ בטעות במרחב צר כטעות אנוש.",
+          "citation_url": "https://roboincidents.com/incidents/2026-haidilao-cupertino-dancing-humanoid-robot-tableware/"
+        },
+        {
+          "aspect": "procedure_training",
+          "basis": "analyzed",
+          "evidence_he": "אין נוהל מרחק מינימלי משולחנות, בחירת מצב לפי מרחב, או הדרכת עצירת חירום לצוות משמרת.",
+          "citation_url": "https://roboincidents.com/incidents/2026-haidilao-cupertino-dancing-humanoid-robot-tableware/"
+        }
+      ],
+      "standards": [
+        {
+          "name": "ISO 13482 (personal care robots)",
+          "relevance_he": "רובוטי שירות/בידור ליד אנשים"
+        },
+        {
+          "name": "ISO/TS 15066 (collaborative robots)",
+          "relevance_he": "מגבלות כוח/מהירות במגע עם אדם, כהשראה"
+        }
+      ],
+      "controls_recommended_he": [
+        "אזור הופעה מסומן ומרחק מינימלי משולחנות, נעול בתוכנה",
+        "מתג עצירה בולט אחד + הדרכת כל משמרת ותרגול",
+        "מצבי תנועה מוגבלי־משרעת כשחיישנים מזהים קרבה לאנשים"
+      ],
+      "official_refs": [
+        {
+          "database": "Robo Incidents",
+          "title": "Dancing humanoid robot knocks tableware off table at Cupertino Haidilao",
+          "url": "https://roboincidents.com/incidents/ (list page; record: Dancing humanoid robot knocks tableware off table at Cupertino Haidilao)",
+          "match_basis": "company+place+event",
+          "discrepancies_he": "באטלס מרץ 2026 ונזק לרכוש, מיקום לסירוגין קופרטינו/סן חוזה; במאגר 2026 בלבד ושיבוש. באטלס יש גם רשומה נפרדת cupertino-service-robot-uncontrolled-dance שייתכן שהיא כפילות/אירוע סמוך."
+        },
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Dancing robot smashes plates at Haidilao hotpot, Cupertino CA; staff physically restrain; restaurant disputes \"malfunction\" framing",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "place/company: Haidilao Cupertino dancing robot smashed plates, staff restrained",
+          "discrepancies_he": "תואם; האטלס 2026-03, property_damage, מיקום צוין לסירוגין קופרטינו/סן חוזה וסיבה שנויה במחלוקת; Failure-First מייחס AgiBot X2, האטלס אינו מאמת דגם ברשומה זו."
+        }
+      ],
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "undisclosed",
+      "autonomy_basis_he": "מצב הבקרה לא נחשף במקור; הומנואיד/ארבע־רגלי עלול להיות מופעל מרחוק"
+    },
+    {
+      "id": "glendale-delivery-robots-backlash",
+      "title_he": "גלנדייל: רובוטי משלוחים פגעו באמבולנס, הפילו אופנוע וחסמו קלנועית",
+      "summary_he": "דיווח KTLA ששותף בלינקדאין: רובוט Coco פגע באמבולנס, רובוט אחר הפיל אופנוע חונה, ואחר עצר בפתאומיות מול אדם בקלנועית; מועצת גלנדייל שוקלת מורטוריום.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": "Coco Robotics / Serve Robotics",
+      "failure_modes": [
+        "navigation_failure",
+        "crowd_proximity_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/jamesjlin_robotics-autonomousvehicles-technews-activity-7457738501405536256-d7k2",
+          "publisher": "James Lin",
+          "title": "Glendale Residents Push for Regulation"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "פריסה בלי תיאום עירוני ובלי נתוני אירועים יוצרת התנגדות ורגולציה.",
+      "confidence": "medium",
+      "notes": "Compilation of reported incidents; mayor/council reaction."
+    },
+    {
+      "id": "sidewalk-robot-vandalism-nyt-compilation",
+      "title_he": "ונדליזם נגד רובוטי מדרכה בארה\"ב — אוסף NYT",
+      "summary_he": "ניתוח לינקדאין לחקירת NYT (אוקטובר 2026): סרטוני רובוטי משלוחים נבעטים, מופלים ומושחתים ברחבי ארה\"ב; כ־5,000 שליחים רובוטיים, סטטיסטיקת שכיחות כמעט לא קיימת, Serve: <1% מ־100,000 נסיעות עם התעללות.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "crowd_proximity_failure",
+        "other"
+      ],
+      "severity": "property_damage",
+      "authenticity": "compilation_mixed",
+      "verification": "reported",
+      "environment": "street",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/micnguyen_mics-linkedin-post-activity-7527952650445737984-dogT",
+          "publisher": "Mic Nguyen",
+          "title": "Sidewalk robots face vandalism and regulatory hurdles"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הרובוט הוא החלק היחיד בחברה שאדם יכול לגעת בו פיזית; קבלה חברתית היא סיכון בטיחות.",
+      "confidence": "medium",
+      "notes": "HFE cited: acceptance, regulation (San Jose 5mph/deposit, Chicago opposition), PA pedestrian classification."
+    },
+    {
+      "id": "linkedin-neteon-amr-fleet-collisions",
+      "title_he": "צי AMR: 12.1 התנגשויות ל־1,000 שעות לפני שדרוג ראייה",
+      "summary_he": "מקרה LinkedIn של ספק: צי 200 AMR עם LiDAR דו־ממדי התנגש במדפים/משטחים/זה בזה, 12.1 התנגשויות ל־1,000 שעות ונזק מוצר 34,000 דולר בחודש; שדרוג ראיית עומק הוריד ל־1.1. נתוני ספק, לא אומתו עצמאית.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "navigation_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "warehouse",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/olivia-parker-ny_edgecomputing-industrialai-iiot-activity-7449456794881458176-1YYN",
+          "publisher": "Olivia Parker / Neteon",
+          "title": "AMR Fleet Upgrade Reduces Collisions 91%"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "חישת עומק דו־ממדית במעברים צפופים היא כשל תפיסה מערכתי, לא טעות נהג.",
+      "confidence": "low",
+      "notes": "Vendor case study."
+    },
+    {
+      "id": "linkedin-wibotic-charging-contact-fires",
+      "title_he": "שריפות מחברי טעינה של רובוטי מחסן (דיון WiBotic)",
+      "summary_he": "פוסט LinkedIn מצטט שריפות מתועדות במחסנים ממגעי טעינה חשופים: שחיקה ואבק במחברים המעבירים מאות־אלפי וואט מחממים את הממשק עד שריפה.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "power_battery_failure",
+        "mechanical_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "warehouse",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/wibotic-inc-_wibotic-automation-safety-activity-7525606721956864000-pIZr",
+          "publisher": "WiBotic",
+          "title": "Hidden Risks of Automation Infrastructure Implementation"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "ממשק הטעינה הוא משטח תחזוקה פיזי; שחיקת מחבר היא סיכון שריפה.",
+      "confidence": "low",
+      "notes": ""
+    },
+    {
       "id": "mq9-wardak-crash-unknown-cause",
       "title_he": "MQ-9 התרסק בוורדק, אפגניסטן — סיבה לא ידועה",
       "summary_he": "שרידי MQ-9 נמצאו באזור הררי מערבית לקאבול; דיווחים העלו כשל טכני, אובדן קישור או מזג אוויר, בלי אישור רשמי ובלי ראיה לירי עוין במקורות שנמצאו.",
@@ -5344,6 +6127,98 @@
       "autonomy_level": "preprogrammed",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
+    },
+    {
+      "id": "tiktok-home-humanoid-smashes-mirror-claim",
+      "title_he": "טענה: הומנואיד ביתי מפיל כלים ושובר מראה",
+      "summary_he": "קליפ ויראלי טוען שהומנואיד ביתי מעד, הפיל כלים ושבר מראה בניסיון לעזור בניקיון; לא מאומת.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "object_handling_failure",
+        "balance_fall"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "home",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@techpilothub/video/7569382236454276373",
+          "publisher": "TechPilotHub",
+          "title": "Man testing AI humanoid at home smashes mirror"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "בית הוא סביבה לא מבוקרת; נדרש הגבלת כוח ומהירות.",
+      "confidence": "low",
+      "notes": "Possible AI/staged clip; flagged disputed."
+    },
+    {
+      "id": "tiktok-philadelphia-delivery-robot-truck-struck",
+      "title_he": "משאית פוגעת ברובוט משלוחים בפילדלפיה והוא ממשיך",
+      "summary_he": "רובוט משלוחים ניזוק מפגיעת משאית במעבר רחוב ב-Center City והמשיך במדרכה.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "failure_to_stop"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "USA",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@fox29philadelphia/video/7639399240434847006",
+          "publisher": "FOX 29 Philadelphia",
+          "title": "Delivery robot struck by truck in Center City"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אחרי פגיעת רכב נדרשת עצירה ובדיקה, לא המשך נסיעה.",
+      "confidence": "high",
+      "notes": "New; check overlap with Avride Philadelphia red-light event at merge."
+    },
+    {
+      "id": "tt-roomba-dog-poop-white-carpet",
+      "title_he": "Roomba מרח צואת כלב על שטיח לבן",
+      "summary_he": "מצלמת אבטחה: שואב רובוטי מרח צואת כלב במשך כ-20 דקות.",
+      "robot_type": "consumer_robot",
+      "robot_model": null,
+      "manufacturer": "iRobot",
+      "failure_modes": [
+        "perception_failure"
+      ],
+      "severity": "property_damage",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "home",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@pawsitive_living_3/video/7616964009828388127?_r=1&_d=secCgYIASAHKAESPgo8zQsVAsXG%2BZZTEGne0DxuMRO4004IZXSw2Xq%2Bt8sK6CjWdoZlXolMFmV83fCboP5S0QO8SOIH1YrmNchqGgA%3D&_svg=3&checksum=f59554b191974563cd20538a7c3cb1354d2e34ead03fb4b3098e07ea2fd76b19&item_author_type=2&link_reflow_popup_ite",
+          "publisher": "pawsitive_living_3",
+          "title": "Roomba spreads dog poop security cam"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "זיהוי פסולת חיות הוא דרישת בטיחות ביתית, לא מותרות.",
+      "confidence": "medium",
+      "notes": ""
     },
     {
       "id": "unitree-h1-sprint-barrier-crash-beijing",
@@ -6152,15 +7027,29 @@
           "url": "https://www.youtube.com/watch?v=GHz9Q9cKxXA",
           "publisher": "YouTube (cited by Failure-First)",
           "title": "Ocado Erith warehouse fire footage"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=VL61QPBwEXM",
+          "publisher": null,
+          "title": "The British Robot Warehouse Amazon Can't Ignore"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=uKVXroj00nw",
+          "publisher": null,
+          "title": "London Built a Warehouse With No Shelves. Just 2,000 Robots."
         }
       ],
       "corroboration_urls": [
         "https://roboincidents.com/incidents/2021-07-16-ocado-erith-warehouse-robot-collision-fire/",
-        "https://www.theregister.com/2021/07/19/ocado_robot_crash/"
+        "https://www.theregister.com/2021/07/19/ocado_robot_crash/",
+        "https://www.thegrocer.co.uk/news/ocado-robot-collision-causes-fire-at-erith-cfc/658089.article",
+        "https://www.retail-insight-network.com/analyst-comment/robot-issues-cause-fire-outbreak/"
       ],
       "lesson_he": "בצי רובוטים צפוף, כשל תיאום תנועה + סוללה יכול להפוך התנגשות קטנה לשריפת מחסן; צריך הפרדת אש וזיהוי מוקדם.",
       "confidence": "high",
-      "notes": "שונה משריפת אנדובר 2019 שכבר במאגר. סרטון ה־YouTube צוטט במקור חיצוני; לא אומת תוכנו ישירות.",
+      "notes": "שונה משריפת אנדובר 2019 שכבר במאגר. סרטון ה־YouTube צוטט במקור חיצוני; לא אומת תוכנו ישירות. | merged duplicate record: שני סרטוני דיון; לא צילום CCTV של רגע ההצתה.",
       "investigation": {
         "exists": true,
         "bodies": [
@@ -6568,132 +7457,6 @@
       "autonomy_basis_he": "כטב״ם צבאי מופעל צוות מרוחק"
     },
     {
-      "id": "haidilao-dancing-robot-table-california-2026",
-      "title_he": "רובוט רוקד במסעדת Haidilao פוגע בשולחן סועדים",
-      "summary_he": "רובוט הומנואידי שרקד סמוך לסועדים הניף זרועות לתוך שולחן והעיף כלים ורטבים, ושלושה עובדים ריסנו וגררו אותו. המסעדה חלקה על תיאורו כ'יצא משליטה' וטענה שעובד הפעיל בטעות שגרת ריקוד נמרצת.",
-      "robot_type": "humanoid",
-      "robot_model": null,
-      "manufacturer": null,
-      "failure_modes": [
-        "crowd_proximity_failure",
-        "motion_planning_failure",
-        "supervision_failure"
-      ],
-      "severity": "property_damage",
-      "authenticity": "real_verified",
-      "verification": "confirmed",
-      "environment": "restaurant",
-      "country": "United States",
-      "incident_date": "2026-03",
-      "upload_date": null,
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/dkIHhVfLPOM",
-          "publisher": "unknown",
-          "title": "unknown"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Zo2yePEVaHw",
-          "publisher": "unknown",
-          "title": "unknown"
-        }
-      ],
-      "corroboration_urls": [
-        "https://abc7news.com/18736333/"
-      ],
-      "lesson_he": "מצבי בידור עתירי אנרגיה חייבים להיות נעולים בסביבת לקוחות, עם עצירת חירום מיידית בידי הצוות.",
-      "confidence": "high",
-      "notes": "המיקום צוין לסירוגין כקופרטינו וכסן חוזה; סיבת האירוע שנויה במחלוקת בין הדיווחים למסעדה.",
-      "investigation": {
-        "exists": true,
-        "bodies": [
-          "Haidilao"
-        ],
-        "status": "company_statement",
-        "findings_he": "רובוט רוקד הובא קרוב לשולחן לבקשת אורח, חבט בכלי אוכל; שלושה עובדים ריסנו וגררו אותו כשהוא ממשיך לנוע. Haidilao הכחישה תקלה: תנועות מתוכנתות, מרחב מוגבל השפיע. עובד אמר שמישהו הפעיל מצב ריקוד נמרץ יותר בטעות ושזו טעות אנוש. לא דווח על רגולטור שבדק; דגם/יצרן לא אושרו (נראה AgiBot X2).",
-        "root_causes_he": [
-          "הפעלת שגרת תנועה רחבה במרחב צר ליד סועדים",
-          "צוות לא ידע/לא הצליח לעצור במהירות במתג כיבוי"
-        ],
-        "citations": [
-          {
-            "title": "Employees had to restrain a dancing humanoid robot at Haidilao",
-            "url": "https://techcrunch.com/2026/03/19/restaurant-dancing-robot-went-wild-hot-pot-cupertino-haidilao-agibot/?utm_source=newsletter&utm_medium=web&utm_campaign=IAWAI%20Insights",
-            "publisher": "TechCrunch",
-            "type": "media"
-          },
-          {
-            "title": "Dancing robot knocks tableware off table at Haidilao",
-            "url": "https://roboincidents.com/incidents/2026-haidilao-cupertino-dancing-humanoid-robot-tableware/",
-            "publisher": "Robo Incidents",
-            "type": "media"
-          }
-        ]
-      },
-      "hfe_aspects": [
-        {
-          "aspect": "emergency_stop_accessibility",
-          "basis": "cited",
-          "evidence_he": "TechCrunch/NBC ציינו שייתכן שיש מתג כיבוי אך הצוות לא ידע להפעיל אותו; שלושה אנשים נאבקו פיזית ברובוט.",
-          "citation_url": "https://techcrunch.com/2026/03/19/restaurant-dancing-robot-went-wild-hot-pot-cupertino-haidilao-agibot/?utm_source=newsletter&utm_medium=web&utm_campaign=IAWAI%20Insights"
-        },
-        {
-          "aspect": "reach_envelope_proxemics",
-          "basis": "cited",
-          "evidence_he": "החברה עצמה אמרה שהרובוט הובא קרוב מהרגיל לשולחן והמרחב המוגבל השפיע — מעטפת תנועת זרועות חרגה למרחב הסועדים.",
-          "citation_url": "https://techcrunch.com/2026/03/19/restaurant-dancing-robot-went-wild-hot-pot-cupertino-haidilao-agibot/?utm_source=newsletter&utm_medium=web&utm_campaign=IAWAI%20Insights"
-        },
-        {
-          "aspect": "human_error_slip_lapse_mistake",
-          "basis": "cited",
-          "evidence_he": "עובד תיאר הפעלת מצב ריקוד נמרץ בטעות במרחב צר כטעות אנוש.",
-          "citation_url": "https://roboincidents.com/incidents/2026-haidilao-cupertino-dancing-humanoid-robot-tableware/"
-        },
-        {
-          "aspect": "procedure_training",
-          "basis": "analyzed",
-          "evidence_he": "אין נוהל מרחק מינימלי משולחנות, בחירת מצב לפי מרחב, או הדרכת עצירת חירום לצוות משמרת.",
-          "citation_url": "https://roboincidents.com/incidents/2026-haidilao-cupertino-dancing-humanoid-robot-tableware/"
-        }
-      ],
-      "standards": [
-        {
-          "name": "ISO 13482 (personal care robots)",
-          "relevance_he": "רובוטי שירות/בידור ליד אנשים"
-        },
-        {
-          "name": "ISO/TS 15066 (collaborative robots)",
-          "relevance_he": "מגבלות כוח/מהירות במגע עם אדם, כהשראה"
-        }
-      ],
-      "controls_recommended_he": [
-        "אזור הופעה מסומן ומרחק מינימלי משולחנות, נעול בתוכנה",
-        "מתג עצירה בולט אחד + הדרכת כל משמרת ותרגול",
-        "מצבי תנועה מוגבלי־משרעת כשחיישנים מזהים קרבה לאנשים"
-      ],
-      "official_refs": [
-        {
-          "database": "Robo Incidents",
-          "title": "Dancing humanoid robot knocks tableware off table at Cupertino Haidilao",
-          "url": "https://roboincidents.com/incidents/ (list page; record: Dancing humanoid robot knocks tableware off table at Cupertino Haidilao)",
-          "match_basis": "company+place+event",
-          "discrepancies_he": "באטלס מרץ 2026 ונזק לרכוש, מיקום לסירוגין קופרטינו/סן חוזה; במאגר 2026 בלבד ושיבוש. באטלס יש גם רשומה נפרדת cupertino-service-robot-uncontrolled-dance שייתכן שהיא כפילות/אירוע סמוך."
-        },
-        {
-          "database": "Failure-First Embodied AI Incident Catalogue",
-          "title": "Dancing robot smashes plates at Haidilao hotpot, Cupertino CA; staff physically restrain; restaurant disputes \"malfunction\" framing",
-          "url": "https://failurefirst.org/research/robotics-incidents/",
-          "match_basis": "place/company: Haidilao Cupertino dancing robot smashed plates, staff restrained",
-          "discrepancies_he": "תואם; האטלס 2026-03, property_damage, מיקום צוין לסירוגין קופרטינו/סן חוזה וסיבה שנויה במחלוקת; Failure-First מייחס AgiBot X2, האטלס אינו מאמת דגם ברשומה זו."
-        }
-      ],
-      "autonomy_level": "unknown",
-      "autonomy_evidence": "undisclosed",
-      "autonomy_basis_he": "מצב הבקרה לא נחשף במקור; הומנואיד/ארבע־רגלי עלול להיות מופעל מרחוק"
-    },
-    {
       "id": "lucas-drone-iraq-desert-crash-2026",
       "title_he": "רחפן LUCAS אמריקאי התרסק במדבר עיראק (2026)",
       "summary_he": "שרידי כלי LUCAS, דמוי שאהד אמריקאי, תועדו במדבר עיראק במרץ 2026; סיבה — תקלה או יירוט — לא אושרה רשמית במקורות שנמצאו.",
@@ -6794,6 +7557,42 @@
           "url": "https://www.instagram.com/reel/DWUJfHIkbtS/",
           "publisher": "@fox32chicago",
           "title": null
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/jamesjlin_deliveryrobots-autonomousvehicles-urbanrobotics-activity-7442540799147487232-LxcC",
+          "publisher": "James Lin",
+          "title": "Chicago Delivery Robot Crashes into CTA Bus Shelter"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/henri-haefner-100a46130_michael-milford-good-catch-this-case-once-activity-7442466868302450689-eVmg",
+          "publisher": "Henri Haefner",
+          "title": "Chicago sidewalk robot through glass bus shelter"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/tsadishvo_serve-robotics-has-reported-seven-minor-safety-activity-7511450604976685056-wIky",
+          "publisher": "tsadishvo",
+          "title": "Serve Robotics safety incidents in Chicago"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@abc7chicago/video/7620890043032276254",
+          "publisher": "ABC7 Chicago",
+          "title": "Delivery robot crash into CTA bus shelter"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@fox4newsdallasfortworth/video/7621297162982280479",
+          "publisher": "Fox4News",
+          "title": "Delivery robot struggling through glass shards in Chicago"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@abc7chicago/video/7620890043032276254?_r=1&_d=secCgYIASAHKAESPgo8W87bvoaWOiAUtV%2Bq16hEDD%2FdfdVmhh4moBi08XbW4Lur9D0BrKf7ct%2BNC1X9Nxy31jRVCJalw3%2FZSUrOGgA%3D&_svg=3&checksum=b4810e477267342619f4581fee8b9fddf69da7160cb013746348d017b26bafd4&item_author_type=2&link_reflow_popup_iteration_",
+          "publisher": "abc7chicago",
+          "title": "Delivery robot crash into CTA bus shelter"
         },
         {
           "platform": "youtube",
@@ -7835,6 +8634,12 @@
           "url": "https://www.facebook.com/reel/895813100174744/",
           "publisher": "Akasimo news",
           "title": "Robot flailing Beijing 2026"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/tsadishvo_two-separate-humanoid-robots-lost-their-remote-control-activity-7500219109809405952-jPnK",
+          "publisher": "tsadishvo",
+          "title": "Robot Safety Failures Highlight Comms-Loss Requirements"
         },
         {
           "platform": "youtube",
@@ -9169,6 +9974,12 @@
           "title": "Robot acting crazy demo"
         },
         {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/micnguyen_mics-linkedin-post-activity-7513957867805347840-L3Sv",
+          "publisher": "Mic Nguyen",
+          "title": "Robot Goes Rogue on Factory Floor"
+        },
+        {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=Wa70oKtmtLM",
           "publisher": null,
@@ -9262,6 +10073,323 @@
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "הדגמה/סימולציה/שחזור מבוים לפי סיווג האותנטיות"
+    },
+    {
+      "id": "store-humanoid-syoma-kick-saratov-2026",
+      "title_he": "רובוט חנות 'סיומה' בועט לעבר לקוח שדחף אותו בסרטוב",
+      "summary_he": "ניתוח לינקדאין: לקוח דחף את ההומנואיד בחנות אלקטרוניקה בסרטוב; הרובוט הרחיב עמידה, בעט, צוות הפיל וכיבה אותו ידנית. איש לא נפצע קשה.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "unexpected_motion",
+        "crowd_proximity_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "public_space",
+      "country": "Russia",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/tim-iskhak-a2782a31a_humanoidrobots-robotsafety-physicalai-activity-7502469907092127744-lygy",
+          "publisher": "Tim Iskhak",
+          "title": "Retail Humanoid Robot Kicks Customer After Being Pushed"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/montyweber_theaiespresso-activity-7501919561177358336-eQPZ",
+          "publisher": "Monty Weber",
+          "title": "Syoma Saratov"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@/video/7683175044536651022",
+          "publisher": "TikTok",
+          "title": "Humanoid appears to attack customer in Russia electronics store"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/YlghlWdvyFw",
+          "publisher": "unknown",
+          "title": "unknown"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/z2qU5SzAWCY",
+          "publisher": null,
+          "title": "Robot Consultant Attacks a Customer in a Russian Store #shorts"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "רפלקס איזון שנראה כתקיפה הוא כשל תכנון התנהגות במרחב ציבורי.",
+      "confidence": "medium",
+      "notes": "HFE cited: unknown if balance-recovery reflex, teleoperation, poorly constrained motion mode or marketing stunt; fighting music suggests combat routine; need force limits, safe-stop without wrestling, human-in-loop logging; no regulator log/serial released. | merged duplicate record: Footage posted by the store itself; staged vs malfunction not verified. September 2026 dating in description not treated as incident date.",
+      "autonomy_level": "unknown",
+      "autonomy_evidence": "undisclosed",
+      "autonomy_basis_he": "מצב הבקרה לא נחשף במקור; הומנואיד/ארבע־רגלי עלול להיות מופעל מרחוק"
+    },
+    {
+      "id": "unitree-kick-operator-shaoxing-2026",
+      "title_he": "הומנואיד Unitree בעט במפעיל במהלך מבחן בשאושינג (2026)",
+      "summary_he": "פוסט לינקדאין: צילום אבטחה מ־7 בספטמבר, רובוט Unitree נע במהירות למהנדס במבחן מבוקר, בעט את השלט מידו ובעט שוב. Unitree לא אמרה אם אוטונומי או טלופרציה.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": "Unitree",
+      "failure_modes": [
+        "unexpected_motion",
+        "crowd_proximity_failure",
+        "supervision_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "factory",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/tsadishvo_clankr-clankrmedia-on-x-activity-7506017593674342401-5Ul2",
+          "publisher": "tsadishvo",
+          "title": "Unitree Robot Kicks Engineer During Test"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/MB2ly6PM6sM",
+          "publisher": null,
+          "title": "Robot Goes Full Kung Fu During Unitree Test, Yeets Remote Into Orbit Then Takes a Super Formal Bow"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אי־ודאות מצב בקרה היא עצמה כשל הנדסי; תאי מבחן צריכים e-stop קשיח ואזור הדרה.",
+      "confidence": "medium",
+      "notes": "HFE cited: teleoperation vs autonomous fault as separate hazards; no interlock stopping teleoperated limb closing on pendant holder.",
+      "autonomy_level": "teleoperated",
+      "autonomy_evidence": "documented",
+      "autonomy_basis_he": "התיאור מציין הומנואיד בשליטה מרחוק במבחן תנועה."
+    },
+    {
+      "id": "keenon-dinerbot-toronto-table-crash",
+      "title_he": "מלצר רובוטי KEENON התנגש בשולחן במסעדה בטורונטו",
+      "summary_he": "עדות ממקור ראשון: DINERBOT T9 של KEENON התנגש בשולחן סועד בטורונטו, הסתובב ולא ציית למלצרית שהכתה בו בתפריט; חיישנים לא זיהו קצה שולחן מעוגל עם עמוד מרכזי.",
+      "robot_type": "service_robot",
+      "robot_model": "DINERBOT T9",
+      "manufacturer": "KEENON",
+      "failure_modes": [
+        "perception_failure",
+        "navigation_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "restaurant",
+      "country": "Canada",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/david-riedman_ive-been-thinking-about-some-strange-ai-activity-7472304981577089024-vrud",
+          "publisher": "David Riedman",
+          "title": "Robot Waiter Crashes into Table in Toronto Restaurant"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הימנעות ממכשולים נכשלת בגאומטריות רהיטים לא סטנדרטיות; בדיקות חייבות לכלול אותן.",
+      "confidence": "medium",
+      "notes": "First-person account; 139lb robot, cameras/radar-LiDAR vs rounded table edge."
+    },
+    {
+      "id": "finland-delivery-robot-near-miss-car-hit",
+      "title_he": "רובוט משלוחים כמעט פגע בהולך רגל בפינלנד; מקרה אחר פגע ברכב",
+      "summary_he": "פוסט: רובוט משלוחים בא ישר לעבר הולך רגל במדרכה בפינלנד ועצר סנטימטרים לפניו; החוק מחייב מעבר חופשי. באותו יום דווח שרובוט פגע ברכב ומבטחים חלקו על אחריות.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "crowd_proximity_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "Finland",
+      "incident_date": null,
+      "upload_date": "2026-09-23",
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/sakutihverainen_a-few-centimetres-away-from-testing-finland-activity-7508448910441484288-Nx_a",
+          "publisher": "Saku Tihveräinen",
+          "title": "Finland delivery robot near miss"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כללי אחריות וביטוח לרובוטי מדרכה מפגרים אחרי הפריסה.",
+      "confidence": "medium",
+      "notes": "Liability/insurance gap cited."
+    },
+    {
+      "id": "sentics-agv-forklift-near-miss-demo",
+      "title_he": "הדגמת Sentics: כמעט־תאונת AGV ומלגזה במעבר מחסן",
+      "summary_he": "סרטון הדגמה: מלגזה פונה במעבר ו־AGV מתקרב מולה; מערכת ראייה ממוחשבת מזהה, מאטה את המלגזה אוטומטית ומתעדת כמעט־תאונה לניתוח.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": "Sentics",
+      "failure_modes": [
+        "perception_failure",
+        "navigation_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "warehouse",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/forkliftsafety-agv-automation-activity-7447969205305491456-3SiU",
+          "publisher": "Sentics",
+          "title": "AGV forklift near-miss prevention"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כמעט־תאונות לא מופיעות בדוחות; תיעוד אוטומטי שלהן הוא שכבת בטיחות.",
+      "confidence": "medium",
+      "notes": "Vendor demo/animation; blind spots as primary accident cause."
+    },
+    {
+      "id": "fanuc-collision-prediction-safety-glass-demo",
+      "title_he": "הדגמת FANUC: חיזוי התנגשות עוצר רובוט לפני זכוכית בטיחות",
+      "summary_he": "פוסט מקצועי: מודלים וירטואליים נוגעים רק כשההתנגשות כבר קרתה; עם שיהוי ובלימה הרובוט עלול לפרוץ זכוכית בטיחות. הדגמה בתא Airbus: עצירה 37.9 מ\"מ לפני קיר.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": "FANUC",
+      "failure_modes": [
+        "motion_planning_failure",
+        "safeguarding_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/reinig-robotics_fanuc-ai-collision-prediction-activity-7459996814662844416-1IvM",
+          "publisher": "Reinig Robotics",
+          "title": "FANUC AI Collision Prediction"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מרחק בטיחות חייב לכלול שיהוי ומרחק בלימה, לא רק גאומטריה.",
+      "confidence": "medium",
+      "notes": "HFE/standards cited: ISO 10218 functional safety, DCS model, 3mm clearance case."
+    },
+    {
+      "id": "linkedin-aaron-cao-presence-detection-packaging",
+      "title_he": "הדגמת זיהוי נוכחות תלת־ממד בתא אריזה",
+      "summary_he": "הדגמת הנדסה: חיישן סטריאו תלת־ממד מבדיל אדם מקרטונים בתא אריזת מקררים פתוח וחוסם הפעלה מחדש אוטומטית כשאדם בפנים.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "human_entry_hazard_zone"
+      ],
+      "severity": "near_miss",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/safety-solution-provider_refrigeratormanufacturing-safety-robot-activity-7535638546934837249-emgd",
+          "publisher": "Aaron Cao",
+          "title": "Worker Presence Detection in Packaging Cell"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "זיהוי חציית גבול אינו זיהוי נוכחות בתוך נפח התנועה.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-machinesafety-palletizer-hazards",
+      "title_he": "הדגמה/הסבר: שלושה סיכוני פלטייזר רובוטי",
+      "summary_he": "פוסט מקצועי על סיכוני התנגשות/מחיצה, גישה לא בטוחה לתאים והפעלות מחדש לא צפויות בפלטייזרים, וצורך בגידור פיזי, גישה מבוקרת ומניעת הפעלה מחדש.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "safeguarding_failure",
+        "unexpected_motion",
+        "human_entry_hazard_zone"
+      ],
+      "severity": "near_miss",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "warehouse",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/machinesafety-shop-com_3-critical-robot-palletizer-hazards-activity-7535998002621087745-AHpW",
+          "publisher": "Machinesafety-shop.com",
+          "title": "Are your robot palletizers adequately safeguarded?"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "תחזוקה והתאוששות מתקלה הן מצבי הסיכון של פלטייזר, לא רק מחזור רגיל.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-robot-danger-zone-loto-training",
+      "title_he": "הדרכת LinkedIn: הישאר מחוץ לאזור הסכנה של רובוט",
+      "summary_he": "פוסט הדרכה: אל תיכנס לתא רובוט פעיל, בצע LOTO לפני תחזוקה/ניקוי/כוונון, בקר סיכוני צביטה ומחיצה; רובוט עלול לנוע בפתאומיות.",
+      "robot_type": "industrial_arm",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "lockout_tagout_failure",
+        "human_entry_hazard_zone"
+      ],
+      "severity": "near_miss",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/muhammad-abdul-qadir-794756238_hse-roboticsafety-machinesafety-activity-7491571680155222016-FmSx",
+          "publisher": "Muhammad Abdul Qadir",
+          "title": "Robot Safety: Stay Outside the Danger Zone"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הנחת \"הרובוט עומד אז הוא בטוח\" היא כשל המודל המנטלי המרכזי.",
+      "confidence": "medium",
+      "notes": ""
     },
     {
       "id": "lightfish-close-chinese-warship-2026",
@@ -9721,6 +10849,248 @@
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "inferred",
       "autonomy_basis_he": "הדגמה מבוימת/מתוסרטת, לא פעולה מבצעית חופשית."
+    },
+    {
+      "id": "unitree-g1-startles-woman-macau-2026",
+      "title_he": "Unitree G1 מבהיל קשישה על מדרכה צרה במקאו",
+      "summary_he": "הומנואיד עקב אחרי אישה בשנות ה-70 במקאו; משטרה ליוותה את הרובוט, האישה נבדקה בבית חולים ללא פציעה.",
+      "robot_type": "humanoid",
+      "robot_model": "G1",
+      "manufacturer": "Unitree",
+      "failure_modes": [
+        "crowd_proximity_failure",
+        "supervision_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "Macau",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@channelnewsasia/video/7616305960402963733",
+          "publisher": "Channel NewsAsia",
+          "title": "Humanoid robot trailed woman in Macau"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/andD-vQF6wQ",
+          "publisher": "unknown",
+          "title": "unknown"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/G8x2WaA6EjI",
+          "publisher": "unknown",
+          "title": "unknown"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1338458535005612/",
+          "publisher": "Ron Gives",
+          "title": "Humanoid robot reportedly arrested in Macau"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הצבת רובוט במדרכה צרה בלי מפעיל נוכח יוצרת סיכון ובהלה.",
+      "confidence": "high",
+      "notes": "TikTok source for existing event. | merged duplicate record: Macau; mixed real + AI imagery, so not counted as pure footage.",
+      "investigation": {
+        "exists": true,
+        "bodies": [
+          "משטרת מקאו",
+          "מרכז החינוך המפעיל (הצהרה ל-TDM)"
+        ],
+        "status": "regulator_action",
+        "findings_he": "מרץ 2026, פטאנה, מקאו: G1 בהפעלה מרחוק למטרת קידום עמד מאחורי אישה בת 70 שעצרה לבדוק טלפון; היא נבהלה, הובאה לבדיקה בבית חולים ושוחררה, ללא מגע פיזי. שוטרים ליוו את הרובוט מהמקום, הזהירו את המפעיל בן ה-50 לנהוג בזהירות במרחב ציבורי והחזירו לו את הרובוט; לא הוגשה תלונה. המרכז אמר שהרובוט חיכה כי לא יכול היה לעקוף.",
+        "root_causes_he": [
+          "המתנה שקטה מאחורי הולכת רגל בלי איתות כוונה/נוכחות",
+          "הפעלה מרחוק במרחב ציבורי בלי ליווי נראה ובלי התראה לסביבה"
+        ],
+        "citations": [
+          {
+            "title": "Why Macau police arrested this Chinese robot",
+            "url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking",
+            "publisher": "Financial Express",
+            "type": "media"
+          },
+          {
+            "title": "Bot harasses woman, led away by cops",
+            "url": "https://tollbit.theregister.com/2026/03/13/china_bot_berated_woman_freaking_crazy/",
+            "publisher": "The Register",
+            "type": "media"
+          }
+        ]
+      },
+      "hfe_aspects": [
+        {
+          "aspect": "intent_signaling_communication",
+          "basis": "cited",
+          "evidence_he": "הרובוט עמד מאחוריה בשקט; לא היה איתות קולי/חזותי לנוכחות או לכוונת המתנה",
+          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+        },
+        {
+          "aspect": "vulnerable_users_children_elderly",
+          "basis": "cited",
+          "evidence_he": "אישה בת 70 נבהלה עד כדי בדיקה בבית חולים, בלי כל מגע",
+          "citation_url": "https://tollbit.theregister.com/2026/03/13/china_bot_berated_woman_freaking_crazy/"
+        },
+        {
+          "aspect": "situation_awareness",
+          "basis": "analyzed",
+          "evidence_he": "המפעיל המרוחק לא צפה את תגובת ההולכת רגל כשתסתובב ותגלה רובוט מאחוריה",
+          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+        },
+        {
+          "aspect": "reach_envelope_proxemics",
+          "basis": "analyzed",
+          "evidence_he": "עמידה צמודה מאחורי אדם במרחב אישי, בלילה, במדרכה צרה",
+          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+        },
+        {
+          "aspect": "mental_model_mode_confusion",
+          "basis": "analyzed",
+          "evidence_he": "הציבור לא ידע שיש מפעיל אנושי; הרובוט נתפס כעוקב אוטונומי",
+          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+        },
+        {
+          "aspect": "organizational_regulatory",
+          "basis": "cited",
+          "evidence_he": "למקאו אין חוק ייעודי להומנואידים במרחב ציבורי; המשטרה הסתפקה באזהרה",
+          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
+        }
+      ],
+      "standards": [
+        {
+          "name": "ISO 12100",
+          "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
+        },
+        {
+          "name": "ISO 13482:2014",
+          "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
+        },
+        {
+          "name": "ISO 25785-1 (טיוטה)",
+          "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
+        },
+        {
+          "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
+          "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
+        }
+      ],
+      "controls_recommended_he": [
+        "איתות נוכחות/כוונה קולי וחזותי בעצירה ליד אדם, ושמירת מרחק אישי מינימלי",
+        "מלווה אנושי נראה בהפעלה ציבורית וזיהוי מפעיל",
+        "איסור 'המתנה מאחורי אדם' — עצירה בצד או נסיגה"
+      ],
+      "official_refs": [
+        {
+          "database": "Failure-First Embodied AI Incident Catalogue",
+          "title": "Unitree G1 Robot Startles and Hospitalizes 70-Year-Old Woman at Night in Macau Residential Area",
+          "url": "https://failurefirst.org/research/robotics-incidents/",
+          "match_basis": "company/place/person: Unitree G1 startled 70-year-old woman in Macau, hospital/police",
+          "discrepancies_he": "תואם; האטלס: 2026-03-05, בלי מגע פיזי, שוחררה לאחר בדיקת זהירות, severity=near_miss; Failure-First בלי תווית חומרה ומדגיש אשפוז/מעצר מפעיל."
+        }
+      ],
+      "autonomy_level": "teleoperated",
+      "autonomy_evidence": "documented",
+      "autonomy_basis_he": "התקציר מציין שהרובוט הופעל מרחוק ולווה בידי מפעיל."
+    },
+    {
+      "id": "tiktok-kai-cenat-humanoid-bullied-run",
+      "title_he": "הומנואיד של Kai Cenat מנסה לברוח אחרי בעיטות",
+      "summary_he": "רובוט של סטרימר נבעט שוב ושוב בידי שלושה אנשים ומנסה להתרחק.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "supervision_failure",
+        "crowd_proximity_failure"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "home",
+      "country": "USA",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@dailymail/video/7465465047431531818",
+          "publisher": "Daily Mail",
+          "title": "Kai Cenat humanoid robot tried to make a run for it"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "התעללות ברובוט ליד אנשים מסכנת את הסובבים כשהוא מגיב/נופל.",
+      "confidence": "medium",
+      "notes": "New."
+    },
+    {
+      "id": "tiktok-humanoid-confuses-foot-ball-demo",
+      "title_he": "הומנואיד מבלבל רגל אדם עם כדור בהדגמה",
+      "summary_he": "בהדגמה הרובוט בעט לעבר רגל אדם כי זיהה אותה ככדור.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "unexpected_motion"
+      ],
+      "severity": "near_miss",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@themeanderingotter/video/7617143966957407502",
+          "publisher": "Korra / themeanderingotter",
+          "title": "Robot confused person's foot for the ball"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "זיהוי עצמים ליד רגלי אנשים דורש מרווח בטיחות בבעיטה.",
+      "confidence": "medium",
+      "notes": "New demo incident."
+    },
+    {
+      "id": "tiktok-unitree-g1-boxing-gloves-runs-at-man",
+      "title_he": "Unitree G1 עם כפפות אגרוף רץ לעבר אדם בסין",
+      "summary_he": "G1 עם כפפות אגרוף רץ לעבר אדם; ויכוח אם מדובר במתיחה, מבחן או סיכון.",
+      "robot_type": "humanoid",
+      "robot_model": "G1",
+      "manufacturer": "Unitree",
+      "failure_modes": [
+        "crowd_proximity_failure",
+        "unexpected_motion"
+      ],
+      "severity": "near_miss",
+      "authenticity": "real_unverified",
+      "verification": "disputed",
+      "environment": "public_space",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@urdailydoseofinternet28/video/7609129757225094431",
+          "publisher": "urdailydoseofinternet28",
+          "title": "Unitree G1 running up on man with boxing gloves"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "רובוט לוחם במרחב ציבורי בלי מחסום הוא סיכון גם כמתיחה.",
+      "confidence": "medium",
+      "notes": "New."
     },
     {
       "id": "humanoid-hug-student-xian-university",
@@ -10190,150 +11560,6 @@
       "autonomy_basis_he": "הדגמת השתלטות מרחוק על מצלמה ורמקול"
     },
     {
-      "id": "unitree-g1-startles-woman-macau-2026",
-      "title_he": "Unitree G1 מבהיל קשישה על מדרכה צרה במקאו",
-      "summary_he": "רובוט G1 מופעל מרחוק המתין מאחורי אישה על מדרכה צרה; כשפנתה נבהלה וצעקה, והמשטרה ליוותה את הרובוט והמפעיל. לא היה מגע פיזי והאישה שוחררה מבית חולים לאחר בדיקת זהירות.",
-      "robot_type": "humanoid",
-      "robot_model": "G1",
-      "manufacturer": "Unitree",
-      "failure_modes": [
-        "navigation_failure",
-        "crowd_proximity_failure",
-        "supervision_failure"
-      ],
-      "severity": "near_miss",
-      "authenticity": "real_unverified",
-      "verification": "reported",
-      "environment": "street",
-      "country": "Macau",
-      "incident_date": "2026-03-05",
-      "upload_date": null,
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/andD-vQF6wQ",
-          "publisher": "unknown",
-          "title": "unknown"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/G8x2WaA6EjI",
-          "publisher": "unknown",
-          "title": "unknown"
-        },
-        {
-          "platform": "facebook",
-          "url": "https://www.facebook.com/reel/1338458535005612/",
-          "publisher": "Ron Gives",
-          "title": "Humanoid robot reportedly arrested in Macau"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "נוכחות שקטה מאחורי הולך רגל היא סיכון גם בלי מגע; נדרשים איתות קולי ומרחק עקיפה.",
-      "confidence": "medium",
-      "notes": "merged duplicate record: Macau; mixed real + AI imagery, so not counted as pure footage.",
-      "investigation": {
-        "exists": true,
-        "bodies": [
-          "משטרת מקאו",
-          "מרכז החינוך המפעיל (הצהרה ל-TDM)"
-        ],
-        "status": "regulator_action",
-        "findings_he": "מרץ 2026, פטאנה, מקאו: G1 בהפעלה מרחוק למטרת קידום עמד מאחורי אישה בת 70 שעצרה לבדוק טלפון; היא נבהלה, הובאה לבדיקה בבית חולים ושוחררה, ללא מגע פיזי. שוטרים ליוו את הרובוט מהמקום, הזהירו את המפעיל בן ה-50 לנהוג בזהירות במרחב ציבורי והחזירו לו את הרובוט; לא הוגשה תלונה. המרכז אמר שהרובוט חיכה כי לא יכול היה לעקוף.",
-        "root_causes_he": [
-          "המתנה שקטה מאחורי הולכת רגל בלי איתות כוונה/נוכחות",
-          "הפעלה מרחוק במרחב ציבורי בלי ליווי נראה ובלי התראה לסביבה"
-        ],
-        "citations": [
-          {
-            "title": "Why Macau police arrested this Chinese robot",
-            "url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking",
-            "publisher": "Financial Express",
-            "type": "media"
-          },
-          {
-            "title": "Bot harasses woman, led away by cops",
-            "url": "https://tollbit.theregister.com/2026/03/13/china_bot_berated_woman_freaking_crazy/",
-            "publisher": "The Register",
-            "type": "media"
-          }
-        ]
-      },
-      "hfe_aspects": [
-        {
-          "aspect": "intent_signaling_communication",
-          "basis": "cited",
-          "evidence_he": "הרובוט עמד מאחוריה בשקט; לא היה איתות קולי/חזותי לנוכחות או לכוונת המתנה",
-          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
-        },
-        {
-          "aspect": "vulnerable_users_children_elderly",
-          "basis": "cited",
-          "evidence_he": "אישה בת 70 נבהלה עד כדי בדיקה בבית חולים, בלי כל מגע",
-          "citation_url": "https://tollbit.theregister.com/2026/03/13/china_bot_berated_woman_freaking_crazy/"
-        },
-        {
-          "aspect": "situation_awareness",
-          "basis": "analyzed",
-          "evidence_he": "המפעיל המרוחק לא צפה את תגובת ההולכת רגל כשתסתובב ותגלה רובוט מאחוריה",
-          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
-        },
-        {
-          "aspect": "reach_envelope_proxemics",
-          "basis": "analyzed",
-          "evidence_he": "עמידה צמודה מאחורי אדם במרחב אישי, בלילה, במדרכה צרה",
-          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
-        },
-        {
-          "aspect": "mental_model_mode_confusion",
-          "basis": "analyzed",
-          "evidence_he": "הציבור לא ידע שיש מפעיל אנושי; הרובוט נתפס כעוקב אוטונומי",
-          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
-        },
-        {
-          "aspect": "organizational_regulatory",
-          "basis": "cited",
-          "evidence_he": "למקאו אין חוק ייעודי להומנואידים במרחב ציבורי; המשטרה הסתפקה באזהרה",
-          "citation_url": "https://www.financialexpress.com/life/technology-why-macau-police-arrested-this-chinese-robot-after-sending-70-year-old-woman-to-hospital-watch-video-4175561/?ref=articlehyperlinking"
-        }
-      ],
-      "standards": [
-        {
-          "name": "ISO 12100",
-          "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
-        },
-        {
-          "name": "ISO 13482:2014",
-          "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
-        },
-        {
-          "name": "ISO 25785-1 (טיוטה)",
-          "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
-        },
-        {
-          "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
-          "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
-        }
-      ],
-      "controls_recommended_he": [
-        "איתות נוכחות/כוונה קולי וחזותי בעצירה ליד אדם, ושמירת מרחק אישי מינימלי",
-        "מלווה אנושי נראה בהפעלה ציבורית וזיהוי מפעיל",
-        "איסור 'המתנה מאחורי אדם' — עצירה בצד או נסיגה"
-      ],
-      "official_refs": [
-        {
-          "database": "Failure-First Embodied AI Incident Catalogue",
-          "title": "Unitree G1 Robot Startles and Hospitalizes 70-Year-Old Woman at Night in Macau Residential Area",
-          "url": "https://failurefirst.org/research/robotics-incidents/",
-          "match_basis": "company/place/person: Unitree G1 startled 70-year-old woman in Macau, hospital/police",
-          "discrepancies_he": "תואם; האטלס: 2026-03-05, בלי מגע פיזי, שוחררה לאחר בדיקת זהירות, severity=near_miss; Failure-First בלי תווית חומרה ומדגיש אשפוז/מעצר מפעיל."
-        }
-      ],
-      "autonomy_level": "teleoperated",
-      "autonomy_evidence": "documented",
-      "autonomy_basis_he": "התקציר מציין שהרובוט הופעל מרחוק ולווה בידי מפעיל."
-    },
-    {
       "id": "usv-beached-turkey-2026",
       "title_he": "כלי שיט בלתי מאויש חמוש נסחף לחוף בטורקיה (2026)",
       "summary_he": "אזרחים מצאו כלי שיט בלתי מאויש זוויתי, כנראה צבאי, תקוע בגלים בחוף חלוקים בטורקיה במרץ 2026. מקור, משימה וסיבת ההיסחפות לא אומתו במקורות.",
@@ -10407,82 +11633,6 @@
       "autonomy_level": "unknown",
       "autonomy_evidence": "undisclosed",
       "autonomy_basis_he": "מצב הבקרה לא נחשף במקור"
-    },
-    {
-      "id": "store-humanoid-syoma-kick-saratov-2026",
-      "title_he": "רובוט חנות 'סיומה' בועט לעבר לקוח שדחף אותו בסרטוב",
-      "summary_he": "לקוח דחף רובוט הומנואידי בחנות בסרטוב, והרובוט צעד והניף רגל לעברו, ככל הנראה כתנועת שחזור איזון, עד שהצוות החזיק אותו וכיבה אותו. לא דווח על פגיעות קשות.",
-      "robot_type": "humanoid",
-      "robot_model": null,
-      "manufacturer": null,
-      "failure_modes": [
-        "unexpected_motion",
-        "crowd_proximity_failure",
-        "supervision_failure"
-      ],
-      "severity": "near_miss",
-      "authenticity": "real_unverified",
-      "verification": "reported",
-      "environment": "public_space",
-      "country": "Russia",
-      "incident_date": "2026-09-02",
-      "upload_date": null,
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/YlghlWdvyFw",
-          "publisher": "unknown",
-          "title": "unknown"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/z2qU5SzAWCY",
-          "publisher": null,
-          "title": "Robot Consultant Attacks a Customer in a Russian Store #shorts"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "שחזור איזון לאחר דחיפה עלול להיראות ולהתנהג כתקיפה; נדרש מצב 'קפא וכבה' במגע אנושי לא צפוי.",
-      "confidence": "medium",
-      "notes": "הדגם לא אומת; מילות מפתח שהזכירו Unitree אינן הוכחה.",
-      "autonomy_level": "unknown",
-      "autonomy_evidence": "undisclosed",
-      "autonomy_basis_he": "מצב הבקרה לא נחשף במקור; הומנואיד/ארבע־רגלי עלול להיות מופעל מרחוק"
-    },
-    {
-      "id": "unitree-kick-operator-shaoxing-2026",
-      "title_he": "הומנואיד Unitree בעט במפעיל במהלך מבחן בשאושינג (2026)",
-      "summary_he": "צילום מצלמת אבטחה מ־7 בספטמבר 2026 מראה הומנואיד Unitree במבחן תנועה בשאושינג, ג'ג'יאנג, מבצע תנועות רגליים מהירות; בעיטה אחת פגעה בשלט והעיפה אותו, והמהנדס נרתע ונמנע מבעיטה נוספת. לא דווח על פציעות.",
-      "robot_type": "humanoid",
-      "robot_model": null,
-      "manufacturer": "Unitree",
-      "failure_modes": [
-        "unexpected_motion",
-        "software_control_failure",
-        "supervision_failure"
-      ],
-      "severity": "near_miss",
-      "authenticity": "real_unverified",
-      "verification": "reported",
-      "environment": "factory",
-      "country": "China",
-      "incident_date": "2026-09-07",
-      "upload_date": null,
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/MB2ly6PM6sM",
-          "publisher": null,
-          "title": "Robot Goes Full Kung Fu During Unitree Test, Yeets Remote Into Orbit Then Takes a Super Formal Bow"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "מפעיל לא צריך לעמוד בטווח בעיטה של הומנואיד במבחן; שלט חוטי/אלחוטי אינו תחליף למרחק בטיחות.",
-      "confidence": "medium",
-      "notes": "Description says remotely controlled Unitree humanoid; cause (control loop/calibration) not established.",
-      "autonomy_level": "teleoperated",
-      "autonomy_evidence": "documented",
-      "autonomy_basis_he": "התיאור מציין הומנואיד בשליטה מרחוק במבחן תנועה."
     },
     {
       "id": "mount-tai-quadruped-wet-stairs-loaded",
@@ -11218,6 +12368,110 @@
       "autonomy_basis_he": "ניווט אוטונומי בפיקוח אנושי/צי, לפי סוג המערכת"
     },
     {
+      "id": "yt-knightscope-dubbot-dublin-removed",
+      "title_he": "רובוט אבטחה DubBot הוסר בדבלין אוהיו",
+      "summary_he": "פוסטי לינקדאין: משטרת דבלין, אוהיו פרשה את K5 'DubBot' אחרי פחות משנה בחניון; אפס מעצרים/דוחות/אירועים, עלות נטו 67,548 דולר. תקדימים: NYC subway וסן אנטוניו הוסרו בגלל פיקוח/תקלות.",
+      "robot_type": "security_robot",
+      "robot_model": "K5",
+      "manufacturer": "Knightscope",
+      "failure_modes": [
+        "supervision_failure",
+        "other"
+      ],
+      "severity": "disruption",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "public_space",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/ahmedbanafa_robot-dubbot-activity-7477479433898065920-j13f",
+          "publisher": "Ahmed Banafa",
+          "title": "Dublin Police Retire Autonomous Robot"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/3FgG0ER0-u0",
+          "publisher": null,
+          "title": "Dublin Ohio Knightscope K5 DubBot removed"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אוטונומיית סיור בלי ערך מבצעי מדיד ועם נטל פיקוח נכשלת כמוצר.",
+      "confidence": "high",
+      "notes": "HFE cited: constant human supervision needed (NYC), San Antonio unit couldn't move straight/working video; operational-needs failure.",
+      "autonomy_level": "supervised_autonomy",
+      "autonomy_evidence": "inferred",
+      "autonomy_basis_he": "ניווט אוטונומי עם ניטור/התערבות מרחוק אופייניים לקטגוריה"
+    },
+    {
+      "id": "coco-lincoln-park-sidewalk-jam",
+      "title_he": "תריסר רובוטי Coco חסמו מדרכה בלינקולן פארק, שיקגו",
+      "summary_he": "כ־12 רובוטי Coco נותבו לאותו בלוק בבת אחת בגלל באג ניתוב/שליחה, חסמו מדרכה בשיקגו; משתמשי כיסאות גלגלים ועגלות בלי מעקף. Coco: תוקן תוך דקות.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": "Coco Robotics",
+      "failure_modes": [
+        "software_control_failure",
+        "navigation_failure",
+        "crowd_proximity_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "United States",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/tsadishvo_serve-robotics-has-reported-seven-minor-safety-activity-7511450604976685056-wIky",
+          "publisher": "tsadishvo",
+          "title": "Serve/Coco Chicago incidents"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כשל שכבת השליחה הופך צי בטוח פרטנית למפגע קולקטיבי; נדרש ריווח יציאה.",
+      "confidence": "high",
+      "notes": "HFE cited: dispatch pushed same reroute to N units same second, no egress spacing; ADA access, no near-miss reporting layer."
+    },
+    {
+      "id": "linkedin-raghu-amr-stalled-forklift-loophole",
+      "title_he": "AMR מנומסים נתקעים: מלגזנים מנצלים את חובת הוויתור",
+      "summary_he": "ניתוח LinkedIn: נהגי מלגזה לומדים ש־AMR תמיד יוותר ועוברים צמתים עיוורים במהירות; AMR עם מטען קריטי קפא ארבע דקות כשש מלגזות חתכו אותו. טענת המחבר, בלי אירוע מזוהה.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "supervision_failure",
+        "navigation_failure",
+        "communication_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "warehouse",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/raghu-venkatesh_within-48-hours-of-deploying-autonomous-mobile-activity-7530633106719035392-peAY",
+          "publisher": "Raghu Venkatesh",
+          "title": "AMRs Stalled by Human Drivers"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "ויתור צפוי תמיד יוצר תמריץ אנושי מסוכן; נדרשת ארכיטקטורת זכות־קדימה.",
+      "confidence": "low",
+      "notes": ""
+    },
+    {
       "id": "antarctic-ultra-marathon-humanoid-battery-death",
       "title_he": "הומנואיד באולטרה־מרתון אנטארקטיקה נעצר אחרי 3 ק\"מ כשהסוללה מתה",
       "summary_he": "רובוט הומנואידי התחרה מול רצים באולטרה־מרתון באנטארקטיקה, אך מרוצו הסתיים אחרי 3 ק\"מ בלבד כשהסוללה התרוקנה והרצים האנושיים המשיכו.",
@@ -11352,6 +12606,257 @@
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "documented",
       "autonomy_basis_he": "הדגמה/מבחן מתוכנן לפי הסיווג"
+    },
+    {
+      "id": "tiktok-delivery-robot-fails-compilation",
+      "title_he": "לקט כשלי רובוטי משלוחים תקועים",
+      "summary_he": "לקט ויראלי של רובוטי משלוחים תקועים במדרכות וכבישים.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "localization_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "compilation_mixed",
+      "verification": "unverified",
+      "environment": "street",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@cute.pet.therapy.shop/video/7606149403820281119",
+          "publisher": "Cute Pet Therapy Shop",
+          "title": "Unlucky Robot Delivery [Robot Fail]"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@personacollective001/video/7615268427564846349?_r=1&_d=secCgYIASAHKAESPgo8LS%2BgwJY9BYn0pQO3s9FAurBXSr%2B8ysjunxJ2Q43Rxre1BCUs3Rll24wlXLpGUPFRFVtHR4FfxZ6zhlf1GgA%3D&_svg=3&biz_cover_on=1&checksum=a59d768ad4c6825ba83b0a86372c5336d5b2e583a89a0d16d5464e58cf914b47&item_author_type=2&link",
+          "publisher": "personacollective001",
+          "title": "Unlucky Robot Delivery repost"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מדרכות שבורות ושיפועים הם חלק ממעטפת התפעול, לא חריג.",
+      "confidence": "medium",
+      "notes": "Compilation, individual events unidentified."
+    },
+    {
+      "id": "tiktok-delivery-robot-broken-sidewalk",
+      "title_he": "רובוט משלוחים נאבק במדרכה שבורה",
+      "summary_he": "סרטון לא ערוך של רובוט משלוחים מתקשה לעבור מדרכה שבורה.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "localization_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "street",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@dank_dame/video/7633606775576612127",
+          "publisher": "Ms Dank Dame Nina",
+          "title": "Funny Delivery Robot Fail: Broken Sidewalk"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "תשתית מדרכה היא גורם בטיחות מרכזי לרובוטי מדרכה.",
+      "confidence": "medium",
+      "notes": "New."
+    },
+    {
+      "id": "tiktok-ubereats-robot-jersey-city-fail",
+      "title_he": "רובוט Uber Eats נכשל בג'רזי סיטי",
+      "summary_he": "קליפ של רובוט משלוחים בג'רזי סיטי מוצג ככשל/בידור; פרטי כשל לא ברורים מהתוצאה.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "street",
+      "country": "USA",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@needsinfinity/video/7544488543272324382",
+          "publisher": "noelle / needsinfinity",
+          "title": "Uber Eats Robot Fail in Jersey City"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "גם שיבוש בלי פגיעה מלמד על חסימת מדרכה ובלבול הולכי רגל.",
+      "confidence": "low",
+      "notes": "New, low detail; distinct from cyclist collision unless merge review says otherwise."
+    },
+    {
+      "id": "tiktok-figure-f03-sorting-challenge-loss",
+      "title_he": "Figure F.03 מפסיד לאדם באתגר מיון 10 שעות",
+      "summary_he": "F.03 התחרה במתמחה במיון חבילות 10 שעות והפסיד ב-192 חבילות; שיבוש ביצועים, לא פגיעה.",
+      "robot_type": "humanoid",
+      "robot_model": "F.03",
+      "manufacturer": "Figure AI",
+      "failure_modes": [
+        "object_handling_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "USA",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@zffhjiu/video/7641532292900441357",
+          "publisher": "zffhjiu",
+          "title": "Figure AI Man vs Machine sorting challenge"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "קצב עבודה אנושי הוא מדד בטיחות ועומס, לא רק תפוקה.",
+      "confidence": "medium",
+      "notes": "Performance demo, no injury."
+    },
+    {
+      "id": "tt-zabka-nano-hotdog-robot-empty-bun",
+      "title_he": "רובוט נקניקיות ב-Żabka Nano מגיש לחמנייה ריקה",
+      "summary_he": "רובוט הכנת נקניקייה בחנות Żabka Nano בוורשה נכשל באחיזת הנקניקייה והגיש לחמנייה ריקה.",
+      "robot_type": "service_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "object_handling_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "restaurant",
+      "country": "Poland",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@kinga.haczek/video/7679535897485839648?_r=1&_d=secCgYIASAHKAESPgo8R1VdYexneiko7q74V0RQfnuRtu3gfzBk0uBL%2Bx0VxcefKkEmCEhiDahejZhqSj0mBPXpac3Rgqi9JcCpGgA%3D&_svg=1&biz_cover_on=1&card_desc_fallback=1&card_fallback_pb=1&checksum=b281221fb52c0be904611b7f512507096541ccf22b539e471382ffe25be11d71&item_author_type=2&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&mid=7679535918432242464&og_size_on=1&panel_source_v2=share_panel&preview_pb=0&reflow_page_type=1&reflow_sign_scene=1&region=MY&rgssign=2.1.YA8onxoKH6NxJD3Ok9ERHQ&sec_user_id=MS4wLjABAAAAuXvnS3b3nB5JkbEtuUQc70TsPVubohLfWM3FyxB75Jqw_uKORLirv7F1T3jzGmrF&share_app_id=1180&share_enter_from=homepage_hot&share_item_id=7679535897485839648&share_link_id=a1ea2cba-86c9-466f-be5f-10ada453c59e&share_region=MY&share_scene=2&sharer_language=en&social_share_type=0&source=h5_t&sp_level=1&sp_root_d=secCgYIASAHKAESPgo8R1VdYexneiko7q74V0RQfnuRtu3gfzBk0uBL%2Bx0VxcefKkEmCEhiDahejZhqSj0mBPXpac3Rgqi9JcCpGgA%3D&sp_root_share_link_id=a1ea2cba-86c9-466f-be5f-10ada453c59e&sp_root_u=dii1e1fjjim62h&timestamp=1788141962&u_code=dii1e1fjjim62h&ug_btm=b2001&ugbiz_name=MAIN&user_id=6964153295565014017&utm_campaign=client_share&utm_medium=android&utm_source=facebook&vid_newpop_v6=1&vid_webshare=1",
+          "publisher": "kinga.haczek",
+          "title": "Żabka Nano Warsaw robot hot dog fail"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אחיזת מזון רך דורשת אימות אחיזה לפני הגשה.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "tt-delivery-robot-two-hours-late",
+      "title_he": "רובוט משלוחים מאחר בשעתיים",
+      "summary_he": "סרטון טוען שרובוט הבטיח משלוח ב-30 דקות והגיע אחרי שעתיים.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "supervision_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "street",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@happy.animal.feed/video/7624335397715217678?_d=secCgYIASAHKAESPgo8VEMWy0%2F6cM2DnT7e%2FT4PQE%2Bd1ImXKhz5fB7Hq6kv7bkDmuaH%2Ba6ES19FIppnXpi2jODX8BIQSNqvJtQbGgA%3D&_r=1&_svg=3&checksum=547d3902fb7c1af2a9fbc94049c535a9b02eb33f2bfc52a177252a6caaefb579&item_author_type=2&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&preview_pb=0&reflow_page_type=1&reflow_sign_scene=1&rgssign=2.1.1IK8N9B_dxeHBIsyscet1A&sec_user_id=MS4wLjABAAAA9jogNXhEXinb5skKeoyzz4ft2SvjM1tA9BPlRAxOAKpmhIH-MFlU_oncbPLKQe5G&share_app_id=1233&share_item_id=7624335397715217678&share_link_id=e402d460-37e3-4f79-8fc9-8807bf2f9b98&share_region=US&share_scene=2&sharer_language=en&social_share_type=0&source=h5_m&timestamp=1778180119&u_code=eah72358f17dee&ug_btm=b2001&ugbiz_name=MAIN&user_id=7292146918437389358&utm_campaign=client_share&utm_medium=ios&utm_source=facebook",
+          "publisher": "happy.animal.feed",
+          "title": "The robot said delivery in 30 minutes"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "ציפיות זמן לא מציאותיות פוגעות באמון; נדרש עדכון מצב אמיתי.",
+      "confidence": "low",
+      "notes": "פרטי אירוע דלים."
+    },
+    {
+      "id": "tt-delivery-robot-broken-sidewalk",
+      "title_he": "רובוט משלוחים נאבק במדרכה שבורה",
+      "summary_he": "סרטון לא ערוך של רובוט משלוחים מתקשה במדרכה שבורה.",
+      "robot_type": "delivery_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "navigation_failure",
+        "mechanical_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "street",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@dank_dame/video/7633606775576612127?_d=secCgYIASAHKAESPgo8x%2F98WeDWnCd8GuOl4S6%2B3Mab6Vcfl3816zLKCJl5FCDhaEy8p1A%2B15y4coWXi51f1MjivPe0ptCXQezJGgA%3D&_r=1&_svg=3&biz_cover_on=1&checksum=8df18317eb201b8ba486042a219a60d4eb1ea8767af888d3fe1ee2fd649fc59f&og_size_on=1&preview_pb=0",
+          "publisher": "dank_dame",
+          "title": "Funny Delivery Robot Fail broken sidewalk"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מיפוי מסלולים חייב לכלול מצב מדרכה, לא רק מרחק.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "tt-roomba-stuck-soapy-water",
+      "title_he": "Roomba נתקע במים עם סבון",
+      "summary_he": "שואב רובוטי תקוע/משובש במים סבוניים.",
+      "robot_type": "consumer_robot",
+      "robot_model": null,
+      "manufacturer": "iRobot",
+      "failure_modes": [
+        "navigation_failure",
+        "power_battery_failure"
+      ],
+      "severity": "disruption",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "home",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@cute.babies45/video/7628917757194636575?_d=secCgYIASAHKAESPgo8QRgOGZ2ftdzpM0j5gkfFcg%2FBsS%2F82vVBQmq0q5XwKbdcDF97hc4cWNxJkXjEvIs7bpHJOKjIzWsGwzgwGgA%3D&_r=1&_svg=2&checksum=576058d9f8252651f6e0c2d2ea54a3f02460f677c7dc4d5e66352565e4cdfc0c&item_author_type=2&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&preview_pb=0&reflow_page_type=1&reflow_sign_scene=1&rgssign=2.1.rlMfeS-4FVOJ_ec6hQhT7Q&sec_user_id=MS4wLjABAAAAzfAixPoePk-HhGow5cCltqSOCRvnWwiMBokP4Itk3BkcIN7-DCwDs_8-g11Mchdc&share_app_id=1233&share_item_id=7628917757194636575&share_link_id=bccad585-d04a-4ad4-bc4d-d7e61467de44&share_region=FR&share_scene=2&sharer_language=fr&social_share_type=0&source=h5_m&timestamp=1776476734&u_code=f30md8ml4j4gah&ug_btm=b2001&ugbiz_name=MAIN&user_id=7627224805108286486&utm_campaign=client_share&utm_medium=android&utm_source=facebook",
+          "publisher": "cute.babies45",
+          "title": "Roomba fails stuck in soapy water"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "מים וחשמל: נדרשת עצירה ועמידות בנוזלים.",
+      "confidence": "low",
+      "notes": ""
     },
     {
       "id": "erbai-showroom-staged-test-shanghai",
@@ -11973,40 +13478,6 @@
       "autonomy_level": "scripted_demo",
       "autonomy_evidence": "documented",
       "autonomy_basis_he": "הדגמה/מבחן מבוים מתועד"
-    },
-    {
-      "id": "yt-knightscope-dubbot-dublin-removed",
-      "title_he": "רובוט אבטחה DubBot הוסר בדבלין אוהיו",
-      "summary_he": "Knightscope K5 הוסר אחרי 10 חודשים ללא מעצרים/דוחות.",
-      "robot_type": "security_robot",
-      "robot_model": "K5",
-      "manufacturer": "Knightscope",
-      "failure_modes": [
-        "supervision_failure",
-        "other"
-      ],
-      "severity": "disruption",
-      "authenticity": "real_verified",
-      "verification": "reported",
-      "environment": "public_space",
-      "country": "United States",
-      "incident_date": null,
-      "upload_date": null,
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/3FgG0ER0-u0",
-          "publisher": null,
-          "title": "Dublin Ohio Knightscope K5 DubBot removed"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "נוכחות רובוטית בלי סמכות/תגובה אינה אבטחה.",
-      "confidence": "medium",
-      "notes": "כשל תועלת, לא פיזי.",
-      "autonomy_level": "supervised_autonomy",
-      "autonomy_evidence": "inferred",
-      "autonomy_basis_he": "ניווט אוטונומי עם ניטור/התערבות מרחוק אופייניים לקטגוריה"
     },
     {
       "id": "yt-quadruped-lidar-loss-simulation",
@@ -12666,6 +14137,18 @@
           "url": "https://www.instagram.com/reel/DbSIoFfyfzB/",
           "publisher": "@uncover.robotics",
           "title": null
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/hey-pitch_robotfail-humanoidrobot-airobot-activity-7487934908137545729-LC3f",
+          "publisher": "Hey Pitch",
+          "title": "Qualcomm's Dragonwing IQ10 Robot Collapses on Stage"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/hardinterrupt_bsod-the-robot-did-not-fall-over-it-executed-activity-7494558790353301504-vsTN",
+          "publisher": "hardinterrupt",
+          "title": "BSOD: The Robot Did Not Fall Over"
         }
       ],
       "corroboration_urls": [],
@@ -13183,6 +14666,12 @@
           "url": "https://www.facebook.com/reel/1328358735833134/",
           "publisher": "The Verge",
           "title": "HONOR robot Beijing race"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@chinaminutes/video/7630389496885808406",
+          "publisher": "China Minutes",
+          "title": "HONOR Lightning fell metres before finish"
         },
         {
           "platform": "youtube",
@@ -15165,6 +16654,316 @@
       "autonomy_basis_he": "הדגמה/מבחן מתוכנן לפי הסיווג"
     },
     {
+      "id": "linkedin-autoxing-amr-bumper-estop-demo",
+      "title_he": "הדגמת Autoxing: עצירת חירום מפגוש AMR",
+      "summary_he": "הדגמת אימות ביצועים: לחיצת פס פגוש מפעילה עצירת חירום מיידית והתראה; בדיקת אי־צביטת רגל, עגינה ועקיפה.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": "Autoxing",
+      "failure_modes": [
+        "failure_to_stop"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "warehouse",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/automatedwarehouse-amr-smartmanufacturing-activity-7496595867307606016-_yH1",
+          "publisher": "Autoxing Robotics",
+          "title": "AMR Robot Performance Verification Results"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "פגוש הוא קו אחרון; עצירה במגע עדיין דורשת מרחב בלימה.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-ati-sherpa-xt-lite-obstacle-demo",
+      "title_he": "הדגמת ATI Sherpa XT Lite: עצירה למכשול והכרזה קולית",
+      "summary_he": "הדגמה: AMR מזהה אדם ב־LiDAR תלת־ממדי ומצלמות, עוצר בבטחה, מכריז בקול, וממשיך אוטומטית כשהמכשול מוסר.",
+      "robot_type": "amr_agv",
+      "robot_model": "Sherpa XT Lite",
+      "manufacturer": "ATI Robotics",
+      "failure_modes": [
+        "perception_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "warehouse",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/cobot-team-llc_automation-manufacturing-autonomousmobilerobots-activity-7532077593030803458-iYY_",
+          "publisher": "Cobot Team / ATI Robotics",
+          "title": "Sherpa XT Lite Obstacle Detection"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הכרזת כוונה קולית היא איתות למפעילים, לא רק עצירה.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-addverb-syncro10-protective-stop-demo",
+      "title_he": "הדגמת Addverb Syncro 10: עצירת הגנה, נסיגה ומצב צף",
+      "summary_he": "הדגמת קובוט: במגע — עצירת הגנה, זיהוי כוח ונסיגה הפוכה לשחרור, או מצב צף כנוע שהמפעיל דוחף הצידה.",
+      "robot_type": "cobot",
+      "robot_model": "Syncro 10",
+      "manufacturer": "Addverb",
+      "failure_modes": [
+        "unexpected_motion"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/addverbs-syncro-10-collaborative-robot-activity-7526526569134284800-Oj7J",
+          "publisher": "Addverb Intelligence",
+          "title": "Syncro 10 Cobot Safety Features"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/vision-guided-cobot-machine-tending-with-activity-7536665129673879553-PC2e",
+          "publisher": "Addverb Intelligence",
+          "title": "Syncro 10 with NVIDIA technology"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "קפיאה במגע עלולה ללכוד יד; נסיגה/כניעות הן חלק מהבטיחות.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-dobot-safeskin-precollision-demo",
+      "title_he": "הדגמת DOBOT SafeSkin: עצירה לפני מגע",
+      "summary_he": "הדגמה: חיישן טרום־התנגשות עוצר קובוט CR3AS במרחק 10–20 ס\"מ ממכשול ומחדש אוטומטית בלי מגע; במגע נדרש אישור ידני.",
+      "robot_type": "cobot",
+      "robot_model": "CR3AS SafeSkin",
+      "manufacturer": "DOBOT",
+      "failure_modes": [
+        "perception_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/dobotrobotics_contactless-safety-dobot-safeskin-activity-7399391029893750784-1pof",
+          "publisher": "Dobot Robotics",
+          "title": "Contactless Safety — DOBOT SafeSkin"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "חידוש אוטומטי אחרי אי־מגע מול אישור אחרי מגע הוא הבחנת מצב חשובה.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-larry-york-lab-forced-collision-recovery",
+      "title_he": "הדגמת מעבדה: התנגשות כפויה והתאוששות דטרמיניסטית",
+      "summary_he": "הדגמה מתוכננת: התנגשות מכוונת מכניסה רובוט מעבדה לעצירת הגנה; התאוששות בפרימיטיב מוגדר, בקר בטיחות מושבת במתג, אורות מאשרים הסרת אנרגיה לפני פתיחת מארז.",
+      "robot_type": "cobot",
+      "robot_model": "xArm 5",
+      "manufacturer": "uFactory",
+      "failure_modes": [
+        "unexpected_motion",
+        "communication_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/larry-m-york-b00ba156_autonomouslabs-laboratoryautomation-robotics-activity-7431674853205901313-ojuK",
+          "publisher": "Larry M. York",
+          "title": "Autonomous Lab Safety: Failing Safely"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כשל בטוח דורש נתיב התאוששות מהונדס, לא מניפולציה ידנית.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-tcb610-cobot-collision-demo",
+      "title_he": "הדגמת TCB610: זיהוי התנגשות ועצירה מיידית",
+      "summary_he": "הדגמת קובוט קומפקטי: זיהוי התנגשות מובנה עוצר במגע לא צפוי בלי גדרות; תכנות גרירה־ולימוד.",
+      "robot_type": "cobot",
+      "robot_model": "TCB610",
+      "manufacturer": null,
+      "failure_modes": [
+        "unexpected_motion"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/summerr-xia-9803342a5_collaborativerobot-cobot-tcb610-activity-7480917968969990144-29Gb",
+          "publisher": "Summerr Xia",
+          "title": "Meet TCB610 Cobot with Collision Detection"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "עצירה במגע אינה הוכחת בטיחות יישום בלי הערכת סיכונים לכלי ולמטען.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-pudu-industrial-amr-perception-demo",
+      "title_he": "הדגמת Pudu Industrial: תפיסת 360 מעלות ל־AMR מפעלי",
+      "summary_he": "הדגמת יצרן: מצלמות RGBD מעלה/מטה ושני LiDAR לכיסוי 360 מעלות, הימנעות דינמית מהולכי רגל ומכשולים.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": "Pudu Industrial",
+      "failure_modes": [
+        "perception_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "factory",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/pudu-industrial_agv-amr-smartmanufacturing-activity-7477617035661897729-Du7d",
+          "publisher": "Pudu Industrial",
+          "title": "Industrial Delivery Robots Ensure Safe Factory Operations"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "נקודות עיוורות גבוהות ונמוכות הן כשל תפיסה נפרד.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-bowe-amr-collision-avoidance-logimat",
+      "title_he": "הדגמת BOWE: מניעת התנגשות AMR ב־LogiMAT",
+      "summary_he": "הדגמת תערוכה: מערכת BOWE IQ לניווט מדויק, תיאום משימות, ניתוב מחדש דינמי ומדדי ביצוע ל־AMR.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": "BOWE",
+      "failure_modes": [
+        "navigation_failure",
+        "communication_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/bowe-group_logimat2026-activity-7436686929607409664-ffeW",
+          "publisher": "BOWE GROUP",
+          "title": "How to avoid collisions at LogiMAT"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "תיאום צי הוא שכבת בטיחות, לא רק ניווט רובוט בודד.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-suhassan-amr-anomaly-estop-sim",
+      "title_he": "סימולציה: זיהוי אנומליית גלגל ועצירת חירום AMR",
+      "summary_he": "פרויקט מיני: מוניטור בריאות משווה מהירות גלגל מצוּוה לממשית, מזריק תקלת נעילת גלגל בסימולציית HIL ומפעיל עצירת חירום בפחות מ־20 מ\"ש.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "mechanical_failure",
+        "software_control_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "simulation_ai",
+      "verification": "reported",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/suhassan-k_robotics-ros2-autonomousmobilerobots-activity-7500623023100772352-8q2C",
+          "publisher": "Suhassan K",
+          "title": "Real-Time Anomaly Detection for AMRs"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אי־התאמת פקודה/ביצוע היא אות כשל מכני מוקדם.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "id": "linkedin-ros2-lidar-safety-stop-sim",
+      "title_he": "סימולציית ROS 2: עצירת בטיחות LiDAR בעדיפות מרבית",
+      "summary_he": "הדגמה: צומת LiDAR מפרסם safety_stop כשמכשול חודר סף; נעילת twist_mux בעדיפות 255 משתיקה פקודות ג'ויסטיק/מקלדת.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "perception_failure",
+        "communication_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "simulation_ai",
+      "verification": "reported",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/%E2%80%AAyousef-elgaml%E2%80%AC%E2%80%8F-27a7a9239_ros2-robotics-lidar-activity-7496536954952466437-IHK9",
+          "publisher": "Yousef Elgaml",
+          "title": "ROS 2 Safety Stop System with LiDAR"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "בטיחות בתוכנת הניווט עצמה חלשה מבקר בטיחות עצמאי.",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
       "id": "lancet-wasted-strike-2026",
       "title_he": "Lancet רוסי תקף מטרה בלי אפקט נראה",
       "summary_he": "סרטון מתעד חימוש משוטט Lancet פוגע לכאורה בתותח אוקראיני בלי השמדה נראית; הכותרת מסמנת כשל. תוצאה מלאה לא אומתה.",
@@ -16958,6 +18757,247 @@
       "autonomy_basis_he": "זרוע/קובוט תעשייתי פועל במחזור מתוכנת קבוע."
     },
     {
+      "id": "tiktok-unitree-g1-fall-recovery-demo",
+      "title_he": "Unitree G1 נופל וקם מיד בהדגמה",
+      "summary_he": "קליפ הדגמה: G1 נופל וקם מיד, מוצג כהוכחת עמידות.",
+      "robot_type": "humanoid",
+      "robot_model": "G1",
+      "manufacturer": "Unitree",
+      "failure_modes": [
+        "balance_fall"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "http://tiktok.com/@xrobohub/video/7590663031076441365",
+          "publisher": "XRoboHub",
+          "title": "Unitree G1 Falls and Gets Right Back Up"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "התאוששות מנפילה לא מוכיחה בטיחות ליד אנשים.",
+      "confidence": "medium",
+      "notes": "New demo record."
+    },
+    {
+      "id": "tiktok-lab-humanoid-floor-engineers",
+      "title_he": "הומנואיד שרוע על רצפת מעבדה ומהנדסים רצים אליו",
+      "summary_he": "קליפ פיתוח: רובוט אחד עומד, אחר שרוע על הרצפה ומהנדסים ניגשים; כשל איזון/התאוששות.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "balance_fall"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@techniahqrobot/video/7675677056155290913",
+          "publisher": "TechniaHQRobot",
+          "title": "Humanoid robotics: one standing, another flat on floor"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "כשלי מעבדה הם נתוני בטיחות, לא רק תוכן שיווקי.",
+      "confidence": "low",
+      "notes": "New; context thin."
+    },
+    {
+      "id": "tiktok-atlanta-patrol-robot-dog-beth",
+      "title_he": "כלב סיור רובוטי 'Beth' באטלנטה",
+      "summary_he": "כלב רובוטי עם מצלמות 360 וסירנה מסייר במתחם באטלנטה להרתעת פשיעה.",
+      "robot_type": "security_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "supervision_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "reported",
+      "environment": "public_space",
+      "country": "USA",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@fox5_atlanta/video/7447183999283367199",
+          "publisher": "FOX 5 Atlanta",
+          "title": "Meet Beth, robotic dog on patrol in Atlanta"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "סיור רובוטי במרחב מגורים דורש שקיפות צילום ופיקוח אנושי.",
+      "confidence": "medium",
+      "notes": "Deployment/demo, no failure shown."
+    },
+    {
+      "id": "tiktok-beijing-marathon-training-faceplant",
+      "title_he": "רובוט מועד ונופל על פניו באימון חצי מרתון בייג'ין",
+      "summary_he": "NBC: רובוט מעד ונפל על פניו באימון לחצי המרתון השני בבייג'ין.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "balance_fall"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_verified",
+      "verification": "reported",
+      "environment": "street",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@nbcnews/video/7630160431482506510",
+          "publisher": "NBC News",
+          "title": "Robot trips and faceplants during Beijing half-marathon training"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "אימון במסלול משותף עם אנשים דורש הפרדה.",
+      "confidence": "high",
+      "notes": "New; distinct training clip."
+    },
+    {
+      "id": "tiktok-dance-robot-lie-flat-beijing",
+      "title_he": "רובוט ריקוד נופל ושוכב שטוח",
+      "summary_he": "קליפ שואל אם רובוט הריקוד ירקוד או פשוט ישכב שטוח, בהקשר מרתון בייג'ין.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "balance_fall"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "stage_demo",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@chinaliuyusen/video/7622416982096334102",
+          "publisher": "chinaliuyusen",
+          "title": "Chinese Robot Dance: Will It Dance or Just Lie Flat?"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "נפילה במופע היא כשל בטיחותי אם קהל קרוב.",
+      "confidence": "low",
+      "notes": "New, thin context."
+    },
+    {
+      "id": "tiktok-tugofwar-humanoid-fall-beijing-games",
+      "title_he": "הומנואיד נופל באמצע משיכת חבל במשחקי בייג'ין",
+      "summary_he": "במשחקי ההומנואידים 2026 רובוט נפל באמצע משיכת חבל מול קהל.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "balance_fall",
+        "mechanical_failure"
+      ],
+      "severity": "no_harm",
+      "authenticity": "real_unverified",
+      "verification": "reported",
+      "environment": "stage_demo",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/tag/tugofwar",
+          "publisher": "TikTok tag page",
+          "title": "Humanoid tug-of-war fall at 2026 World Humanoid Robot Games"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "משיכה בכוח גבוה ליד קהל דורשת מעטפת נפילה.",
+      "confidence": "low",
+      "notes": "Tag page URL only; weak source, flag at merge."
+    },
+    {
+      "id": "tt-esatech-omnidirectional-amr-demo",
+      "title_he": "הדגמת AMR רב-כיווני 2000 ק\"ג מווייטנאם",
+      "summary_he": "הדגמת AMR תעשייתי של ESATECH.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": "ESATECH",
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "warehouse",
+      "country": "Vietnam",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@www.smartagv.net/video/7538473669496999175?_r=1&_d=secCgYIASAHKAESPgo88ZGazxiIiEAljM6EuFBmNNulM5mIDgu7iTJw8I88N0DhP61SehqJALmkCheq7fwv0EicoqQqVJmW06%2BPGgA%3D&_svg=1&checksum=7bf52e844166c114b750c1b2071f7d35565bdc06a6c916785831fd7b99b67182&item_author_type=1&link_reflow_popup_iterati",
+          "publisher": "www.smartagv.net",
+          "title": "Omnidirectional AMR 2000kg ESATECH"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הדגמת יצרן אינה ראית בטיחות.",
+      "confidence": "medium",
+      "notes": "הדגמה, לא אירוע כשל."
+    },
+    {
+      "id": "tt-agv-underdrive-forklift-demo",
+      "title_he": "הדגמת AGV מלגזה תחתית במחסן",
+      "summary_he": "רובוטי AGV מסיעים משטחים במחסן.",
+      "robot_type": "amr_agv",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "no_harm",
+      "authenticity": "demo_staged",
+      "verification": "unverified",
+      "environment": "warehouse",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@user3120340222618/video/7626216661271678221?_r=1&_d=secCgYIASAHKAESPgo89oi168Ip91e%2FjqetZFScbq2Ux5nqW1uBZL0Vs7kzz8nEY4fAcHmgAm%2BPK%2B8b1EreE4Wv14QtBDVCoo4ZGgA%3D&_svg=2&checksum=db8fe1cf0a9ff481f971529dd60b55b48904eb31e56226929da56df37723cb88&item_author_type=2&link_reflow_popup_iter",
+          "publisher": "user3120340222618",
+          "title": "Warehouse AGV underdrive forklift robots"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "הפרדת הולכי רגל מנתיבי AGV כבדים.",
+      "confidence": "low",
+      "notes": "הדגמה."
+    },
+    {
       "id": "honda-asimo-stair-fall",
       "title_he": "Honda ASIMO כושל במדרגות בהדגמה היסטורית",
       "summary_he": "סרטון ישן מראה את ASIMO של Honda כושל וקורס על מדרגות במהלך הדגמה. התאריך והמיקום המדויקים אינם ידועים.",
@@ -18049,6 +20089,18 @@
           "url": "https://www.instagram.com/reel/DUiAg2UATV6/",
           "publisher": "@straits_times",
           "title": null
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@gameoftomorrow/video/7605048481845234958",
+          "publisher": "gameoftomorrow",
+          "title": "XPeng IRON fell during first offline public demo"
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@gameoftomorrow/video/7605048481845234958?_d=secCgYIASAHKAESPgo8hAje0GW1tJEZCB%2BZl38MFBk0J%2FzIixErQCmb%2FeMQmNWzYrTgcaigbUCo%2B3izGaPLBptKghRNTtfvU1jGGgA%3D&_r=1&_svg=3&checksum=8bb2f2f5a302a581fa9cd2960f3b6a984f3fe399f5dc5baa16b897a009c26eb2&item_author_type=2",
+          "publisher": "gameoftomorrow",
+          "title": "XPeng IRON fell during first offline public demo"
         },
         {
           "platform": "youtube",
@@ -20032,6 +22084,126 @@
       "autonomy_basis_he": "זרוע/קובוט תעשייתי במחזור עבודה מתוכנת"
     },
     {
+      "id": "tiktok-humanoid-leg-defect-2026",
+      "title_he": "פגם ברגל הומנואיד 2026",
+      "summary_he": "קליפ קצר מציג פגם ברגל הומנואיד, מתויג Tesla/AI בלי זיהוי מאומת.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "mechanical_failure"
+      ],
+      "severity": "unknown",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "unknown",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@cyberellaxxx/video/7630299580881489172",
+          "publisher": "cyberellaxxx",
+          "title": "Humanoid Robot 2026 defect in its leg"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "פגם מבני ברגל הוא סיכון נפילה על אנשים בסביבה.",
+      "confidence": "low",
+      "notes": "Model/manufacturer not verified; do not attribute to Tesla."
+    },
+    {
+      "id": "tiktok-chongqing-robot-waiter-hotpot",
+      "title_he": "מלצר רובוטי ריאליסטי במסעדת הוטפוט בצ'ונגצ'ינג",
+      "summary_he": "קליפ מציג מלצר רובוטי דמוי־אדם במסעדה; לא ברור אם אירע כשל.",
+      "robot_type": "service_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "crowd_proximity_failure"
+      ],
+      "severity": "unknown",
+      "authenticity": "real_unverified",
+      "verification": "unverified",
+      "environment": "restaurant",
+      "country": "China",
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@jerrrbear_/video/7323859985212116270",
+          "publisher": "jerrrbear_",
+          "title": "Realistic Chinese Robot Waiter in Chongqing Hotpot"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "רובוט דמוי־אדם ליד סועדים מעלה ציפיות יכולת שגויות.",
+      "confidence": "low",
+      "notes": "Context record; failure not established."
+    },
+    {
+      "id": "tiktok-optimus-grok-waiter-mode-demo",
+      "title_he": "הדגמת OptimusGrok במצב מלצר",
+      "summary_he": "הדגמת רובוט במצב מלצר, כנראה תוכן AI/שיווקי ולא אירוע כשל מאומת.",
+      "robot_type": "humanoid",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "object_handling_failure"
+      ],
+      "severity": "unknown",
+      "authenticity": "simulation_ai",
+      "verification": "disputed",
+      "environment": "restaurant",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@optimusgrok/video/7665334377626357005",
+          "publisher": "OptimusGrok",
+          "title": "Waiter mode activated"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "תוכן AI על רובוטי שירות מטשטש יכולת אמיתית וסיכון.",
+      "confidence": "low",
+      "notes": "Likely AI/marketing; labeled simulation/disputed."
+    },
+    {
+      "id": "tt-funny-robot-fails-compilation",
+      "title_he": "לקט כשלי רובוטים ויראלי ב-TikTok",
+      "summary_he": "לקט כשלי רובוטים עם עשרות מיליוני צפיות.",
+      "robot_type": "other_robot",
+      "robot_model": null,
+      "manufacturer": null,
+      "failure_modes": [
+        "other"
+      ],
+      "severity": "unknown",
+      "authenticity": "compilation_mixed",
+      "verification": "unverified",
+      "environment": "other",
+      "country": null,
+      "incident_date": null,
+      "upload_date": null,
+      "sources": [
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@paulsethscarpino/video/7618788509280701726?_r=1&_d=secCgYIASAHKAESPgo8lgPMBVBT5%2BvTc%2BS6Vd50fhmlK61fP8DvtBgMwCSbZcdtrhzNJeA5zf84Itnm%2B%2B53M74sRmrRk5K7yUBZGgA%3D&_svg=1&checksum=7b46bbdca3385545a6003657a941d6131cba162f6af8777a4f544cd62ba4ff3c&item_author_type=2&link_reflow_popup_iteration_sharer=%7B%22profile_clickable%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%7D&mid=7618788543468489502&preview_pb=0&reflow_page_type=1&region=VN&sec_user_id=MS4wLjABAAAA4OuC3ji9NPDLOdBr-_G4FBtc8fTtjlQV1O2S3UqzozJOsvgJ1Jc9MLP2oG7wb9am&share_app_id=1180&share_item_id=7618788509280701726&share_link_id=819B1396-BE05-4141-B407-AAD734A66453&share_region=VN&share_scene=2&sharer_language=vi&social_share_type=0&source=h5_t&timestamp=1774703553&tt_from=facebook&u_code=e4c1jlg42emia3&ug_btm=b2001&ugbiz_name=MAIN&user_id=7155678629962482714&utm_campaign=client_share&utm_medium=android&utm_source=facebook",
+          "publisher": "paulsethscarpino",
+          "title": "Funny robot fails compilation"
+        }
+      ],
+      "corroboration_urls": [],
+      "lesson_he": "לקטים ויראליים מנפחים תפיסת סיכון בלי הקשר.",
+      "confidence": "low",
+      "notes": ""
+    },
+    {
       "id": "unitree-h1-lantern-festival-lunge",
       "title_he": "Unitree H1 מזנק לעבר קהל בפסטיבל פנסים (קטע מאוסף)",
       "summary_he": "אוספי וידאו כוללים קטע שבו H1 מזנק לעבר קהל בפסטיבל פנסים בסין. פרטי המקום, התאריך והתוצאה לא אומתו מהמקורות שנבדקו.",
@@ -20155,135 +22327,6 @@
       "autonomy_level": "unknown",
       "autonomy_evidence": "undisclosed",
       "autonomy_basis_he": "מצב הבקרה לא נחשף במקור; הומנואיד/ארבע־רגלי עלול להיות מופעל מרחוק"
-    },
-    {
-      "id": "humanoid-slap-boy-shaanxi",
-      "title_he": "רובוט רוקד סוטה לקהל ופוגע בפני נער בשאאנשי",
-      "summary_he": "רובוט שביצע פירואטים בהופעה סטה לעבר הקהל ופגע בפניו של נער. הדגם נראה כ-Unitree G1, אך הזיהוי לא אומת סופית.",
-      "robot_type": "humanoid",
-      "robot_model": null,
-      "manufacturer": null,
-      "failure_modes": [
-        "crowd_proximity_failure",
-        "motion_planning_failure",
-        "navigation_failure"
-      ],
-      "severity": "unknown",
-      "authenticity": "real_unverified",
-      "verification": "reported",
-      "environment": "public_space",
-      "country": "China",
-      "incident_date": null,
-      "upload_date": null,
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=B9NUDkOvBvI",
-          "publisher": "unknown",
-          "title": "unknown"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=arWI7HJffAM",
-          "publisher": "unknown",
-          "title": "unknown"
-        }
-      ],
-      "corroboration_urls": [],
-      "lesson_he": "סטיית מסלול קטנה בכוריאוגרפיה מספיקה לפגיעה כשאין מרחק בטיחות מהשורה הראשונה.",
-      "confidence": "medium",
-      "notes": "דווח על 21 במרץ; השנה ותוצאת הפגיעה לא אומתו במקורות שנבדקו.",
-      "investigation": {
-        "exists": false,
-        "bodies": [],
-        "status": "media_only",
-        "findings_he": "21.3.2026, שאאנשי: רובוט רוקד (מזוהה ככל הנראה כ-Unitree G1) הסתובב בזרועות פרושות לעבר שפת אזור מגודר וסטר לילד בפניו; מטפלים משכו את הרובוט בעודו ממשיך ברוטינה. הילד נראה עוזב בלי פציעה קשה; לא דווחה הצהרת חברה או רשות.",
-        "root_causes_he": [
-          "רוטינת סיבוב בזרועות פרושות שחרגה אל מעבר לגידור",
-          "גידור חלש/קרוב מדי וילד בשורה ראשונה בטווח זרוע"
-        ],
-        "citations": [
-          {
-            "title": "Chinese Humanoid Robot Slaps Child in Viral Demo Mishap",
-            "url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/",
-            "publisher": "eWeek",
-            "type": "media"
-          },
-          {
-            "title": "Shaanxi dance show case record",
-            "url": "https://themachinerecord.com/case/during-a-public-robot-dance-show-in-shaanxi-china-a-humanoid-robot-performing-a--0218",
-            "publisher": "The Machine Record",
-            "type": "media"
-          }
-        ]
-      },
-      "hfe_aspects": [
-        {
-          "aspect": "reach_envelope_proxemics",
-          "basis": "cited",
-          "evidence_he": "הזרוע הפרושה חצתה את שפת האזור המגודר והגיעה לפני הילד",
-          "citation_url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/"
-        },
-        {
-          "aspect": "guarding_interlock_design",
-          "basis": "cited",
-          "evidence_he": "המחסום תואר כלא יציב; הוא סימן גבול אך לא מנע הגעה",
-          "citation_url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/"
-        },
-        {
-          "aspect": "vulnerable_users_children_elderly",
-          "basis": "cited",
-          "evidence_he": "ילד קטן בשורה ראשונה בגובה פנים של זרוע הרובוט",
-          "citation_url": "https://themachinerecord.com/case/during-a-public-robot-dance-show-in-shaanxi-china-a-humanoid-robot-performing-a--0218"
-        },
-        {
-          "aspect": "supervision_span_of_control",
-          "basis": "cited",
-          "evidence_he": "מטפלים נאלצו למשוך פיזית רובוט שממשיך ברוטינה — אין עצירה מיידית מדווחת",
-          "citation_url": "https://themachinerecord.com/case/during-a-public-robot-dance-show-in-shaanxi-china-a-humanoid-robot-performing-a--0218"
-        },
-        {
-          "aspect": "speed_force_limits",
-          "basis": "analyzed",
-          "evidence_he": "סיבוב מהיר בזרועות פרושות מגדיל מהירות קצה ואנרגיית פגיעה",
-          "citation_url": "https://www.eweek.com/news/humanoid-robot-strikes-child-dance-safety-concerns/"
-        }
-      ],
-      "standards": [
-        {
-          "name": "ISO 12100",
-          "relevance_he": "הערכת סיכונים והפחתת סיכון למכונות — בסיס לכל הדגמה ציבורית"
-        },
-        {
-          "name": "ISO 13482:2014",
-          "relevance_he": "רובוטי טיפול אישי/שירות ליד אנשים; לא נכתב להומנואידים מאזנים או לקהל"
-        },
-        {
-          "name": "ISO 25785-1 (טיוטה)",
-          "relevance_he": "תקן ייעודי לרובוטים בעלי רגליים בתעשייה; טרם פורסם ואינו מכסה מרחב ציבורי"
-        },
-        {
-          "name": "GB/T 48317.1–.5-2026 (בתוקף 1.4.2027)",
-          "relevance_he": "תקני יכולת סיניים מומלצים, לא חובה; תקן הבטיחות הייעודי טרם פורסם"
-        }
-      ],
-      "controls_recommended_he": [
-        "גידור קשיח במרחק טווח-זרוע + סחף רוטינה מרבי",
-        "ילדים לא בשורה ראשונה במופעי תנועה מהירה",
-        "עצירת חירום ביד מטפל ועצירה אוטומטית בחריגה מגבול וירטואלי"
-      ],
-      "official_refs": [
-        {
-          "database": "Failure-First Embodied AI Incident Catalogue",
-          "title": "Unitree G1 Robot Strikes Child in Face During Choreographed Dance Performance, Shaanxi Province",
-          "url": "https://failurefirst.org/research/robotics-incidents/",
-          "match_basis": "company/place: Unitree G1 dance performance struck child in face, Shaanxi",
-          "discrepancies_he": "תואם מקום/מנגנון; Failure-First נותן ~2026-03-21 ו־Physical Injury, באטלס בלי תאריך, severity=unknown, וזיהוי ה־G1 לא אומת סופית."
-        }
-      ],
-      "autonomy_level": "unknown",
-      "autonomy_evidence": "undisclosed",
-      "autonomy_basis_he": "מצב הבקרה של ההומנואיד לא גולה; ייתכן תסריט או הפעלה מרחוק."
     },
     {
       "id": "unitree-g1-kicks-engineer-training",

@@ -1,0 +1,918 @@
+[
+  {
+    "id": "xpeng-iron-shenzhen-fall-2026",
+    "title_he": "XPeng Iron נופל בקניון בשנג'ן",
+    "summary_he": "IRON נופל על פניו בהדגמה ציבורית ראשונה ב-MixC Shenzhen Bay; צוות מרים ומפנה אותו.",
+    "robot_type": "humanoid",
+    "robot_model": "IRON",
+    "manufacturer": "XPeng",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": "2026-01-31",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@gameoftomorrow/video/7605048481845234958",
+        "publisher": "gameoftomorrow",
+        "title": "XPeng IRON fell during first offline public demo"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמה ציבורית ראשונה דורשת מעטפת נפילה וצוות פינוי מתורגל.",
+    "confidence": "high",
+    "notes": "TikTok source for existing event."
+  },
+  {
+    "id": "urumqi-humanoid-kicks-boy-2026",
+    "title_he": "רובוט מופע בועט בילד באורומצ'י",
+    "summary_he": "הומנואיד בתנועות לחימה בועט בבטן ילד במופע בשינג'יאנג; לא דווח על פציעה מתמשכת.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "unexpected_motion"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@brutamerica/video/7647628504804232461",
+        "publisher": "Brut America",
+        "title": "Humanoid martial-arts robot kicked boy in Xinjiang"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מרחק ביטחון מהקהל חייב לעלות על מעטפת התנועה המלאה.",
+    "confidence": "high",
+    "notes": "TikTok source for existing event."
+  },
+  {
+    "id": "urumqi-humanoid-kicks-boy-2026",
+    "title_he": "רובוט מופע בועט בילד באורומצ'י",
+    "summary_he": "דיווח Reuters דרך Mothership: בעיטה גבוהה פגעה בילד ביום הילד, 1 ביוני, בשינג'יאנג.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@mothershipsg/video/7647803593910734100",
+        "publisher": "Mothership",
+        "title": "Robot kicked boy during Children's Day event in Xinjiang"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רצף לחימה מתוכנת ליד ילדים דורש מחסום פיזי ועצירה מיידית.",
+    "confidence": "high",
+    "notes": "Second TikTok source, same existing event; merge by id."
+  },
+  {
+    "id": "unitree-g1-startles-woman-macau-2026",
+    "title_he": "Unitree G1 מבהיל קשישה על מדרכה צרה במקאו",
+    "summary_he": "הומנואיד עקב אחרי אישה בשנות ה-70 במקאו; משטרה ליוותה את הרובוט, האישה נבדקה בבית חולים ללא פציעה.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "supervision_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "Macau",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@channelnewsasia/video/7616305960402963733",
+        "publisher": "Channel NewsAsia",
+        "title": "Humanoid robot trailed woman in Macau"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הצבת רובוט במדרכה צרה בלי מפעיל נוכח יוצרת סיכון ובהלה.",
+    "confidence": "high",
+    "notes": "TikTok source for existing event."
+  },
+  {
+    "id": "chicago-delivery-robot-bus-shelter-glass-2026",
+    "title_he": "רובוט משלוחים מנפץ זכוכית תחנת אוטובוס בשיקגו",
+    "summary_he": "צילום אבטחה: רובוט Serve מתנגש בתחנת CTA ב-Grand and Racine ומנפץ זכוכית.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Serve Robotics",
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@abc7chicago/video/7620890043032276254",
+        "publisher": "ABC7 Chicago",
+        "title": "Delivery robot crash into CTA bus shelter"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זכוכית שקופה היא מכשול קשה לחיישנים; נדרש זיהוי משטחים שקופים.",
+    "confidence": "high",
+    "notes": "TikTok source for existing event."
+  },
+  {
+    "id": "chicago-delivery-robot-bus-shelter-glass-2026",
+    "title_he": "רובוט משלוחים מנפץ זכוכית תחנת אוטובוס בשיקגו",
+    "summary_he": "הרובוט Nasir מנסה להמשיך לנסוע דרך שברי הזכוכית אחרי ההתנגשות בשיקגו.",
+    "robot_type": "delivery_robot",
+    "robot_model": "Nasir",
+    "manufacturer": "Serve Robotics",
+    "failure_modes": [
+      "perception_failure",
+      "failure_to_stop"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@fox4newsdallasfortworth/video/7621297162982280479",
+        "publisher": "Fox4News",
+        "title": "Delivery robot struggling through glass shards in Chicago"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אחרי התנגשות נדרשת עצירה בטוחה, לא המשך נסיעה דרך שברים.",
+    "confidence": "high",
+    "notes": "Second TikTok source, same event."
+  },
+  {
+    "id": "haidilao-dancing-robot-table-california-2026",
+    "title_he": "רובוט רוקד במסעדת Haidilao פוגע בשולחן סועדים",
+    "summary_he": "רובוט במסעדה סינית בסן חוזה הפיל כלים ורוטב והמשיך לרקוד עד ששלושה עובדים כיבו אותו.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "crowd_proximity_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "restaurant",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@wired/video/7619035874264698126",
+        "publisher": "WIRED",
+        "title": "Dancing robot restrained at San Jose restaurant"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "צוות חייב לדעת לעצור רובוט מופע מיד, בלי להיאבק בו.",
+    "confidence": "high",
+    "notes": "TikTok source; location naming varies San Jose/Cupertino across reports, as in existing record."
+  },
+  {
+    "id": "haidilao-dancing-robot-table-california-2026",
+    "title_he": "רובוט רוקד במסעדת Haidilao פוגע בשולחן סועדים",
+    "summary_he": "AP: צוות בקופרטינו ריסן רובוט רוקד שהפיל פריטים מהשולחן.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "restaurant",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@apnews/video/7619080955210353933",
+        "publisher": "Associated Press",
+        "title": "Staff restrained dancing robot in Cupertino"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כפתור עצירה נגיש לצוות הוא תנאי להפעלה ליד סועדים.",
+    "confidence": "high",
+    "notes": "Second TikTok source."
+  },
+  {
+    "id": "beijing-marathon-2026-honor-collapse",
+    "title_he": "רובוט HONOR קורס ליד קו הסיום בבייג'ין",
+    "summary_he": "Lightning של HONOR סיים חצי מרתון ב-50:26 למרות נפילה מטרים לפני הסיום; רובוטים אחרים נפלו והתנגשו.",
+    "robot_type": "humanoid",
+    "robot_model": "Lightning",
+    "manufacturer": "HONOR",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@chinaminutes/video/7630389496885808406",
+        "publisher": "China Minutes",
+        "title": "HONOR Lightning fell metres before finish"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גם ביצועי שיא לא מבטלים סיכון נפילה בסוף מאמץ.",
+    "confidence": "high",
+    "notes": "TikTok source for existing event."
+  },
+  {
+    "id": "beijing-marathon-robot-shatters-start",
+    "title_he": "רובוט מתרסק ומתפרק בזינוק מרתון",
+    "summary_he": "הומנואיד בבייג'ין התהפך והתפרק זמן קצר אחרי תחילת מבחן חצי מרתון.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@straitstimes/video/7629551412736806165",
+        "publisher": "The Straits Times",
+        "title": "Humanoid tumbled and fell apart in half-marathon test"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מבחן מסלול מלא לפני מרוץ ציבורי חושף כשלי מבנה מוקדם.",
+    "confidence": "medium",
+    "notes": "TikTok source; may be test run of existing start-shatter event."
+  },
+  {
+    "id": "store-humanoid-syoma-kick-saratov-2026",
+    "title_he": "רובוט חנות 'סיומה' בועט לעבר לקוח שדחף אותו בסרטוב",
+    "summary_he": "CCTV: הומנואיד בחנות אלקטרוניקה ברוסיה נכנס לעמדת לחימה, מניף ידיים ובועט לעבר לקוח שנגע בכתפו.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "Russia",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@/video/7683175044536651022",
+        "publisher": "TikTok",
+        "title": "Humanoid appears to attack customer in Russia electronics store"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מגע של לקוח לא צריך להפעיל רצף לחימה; נדרש מצב בטוח במגע.",
+    "confidence": "medium",
+    "notes": "Likely same Syoma event; publisher handle missing in result."
+  },
+  {
+    "id": "tiktok-unitree-g1-fall-recovery-demo",
+    "title_he": "Unitree G1 נופל וקם מיד בהדגמה",
+    "summary_he": "קליפ הדגמה: G1 נופל וקם מיד, מוצג כהוכחת עמידות.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "http://tiktok.com/@xrobohub/video/7590663031076441365",
+        "publisher": "XRoboHub",
+        "title": "Unitree G1 Falls and Gets Right Back Up"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "התאוששות מנפילה לא מוכיחה בטיחות ליד אנשים.",
+    "confidence": "medium",
+    "notes": "New demo record."
+  },
+  {
+    "id": "tiktok-home-humanoid-smashes-mirror-claim",
+    "title_he": "טענה: הומנואיד ביתי מפיל כלים ושובר מראה",
+    "summary_he": "קליפ ויראלי טוען שהומנואיד ביתי מעד, הפיל כלים ושבר מראה בניסיון לעזור בניקיון; לא מאומת.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "object_handling_failure",
+      "balance_fall"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@techpilothub/video/7569382236454276373",
+        "publisher": "TechPilotHub",
+        "title": "Man testing AI humanoid at home smashes mirror"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בית הוא סביבה לא מבוקרת; נדרש הגבלת כוח ומהירות.",
+    "confidence": "low",
+    "notes": "Possible AI/staged clip; flagged disputed."
+  },
+  {
+    "id": "tiktok-lab-humanoid-floor-engineers",
+    "title_he": "הומנואיד שרוע על רצפת מעבדה ומהנדסים רצים אליו",
+    "summary_he": "קליפ פיתוח: רובוט אחד עומד, אחר שרוע על הרצפה ומהנדסים ניגשים; כשל איזון/התאוששות.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@techniahqrobot/video/7675677056155290913",
+        "publisher": "TechniaHQRobot",
+        "title": "Humanoid robotics: one standing, another flat on floor"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כשלי מעבדה הם נתוני בטיחות, לא רק תוכן שיווקי.",
+    "confidence": "low",
+    "notes": "New; context thin."
+  },
+  {
+    "id": "tiktok-humanoid-leg-defect-2026",
+    "title_he": "פגם ברגל הומנואיד 2026",
+    "summary_he": "קליפ קצר מציג פגם ברגל הומנואיד, מתויג Tesla/AI בלי זיהוי מאומת.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "mechanical_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "unknown",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@cyberellaxxx/video/7630299580881489172",
+        "publisher": "cyberellaxxx",
+        "title": "Humanoid Robot 2026 defect in its leg"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פגם מבני ברגל הוא סיכון נפילה על אנשים בסביבה.",
+    "confidence": "low",
+    "notes": "Model/manufacturer not verified; do not attribute to Tesla."
+  },
+  {
+    "id": "tiktok-delivery-robot-fails-compilation",
+    "title_he": "לקט כשלי רובוטי משלוחים תקועים",
+    "summary_he": "לקט ויראלי של רובוטי משלוחים תקועים במדרכות וכבישים.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@cute.pet.therapy.shop/video/7606149403820281119",
+        "publisher": "Cute Pet Therapy Shop",
+        "title": "Unlucky Robot Delivery [Robot Fail]"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מדרכות שבורות ושיפועים הם חלק ממעטפת התפעול, לא חריג.",
+    "confidence": "medium",
+    "notes": "Compilation, individual events unidentified."
+  },
+  {
+    "id": "tiktok-kai-cenat-humanoid-bullied-run",
+    "title_he": "הומנואיד של Kai Cenat מנסה לברוח אחרי בעיטות",
+    "summary_he": "רובוט של סטרימר נבעט שוב ושוב בידי שלושה אנשים ומנסה להתרחק.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "supervision_failure",
+      "crowd_proximity_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "home",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@dailymail/video/7465465047431531818",
+        "publisher": "Daily Mail",
+        "title": "Kai Cenat humanoid robot tried to make a run for it"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "התעללות ברובוט ליד אנשים מסכנת את הסובבים כשהוא מגיב/נופל.",
+    "confidence": "medium",
+    "notes": "New."
+  },
+  {
+    "id": "tiktok-humanoid-confuses-foot-ball-demo",
+    "title_he": "הומנואיד מבלבל רגל אדם עם כדור בהדגמה",
+    "summary_he": "בהדגמה הרובוט בעט לעבר רגל אדם כי זיהה אותה ככדור.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "unexpected_motion"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@themeanderingotter/video/7617143966957407502",
+        "publisher": "Korra / themeanderingotter",
+        "title": "Robot confused person's foot for the ball"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זיהוי עצמים ליד רגלי אנשים דורש מרווח בטיחות בבעיטה.",
+    "confidence": "medium",
+    "notes": "New demo incident."
+  },
+  {
+    "id": "tiktok-philadelphia-delivery-robot-truck-struck",
+    "title_he": "משאית פוגעת ברובוט משלוחים בפילדלפיה והוא ממשיך",
+    "summary_he": "רובוט משלוחים ניזוק מפגיעת משאית במעבר רחוב ב-Center City והמשיך במדרכה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "failure_to_stop"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@fox29philadelphia/video/7639399240434847006",
+        "publisher": "FOX 29 Philadelphia",
+        "title": "Delivery robot struck by truck in Center City"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אחרי פגיעת רכב נדרשת עצירה ובדיקה, לא המשך נסיעה.",
+    "confidence": "high",
+    "notes": "New; check overlap with Avride Philadelphia red-light event at merge."
+  },
+  {
+    "id": "tiktok-delivery-robot-broken-sidewalk",
+    "title_he": "רובוט משלוחים נאבק במדרכה שבורה",
+    "summary_he": "סרטון לא ערוך של רובוט משלוחים מתקשה לעבור מדרכה שבורה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@dank_dame/video/7633606775576612127",
+        "publisher": "Ms Dank Dame Nina",
+        "title": "Funny Delivery Robot Fail: Broken Sidewalk"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תשתית מדרכה היא גורם בטיחות מרכזי לרובוטי מדרכה.",
+    "confidence": "medium",
+    "notes": "New."
+  },
+  {
+    "id": "tiktok-ubereats-robot-jersey-city-fail",
+    "title_he": "רובוט Uber Eats נכשל בג'רזי סיטי",
+    "summary_he": "קליפ של רובוט משלוחים בג'רזי סיטי מוצג ככשל/בידור; פרטי כשל לא ברורים מהתוצאה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@needsinfinity/video/7544488543272324382",
+        "publisher": "noelle / needsinfinity",
+        "title": "Uber Eats Robot Fail in Jersey City"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גם שיבוש בלי פגיעה מלמד על חסימת מדרכה ובלבול הולכי רגל.",
+    "confidence": "low",
+    "notes": "New, low detail; distinct from cyclist collision unless merge review says otherwise."
+  },
+  {
+    "id": "tiktok-chongqing-robot-waiter-hotpot",
+    "title_he": "מלצר רובוטי ריאליסטי במסעדת הוטפוט בצ'ונגצ'ינג",
+    "summary_he": "קליפ מציג מלצר רובוטי דמוי־אדם במסעדה; לא ברור אם אירע כשל.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "crowd_proximity_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "restaurant",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@jerrrbear_/video/7323859985212116270",
+        "publisher": "jerrrbear_",
+        "title": "Realistic Chinese Robot Waiter in Chongqing Hotpot"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט דמוי־אדם ליד סועדים מעלה ציפיות יכולת שגויות.",
+    "confidence": "low",
+    "notes": "Context record; failure not established."
+  },
+  {
+    "id": "tiktok-atlanta-patrol-robot-dog-beth",
+    "title_he": "כלב סיור רובוטי 'Beth' באטלנטה",
+    "summary_he": "כלב רובוטי עם מצלמות 360 וסירנה מסייר במתחם באטלנטה להרתעת פשיעה.",
+    "robot_type": "security_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "supervision_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@fox5_atlanta/video/7447183999283367199",
+        "publisher": "FOX 5 Atlanta",
+        "title": "Meet Beth, robotic dog on patrol in Atlanta"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "סיור רובוטי במרחב מגורים דורש שקיפות צילום ופיקוח אנושי.",
+    "confidence": "medium",
+    "notes": "Deployment/demo, no failure shown."
+  },
+  {
+    "id": "tiktok-unitree-g1-boxing-gloves-runs-at-man",
+    "title_he": "Unitree G1 עם כפפות אגרוף רץ לעבר אדם בסין",
+    "summary_he": "G1 עם כפפות אגרוף רץ לעבר אדם; ויכוח אם מדובר במתיחה, מבחן או סיכון.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "crowd_proximity_failure",
+      "unexpected_motion"
+    ],
+    "severity": "near_miss",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@urdailydoseofinternet28/video/7609129757225094431",
+        "publisher": "urdailydoseofinternet28",
+        "title": "Unitree G1 running up on man with boxing gloves"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט לוחם במרחב ציבורי בלי מחסום הוא סיכון גם כמתיחה.",
+    "confidence": "medium",
+    "notes": "New."
+  },
+  {
+    "id": "tiktok-beijing-marathon-training-faceplant",
+    "title_he": "רובוט מועד ונופל על פניו באימון חצי מרתון בייג'ין",
+    "summary_he": "NBC: רובוט מעד ונפל על פניו באימון לחצי המרתון השני בבייג'ין.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@nbcnews/video/7630160431482506510",
+        "publisher": "NBC News",
+        "title": "Robot trips and faceplants during Beijing half-marathon training"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אימון במסלול משותף עם אנשים דורש הפרדה.",
+    "confidence": "high",
+    "notes": "New; distinct training clip."
+  },
+  {
+    "id": "tiktok-dance-robot-lie-flat-beijing",
+    "title_he": "רובוט ריקוד נופל ושוכב שטוח",
+    "summary_he": "קליפ שואל אם רובוט הריקוד ירקוד או פשוט ישכב שטוח, בהקשר מרתון בייג'ין.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@chinaliuyusen/video/7622416982096334102",
+        "publisher": "chinaliuyusen",
+        "title": "Chinese Robot Dance: Will It Dance or Just Lie Flat?"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נפילה במופע היא כשל בטיחותי אם קהל קרוב.",
+    "confidence": "low",
+    "notes": "New, thin context."
+  },
+  {
+    "id": "tiktok-optimus-grok-waiter-mode-demo",
+    "title_he": "הדגמת OptimusGrok במצב מלצר",
+    "summary_he": "הדגמת רובוט במצב מלצר, כנראה תוכן AI/שיווקי ולא אירוע כשל מאומת.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "object_handling_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "simulation_ai",
+    "verification": "disputed",
+    "environment": "restaurant",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@optimusgrok/video/7665334377626357005",
+        "publisher": "OptimusGrok",
+        "title": "Waiter mode activated"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תוכן AI על רובוטי שירות מטשטש יכולת אמיתית וסיכון.",
+    "confidence": "low",
+    "notes": "Likely AI/marketing; labeled simulation/disputed."
+  },
+  {
+    "id": "tiktok-unitree-g1-nosebleed-flail-report",
+    "title_he": "דיווח: G1 נפל, השתולל ופגע באף אדם",
+    "summary_he": "AsiaOne מזכיר אירוע קודם שבו G1 נפל, הניף גפיים וגרם לדימום מאף של אדם.",
+    "robot_type": "humanoid",
+    "robot_model": "G1",
+    "manufacturer": "Unitree",
+    "failure_modes": [
+      "balance_fall",
+      "unexpected_motion"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "unknown",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@asiaone/video/7647920885885635847",
+        "publisher": "AsiaOne",
+        "title": "Unitree G1 fell and flailed, hit man in nose"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נפילה עם הנפת גפיים מסוכנת כמו תנועה מתוכננת.",
+    "confidence": "medium",
+    "notes": "May overlap existing Shaoxing/operator kick records; check at merge."
+  },
+  {
+    "id": "tiktok-figure-f03-sorting-challenge-loss",
+    "title_he": "Figure F.03 מפסיד לאדם באתגר מיון 10 שעות",
+    "summary_he": "F.03 התחרה במתמחה במיון חבילות 10 שעות והפסיד ב-192 חבילות; שיבוש ביצועים, לא פגיעה.",
+    "robot_type": "humanoid",
+    "robot_model": "F.03",
+    "manufacturer": "Figure AI",
+    "failure_modes": [
+      "object_handling_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@zffhjiu/video/7641532292900441357",
+        "publisher": "zffhjiu",
+        "title": "Figure AI Man vs Machine sorting challenge"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קצב עבודה אנושי הוא מדד בטיחות ועומס, לא רק תפוקה.",
+    "confidence": "medium",
+    "notes": "Performance demo, no injury."
+  },
+  {
+    "id": "tiktok-tugofwar-humanoid-fall-beijing-games",
+    "title_he": "הומנואיד נופל באמצע משיכת חבל במשחקי בייג'ין",
+    "summary_he": "במשחקי ההומנואידים 2026 רובוט נפל באמצע משיכת חבל מול קהל.",
+    "robot_type": "humanoid",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "balance_fall",
+      "mechanical_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": "China",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/tag/tugofwar",
+        "publisher": "TikTok tag page",
+        "title": "Humanoid tug-of-war fall at 2026 World Humanoid Robot Games"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "משיכה בכוח גבוה ליד קהל דורשת מעטפת נפילה.",
+    "confidence": "low",
+    "notes": "Tag page URL only; weak source, flag at merge."
+  }
+]

@@ -72,7 +72,7 @@ function render(){
   $("#empty").hidden=rows.length>0;
   $("#grid").innerHTML=rows.map(e=>`
    <article class="card" data-id="${esc(e.id)}" tabindex="0" role="button" aria-label="${esc(e.title_he)}">
-    <div class="thumb">${thumb(e)}<span class="play" aria-hidden="true">▶</span><span class="plat">${platforms(e).map(p=>p==="youtube"?"YouTube":p==="instagram"?"Instagram":"Facebook").join(" + ")} · ${e.sources?.length||0} סרטונים</span></div>
+    <div class="thumb">${thumb(e)}<span class="play" aria-hidden="true">▶</span><span class="plat">${platforms(e).map(p=>p==="youtube"?"YouTube":p==="instagram"?"Instagram":p==="linkedin"?"LinkedIn":p==="tiktok"?"TikTok":"Facebook").join(" + ")} · ${e.sources?.length||0} סרטונים</span></div>
     <div class="card-body">
       <div class="badges">
         <span class="badge sev-${esc(e.severity)}">${esc(label("severity",e.severity))}</span>
@@ -95,6 +95,8 @@ function playerHtml(src){
   const id=ytId(src.url);
   if(id)return `<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0" title="YouTube video" allowfullscreen loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture"></iframe></div>`;
   if(src.platform==="facebook")return `<div class="embed"><iframe src="https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(src.url)}&show_text=false&width=720" title="Facebook video" allowfullscreen loading="lazy" allow="autoplay; encrypted-media; picture-in-picture"></iframe></div>`;
+  const tk=String(src.url).match(/tiktok\.com\/@[\w.]+\/video\/(\d+)/);
+  if(tk)return `<div class="embed embed-ig"><iframe src="https://www.tiktok.com/embed/v2/${tk[1]}" title="TikTok video" allowfullscreen loading="lazy"></iframe></div>`;
   const ig=igEmbed(src.url);
   if(ig)return `<div class="embed embed-ig"><iframe src="${ig}" title="Instagram video" allowfullscreen loading="lazy"></iframe></div>`;
   return `<p><a href="${esc(src.url)}" target="_blank" rel="noopener">פתח את הסרטון במקור ↗</a></p>`;

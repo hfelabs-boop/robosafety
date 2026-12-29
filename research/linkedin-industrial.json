@@ -1,0 +1,986 @@
+[
+  {
+    "id": "fb-st-augustine-robot-cell-reset-2024",
+    "title_he": "מפעיל נהרג לאחר איפוס תא רובוט בפלורידה",
+    "summary_he": "פוסט LinkedIn מתאר: מפעיל בן 18 נכנס לתא רובוט לנקות חיישן, עמית איפס מבחוץ בלי לדעת שהוא בפנים, הזרוע פגעה בו למוות; OSHA קנסה 40,650 דולר על בקרת אנרגיה מסוכנת.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "lockout_tagout_failure",
+      "human_entry_hazard_zone",
+      "unexpected_motion"
+    ],
+    "severity": "fatal",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "factory",
+    "country": "United States",
+    "incident_date": "2024-12-02",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/the-safety-briefing_robotic-arm-fatally-strikes-machine-operator-activity-7533878591168815104-XKid",
+        "publisher": "The Safety Briefing",
+        "title": "Robotic Arm Fatally Strikes Machine Operator in Florida (2024)"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "איפוס מבחוץ בלי חישת נוכחות ובלי מנעול אישי הוא דפוס ההרג החוזר בתאי רובוט.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "south-korea-pepper-packing-robot-2023",
+    "title_he": "רובוט אריזת פלפלים מחץ עובד למוות בדרום קוריאה (2023)",
+    "summary_he": "פוסט LinkedIn: טכנאי בשנות ה־40 נבדק/נבחן רובוט אריזת תוצרת במרכז הפצה חקלאי בנובמבר 2023; לפי הדיווח מערכת הראייה זיהתה אותו כארגז, הזרוע תפסה ולחצה אותו למסוע והוא מת מפגיעות פנים וחזה.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "fatal",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": "South Korea",
+    "incident_date": "2023-11",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/aderohunmu-abiodun-asm-aicrm-sbde-minstlm-pmp-00a98371_the-accident-happened-in-november-2023-at-activity-7495189553155227648-kfQ0",
+        "publisher": "Abiodun Aderohunmu",
+        "title": "Robot Kills Worker at South Korea Distribution Center"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בדיקה/כיול בתוך מעטפת ההגעה דורשים מצב מופחת־מהירות ונוכחות־חישה, לא הסתמכות על סיווג ראייה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "ocado-andover-fire-2019",
+    "title_he": "שריפת מחסן אוקאדו באנדובר מרובוט שעלה באש (2019)",
+    "summary_he": "ניתוח LinkedIn: תקלת טעינה/סוללה הציתה רובוט ברשת הצפופה של אנדובר בפברואר 2019; הגילוי נכשל, הצוות עיכב קריאה לכבאות וכיבה מתזים חמש דקות, האתר נשרף ארבעה ימים ונמחק.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "Ocado",
+    "failure_modes": [
+      "power_battery_failure",
+      "supervision_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "warehouse",
+    "country": "United Kingdom",
+    "incident_date": "2019-02-05",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/vishal-darak_one-robot-battery-fault-helped-destroy-an-activity-7498275268952948736-Md3v",
+        "publisher": "Vishal Darak",
+        "title": "Ocado warehouse fire highlights containing automation failures"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/alexander-khvostenko-b13a23117_aistrategy-riskmanagement-automation-activity-7485952671158353921-yddu",
+        "publisher": "Alexander Khvostenko",
+        "title": "Ocado's £110m Lesson in Resilience Architecture"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "במחסן צפוף־רובוטים, גילוי, הכלה וגישת כבאות הם חלק ממערכת הבטיחות, לא תוספת.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "ocado-erith-robot-collision-fire-2021",
+    "title_he": "שלושה רובוטי מחסן התנגשו וגרמו לשריפה באוקאדו ארית' (2021)",
+    "summary_he": "אותם ניתוחי LinkedIn משווים: ביולי 2021 שלושה רובוטים התנגשו בארית' וגרמו שריפה, אך אחרי שיפורי הכלה הנזק היה מתחת ל־1% מהרשת והאתר חזר תוך יומיים.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "Ocado",
+    "failure_modes": [
+      "navigation_failure",
+      "power_battery_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "confirmed",
+    "environment": "warehouse",
+    "country": "United Kingdom",
+    "incident_date": "2021-07-16",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/vishal-darak_one-robot-battery-fault-helped-destroy-an-activity-7498275268952948736-Md3v",
+        "publisher": "Vishal Darak",
+        "title": "Ocado warehouse fire highlights containing automation failures"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אזורי הכלה ודיכוי מותאם הפכו אותו כשל מאסון לאירוע מוגבל.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "volkswagen-baunatal-contractor-2015",
+    "title_he": "קבלן נהרג מרובוט נייח במפעל פולקסווגן בבאונאטל (2015)",
+    "summary_he": "פוסט LinkedIn על אחריות רובוטים מזכיר: ב־2015 קבלן בבאונאטל נתפס בידי זרוע רובוט ונמחץ ללוח מתכת; הרובוט עשה בדיוק את שתוכנת, האדם היה באזור הלא נכון.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "human_entry_hazard_zone",
+      "safeguarding_failure"
+    ],
+    "severity": "fatal",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "factory",
+    "country": "Germany",
+    "incident_date": "2015",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/antopatrex_a-warehouse-robot-in-an-amazon-facility-pinned-activity-7493743179414798337-3u8v",
+        "publisher": "Anto Patrex",
+        "title": "Autonomous Robot Liability Creates Deployment Deadlock"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "רובוט שפועל כמתוכנן עדיין הורג כשאדם במעטפת — הגידור והנוכחות הם הבקרה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "tesla-giga-texas-robot-2021",
+    "title_he": "רובוט תעשייתי פצע מהנדס במפעל טסלה בטקסס (2021)",
+    "summary_he": "פוסט LinkedIn: ב־2021 רובוט ב־Giga Texas הצמיד מהנדס למשטח בציפורניו; OSHA מצאה דפוס פציעות שלא דווחו.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "Tesla",
+    "failure_modes": [
+      "unexpected_motion",
+      "supervision_failure"
+    ],
+    "severity": "serious_injury",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "factory",
+    "country": "United States",
+    "incident_date": "2021",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/antopatrex_a-warehouse-robot-in-an-amazon-facility-pinned-activity-7493743179414798337-3u8v",
+        "publisher": "Anto Patrex",
+        "title": "Autonomous Robot Liability Creates Deployment Deadlock"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תת־דיווח פציעות מסתיר דפוסי כשל מהרגולטור ומההנהלה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "vandapac-thailand-robot-pinned-2024",
+    "title_he": "עובד נלכד למוות בידי זרוע רובוט במפעל Vandapac בתאילנד (2024)",
+    "summary_he": "שני פוסטים מקצועיים ב־LinkedIn: במרץ 2024 עובד במפעל Vandapac בתאילנד נלכד למוות בידי זרוע רובוטית במהלך משימה שגרתית; הדגש על פערי גידור והערכת סיכונים מעבר לכפתור עצירת חירום.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "safeguarding_failure",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "fatal",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "factory",
+    "country": "Thailand",
+    "incident_date": "2024-03",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/experttrainersacademy_roboticssafety-machineguarding-humanrobotinteraction-activity-7411367858456342528-_9cE",
+        "publisher": "Expert Trainers Academy",
+        "title": "Robotics Safety Beyond Emergency Stops: Vandapac"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/the-safe-side-22_manufacturingengineering-safetystandards-activity-7410483902714322944-Uhc7",
+        "publisher": "The Safe Side",
+        "title": "Robot Safety: Preventing Fatal Accidents with CSA Z434"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עצירת חירום אינה תחליף לגידור, הערכת סיכונים ובקרת אינטראקציה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "narangba-queensland-packaging-arm-restart",
+    "title_he": "זרוע אריזה רובוטית הופעלה מחדש על עובד בנרנגבה, קווינסלנד",
+    "summary_he": "פוסט LinkedIn: זרוע אריזה הופעלה מחדש כשעובד בתוך המכונה בנרנגבה, פגעה בו שוב ושוב ודחפה אותו ראש־תחילה למכונת אריזה; שברי צלעות וחבלת ריאה, החברה נקנסה 125,000 דולר על עבירת WHS קטגוריה 2.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "lockout_tagout_failure",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "serious_injury",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "factory",
+    "country": "Australia",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/safety-jon_the-robot-restarted-while-he-was-inside-activity-7491350048669106176-alwf",
+        "publisher": "Safety Jon",
+        "title": "Worker Injured by Robotic Arm in Narangba Queensland"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "התאוששות מתקלה בתוך התא דורשת בידוד אישי; פעולה בסיכון גבוה שלא הושלמה אינה בקרה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-worker-struck-face-industrial-robot",
+    "title_he": "עובד נפגע בפנים מזרוע תעשייתית (קליפ LinkedIn)",
+    "summary_he": "שני פוסטים משתפים אותו קליפ לכאורה: עובד נפגע בפנים מרובוט תעשייתי בזמן פעולה, בלי פציעה קשה מדווחת; מיקום ותאריך לא צוינו.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "human_entry_hazard_zone",
+      "safeguarding_failure"
+    ],
+    "severity": "minor_injury",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/samy-benakcha_safety-ehs-industrialsafety-activity-7459135153836277760-v31L",
+        "publisher": "Samy Benakcha",
+        "title": "Robot-Related accident Caught on Camera"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/fromthefloor_ehsrise-industrialsafety-robotsafety-activity-7460996158556131328-ze6Z",
+        "publisher": "From The Floor",
+        "title": "Robot Safety Failures: Lockout/Tagout and Hazard Prevention"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כמעט־תאונה עם מגע בפנים היא אזהרה, לא מזל — גידור ו־LOTO לפני התערבות.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-palletizing-cell-operator-trapped-3c",
+    "title_he": "מפעיל נלכד בתא פלטייזר במפעל אלקטרוניקה 3C",
+    "summary_he": "פוסט מקצועי: גדר ווילון אור היו מותקנים, מפעיל נכנס לבדוק חבילה, הרובוט חידש תנועה במפתיע ופצע אותו; נראה לכוד לפחות 30 שניות בלי שחרור מהיר. סיבת ההפעלה מחדש לא ידועה מהצילום.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "safeguarding_failure",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/safety-solution-provider_robot-palletizing-machinesafety-activity-7506632993495658496-tVH3",
+        "publisher": "Aaron Cao",
+        "title": "Palletizing accident highlights gap in safety function validation"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "התקנת חומרת בטיחות אינה אימות של פונקציית בטיחות שלמה, כולל שחרור מהיר.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-automotive-robot-cell-fatal-2024-10-05",
+    "title_he": "עובד נהרג מפגיעת זרוע רובוט בסדנת ייצור רכב (5.10.2024)",
+    "summary_he": "פוסט LinkedIn מדווח על עובד שנהרג מפגיעת זרוע רובוטית בסדנת ייצור של קבוצת רכב גדולה ב־5 באוקטובר 2024; החברה/המקום לא צוינו בתקציר.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion",
+      "safeguarding_failure"
+    ],
+    "severity": "fatal",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": "2024-10-05",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/safety-solution-provider_automotive-robotcell-riskassessment-activity-7503281890942988289-Mlmz",
+        "publisher": "Aaron Cao",
+        "title": "Automotive Robot Cell Safety After Fatal Incident"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מצבי כוונון, לימוד, התאוששות מתקלה ותחזוקה חושפים סיכונים אחרים ממצב אוטומטי.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-worker-trapped-arm-second-machine",
+    "title_he": "עובד נלכד בידי זרוע רובוט ומחלץ נלכד במכונה שנייה",
+    "summary_he": "קליפ LinkedIn: עובד נכנס לנתיב זרוע, נלכד עד המותניים בין מוצרים; עמית שרץ לחלץ נכנס לאזור מכונה שנייה שנלכדה על פלג גופו העליון. מגיב ציין שאין גידור/חישת נוכחות ושזה לא קובוט.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "human_entry_hazard_zone",
+      "safeguarding_failure"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/jayesh-rathod-8a34aa57_shopfloorsafety-activity-7415428128157675520-umAu",
+        "publisher": "Jayesh Rathod",
+        "title": "Worker Trapped by Robot Arm and Machine"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חילוץ בלי ניתוק אנרגיה לכל האזור יוצר נפגע שני.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-amazon-warehouse-robot-pinned-2023-claim",
+    "title_he": "טענה: רובוט מחסן באמזון הצמיד עובד למסוע (2023)",
+    "summary_he": "פוסט LinkedIn טוען שרובוט מחסן במתקן אמזון הצמיד עובד למסוע ב־2023 והעובד שרד; בלי מקור ראשוני בתקציר.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "Amazon",
+    "failure_modes": [
+      "perception_failure",
+      "failure_to_stop"
+    ],
+    "severity": "unknown",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": "United States",
+    "incident_date": "2023",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/antopatrex_a-warehouse-robot-in-an-amazon-facility-pinned-activity-7493743179414798337-3u8v",
+        "publisher": "Anto Patrex",
+        "title": "Autonomous Robot Liability Creates Deployment Deadlock"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "טענות אחריות בלי רשומת אירוע ניתנת לבדיקה אינן ראיה — נדרש לוג חתום־זמן.",
+    "confidence": "low",
+    "notes": "Uncorroborated claim in opinion post."
+  },
+  {
+    "id": "linkedin-tesla-fremont-fanuc-lawsuit-2025",
+    "title_he": "תביעה: זרוע רובוט הפילה טכנאי חסר הכרה ב־Tesla Fremont (2025)",
+    "summary_he": "פוסט LinkedIn: ב־2025 טכנאי לשעבר ב־Fremont תבע 51 מיליון דולר את Tesla ו־FANUC אחרי שזרוע רובוטית הפילה אותו חסר הכרה; טענות תביעה, לא הכרעה.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "FANUC",
+    "failure_modes": [
+      "unexpected_motion"
+    ],
+    "severity": "serious_injury",
+    "authenticity": "real_unverified",
+    "verification": "disputed",
+    "environment": "factory",
+    "country": "United States",
+    "incident_date": "2025",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/antopatrex_a-warehouse-robot-in-an-amazon-facility-pinned-activity-7493743179414798337-3u8v",
+        "publisher": "Anto Patrex",
+        "title": "Autonomous Robot Liability Creates Deployment Deadlock"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "שאלת האחריות מפעיל/יצרן תלויה ברשומת מצב־בקרה, גרסת תוכנה וחישת הרובוט.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-neteon-amr-fleet-collisions",
+    "title_he": "צי AMR: 12.1 התנגשויות ל־1,000 שעות לפני שדרוג ראייה",
+    "summary_he": "מקרה LinkedIn של ספק: צי 200 AMR עם LiDAR דו־ממדי התנגש במדפים/משטחים/זה בזה, 12.1 התנגשויות ל־1,000 שעות ונזק מוצר 34,000 דולר בחודש; שדרוג ראיית עומק הוריד ל־1.1. נתוני ספק, לא אומתו עצמאית.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/olivia-parker-ny_edgecomputing-industrialai-iiot-activity-7449456794881458176-1YYN",
+        "publisher": "Olivia Parker / Neteon",
+        "title": "AMR Fleet Upgrade Reduces Collisions 91%"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חישת עומק דו־ממדית במעברים צפופים היא כשל תפיסה מערכתי, לא טעות נהג.",
+    "confidence": "low",
+    "notes": "Vendor case study."
+  },
+  {
+    "id": "linkedin-wibotic-charging-contact-fires",
+    "title_he": "שריפות מחברי טעינה של רובוטי מחסן (דיון WiBotic)",
+    "summary_he": "פוסט LinkedIn מצטט שריפות מתועדות במחסנים ממגעי טעינה חשופים: שחיקה ואבק במחברים המעבירים מאות־אלפי וואט מחממים את הממשק עד שריפה.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "power_battery_failure",
+      "mechanical_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/wibotic-inc-_wibotic-automation-safety-activity-7525606721956864000-pIZr",
+        "publisher": "WiBotic",
+        "title": "Hidden Risks of Automation Infrastructure Implementation"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ממשק הטעינה הוא משטח תחזוקה פיזי; שחיקת מחבר היא סיכון שריפה.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-autoxing-amr-bumper-estop-demo",
+    "title_he": "הדגמת Autoxing: עצירת חירום מפגוש AMR",
+    "summary_he": "הדגמת אימות ביצועים: לחיצת פס פגוש מפעילה עצירת חירום מיידית והתראה; בדיקת אי־צביטת רגל, עגינה ועקיפה.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "Autoxing",
+    "failure_modes": [
+      "failure_to_stop"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/automatedwarehouse-amr-smartmanufacturing-activity-7496595867307606016-_yH1",
+        "publisher": "Autoxing Robotics",
+        "title": "AMR Robot Performance Verification Results"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "פגוש הוא קו אחרון; עצירה במגע עדיין דורשת מרחב בלימה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-ati-sherpa-xt-lite-obstacle-demo",
+    "title_he": "הדגמת ATI Sherpa XT Lite: עצירה למכשול והכרזה קולית",
+    "summary_he": "הדגמה: AMR מזהה אדם ב־LiDAR תלת־ממדי ומצלמות, עוצר בבטחה, מכריז בקול, וממשיך אוטומטית כשהמכשול מוסר.",
+    "robot_type": "amr_agv",
+    "robot_model": "Sherpa XT Lite",
+    "manufacturer": "ATI Robotics",
+    "failure_modes": [
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/cobot-team-llc_automation-manufacturing-autonomousmobilerobots-activity-7532077593030803458-iYY_",
+        "publisher": "Cobot Team / ATI Robotics",
+        "title": "Sherpa XT Lite Obstacle Detection"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הכרזת כוונה קולית היא איתות למפעילים, לא רק עצירה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-addverb-syncro10-protective-stop-demo",
+    "title_he": "הדגמת Addverb Syncro 10: עצירת הגנה, נסיגה ומצב צף",
+    "summary_he": "הדגמת קובוט: במגע — עצירת הגנה, זיהוי כוח ונסיגה הפוכה לשחרור, או מצב צף כנוע שהמפעיל דוחף הצידה.",
+    "robot_type": "cobot",
+    "robot_model": "Syncro 10",
+    "manufacturer": "Addverb",
+    "failure_modes": [
+      "unexpected_motion"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/addverbs-syncro-10-collaborative-robot-activity-7526526569134284800-Oj7J",
+        "publisher": "Addverb Intelligence",
+        "title": "Syncro 10 Cobot Safety Features"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/vision-guided-cobot-machine-tending-with-activity-7536665129673879553-PC2e",
+        "publisher": "Addverb Intelligence",
+        "title": "Syncro 10 with NVIDIA technology"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "קפיאה במגע עלולה ללכוד יד; נסיגה/כניעות הן חלק מהבטיחות.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-dobot-safeskin-precollision-demo",
+    "title_he": "הדגמת DOBOT SafeSkin: עצירה לפני מגע",
+    "summary_he": "הדגמה: חיישן טרום־התנגשות עוצר קובוט CR3AS במרחק 10–20 ס\"מ ממכשול ומחדש אוטומטית בלי מגע; במגע נדרש אישור ידני.",
+    "robot_type": "cobot",
+    "robot_model": "CR3AS SafeSkin",
+    "manufacturer": "DOBOT",
+    "failure_modes": [
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/dobotrobotics_contactless-safety-dobot-safeskin-activity-7399391029893750784-1pof",
+        "publisher": "Dobot Robotics",
+        "title": "Contactless Safety — DOBOT SafeSkin"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "חידוש אוטומטי אחרי אי־מגע מול אישור אחרי מגע הוא הבחנת מצב חשובה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-fanuc-ai-collision-prediction-sim",
+    "title_he": "סימולציית FANUC: חיזוי התנגשות ומרווח בלימה ליד זכוכית בטיחות",
+    "summary_he": "וידאו RoboGuide לתא Airbus: מודלים וירטואליים נוגעים רק במגע, אך חיזוי התנגשות עוצר מוקדם עם מרווח לבלימה ואינרציה, כשהלוח במרחק 3 מ\"מ מזכוכית הבטיחות.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": "FANUC",
+    "failure_modes": [
+      "motion_planning_failure",
+      "safeguarding_failure"
+    ],
+    "severity": "near_miss",
+    "authenticity": "simulation_ai",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/reinig-robotics_fanuc-ai-collision-prediction-activity-7459996814662844416-1IvM",
+        "publisher": "Reinig Robotics",
+        "title": "FANUC AI Collision Prediction"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "גבול תא וירטואלי זהה לגבול פיזי בלי מרווח בלימה הוא חדירה מתוכננת.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-larry-york-lab-forced-collision-recovery",
+    "title_he": "הדגמת מעבדה: התנגשות כפויה והתאוששות דטרמיניסטית",
+    "summary_he": "הדגמה מתוכננת: התנגשות מכוונת מכניסה רובוט מעבדה לעצירת הגנה; התאוששות בפרימיטיב מוגדר, בקר בטיחות מושבת במתג, אורות מאשרים הסרת אנרגיה לפני פתיחת מארז.",
+    "robot_type": "cobot",
+    "robot_model": "xArm 5",
+    "manufacturer": "uFactory",
+    "failure_modes": [
+      "unexpected_motion",
+      "communication_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/larry-m-york-b00ba156_autonomouslabs-laboratoryautomation-robotics-activity-7431674853205901313-ojuK",
+        "publisher": "Larry M. York",
+        "title": "Autonomous Lab Safety: Failing Safely"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "כשל בטוח דורש נתיב התאוששות מהונדס, לא מניפולציה ידנית.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-tcb610-cobot-collision-demo",
+    "title_he": "הדגמת TCB610: זיהוי התנגשות ועצירה מיידית",
+    "summary_he": "הדגמת קובוט קומפקטי: זיהוי התנגשות מובנה עוצר במגע לא צפוי בלי גדרות; תכנות גרירה־ולימוד.",
+    "robot_type": "cobot",
+    "robot_model": "TCB610",
+    "manufacturer": null,
+    "failure_modes": [
+      "unexpected_motion"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/summerr-xia-9803342a5_collaborativerobot-cobot-tcb610-activity-7480917968969990144-29Gb",
+        "publisher": "Summerr Xia",
+        "title": "Meet TCB610 Cobot with Collision Detection"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "עצירה במגע אינה הוכחת בטיחות יישום בלי הערכת סיכונים לכלי ולמטען.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-pudu-industrial-amr-perception-demo",
+    "title_he": "הדגמת Pudu Industrial: תפיסת 360 מעלות ל־AMR מפעלי",
+    "summary_he": "הדגמת יצרן: מצלמות RGBD מעלה/מטה ושני LiDAR לכיסוי 360 מעלות, הימנעות דינמית מהולכי רגל ומכשולים.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "Pudu Industrial",
+    "failure_modes": [
+      "perception_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/pudu-industrial_agv-amr-smartmanufacturing-activity-7477617035661897729-Du7d",
+        "publisher": "Pudu Industrial",
+        "title": "Industrial Delivery Robots Ensure Safe Factory Operations"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "נקודות עיוורות גבוהות ונמוכות הן כשל תפיסה נפרד.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-bowe-amr-collision-avoidance-logimat",
+    "title_he": "הדגמת BOWE: מניעת התנגשות AMR ב־LogiMAT",
+    "summary_he": "הדגמת תערוכה: מערכת BOWE IQ לניווט מדויק, תיאום משימות, ניתוב מחדש דינמי ומדדי ביצוע ל־AMR.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "BOWE",
+    "failure_modes": [
+      "navigation_failure",
+      "communication_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "stage_demo",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/bowe-group_logimat2026-activity-7436686929607409664-ffeW",
+        "publisher": "BOWE GROUP",
+        "title": "How to avoid collisions at LogiMAT"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תיאום צי הוא שכבת בטיחות, לא רק ניווט רובוט בודד.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-aaron-cao-presence-detection-packaging",
+    "title_he": "הדגמת זיהוי נוכחות תלת־ממד בתא אריזה",
+    "summary_he": "הדגמת הנדסה: חיישן סטריאו תלת־ממד מבדיל אדם מקרטונים בתא אריזת מקררים פתוח וחוסם הפעלה מחדש אוטומטית כשאדם בפנים.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/safety-solution-provider_refrigeratormanufacturing-safety-robot-activity-7535638546934837249-emgd",
+        "publisher": "Aaron Cao",
+        "title": "Worker Presence Detection in Packaging Cell"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זיהוי חציית גבול אינו זיהוי נוכחות בתוך נפח התנועה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-machinesafety-palletizer-hazards",
+    "title_he": "הדגמה/הסבר: שלושה סיכוני פלטייזר רובוטי",
+    "summary_he": "פוסט מקצועי על סיכוני התנגשות/מחיצה, גישה לא בטוחה לתאים והפעלות מחדש לא צפויות בפלטייזרים, וצורך בגידור פיזי, גישה מבוקרת ומניעת הפעלה מחדש.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "safeguarding_failure",
+      "unexpected_motion",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/machinesafety-shop-com_3-critical-robot-palletizer-hazards-activity-7535998002621087745-AHpW",
+        "publisher": "Machinesafety-shop.com",
+        "title": "Are your robot palletizers adequately safeguarded?"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תחזוקה והתאוששות מתקלה הן מצבי הסיכון של פלטייזר, לא רק מחזור רגיל.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-raghu-amr-stalled-forklift-loophole",
+    "title_he": "AMR מנומסים נתקעים: מלגזנים מנצלים את חובת הוויתור",
+    "summary_he": "ניתוח LinkedIn: נהגי מלגזה לומדים ש־AMR תמיד יוותר ועוברים צמתים עיוורים במהירות; AMR עם מטען קריטי קפא ארבע דקות כשש מלגזות חתכו אותו. טענת המחבר, בלי אירוע מזוהה.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "supervision_failure",
+      "navigation_failure",
+      "communication_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/raghu-venkatesh_within-48-hours-of-deploying-autonomous-mobile-activity-7530633106719035392-peAY",
+        "publisher": "Raghu Venkatesh",
+        "title": "AMRs Stalled by Human Drivers"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ויתור צפוי תמיד יוצר תמריץ אנושי מסוכן; נדרשת ארכיטקטורת זכות־קדימה.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-suhassan-amr-anomaly-estop-sim",
+    "title_he": "סימולציה: זיהוי אנומליית גלגל ועצירת חירום AMR",
+    "summary_he": "פרויקט מיני: מוניטור בריאות משווה מהירות גלגל מצוּוה לממשית, מזריק תקלת נעילת גלגל בסימולציית HIL ומפעיל עצירת חירום בפחות מ־20 מ\"ש.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "mechanical_failure",
+      "software_control_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/suhassan-k_robotics-ros2-autonomousmobilerobots-activity-7500623023100772352-8q2C",
+        "publisher": "Suhassan K",
+        "title": "Real-Time Anomaly Detection for AMRs"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אי־התאמת פקודה/ביצוע היא אות כשל מכני מוקדם.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-ros2-lidar-safety-stop-sim",
+    "title_he": "סימולציית ROS 2: עצירת בטיחות LiDAR בעדיפות מרבית",
+    "summary_he": "הדגמה: צומת LiDAR מפרסם safety_stop כשמכשול חודר סף; נעילת twist_mux בעדיפות 255 משתיקה פקודות ג'ויסטיק/מקלדת.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "perception_failure",
+      "communication_failure"
+    ],
+    "severity": "no_harm",
+    "authenticity": "simulation_ai",
+    "verification": "reported",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/%E2%80%AAyousef-elgaml%E2%80%AC%E2%80%8F-27a7a9239_ros2-robotics-lidar-activity-7496536954952466437-IHK9",
+        "publisher": "Yousef Elgaml",
+        "title": "ROS 2 Safety Stop System with LiDAR"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "בטיחות בתוכנת הניווט עצמה חלשה מבקר בטיחות עצמאי.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "linkedin-robot-danger-zone-loto-training",
+    "title_he": "הדרכת LinkedIn: הישאר מחוץ לאזור הסכנה של רובוט",
+    "summary_he": "פוסט הדרכה: אל תיכנס לתא רובוט פעיל, בצע LOTO לפני תחזוקה/ניקוי/כוונון, בקר סיכוני צביטה ומחיצה; רובוט עלול לנוע בפתאומיות.",
+    "robot_type": "industrial_arm",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "lockout_tagout_failure",
+      "human_entry_hazard_zone"
+    ],
+    "severity": "near_miss",
+    "authenticity": "demo_staged",
+    "verification": "reported",
+    "environment": "factory",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/posts/muhammad-abdul-qadir-794756238_hse-roboticsafety-machinesafety-activity-7491571680155222016-FmSx",
+        "publisher": "Muhammad Abdul Qadir",
+        "title": "Robot Safety: Stay Outside the Danger Zone"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הנחת \"הרובוט עומד אז הוא בטוח\" היא כשל המודל המנטלי המרכזי.",
+    "confidence": "medium",
+    "notes": ""
+  }
+]

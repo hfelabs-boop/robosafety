@@ -1,0 +1,349 @@
+[
+  {
+    "id": "xpeng-iron-shenzhen-fall-2026",
+    "title_he": "XPeng Iron נופל בקניון בשנג'ן",
+    "summary_he": "הומנואיד IRON איבד שיווי משקל ונפל על פניו בהדגמה ציבורית ראשונה ב-MixC Shenzhen Bay.",
+    "robot_type": "humanoid",
+    "robot_model": "IRON",
+    "manufacturer": "XPeng",
+    "failure_modes": [
+      "balance_fall"
+    ],
+    "severity": "no_harm",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "public_space",
+    "country": "China",
+    "incident_date": "2026-01-31",
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@gameoftomorrow/video/7605048481845234958?_d=secCgYIASAHKAESPgo8hAje0GW1tJEZCB%2BZl38MFBk0J%2FzIixErQCmb%2FeMQmNWzYrTgcaigbUCo%2B3izGaPLBptKghRNTtfvU1jGGgA%3D&_r=1&_svg=3&checksum=8bb2f2f5a302a581fa9cd2960f3b6a984f3fe399f5dc5baa16b897a009c26eb2&item_author_type=2",
+        "publisher": "gameoftomorrow",
+        "title": "XPeng IRON fell during first offline public demo"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמה ציבורית של הומנואיד כבד דורשת מרחב נפילה וצוות חילוץ.",
+    "confidence": "high",
+    "notes": "מקור TikTok נוסף לאירוע קיים."
+  },
+  {
+    "id": "chicago-delivery-robot-bus-shelter-glass-2026",
+    "title_he": "רובוט משלוחים מנפץ זכוכית תחנת אוטובוס בשיקגו",
+    "summary_he": "רובוט Serve התנגש בתחנת CTA ב-Grand/Racine וניפץ זכוכית; סרטון נוסף מראה אותו ממשיך דרך השברים.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": "Serve Robotics",
+    "failure_modes": [
+      "perception_failure",
+      "navigation_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_verified",
+    "verification": "reported",
+    "environment": "street",
+    "country": "USA",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@abc7chicago/video/7620890043032276254?_r=1&_d=secCgYIASAHKAESPgo8W87bvoaWOiAUtV%2Bq16hEDD%2FdfdVmhh4moBi08XbW4Lur9D0BrKf7ct%2BNC1X9Nxy31jRVCJalw3%2FZSUrOGgA%3D&_svg=3&checksum=b4810e477267342619f4581fee8b9fddf69da7160cb013746348d017b26bafd4&item_author_type=2&link_reflow_popup_iteration_",
+        "publisher": "abc7chicago",
+        "title": "Delivery robot crash into CTA bus shelter"
+      },
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@fox4newsdallasfortworth/video/7621297162982280479",
+        "publisher": "fox4newsdallasfortworth",
+        "title": "Delivery robot struggling through shards of glass Chicago"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זכוכית שקופה היא מכשול קשה לחיישנים; אחרי התנגשות נדרשת עצירה, לא המשך נסיעה.",
+    "confidence": "high",
+    "notes": "מקורות TikTok נוספים לאירוע קיים."
+  },
+  {
+    "id": "tt-zabka-nano-hotdog-robot-empty-bun",
+    "title_he": "רובוט נקניקיות ב-Żabka Nano מגיש לחמנייה ריקה",
+    "summary_he": "רובוט הכנת נקניקייה בחנות Żabka Nano בוורשה נכשל באחיזת הנקניקייה והגיש לחמנייה ריקה.",
+    "robot_type": "service_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "object_handling_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "restaurant",
+    "country": "Poland",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@kinga.haczek/video/7679535897485839648?_r=1&_d=secCgYIASAHKAESPgo8R1VdYexneiko7q74V0RQfnuRtu3gfzBk0uBL%2Bx0VxcefKkEmCEhiDahejZhqSj0mBPXpac3Rgqi9JcCpGgA%3D&_svg=1&biz_cover_on=1&card_desc_fallback=1&card_fallback_pb=1&checksum=b281221fb52c0be904611b7f512507096541ccf22b539e471382ffe25be11d71&item_author_type=2&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&mid=7679535918432242464&og_size_on=1&panel_source_v2=share_panel&preview_pb=0&reflow_page_type=1&reflow_sign_scene=1&region=MY&rgssign=2.1.YA8onxoKH6NxJD3Ok9ERHQ&sec_user_id=MS4wLjABAAAAuXvnS3b3nB5JkbEtuUQc70TsPVubohLfWM3FyxB75Jqw_uKORLirv7F1T3jzGmrF&share_app_id=1180&share_enter_from=homepage_hot&share_item_id=7679535897485839648&share_link_id=a1ea2cba-86c9-466f-be5f-10ada453c59e&share_region=MY&share_scene=2&sharer_language=en&social_share_type=0&source=h5_t&sp_level=1&sp_root_d=secCgYIASAHKAESPgo8R1VdYexneiko7q74V0RQfnuRtu3gfzBk0uBL%2Bx0VxcefKkEmCEhiDahejZhqSj0mBPXpac3Rgqi9JcCpGgA%3D&sp_root_share_link_id=a1ea2cba-86c9-466f-be5f-10ada453c59e&sp_root_u=dii1e1fjjim62h&timestamp=1788141962&u_code=dii1e1fjjim62h&ug_btm=b2001&ugbiz_name=MAIN&user_id=6964153295565014017&utm_campaign=client_share&utm_medium=android&utm_source=facebook&vid_newpop_v6=1&vid_webshare=1",
+        "publisher": "kinga.haczek",
+        "title": "Żabka Nano Warsaw robot hot dog fail"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "אחיזת מזון רך דורשת אימות אחיזה לפני הגשה.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "tt-delivery-robot-two-hours-late",
+    "title_he": "רובוט משלוחים מאחר בשעתיים",
+    "summary_he": "סרטון טוען שרובוט הבטיח משלוח ב-30 דקות והגיע אחרי שעתיים.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "supervision_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@happy.animal.feed/video/7624335397715217678?_d=secCgYIASAHKAESPgo8VEMWy0%2F6cM2DnT7e%2FT4PQE%2Bd1ImXKhz5fB7Hq6kv7bkDmuaH%2Ba6ES19FIppnXpi2jODX8BIQSNqvJtQbGgA%3D&_r=1&_svg=3&checksum=547d3902fb7c1af2a9fbc94049c535a9b02eb33f2bfc52a177252a6caaefb579&item_author_type=2&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&preview_pb=0&reflow_page_type=1&reflow_sign_scene=1&rgssign=2.1.1IK8N9B_dxeHBIsyscet1A&sec_user_id=MS4wLjABAAAA9jogNXhEXinb5skKeoyzz4ft2SvjM1tA9BPlRAxOAKpmhIH-MFlU_oncbPLKQe5G&share_app_id=1233&share_item_id=7624335397715217678&share_link_id=e402d460-37e3-4f79-8fc9-8807bf2f9b98&share_region=US&share_scene=2&sharer_language=en&social_share_type=0&source=h5_m&timestamp=1778180119&u_code=eah72358f17dee&ug_btm=b2001&ugbiz_name=MAIN&user_id=7292146918437389358&utm_campaign=client_share&utm_medium=ios&utm_source=facebook",
+        "publisher": "happy.animal.feed",
+        "title": "The robot said delivery in 30 minutes"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "ציפיות זמן לא מציאותיות פוגעות באמון; נדרש עדכון מצב אמיתי.",
+    "confidence": "low",
+    "notes": "פרטי אירוע דלים."
+  },
+  {
+    "id": "tt-unlucky-delivery-robot-compilation",
+    "title_he": "לקט TikTok: רובוטי משלוחים נתקעים ונופלים",
+    "summary_he": "לקט ויראלי של כשלי רובוטי משלוחים במדרכות וכבישים.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "localization_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@cute.pet.therapy.shop/video/7606149403820281119",
+        "publisher": "cute.pet.therapy.shop",
+        "title": "Unlucky Robot Delivery [Robot Fail]"
+      },
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@personacollective001/video/7615268427564846349?_r=1&_d=secCgYIASAHKAESPgo8LS%2BgwJY9BYn0pQO3s9FAurBXSr%2B8ysjunxJ2Q43Rxre1BCUs3Rll24wlXLpGUPFRFVtHR4FfxZ6zhlf1GgA%3D&_svg=3&biz_cover_on=1&checksum=a59d768ad4c6825ba83b0a86372c5336d5b2e583a89a0d16d5464e58cf914b47&item_author_type=2&link",
+        "publisher": "personacollective001",
+        "title": "Unlucky Robot Delivery repost"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "תשתית מדרכה שבורה היא גורם כשל מרכזי לרובוטי מדרכה.",
+    "confidence": "low",
+    "notes": "לקט, מקור ראשוני לא ידוע."
+  },
+  {
+    "id": "tt-delivery-robot-broken-sidewalk",
+    "title_he": "רובוט משלוחים נאבק במדרכה שבורה",
+    "summary_he": "סרטון לא ערוך של רובוט משלוחים מתקשה במדרכה שבורה.",
+    "robot_type": "delivery_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "navigation_failure",
+      "mechanical_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "street",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@dank_dame/video/7633606775576612127?_d=secCgYIASAHKAESPgo8x%2F98WeDWnCd8GuOl4S6%2B3Mab6Vcfl3816zLKCJl5FCDhaEy8p1A%2B15y4coWXi51f1MjivPe0ptCXQezJGgA%3D&_r=1&_svg=3&biz_cover_on=1&checksum=8df18317eb201b8ba486042a219a60d4eb1ea8767af888d3fe1ee2fd649fc59f&og_size_on=1&preview_pb=0",
+        "publisher": "dank_dame",
+        "title": "Funny Delivery Robot Fail broken sidewalk"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מיפוי מסלולים חייב לכלול מצב מדרכה, לא רק מרחק.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "tt-funny-robot-fails-compilation",
+    "title_he": "לקט כשלי רובוטים ויראלי ב-TikTok",
+    "summary_he": "לקט כשלי רובוטים עם עשרות מיליוני צפיות.",
+    "robot_type": "other_robot",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "unknown",
+    "authenticity": "compilation_mixed",
+    "verification": "unverified",
+    "environment": "other",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@paulsethscarpino/video/7618788509280701726?_r=1&_d=secCgYIASAHKAESPgo8lgPMBVBT5%2BvTc%2BS6Vd50fhmlK61fP8DvtBgMwCSbZcdtrhzNJeA5zf84Itnm%2B%2B53M74sRmrRk5K7yUBZGgA%3D&_svg=1&checksum=7b46bbdca3385545a6003657a941d6131cba162f6af8777a4f544cd62ba4ff3c&item_author_type=2&link_reflow_popup_iteration_sharer=%7B%22profile_clickable%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%7D&mid=7618788543468489502&preview_pb=0&reflow_page_type=1&region=VN&sec_user_id=MS4wLjABAAAA4OuC3ji9NPDLOdBr-_G4FBtc8fTtjlQV1O2S3UqzozJOsvgJ1Jc9MLP2oG7wb9am&share_app_id=1180&share_item_id=7618788509280701726&share_link_id=819B1396-BE05-4141-B407-AAD734A66453&share_region=VN&share_scene=2&sharer_language=vi&social_share_type=0&source=h5_t&timestamp=1774703553&tt_from=facebook&u_code=e4c1jlg42emia3&ug_btm=b2001&ugbiz_name=MAIN&user_id=7155678629962482714&utm_campaign=client_share&utm_medium=android&utm_source=facebook",
+        "publisher": "paulsethscarpino",
+        "title": "Funny robot fails compilation"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "לקטים ויראליים מנפחים תפיסת סיכון בלי הקשר.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "tt-roomba-dog-poop-white-carpet",
+    "title_he": "Roomba מרח צואת כלב על שטיח לבן",
+    "summary_he": "מצלמת אבטחה: שואב רובוטי מרח צואת כלב במשך כ-20 דקות.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": "iRobot",
+    "failure_modes": [
+      "perception_failure"
+    ],
+    "severity": "property_damage",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@pawsitive_living_3/video/7616964009828388127?_r=1&_d=secCgYIASAHKAESPgo8zQsVAsXG%2BZZTEGne0DxuMRO4004IZXSw2Xq%2Bt8sK6CjWdoZlXolMFmV83fCboP5S0QO8SOIH1YrmNchqGgA%3D&_svg=3&checksum=f59554b191974563cd20538a7c3cb1354d2e34ead03fb4b3098e07ea2fd76b19&item_author_type=2&link_reflow_popup_ite",
+        "publisher": "pawsitive_living_3",
+        "title": "Roomba spreads dog poop security cam"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "זיהוי פסולת חיות הוא דרישת בטיחות ביתית, לא מותרות.",
+    "confidence": "medium",
+    "notes": ""
+  },
+  {
+    "id": "tt-roomba-stuck-soapy-water",
+    "title_he": "Roomba נתקע במים עם סבון",
+    "summary_he": "שואב רובוטי תקוע/משובש במים סבוניים.",
+    "robot_type": "consumer_robot",
+    "robot_model": null,
+    "manufacturer": "iRobot",
+    "failure_modes": [
+      "navigation_failure",
+      "power_battery_failure"
+    ],
+    "severity": "disruption",
+    "authenticity": "real_unverified",
+    "verification": "unverified",
+    "environment": "home",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@cute.babies45/video/7628917757194636575?_d=secCgYIASAHKAESPgo8QRgOGZ2ftdzpM0j5gkfFcg%2FBsS%2F82vVBQmq0q5XwKbdcDF97hc4cWNxJkXjEvIs7bpHJOKjIzWsGwzgwGgA%3D&_r=1&_svg=2&checksum=576058d9f8252651f6e0c2d2ea54a3f02460f677c7dc4d5e66352565e4cdfc0c&item_author_type=2&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&preview_pb=0&reflow_page_type=1&reflow_sign_scene=1&rgssign=2.1.rlMfeS-4FVOJ_ec6hQhT7Q&sec_user_id=MS4wLjABAAAAzfAixPoePk-HhGow5cCltqSOCRvnWwiMBokP4Itk3BkcIN7-DCwDs_8-g11Mchdc&share_app_id=1233&share_item_id=7628917757194636575&share_link_id=bccad585-d04a-4ad4-bc4d-d7e61467de44&share_region=FR&share_scene=2&sharer_language=fr&social_share_type=0&source=h5_m&timestamp=1776476734&u_code=f30md8ml4j4gah&ug_btm=b2001&ugbiz_name=MAIN&user_id=7627224805108286486&utm_campaign=client_share&utm_medium=android&utm_source=facebook",
+        "publisher": "cute.babies45",
+        "title": "Roomba fails stuck in soapy water"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "מים וחשמל: נדרשת עצירה ועמידות בנוזלים.",
+    "confidence": "low",
+    "notes": ""
+  },
+  {
+    "id": "tt-esatech-omnidirectional-amr-demo",
+    "title_he": "הדגמת AMR רב-כיווני 2000 ק\"ג מווייטנאם",
+    "summary_he": "הדגמת AMR תעשייתי של ESATECH.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": "ESATECH",
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": "Vietnam",
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@www.smartagv.net/video/7538473669496999175?_r=1&_d=secCgYIASAHKAESPgo88ZGazxiIiEAljM6EuFBmNNulM5mIDgu7iTJw8I88N0DhP61SehqJALmkCheq7fwv0EicoqQqVJmW06%2BPGgA%3D&_svg=1&checksum=7bf52e844166c114b750c1b2071f7d35565bdc06a6c916785831fd7b99b67182&item_author_type=1&link_reflow_popup_iterati",
+        "publisher": "www.smartagv.net",
+        "title": "Omnidirectional AMR 2000kg ESATECH"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הדגמת יצרן אינה ראית בטיחות.",
+    "confidence": "medium",
+    "notes": "הדגמה, לא אירוע כשל."
+  },
+  {
+    "id": "tt-agv-underdrive-forklift-demo",
+    "title_he": "הדגמת AGV מלגזה תחתית במחסן",
+    "summary_he": "רובוטי AGV מסיעים משטחים במחסן.",
+    "robot_type": "amr_agv",
+    "robot_model": null,
+    "manufacturer": null,
+    "failure_modes": [
+      "other"
+    ],
+    "severity": "no_harm",
+    "authenticity": "demo_staged",
+    "verification": "unverified",
+    "environment": "warehouse",
+    "country": null,
+    "incident_date": null,
+    "upload_date": null,
+    "sources": [
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@user3120340222618/video/7626216661271678221?_r=1&_d=secCgYIASAHKAESPgo89oi168Ip91e%2FjqetZFScbq2Ux5nqW1uBZL0Vs7kzz8nEY4fAcHmgAm%2BPK%2B8b1EreE4Wv14QtBDVCoo4ZGgA%3D&_svg=2&checksum=db8fe1cf0a9ff481f971529dd60b55b48904eb31e56226929da56df37723cb88&item_author_type=2&link_reflow_popup_iter",
+        "publisher": "user3120340222618",
+        "title": "Warehouse AGV underdrive forklift robots"
+      }
+    ],
+    "corroboration_urls": [],
+    "lesson_he": "הפרדת הולכי רגל מנתיבי AGV כבדים.",
+    "confidence": "low",
+    "notes": "הדגמה."
+  }
+]
