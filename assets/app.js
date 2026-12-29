@@ -252,7 +252,6 @@ const GROUP_TO_SELECT={robot_type:"f-robot",failure_modes:"f-failure",authentici
 function applySubFilter(selectId,value){
   const sel=document.getElementById(selectId);if(!sel)return;
   sel.value=sel.value===value?"":value;
-  document.body.classList.add("filters-open");
   render();
   document.getElementById("grid").scrollIntoView({behavior:"smooth",block:"start"});
 }
@@ -275,7 +274,7 @@ function cardMedia(e,idx=0){
   const nav=srcs.length>1?`<button type="button" class="thumb-nav prev" data-thumb-nav="-1" aria-label="סרטון קודם">‹</button>
     <button type="button" class="thumb-nav next" data-thumb-nav="1" aria-label="סרטון הבא">›</button>
     <span class="thumb-dots">${srcs.map((s,i)=>`<i class="${i===idx?"on":""}"></i>`).join("")}</span>`:"";
-  return `<div class="thumb" data-src-idx="${idx}">${sourceThumb(e,src)}
+  return `<div class="thumb aspect-${srcAspect(src)}" data-src-idx="${idx}">${sourceThumb(e,src)}
     <button type="button" class="play" data-play aria-label="נגן סרטון בתוך הכרטיס">${icon("play","ic play-ic")}</button>
     ${nav}
     <span class="plat">${esc(PLAT_LABEL[src?.platform]||src?.platform||"")} · ${idx+1}/${srcs.length} סרטונים</span></div>`;
@@ -301,3 +300,10 @@ document.addEventListener("click",ev=>{
     thumbEl.classList.add("playing");
   }
 },true);
+
+function srcAspect(src){
+  if(!src)return "wide";
+  if(/youtube\.com\/shorts\//.test(src.url))return "tall";
+  if(src.platform==="tiktok"||src.platform==="instagram")return "tall";
+  return "wide";
+}

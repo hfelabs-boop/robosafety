@@ -161,3 +161,13 @@ button.badge:hover{border-color:var(--accent);color:var(--accent)}
 .thumb.playing{aspect-ratio:auto}
 .card-embed{margin:0;border-radius:0;aspect-ratio:16/9}
 .card-embed.embed-ig{aspect-ratio:4/5;max-height:520px}
+
+/* stable card layout + original aspect ratio */
+.grid{grid-template-columns:repeat(auto-fill,minmax(320px,1fr));align-items:start}
+@media(min-width:761px){.grid{grid-template-columns:repeat(auto-fill,minmax(320px,372px));justify-content:center}}
+.thumb.aspect-tall{aspect-ratio:9/16;max-height:560px;margin-inline:auto;width:100%}
+.thumb.aspect-wide{aspect-ratio:16/9}
+.thumb.aspect-tall img{object-fit:contain;background:#000}
+.card-embed{aspect-ratio:16/9}
+.thumb.aspect-tall .card-embed{aspect-ratio:9/16;max-height:560px}
+.thumb.playing{aspect-ratio:auto}
