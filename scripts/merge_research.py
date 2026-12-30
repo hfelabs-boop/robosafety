@@ -86,7 +86,7 @@ def validate(e, where):
     return errs
 
 def main():
-    batches = sorted(q for q in (ROOT/"research").glob("*.json") if not q.name.startswith(("hfe-","crossref-","autonomy-")))
+    batches = sorted(q for q in (ROOT/"research").glob("*.json") if not q.name.startswith(("hfe-","crossref-","autonomy-")) and q.name!="previews.json")
     if not batches:
         sys.exit("no research batches found")
     events, by_url, by_id, errors, merged = [], {}, {}, [], 0
@@ -228,6 +228,26 @@ def main():
                                   "recoverable" if e["severity"] in ("serious_injury","minor_injury") else "non_critical")
 
 
+
+    # Honig et al. 2024 empirically informed taxonomy: sources of failures
+    for e in events:
+        modes=set(e.get("failure_modes") or []); aspects={a.get("aspect") for a in e.get("hfe_aspects",[])}
+        if "organizational_regulatory" in aspects or "procedure_training" in aspects:
+            e["failure_source"]="service_provider"; e["failure_source_sub"]="supporting_systems"
+        elif e.get("hog_primary_class") in ("interaction_human_error",) or "human_entry_hazard_zone" in modes or "lockout_tagout_failure" in modes:
+            e["failure_source"]="users"; e["failure_source_sub"]="unintentional"
+        elif e.get("hog_primary_class")=="interaction_social_norm" or "crowd_proximity_failure" in modes:
+            e["failure_source"]="robot"; e["failure_source_sub"]="social_errors"
+        elif e["authenticity"] in ("demo_staged",) and e["severity"]=="no_harm":
+            e["failure_source"]="users"; e["failure_source_sub"]="expectation"
+        else:
+            e["failure_source"]="robot"; e["failure_source_sub"]="technical_errors"
+    previews={}
+    pp=ROOT/"research"/"previews.json"
+    if pp.exists():
+        previews=json.loads(pp.read_text())
+    for e in events:
+        if e["id"] in previews: e["preview"]=previews[e["id"]]
     # autonomy default for events added after classification round
     for e in events:
         if not e.get("autonomy_level"):

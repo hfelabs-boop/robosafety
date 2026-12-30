@@ -9,6 +9,7 @@ const LABELS = {
 const HFE_LABELS={situation_awareness:"מודעות מצב",mental_model_mode_confusion:"מודל מנטלי / בלבול מצבים",trust_reliance_calibration:"כיול אמון והסתמכות",vigilance_monitoring:"ערנות וניטור",workload:"עומס עבודה",visibility_occlusion:"נראות והסתרה",anthropometry_posture:"אנתרופומטריה ותנוחה",reach_envelope_proxemics:"מעטפת הגעה ופרוקסמיקה",intent_signaling_communication:"איתות כוונות ותקשורת",feedback_alarms:"משוב והתראות",affordance_signifier:"אפורדנס ומסמנים",procedure_training:"נהלים והכשרה",lockout_tagout_maintenance:"LOTO ותחזוקה",supervision_span_of_control:"פיקוח וטווח שליטה",human_error_slip_lapse_mistake:"טעות אנוש",normalization_of_deviance_safety_culture:"נורמליזציה של סטייה / תרבות בטיחות",production_pressure:"לחץ ייצור",guarding_interlock_design:"גידור ואינטרלוקים",emergency_stop_accessibility:"נגישות עצירת חירום",speed_force_limits:"גבולות מהירות וכוח",shared_workspace_design:"תכנון מרחב משותף",vulnerable_users_children_elderly:"משתמשים פגיעים",accessibility_disability:"נגישות ומוגבלות",organizational_regulatory:"ארגוני ורגולטורי"};
 const AUTONOMY_LABELS={autonomous:"אוטונומי",supervised_autonomy:"אוטונומיה מפוקחת",teleoperated:"טלופרציה",preprogrammed:"מתוכנת מראש",scripted_demo:"הדגמה מתוסרטת",unknown:"מצב בקרה לא ידוע"};
 const HOG_LABELS={technical_hardware:"טכני · חומרה",technical_software_design:"טכני · תוכנה/תכנון",technical_software_communication:"טכני · תוכנה/תקשורת",technical_software_processing:"טכני · תוכנה/עיבוד",interaction_environment:"אינטראקציה · סביבה/סוכנים",interaction_social_norm:"אינטראקציה · נורמה חברתית",interaction_human_error:"אינטראקציה · טעות אנוש"};
+const SOURCE_LABELS={robot:"הרובוט",users:"המשתמשים",service_provider:"ספק השירות"};
 const HEDONOMIC_LABELS={safety:"בטיחות",functionality:"תפקוד",usability:"שמישות",pleasurable_experience:"חוויה נעימה"};
 const PERF_LABELS={high:"גבוהה — פוגע באדם/רכוש",medium:"בינונית — כמעט/שיבוש",low:"נמוכה"};
 const INV_LABELS={official_report:"דוח חקירה רשמי",regulator_action:"פעולת רגולטור",court:"הליך משפטי",company_statement:"הצהרת חברה",media_only:"תקשורת בלבד",none_found:"לא נמצא תחקיר"};
@@ -92,7 +93,7 @@ const SYN={"ילד":["ילד","פעוט","child","kid","toddler"],"פעוט":["�
 function expandQ(q){const terms=q.toLowerCase().split(/\s+/).filter(Boolean);return terms.map(t=>SYN[t]||[t]);}
 function filtered(){
   const q=$("#q").value.trim().toLowerCase();
-  const f={robot:$("#f-robot").value,failure:$("#f-failure").value,auth:$("#f-auth").value,sev:$("#f-severity").value,ver:$("#f-verification").value,plat:$("#f-platform").value,hfe:$("#f-hfe").value,aut:$("#f-autonomy").value,hog:$("#f-hog").value,hed:$("#f-hedonomic").value,perf:$("#f-perf").value};
+  const f={robot:$("#f-robot").value,failure:$("#f-failure").value,auth:$("#f-auth").value,sev:$("#f-severity").value,ver:$("#f-verification").value,plat:$("#f-platform").value,hfe:$("#f-hfe").value,aut:$("#f-autonomy").value,hog:$("#f-hog").value,src:$("#f-source").value,hed:$("#f-hedonomic").value,perf:$("#f-perf").value};
   let out=DATA.filter(e=>{
     if(f.robot&&e.robot_type!==f.robot)return false;
     if(f.failure&&!(e.failure_modes||[]).includes(f.failure))return false;
@@ -104,6 +105,7 @@ function filtered(){
     if(f.hfe&&!(e.hfe_aspects||[]).some(a=>a.aspect===f.hfe))return false;
     if(f.aut&&e.autonomy_level!==f.aut)return false;
     if(f.hog&&!(e.hog_failure_classes||[]).includes(f.hog))return false;
+    if(f.src&&e.failure_source!==f.src)return false;
     if(f.hed&&e.hedonomic_level!==f.hed)return false;
     if(f.perf&&e.perf_relevance!==f.perf)return false;
     if(q){const hay=[e.title_he,e.summary_he,e.robot_model,e.manufacturer,e.country,e.lesson_he,label("robot_type",e.robot_type),...(e.failure_modes||[]).map(v=>label("failure_modes",v)),...(e.sources||[]).map(s=>s.publisher+" "+s.title)].join(" ").toLowerCase();if(!expandQ(q).every(alts=>alts.some(t=>hay.includes(t.toLowerCase()))))return false;}
@@ -212,11 +214,12 @@ async function init(){
   fillSelect("#f-verification","verification",Object.keys(LABELS.verification));
   $("#f-autonomy").innerHTML=`<option value="">הכול</option>`+counts("aut",e=>[e.autonomy_level]).map(([v,n])=>`<option value="${esc(v)}">${esc(AUTONOMY_LABELS[v]||v)} (${n})</option>`).join("");
   $("#f-hog").innerHTML=`<option value="">הכול</option>`+counts("hog",e=>e.hog_failure_classes||[]).map(([v,n])=>`<option value="${esc(v)}">${esc(HOG_LABELS[v]||v)} (${n})</option>`).join("");
+  $("#f-source").innerHTML=`<option value="">הכול</option>`+counts("src",e=>[e.failure_source]).map(([v,n])=>`<option value="${esc(v)}">${esc(SOURCE_LABELS[v]||v)} (${n})</option>`).join("");
   $("#f-hedonomic").innerHTML=`<option value="">הכול</option>`+counts("hed",e=>[e.hedonomic_level]).map(([v,n])=>`<option value="${esc(v)}">${esc(HEDONOMIC_LABELS[v]||v)} (${n})</option>`).join("");
   $("#f-perf").innerHTML=`<option value="">הכול</option>`+counts("perf",e=>[e.perf_relevance]).map(([v,n])=>`<option value="${esc(v)}">${esc(PERF_LABELS[v]||v)} (${n})</option>`).join("");
   $("#f-hfe").innerHTML=`<option value="">הכול</option>`+counts("hfe",e=>(e.hfe_aspects||[]).map(a=>a.aspect)).map(([v,n])=>`<option value="${esc(v)}">${esc(HFE_LABELS[v]||v)} (${n})</option>`).join("");
   renderStats();renderCharts();render();
-  for(const id of ["#q","#f-robot","#f-failure","#f-auth","#f-severity","#f-verification","#f-platform","#f-hfe","#f-autonomy","#f-hog","#f-hedonomic","#f-perf","#f-sort"])
+  for(const id of ["#q","#f-robot","#f-failure","#f-auth","#f-severity","#f-verification","#f-platform","#f-hfe","#f-autonomy","#f-hog","#f-source","#f-hedonomic","#f-perf","#f-sort"])
     $(id).addEventListener("input",render);
   document.querySelectorAll("[data-quick]").forEach(b=>b.addEventListener("click",()=>{
     const k=b.dataset.quick;
