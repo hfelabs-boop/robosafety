@@ -1,0 +1,162 @@
+[
+ {
+  "product": "roborock Qrevo Curv 2 Flow",
+  "family": "robot_vacuum",
+  "review_snippet": "LESS THAN 30 DAYS after purchasing this nearly $1,000 Roborock, we experienced a frightening safety incident that forced us to evacuate our home, including our dog! While sitting on its charging dock, the robot itself began dangerously overheating, producing an overwhelming electrical burning smell and visible smoke.",
+  "failure_type": "battery_overheat_smoke",
+  "source_url": "https://reviewdetector.ai/en/product/roborock-qrevo-curv-2-flow-2026-new-robot-vacuum-and-mop-20-000-pa/1JAxHh7yRrUW",
+  "near_miss": true
+ },
+ {
+  "product": "roborock Qrevo Curv 2 Flow",
+  "family": "robot_vacuum",
+  "review_snippet": "Three reviewers reported the unit would not recharge or return to its dock, including one that failed again after paid repair.",
+  "failure_type": "charging_failure",
+  "source_url": "https://reviewdetector.ai/en/product/roborock-qrevo-curv-2-flow-2026-new-robot-vacuum-and-mop-20-000-pa/1JAxHh7yRrUW",
+  "near_miss": false
+ },
+ {
+  "product": "Eufy Omni S2 (T2081111)",
+  "family": "robot_vacuum",
+  "review_snippet": "The unit failed to start, then began rapidly overheating and leaked caustic battery acid that crystallized across the underside; picking it up caused chemical skin irritation (CPSC incident report, Oct 2026).",
+  "failure_type": "battery_leak_chemical",
+  "source_url": "https://farzanlaw.com/eufy-omni-s2-robot-vacuum-suffers-critical-lithium-ion-battery-failure-and-chemical-leakage/",
+  "near_miss": false
+ },
+ {
+  "product": "Mova Z500",
+  "family": "robot_vacuum",
+  "review_snippet": "The only downside is that it fell down my stairs.. and not actually down the stairs, it fell OFF THE LOFT, 15 ft onto ceramic tile. NOTHING BROKE... I use a baby gate now to keep it from falling off.",
+  "failure_type": "cliff_fall",
+  "source_url": "https://sellout.woot.com/review/B08SVWQR6Z?itemid=ZHG136907A&offerid=82a61e54-d5c5-4055-be88-a0c17ba678a5",
+  "near_miss": true
+ },
+ {
+  "product": "LG Roboking Square VR64702LVMP",
+  "family": "robot_vacuum",
+  "review_snippet": "Safety hazard - fell down our stairs and over landing 12 times and could have killed our 2 babies; it has fallen 8 times from our second storey on polished boards and cracked our stairs and walls on the way down.",
+  "failure_type": "cliff_fall_repeat",
+  "source_url": "http://www.productreview.com.au/p/lg-roboking-square/m/vr64702lvmp.html?sort=oldest",
+  "near_miss": true
+ },
+ {
+  "product": "Narwal Freo Z10 Ultra",
+  "family": "robot_vacuum",
+  "review_snippet": "Narwal Freo Z10 is a solid NO if you have pets. It has poor object detection and ran over my large dog's paw. Constantly tangles itself with cords, socks, sandals, bedding, towels etc.",
+  "failure_type": "ran_over_pet",
+  "source_url": "https://askthesubs.com/robot-vacuums/narwal-freo-z10-ultra/",
+  "near_miss": true
+ },
+ {
+  "product": "Litter-Robot 5 Pro",
+  "family": "litter_robot",
+  "review_snippet": "The globe paused for a few seconds, but then it started rotating again while she was still inside and actively using it. She got really scared and nervous. The globe should stay completely stopped whenever a cat is inside.",
+  "failure_type": "rotation_cat_inside",
+  "source_url": "https://petiqlab.com/blog/litter-robot-5-pro-review/",
+  "near_miss": true
+ },
+ {
+  "product": "Litter-Robot 5 Pro",
+  "family": "litter_robot",
+  "review_snippet": "Two separate owners hit the same 'overloaded globe' error with litter far below the max line, on units one week to a few months old, and the documented reset loop did not always clear it.",
+  "failure_type": "false_sensor_alarm",
+  "source_url": "https://petiqlab.com/blog/litter-robot-5-pro-review/",
+  "near_miss": false
+ },
+ {
+  "product": "Neakasa M1",
+  "family": "litter_robot",
+  "review_snippet": "In April and May 2025, two cats were injured (one fatally) when the Neakasa M1's drum over-rotated and trapped the animals; the company said the issue was caused by displacement or detachment of internal magnets.",
+  "failure_type": "drum_overrotation_trap",
+  "source_url": "https://thepetdocket.com/reviews/neakasa-m1/",
+  "near_miss": false
+ },
+ {
+  "product": "Neakasa M1",
+  "family": "litter_robot",
+  "review_snippet": "Two of 95 owner reports describe the drum moving with a cat inside: one relays a cat's head being trapped and injured; in the other, the drum started again after a cat lay down mid-cycle.",
+  "failure_type": "drum_overrotation_trap",
+  "source_url": "https://smartpethabitat.com/compare/neakasa-m1-vs-litter-robot-4",
+  "near_miss": true
+ },
+ {
+  "product": "Polaris Freedom Cordless",
+  "family": "pool_cleaner",
+  "review_snippet": "Units stop working after 3-6 months: 'Worked great for two months, then just stopped charging. Customer service was unhelpful.' A significant portion of 180 Amazon ratings are 1-star with this pattern.",
+  "failure_type": "early_breakdown",
+  "source_url": "https://theshoppersverdict.com/patio-lawn-garden/polaris-freedom-cordless-robotic-pool-cleaner-cable-free-for-all-in-ground-b0bx9d-review/",
+  "near_miss": false
+ },
+ {
+  "product": "Aiper Seagull Pro",
+  "family": "pool_cleaner",
+  "review_snippet": "One report claimed the device allegedly caught fire while charging, resulting in a devastating house fire; CPSC also recalled 22,000 Aiper Elite Pro units due to overheating and short-circuiting risks.",
+  "failure_type": "battery_fire",
+  "source_url": "https://www.thepoolnerd.com/aiper-scuba-s1-pro-review",
+  "near_miss": false
+ },
+ {
+  "product": "Ecovacs WINBOT W710-R",
+  "family": "window_robot",
+  "review_snippet": "This cracked my window the first time I used it. I returned it immediately.",
+  "failure_type": "glass_crack",
+  "source_url": "https://www.bestbuy.com/site/reviews/ecovacs-robotics-winbot-window-cleaning-robot-champagne/2750376",
+  "near_miss": false
+ },
+ {
+  "product": "Ecovacs WINBOT W710-R",
+  "family": "window_robot",
+  "review_snippet": "On the third window the robot was running around when CRACK! the alarm started beeping. It had broken the window under the vacuum. I was three feet away from the window when it broke.",
+  "failure_type": "glass_crack",
+  "source_url": "https://www.bestbuy.com/site/reviews/ecovacs-robotics-winbot-window-cleaning-robot-champagne/2750376",
+  "near_miss": true
+ },
+ {
+  "product": "Ecovacs WINBOT W710-R",
+  "family": "window_robot",
+  "review_snippet": "Did not work. It kept going back and forth over the same area and then it fell from the window! Wish I could give it zero stars.",
+  "failure_type": "fall_from_window",
+  "source_url": "https://www.bestbuy.com/site/reviews/ecovacs-robotics-winbot-window-cleaning-robot-champagne/2750376",
+  "near_miss": true
+ },
+ {
+  "product": "Miko 3 FIFA Edition",
+  "family": "kids_robot",
+  "review_snippet": "My children used the robot approximately ONCE. After the initial battery charge was depleted, we were never able to recharge it; the charging cable would not physically engage with the charging port. No repair services in the United States.",
+  "failure_type": "charging_failure",
+  "source_url": "https://au.trustpilot.com/review/miko.ai",
+  "near_miss": false
+ },
+ {
+  "product": "ENERGIZE LAB Eilik",
+  "family": "companion_robot",
+  "review_snippet": "A child's Eilik bought about a month earlier stopped turning on, shows an error when plugged in, and clicks or pops when the power button is pressed, still inside the 90-day warranty.",
+  "failure_type": "stopped_working_customer_service",
+  "source_url": "https://realrobotowners.com/companies/energize-lab/eilik/",
+  "near_miss": false
+ },
+ {
+  "product": "ENERGIZE LAB Eilik",
+  "family": "companion_robot",
+  "review_snippet": "Both of the owner's barely-used 2022-model Eiliks now show the same power error and cannot be used; reluctant to pay expensive return shipping.",
+  "failure_type": "stopped_working_customer_service",
+  "source_url": "https://realrobotowners.com/companies/energize-lab/eilik/",
+  "near_miss": false
+ },
+ {
+  "product": "BIRANCO Robot Puppy",
+  "family": "robot_dog",
+  "review_snippet": "Some customers report that the toy breaks quickly; some report that it stops working after a day and cannot be recharged (Amazon customer feedback summary).",
+  "failure_type": "early_breakdown",
+  "source_url": "http://gooddealpicks.com/product/biranco-robot-puppy-remote-control-gesture-sensing-toy",
+  "near_miss": false
+ },
+ {
+  "product": "PETLIBRO camera feeder",
+  "family": "pet_kids_robot",
+  "review_snippet": "A four-year owner's feeder lost features update by update - recorded voice, sound alerts, low-food notices, motion activation - and her cat went without food three times in four years because she had no way to know.",
+  "failure_type": "firmware_feature_loss",
+  "source_url": "https://petiqlab.com/blog/petlibro-feeder-review-2026/",
+  "near_miss": true
+ }
+]
