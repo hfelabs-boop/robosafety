@@ -1,0 +1,354 @@
+[
+  {
+    "product": "iRobot Roomba 105 Vac",
+    "family": "robot_vacuum",
+    "review_snippet": "Several reviewers reported the vacuum stopped working within months, including one under six months and another after 2.5 months.",
+    "failure_type": "early_breakdown",
+    "source_url": "https://reviewdetector.ai/en/product/irobot-roomba-105-vac-robot-vacuum-with-charging-base/0BDkrqPoTbjU",
+    "near_miss": false
+  },
+  {
+    "product": "iRobot Roomba 105 Vac",
+    "family": "robot_vacuum",
+    "review_snippet": "Two reviewers reported it constantly gets stuck, with one saying it thinks it is on a cliff 99% of the time.",
+    "failure_type": "stuck_false_cliff",
+    "source_url": "https://reviewdetector.ai/en/product/irobot-roomba-105-vac-robot-vacuum-with-charging-base/0BDkrqPoTbjU",
+    "near_miss": false
+  },
+  {
+    "product": "Roomba (Woot Amazon reviews B0CNKX4429)",
+    "family": "robot_vacuum",
+    "review_snippet": "she rams herself under the edges of things CONSTANTLY and literally cannot finish a cycle cleaning without getting stuck",
+    "failure_type": "stuck_under_furniture",
+    "source_url": "https://home.woot.com/review/B0CNKX4429?itemid=TP235036A&offerid=0b005ce0-c3b7-4412-9de7-bac76caabc85&filter=2",
+    "near_miss": false
+  },
+  {
+    "product": "Roomba (Woot Amazon reviews B0CNKX4429)",
+    "family": "robot_vacuum",
+    "review_snippet": "It rarely runs on the set schedule because it literally sits on its charger and goes dead.",
+    "failure_type": "charging_failure",
+    "source_url": "https://home.woot.com/review/B0CNKX4429?itemid=TP235036A&offerid=0b005ce0-c3b7-4412-9de7-bac76caabc85&filter=2",
+    "near_miss": false
+  },
+  {
+    "product": "Roomba (Woot Amazon reviews B0CNKX4429)",
+    "family": "robot_vacuum",
+    "review_snippet": "It can't redock itself but tries over and over and over... it won't start charging unless I put a sock under it",
+    "failure_type": "docking_failure",
+    "source_url": "https://home.woot.com/review/B0CNKX4429?itemid=TP235036A&offerid=0b005ce0-c3b7-4412-9de7-bac76caabc85&filter=2",
+    "near_miss": false
+  },
+  {
+    "product": "Roomba (Woot Amazon reviews B0CNKX4429)",
+    "family": "robot_vacuum",
+    "review_snippet": "The unit almost never goes in a straight line",
+    "failure_type": "navigation_failure",
+    "source_url": "https://home.woot.com/review/B0CNKX4429?itemid=TP235036A&offerid=0b005ce0-c3b7-4412-9de7-bac76caabc85&filter=2",
+    "near_miss": true
+  },
+  {
+    "product": "Roomba 694",
+    "family": "robot_vacuum",
+    "review_snippet": "it will get stuck on a couple of my rugs... it just stops and the alarm goes off for an error that it could not move. The other rug it says it is near a cliff",
+    "failure_type": "stuck_rug_false_cliff",
+    "source_url": "https://home.woot.com/review/B08SP5GYJP?itemid=HG172366A&offerid=796ddc18-a87b-45b8-bdb4-6f5287764d97",
+    "near_miss": false
+  },
+  {
+    "product": "Roomba 694",
+    "family": "robot_vacuum",
+    "review_snippet": "the little sweeper legs have gotten stuck to [sticky bug traps] and I had to pull it off",
+    "failure_type": "entanglement",
+    "source_url": "https://home.woot.com/review/B08SP5GYJP?itemid=HG172366A&offerid=796ddc18-a87b-45b8-bdb4-6f5287764d97",
+    "near_miss": false
+  },
+  {
+    "product": "Roomba 694",
+    "family": "robot_vacuum",
+    "review_snippet": "if I need to stop the vacuum, and I try to do so with the app, it's 50/50 on whether it will actually stop",
+    "failure_type": "failure_to_stop",
+    "source_url": "https://home.woot.com/review/B08SP5GYJP?itemid=HG172366A&offerid=796ddc18-a87b-45b8-bdb4-6f5287764d97",
+    "near_miss": true
+  },
+  {
+    "product": "Roomba 694",
+    "family": "robot_vacuum",
+    "review_snippet": "this machine ALWAYS gets stuck on the crossbars [of TV stand]... It also gets stuck under our dressers, which it mistakenly reports as cliffs",
+    "failure_type": "stuck_false_cliff",
+    "source_url": "https://home.woot.com/review/B08SP5GYJP?itemid=HG172366A&offerid=796ddc18-a87b-45b8-bdb4-6f5287764d97",
+    "near_miss": false
+  },
+  {
+    "product": "Roomba (Woot B07H3ZB69Q)",
+    "family": "robot_vacuum",
+    "review_snippet": "He has gotten stuck on the 6 inch ledge separating two rooms on occasion and stuck under 1 specific corner of our sectional",
+    "failure_type": "stuck_ledge",
+    "source_url": "https://home.woot.com/review/B07H3ZB69Q?itemid=HG118588A&offerid=00273449-96c5-40e6-ab26-0d1af9e169a6",
+    "near_miss": false
+  },
+  {
+    "product": "iRobot Roomba j6+",
+    "family": "robot_vacuum",
+    "review_snippet": "It is horrible at navigating around objects... does not navigate around cats toys, kids toys, or Christmas ornaments",
+    "failure_type": "obstacle_avoidance_failure",
+    "source_url": "https://home.woot.com/review/B0BTTV2DYQ?itemid=TP124647A&offerid=9c3e8ecb-3443-498b-ad81-9281a0262839&filter=1",
+    "near_miss": false
+  },
+  {
+    "product": "iRobot Roomba j6+",
+    "family": "robot_vacuum",
+    "review_snippet": "It is always getting stuck. It tends to pile up bathroom rugs instead of going over them. It also knocked down a broom and pinned itself [in] a room",
+    "failure_type": "stuck_knocked_object",
+    "source_url": "https://home.woot.com/review/B0BTTV2DYQ?itemid=TP124647A&offerid=9c3e8ecb-3443-498b-ad81-9281a0262839&filter=1",
+    "near_miss": false
+  },
+  {
+    "product": "Roomba (Woot B0BTTV2DYQ)",
+    "family": "robot_vacuum",
+    "review_snippet": "it worked great for about two weeks and then it started erring out quite literally every single cycle... regularly gets jammed (probably 70% of the time)",
+    "failure_type": "jamming",
+    "source_url": "https://home.woot.com/review/B0BTTV2DYQ?itemid=TP124647A&offerid=9c3e8ecb-3443-498b-ad81-9281a0262839&filter=1",
+    "near_miss": false
+  },
+  {
+    "product": "roborock S7",
+    "family": "robot_vacuum",
+    "review_snippet": "it gets stuck on small items like tight corners, rug edges, and furniture... tracks of sliding glass doors. It keeps slamming into objects",
+    "failure_type": "stuck_collision",
+    "source_url": "https://www.amazon.com/dp/B08VHXZZ22/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "roborock S7",
+    "family": "robot_vacuum",
+    "review_snippet": "edge of the rug gets stuck and it will move it around for sometime",
+    "failure_type": "rug_entanglement",
+    "source_url": "https://www.amazon.com/dp/B08VHXZZ22/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "roborock S7",
+    "family": "robot_vacuum",
+    "review_snippet": "It doesnt detect wires or threads and if you have some lying on the floor it might get entangled and it would take it around the house",
+    "failure_type": "wire_entanglement",
+    "source_url": "https://www.amazon.com/dp/B08VHXZZ22/ref=tsm_1_fb_lk",
+    "near_miss": true
+  },
+  {
+    "product": "Shark ION Robot AV752",
+    "family": "robot_vacuum",
+    "review_snippet": "It kept getting stuck under coffee table and underneath diningroom chairs",
+    "failure_type": "stuck_under_furniture",
+    "source_url": "https://www.amazon.ca/dp/B08CC4TZPD/ref=cm_sw_r_cso_fm_apin_dp_0DMF5AWW6TY9K6BQKNTK",
+    "near_miss": false
+  },
+  {
+    "product": "Shark ION Robot AV752",
+    "family": "robot_vacuum",
+    "review_snippet": "Worked great for a little bit. Stopped charging",
+    "failure_type": "charging_failure",
+    "source_url": "https://www.amazon.ca/dp/B08CC4TZPD/ref=cm_sw_r_cso_fm_apin_dp_0DMF5AWW6TY9K6BQKNTK",
+    "near_miss": false
+  },
+  {
+    "product": "Shark ION Robot AV752",
+    "family": "robot_vacuum",
+    "review_snippet": "Gets stuck a lot, struggles to find charging base in wide open room",
+    "failure_type": "stuck_docking",
+    "source_url": "https://www.amazon.ca/dp/B08CC4TZPD/ref=cm_sw_r_cso_fm_apin_dp_0DMF5AWW6TY9K6BQKNTK",
+    "near_miss": false
+  },
+  {
+    "product": "Shark ION Robot AV752",
+    "family": "robot_vacuum",
+    "review_snippet": "bumped into things constantly, spun in circles, and got stuck all the time",
+    "failure_type": "collision_navigation",
+    "source_url": "https://www.amazon.ca/dp/B08CC4TZPD/ref=cm_sw_r_cso_fm_apin_dp_0DMF5AWW6TY9K6BQKNTK",
+    "near_miss": false
+  },
+  {
+    "product": "Shark AI Ultra 2-in-1 RV2610WACA",
+    "family": "robot_vacuum",
+    "review_snippet": "navigation is terrible, it can't see simple things like cabinets and bar stools, so it knocks in[to them]",
+    "failure_type": "collision_perception",
+    "source_url": "https://www.amazon.ca/dp/B0BLMCGD6N?tag=comparaboo_other-20&linkCode=osi&th=1&psc=1&SubscriptionId=AKIAJO7E5OLQ67NVPFZA&ascsubtag=1756420154843-2-shark-vacuums_1756420154",
+    "near_miss": false
+  },
+  {
+    "product": "Shark AI Ultra 2-in-1",
+    "family": "robot_vacuum",
+    "review_snippet": "device breaks after just a couple of months... two clips that break very easily, and the actual dust bin cracks and breaks",
+    "failure_type": "mechanical_breakage",
+    "source_url": "https://www.amazon.ca/dp/B0BLMCGD6N?tag=comparaboo_other-20&linkCode=osi&th=1&psc=1&SubscriptionId=AKIAJO7E5OLQ67NVPFZA&ascsubtag=1756420154843-2-shark-vacuums_1756420154",
+    "near_miss": false
+  },
+  {
+    "product": "Shark AI Ultra 2-in-1",
+    "family": "robot_vacuum",
+    "review_snippet": "gets stuck frequently, particularly on low transitions in flooring, and bangs against baseboards... unit falls on the tray or floor",
+    "failure_type": "stuck_fall",
+    "source_url": "https://www.amazon.ca/dp/B0BLMCGD6N?tag=comparaboo_other-20&linkCode=osi&th=1&psc=1&SubscriptionId=AKIAJO7E5OLQ67NVPFZA&ascsubtag=1756420154843-2-shark-vacuums_1756420154",
+    "near_miss": false
+  },
+  {
+    "product": "Shark AI Ultra AV2511AE",
+    "family": "robot_vacuum",
+    "review_snippet": "units stopping after about two months, refusing to leave the dock, quitting after a couple of years, and arriving defective out of the box",
+    "failure_type": "early_breakdown",
+    "source_url": "https://reviewdetector.ai/en/product/shark-ai-ultra-robot-vacuum-60-day-self-emptying-base-black-av2511ae/mdvYOLFqgpJg",
+    "near_miss": false
+  },
+  {
+    "product": "Worx Landroid M WR147",
+    "family": "robot_mower",
+    "review_snippet": "mower frequently gets stuck and has durability issues, with one customer noting it digs holes in their yard everywhere",
+    "failure_type": "stuck_digs_holes",
+    "source_url": "https://www.amazon.com/dp/B097NJ37R7?tag=thechrisreview-20&ascsubtag=11798863|nad96f84a47934b3392103d9bce16fde505|B097NJ37R7|1770095023690||&th=1&psc=1&geniuslink=true",
+    "near_miss": false
+  },
+  {
+    "product": "Worx Landroid M WR147",
+    "family": "robot_mower",
+    "review_snippet": "Mine fell off the sidewalk a couple times, got stuck in a couple holes and drags and scratches itself along the walls",
+    "failure_type": "fall_off_sidewalk_stuck",
+    "source_url": "https://www.amazon.com/dp/B097NJ37R7?tag=thechrisreview-20&ascsubtag=11798863|nad96f84a47934b3392103d9bce16fde505|B097NJ37R7|1770095023690||&th=1&psc=1&geniuslink=true",
+    "near_miss": true
+  },
+  {
+    "product": "Worx Landroid M WR147",
+    "family": "robot_mower",
+    "review_snippet": "It constantly gets stuck on a nearly perfectly flat ground or goes outside [of] its boundaries",
+    "failure_type": "stuck_boundary_escape",
+    "source_url": "https://www.amazon.com/dp/B097NJ37R7?tag=thechrisreview-20&ascsubtag=11798863|nad96f84a47934b3392103d9bce16fde505|B097NJ37R7|1770095023690||&th=1&psc=1&geniuslink=true",
+    "near_miss": true
+  },
+  {
+    "product": "Worx Landroid M WR147",
+    "family": "robot_mower",
+    "review_snippet": "it gets stuck a lot on weird things, it also gets high centered on trampoline legs",
+    "failure_type": "stuck_obstacle",
+    "source_url": "https://www.amazon.com/dp/B097NJ37R7?tag=thechrisreview-20&ascsubtag=11798863|nad96f84a47934b3392103d9bce16fde505|B097NJ37R7|1770095023690||&th=1&psc=1&geniuslink=true",
+    "near_miss": false
+  },
+  {
+    "product": "MowRo Robot Lawn Mower",
+    "family": "robot_mower",
+    "review_snippet": "Customer Review: It works but it has to be babysat",
+    "failure_type": "supervision_burden",
+    "source_url": "https://www.amazon.com/RM24SMRT-Automatic-Equipment-Gardening-Installation/dp/B08V9GPN14",
+    "near_miss": false
+  },
+  {
+    "product": "Wybot Osprey 700 Max / S1",
+    "family": "pool_cleaner",
+    "review_snippet": "ten reports of the pool vacuums overheating or catching fire — both while charging and while not charging — resulting in nine incidents of property damage (CPSC recall 26-372, sold on Amazon.com)",
+    "failure_type": "battery_fire",
+    "source_url": "https://www.thepoolnerd.com/wybot-recall",
+    "near_miss": false
+  },
+  {
+    "product": "Aiper Seagull Pro",
+    "family": "pool_cleaner",
+    "review_snippet": "19 reports of the pool cleaners melting, smoking or catching fire while charging, with five incidents of property damage (CPSC 25-187, sold on Amazon.com)",
+    "failure_type": "charger_fire_smoke",
+    "source_url": "https://www.checkedlab.com/what-went-wrong/aiper-seagull-pro-robotic-pool-cleaners/",
+    "near_miss": false
+  },
+  {
+    "product": "Aiper Seagull Pro",
+    "family": "pool_cleaner",
+    "review_snippet": "robot frequently got stuck on obstacles like pool steps, wrinkles in the liner, or even minor debris. At least once per cleaning session, I had to manually intervene",
+    "failure_type": "stuck_supervision",
+    "source_url": "https://www.poolbots.com/reviews/aiper-seagull-pro",
+    "near_miss": false
+  },
+  {
+    "product": "Aiper Elite Pro",
+    "family": "pool_cleaner",
+    "review_snippet": "If the charging cord is plugged in without the adapter, the battery can overheat and start a fire (recalled Aug 2023)",
+    "failure_type": "battery_fire",
+    "source_url": "https://homerobotdata.com/best/cordless-robot-pool-cleaner-no-recall/",
+    "near_miss": false
+  },
+  {
+    "product": "Dog-E Interactive Robot Dog",
+    "family": "pet_kids_robot",
+    "review_snippet": "tail stopped functioning after only one day of use (Amazon.com customer review)",
+    "failure_type": "mechanical_failure",
+    "source_url": "https://mia-cat.com/en/pet-robot/dog-e-review/",
+    "near_miss": false
+  },
+  {
+    "product": "Dog-E Interactive Robot Dog",
+    "family": "pet_kids_robot",
+    "review_snippet": "dog will only move forward... despite initial enthusiasm of my kids, after 2 hours, no one was interested (Amazon.com customer review)",
+    "failure_type": "expectation_failure",
+    "source_url": "https://mia-cat.com/en/pet-robot/dog-e-review/",
+    "near_miss": false
+  },
+  {
+    "product": "Robo Pets Robot Dog/Unicorn",
+    "family": "pet_kids_robot",
+    "review_snippet": "once Blossom walked on the carpet for only 3 minutes... only one wheel was working... hair was stuck in the wheel... Rosie got hair stuck in her wheel too and stopped being able to move right",
+    "failure_type": "wheel_entanglement",
+    "source_url": "https://www.amazon.com/dp/B07W9G6WCR",
+    "near_miss": false
+  },
+  {
+    "product": "Robo Pets Robot Toy",
+    "family": "pet_kids_robot",
+    "review_snippet": "When I went to charge him later, he smelled like electrical burning and even saw smoke from inside!",
+    "failure_type": "smoke_charging",
+    "source_url": "https://www.amazon.com/dp/B07W9G6WCR",
+    "near_miss": true
+  },
+  {
+    "product": "Robo Pets Robot Toy",
+    "family": "pet_kids_robot",
+    "review_snippet": "It never charged!!! the light in the eyes will show red and after 60 seconds the red light turns off",
+    "failure_type": "charging_failure",
+    "source_url": "https://www.amazon.com/dp/B07W9G6WCR",
+    "near_miss": false
+  },
+  {
+    "product": "ALLCELE Girls Robot Toy",
+    "family": "kids_robot",
+    "review_snippet": "One actually broken on Christmas Day. It was probably the child always picking it up by th head when it full forward mode",
+    "failure_type": "breakage_child_handling",
+    "source_url": "https://www.amazon.com/dp/B098WQTV3Y/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "ALLCELE Girls Robot Toy",
+    "family": "kids_robot",
+    "review_snippet": "It's a cute robot, but it's a little too loud! Wish there was a volume control switch!",
+    "failure_type": "noise_no_volume_control",
+    "source_url": "https://www.amazon.com/dp/B098WQTV3Y/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "Robot dog toy (Woot B08JJGGMFX)",
+    "family": "pet_kids_robot",
+    "review_snippet": "It lasted two days in my house, and it broke. Not worth it.",
+    "failure_type": "breakage",
+    "source_url": "https://electronics.woot.com/review/B08JJGGMFX?itemid=CE32210A&offerid=f6ff1b3c-c63a-4732-8a21-27670ef544c2",
+    "near_miss": false
+  },
+  {
+    "product": "Robot dog toy (Woot B08JJGGMFX)",
+    "family": "pet_kids_robot",
+    "review_snippet": "Worked one time and now it just freeze's. Don't waste your money",
+    "failure_type": "freeze_failure",
+    "source_url": "https://electronics.woot.com/review/B08JJGGMFX?itemid=CE32210A&offerid=f6ff1b3c-c63a-4732-8a21-27670ef544c2",
+    "near_miss": false
+  },
+  {
+    "product": "roborock Q5 Max+",
+    "family": "robot_vacuum",
+    "review_snippet": "104 customers mention 60 positive 44 negative (value); customers mixed, some say disappointing for the price point",
+    "failure_type": "expectation_failure",
+    "source_url": "https://www.amazon.com/dp/B0CWQP4Y4R/ref=tsm_1_fb_lk",
+    "near_miss": false
+  }
+]

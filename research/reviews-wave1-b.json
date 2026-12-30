@@ -1,0 +1,434 @@
+[
+  {
+    "product": "PETKIT PuraMax",
+    "family": "litter_robot",
+    "review_snippet": "urine to seep through the gap and leak on the underside of the machine",
+    "failure_type": "leak_electrical",
+    "source_url": "https://www.amazon.com/dp/B09KC7Q4YF",
+    "near_miss": false
+  },
+  {
+    "product": "PETKIT PuraMax",
+    "family": "litter_robot",
+    "review_snippet": "litter in is not completely sealed within the drum, which allows urine to leak behind it",
+    "failure_type": "leak_electrical",
+    "source_url": "https://www.amazon.com/dp/B09KC7Q4YF",
+    "near_miss": false
+  },
+  {
+    "product": "PETKIT PuraMax",
+    "family": "litter_robot",
+    "review_snippet": "disposed litter in the trash piles up in the center",
+    "failure_type": "waste_pileup",
+    "source_url": "https://www.amazon.com/dp/B09KC7Q4YF",
+    "near_miss": false
+  },
+  {
+    "product": "PETKIT PuraMax",
+    "family": "litter_robot",
+    "review_snippet": "electronic portion is not completely sealed out from the deodorizing liquid and cat pee",
+    "failure_type": "leak_electrical",
+    "source_url": "https://www.amazon.com/dp/B09KC7Q4YF",
+    "near_miss": false
+  },
+  {
+    "product": "PETKIT PuraMax",
+    "family": "litter_robot",
+    "review_snippet": "432 customers mention reliability, 216 positive, 216 negative; some mention it stops working correctly",
+    "failure_type": "stopped_working",
+    "source_url": "https://www.amazon.com/dp/B09KC7Q4YF/ref=cm_sw_r_cso_fm_apan_dp_TQ991S5MWWN0KT1ZBEQ0",
+    "near_miss": false
+  },
+  {
+    "product": "PETKIT PuraMax",
+    "family": "litter_robot",
+    "review_snippet": "The one that came with the system got cat urine in it and stopped working. I notified customer service",
+    "failure_type": "stopped_working_customer_service",
+    "source_url": "https://www.amazon.com/dp/B09KC7Q4YF/ref=cm_sw_r_cso_fm_apan_dp_TQ991S5MWWN0KT1ZBEQ0",
+    "near_miss": false
+  },
+  {
+    "product": "Petcove PurrTek",
+    "family": "litter_robot",
+    "review_snippet": "waste box would fill and block itself causing you to have to shift things or empty it earlier",
+    "failure_type": "blockage",
+    "source_url": "https://www.amazon.com/dp/B0DQR5BC21/ref=automaticdeals_bs_dp",
+    "near_miss": false
+  },
+  {
+    "product": "Petcove PurrTek",
+    "family": "litter_robot",
+    "review_snippet": "I played phone tag with the customer service department for a few weeks and then I just gave up",
+    "failure_type": "customer_service",
+    "source_url": "https://www.amazon.com/dp/B0DQR5BC21/ref=automaticdeals_bs_dp",
+    "near_miss": false
+  },
+  {
+    "product": "Petcove PurrTek",
+    "family": "litter_robot",
+    "review_snippet": "Poop was flying on to my floor... bag was full but the full bag indicator was not on",
+    "failure_type": "sensor_failure_spill",
+    "source_url": "https://www.amazon.com/dp/B0DQR5BC21/ref=automaticdeals_bs_dp",
+    "near_miss": false
+  },
+  {
+    "product": "iRobot Roomba i2",
+    "family": "robot_vacuum",
+    "review_snippet": "stopped working after 3 months, and failed to deliver on the features it promises",
+    "failure_type": "stopped_working",
+    "source_url": "https://www.amazon.com/dp/B09L55LZ3G/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "iRobot Roomba i2",
+    "family": "robot_vacuum",
+    "review_snippet": "corner of our dining room silk rug had been damaged",
+    "failure_type": "property_damage",
+    "source_url": "https://www.amazon.com/dp/B09L55LZ3G/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "iRobot Roomba i2",
+    "family": "robot_vacuum",
+    "review_snippet": "makes a squeaking noise and an odd grinding type sound",
+    "failure_type": "mechanical_noise",
+    "source_url": "https://www.amazon.com/dp/B09L55LZ3G/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "eufy L60",
+    "family": "robot_vacuum",
+    "review_snippet": "no-go zones prevent the vacuum from entering rooms and getting stuck when it closes",
+    "failure_type": "stuck_risk",
+    "source_url": "https://www.amazon.com/dp/B0CDB831GV",
+    "near_miss": true
+  },
+  {
+    "product": "eufy L60",
+    "family": "robot_vacuum",
+    "review_snippet": "It sometimes flips up the corner of a small, thin throw",
+    "failure_type": "object_handling",
+    "source_url": "https://www.amazon.com/dp/B0CDB831GV",
+    "near_miss": false
+  },
+  {
+    "product": "HONITURE G20",
+    "family": "robot_vacuum",
+    "review_snippet": "defective docking port or the machine was defective as it wouldn't hold a charge",
+    "failure_type": "charging_failure",
+    "source_url": "https://www.amazon.com/dp/B0CQ4PLMJP/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "Lefant M210",
+    "family": "robot_vacuum",
+    "review_snippet": "Great Vacuum, but it stopped working after 6 months",
+    "failure_type": "stopped_working",
+    "source_url": "https://www.amazon.com/dp/B08R9LK9K3",
+    "near_miss": false
+  },
+  {
+    "product": "Lefant M210",
+    "family": "robot_vacuum",
+    "review_snippet": "there was also a stair it could fall down but it didn't",
+    "failure_type": "near_fall_stairs",
+    "source_url": "https://www.amazon.com/dp/B08R9LK9K3",
+    "near_miss": true
+  },
+  {
+    "product": "iRobot Roomba 780",
+    "family": "robot_vacuum",
+    "review_snippet": "frequently gets stuck under their couch and between chair legs",
+    "failure_type": "stuck",
+    "source_url": "https://www.amazon.com/dp/B005F1PT32/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "iRobot Roomba 780",
+    "family": "robot_vacuum",
+    "review_snippet": "Sometimes the virtual walls do not turn on properly and it will get caught in another room",
+    "failure_type": "navigation_failure",
+    "source_url": "https://www.amazon.com/dp/B005F1PT32/ref=tsm_1_fb_lk",
+    "near_miss": false
+  },
+  {
+    "product": "iRobot Roomba 780",
+    "family": "robot_vacuum",
+    "review_snippet": "constant bumping into things, possibly risking damage to older/fragile items",
+    "failure_type": "collision_property_risk",
+    "source_url": "https://www.amazon.com/dp/B005F1PT32/ref=tsm_1_fb_lk",
+    "near_miss": true
+  },
+  {
+    "product": "ILIFE V5s Plus",
+    "family": "robot_vacuum",
+    "review_snippet": "263 customers mention stickiness... gets stuck on stools, counters, and tassels... under furniture and on raised vent grills",
+    "failure_type": "stuck",
+    "source_url": "https://www.amazon.com/dp/B0BG6YVCK9",
+    "near_miss": false
+  },
+  {
+    "product": "ILIFE V5s Plus",
+    "family": "robot_vacuum",
+    "review_snippet": "A few times... it's gotten stuck under chairs, on my area rug and tangled in cords again",
+    "failure_type": "stuck_tangle",
+    "source_url": "https://www.amazon.com/dp/B0BG6YVCK9",
+    "near_miss": false
+  },
+  {
+    "product": "ILIFE V5s Plus",
+    "family": "robot_vacuum",
+    "review_snippet": "It did get stuck on my stools",
+    "failure_type": "stuck",
+    "source_url": "https://www.amazon.com/dp/B0BG6YVCK9",
+    "near_miss": false
+  },
+  {
+    "product": "ILIFE V5s Plus",
+    "family": "robot_vacuum",
+    "review_snippet": "He will get stuck sometimes, so keep your ear out",
+    "failure_type": "stuck_supervision",
+    "source_url": "https://www.amazon.com/dp/B0BG6YVCK9",
+    "near_miss": false
+  },
+  {
+    "product": "Husqvarna Automower 415X",
+    "family": "lawn_robot",
+    "review_snippet": "mower can get stuck occasionally and requires manual intervention",
+    "failure_type": "stuck",
+    "source_url": "https://www.garden.help/Owner-Review:Husqvarna-Automower-415X-Robotic-Lawn-Mower",
+    "near_miss": false
+  },
+  {
+    "product": "Husqvarna Automower 415X",
+    "family": "lawn_robot",
+    "review_snippet": "broken boundary wires and difficulties getting the mower to turn on after winter",
+    "failure_type": "stopped_working",
+    "source_url": "https://www.garden.help/Owner-Review:Husqvarna-Automower-415X-Robotic-Lawn-Mower",
+    "near_miss": false
+  },
+  {
+    "product": "Husqvarna Automower 415X",
+    "family": "lawn_robot",
+    "review_snippet": "Customer service is often unhelpful, requiring visits to dealers for repairs",
+    "failure_type": "customer_service",
+    "source_url": "https://www.garden.help/Owner-Review:Husqvarna-Automower-415X-Robotic-Lawn-Mower",
+    "near_miss": false
+  },
+  {
+    "product": "Husqvarna Automower 415X",
+    "family": "lawn_robot",
+    "review_snippet": "Within a few weeks, it had a warped cutting disk",
+    "failure_type": "mechanical_damage",
+    "source_url": "https://www.garden.help/Owner-Review:Husqvarna-Automower-415X-Robotic-Lawn-Mower",
+    "near_miss": false
+  },
+  {
+    "product": "Husqvarna Automower 315X",
+    "family": "lawn_robot",
+    "review_snippet": "315X can get stuck due to landscape features or uneven terrain (5 reviews)",
+    "failure_type": "stuck",
+    "source_url": "https://toolsofficial.com/review/husqvarna-automower-315x/",
+    "near_miss": false
+  },
+  {
+    "product": "Husqvarna Automower 315X",
+    "family": "lawn_robot",
+    "review_snippet": "It's gotten stuck on the edge of the lawn... on landscaping timbers... in a narrow corridor",
+    "failure_type": "stuck",
+    "source_url": "https://toolsofficial.com/review/husqvarna-automower-315x/",
+    "near_miss": false
+  },
+  {
+    "product": "Husqvarna Automower 315X",
+    "family": "lawn_robot",
+    "review_snippet": "mower sliding down hill past the wire, or getting stuck in a hole",
+    "failure_type": "boundary_escape_stuck",
+    "source_url": "https://toolsofficial.com/review/husqvarna-automower-315x/",
+    "near_miss": true
+  },
+  {
+    "product": "Husqvarna Automower 315X",
+    "family": "lawn_robot",
+    "review_snippet": "Husqvarna should not be selling these via Amazon, since they provide basically none of the support as advertised",
+    "failure_type": "customer_service",
+    "source_url": "https://toolsofficial.com/review/husqvarna-automower-315x/",
+    "near_miss": false
+  },
+  {
+    "product": "ANTHBOT Robot Mower",
+    "family": "lawn_robot",
+    "review_snippet": "Mower keeps stopping due to random codes. Customer support takes forever to reply... now useless less than 1 year later",
+    "failure_type": "stopped_working_customer_service",
+    "source_url": "https://www.amazon.com/ANTHBOT-Robot-Mower-Stable-Boundary/dp/B0CXJFNMWM",
+    "near_miss": false
+  },
+  {
+    "product": "Worx Landroid WR147",
+    "family": "lawn_robot",
+    "review_snippet": "rear wheels digging into the yard, dragging and scratching along walls, and base suddenly stopped working",
+    "failure_type": "stopped_working_property_damage",
+    "source_url": "https://www.amazon.com/dp/B097NJ37R7?tag=thechrisreview-20&ascsubtag=11798863|nad96f84a47934b3392103d9bce16fde505|B097NJ37R7|1770095023690||&th=1&psc=1&geniuslink=true",
+    "near_miss": false
+  },
+  {
+    "product": "Worx Landroid WR147",
+    "family": "lawn_robot",
+    "review_snippet": "traveling pass the wire so it stops and sends me an alarm... got stuck in a couple holes",
+    "failure_type": "boundary_escape_stuck",
+    "source_url": "https://www.amazon.com/dp/B097NJ37R7?tag=thechrisreview-20&ascsubtag=11798863|nad96f84a47934b3392103d9bce16fde505|B097NJ37R7|1770095023690||&th=1&psc=1&geniuslink=true",
+    "near_miss": true
+  },
+  {
+    "product": "Worx Landroid",
+    "family": "lawn_robot",
+    "review_snippet": "cable properly situated that the Landroid doesn't trip on or get caught in a bad spot and goes dumb",
+    "failure_type": "stuck",
+    "source_url": "https://coolthings.us/B00SJEUFF4/robotic-lawn-mower",
+    "near_miss": false
+  },
+  {
+    "product": "Mova LiDAX Pro 800",
+    "family": "lawn_robot",
+    "review_snippet": "it pushed into my leg, hard enough that I could see it easily knocking over a toddler",
+    "failure_type": "hit_person_near_miss",
+    "source_url": "https://gizmodo.com/mova-lidax-pro-800-review-this-robomower-tried-to-mow-me-down-2000814001",
+    "near_miss": true
+  },
+  {
+    "product": "Mova LiDAX Pro 800",
+    "family": "lawn_robot",
+    "review_snippet": "drove up the log, then quickly deactivated its mowing blade after its lift sensor was triggered",
+    "failure_type": "blade_lift_sensor",
+    "source_url": "https://gizmodo.com/mova-lidax-pro-800-review-this-robomower-tried-to-mow-me-down-2000814001",
+    "near_miss": true
+  },
+  {
+    "product": "Ecovacs WINBOT W2S Omni",
+    "family": "window_robot",
+    "review_snippet": "became stuck near the top, beyond easy reach... concern about damage if the robot fell",
+    "failure_type": "stuck_fall_risk",
+    "source_url": "https://macmyths.com/why-this-window-cleaning-robot-was-more-hassle-than-help/",
+    "near_miss": true
+  },
+  {
+    "product": "Ecovacs WINBOT W2S Omni",
+    "family": "window_robot",
+    "review_snippet": "alarm and flash a red light... informing me it was stuck... right at the top of the window where I had no hope of reaching it",
+    "failure_type": "stuck_at_height",
+    "source_url": "https://carbonchemist.com/i-tried-a-window-cleaning-robot-do-not-recommend/",
+    "near_miss": true
+  },
+  {
+    "product": "Ecovacs WINBOT W2S Omni",
+    "family": "window_robot",
+    "review_snippet": "pressing and holding the button to power down the suction, while hanging out my window and holding the strap, felt downright dangerous",
+    "failure_type": "dangerous_recovery",
+    "source_url": "https://carbonchemist.com/i-tried-a-window-cleaning-robot-do-not-recommend/",
+    "near_miss": true
+  },
+  {
+    "product": "Ecovacs Winbot W1 Pro",
+    "family": "window_robot",
+    "review_snippet": "battery still reading full charge when the robot lost suction and fell at about 18 months",
+    "failure_type": "fall_battery_sensor",
+    "source_url": "https://sleekdrops.com/blog/best-robot-window-cleaner-australia",
+    "near_miss": false
+  },
+  {
+    "product": "Ecovacs Winbot W1 Pro",
+    "family": "window_robot",
+    "review_snippet": "cleaned every window in the house once, then stopped working altogether",
+    "failure_type": "stopped_working",
+    "source_url": "https://sleekdrops.com/blog/best-robot-window-cleaner-australia",
+    "near_miss": false
+  },
+  {
+    "product": "Hobot-R3",
+    "family": "window_robot",
+    "review_snippet": "unit came off the glass once, the safety cable caught it undamaged, and both cleaning pads dropped to the ground",
+    "failure_type": "fall_caught_by_tether",
+    "source_url": "https://sleekdrops.com/blog/best-robot-window-cleaner-australia",
+    "near_miss": true
+  },
+  {
+    "product": "Albohes Z5",
+    "family": "window_robot",
+    "review_snippet": "kept stopping in the middle of a session... would not work unattended",
+    "failure_type": "stopped_working_supervision",
+    "source_url": "https://sofun.today/tag/reviews/page/143/",
+    "near_miss": false
+  },
+  {
+    "product": "Ruko 18011 Robot Dog",
+    "family": "companion_robot",
+    "review_snippet": "Some customers report that the toy stopped working within a short time, including breakage within two months",
+    "failure_type": "stopped_working",
+    "source_url": "https://gooddealpicks.com/product/ruko-18011-interactive-robot-dog-toy",
+    "near_miss": false
+  },
+  {
+    "product": "Loona AI Robot Pet Dog",
+    "family": "companion_robot",
+    "review_snippet": "After about a month of use, the robot suddenly stopped turning on... contacting customer service... they have not responded",
+    "failure_type": "stopped_working_customer_service",
+    "source_url": "https://www.bestbuy.com/product/loona-ai-robot-pet-dog-white/J3R8KHTY7T/sku/10813210/reviews?ratings=1",
+    "near_miss": false
+  },
+  {
+    "product": "ENERGIZE LAB Eilik",
+    "family": "companion_robot",
+    "review_snippet": "randomly stopped working after 7 months... only solution was an out of pocket repair or return... 90 guarantee/warranty",
+    "failure_type": "stopped_working_customer_service",
+    "source_url": "https://www.shopabunda.com/products/eilik-an-robot-pets-for-kids-and-adults-your-perfect-interactive-companion-at-home-or-workspace-unique-gifts-for-girls-boys?s_id=12206625",
+    "near_miss": false
+  },
+  {
+    "product": "Cozmo",
+    "family": "companion_robot",
+    "review_snippet": "robot stopped working continuously for more than five minutes after about three weeks",
+    "failure_type": "stopped_working",
+    "source_url": "https://mia-cat.com/en/pet-robot/cozmo-mia-comparison/",
+    "near_miss": false
+  },
+  {
+    "product": "Cozmo",
+    "family": "companion_robot",
+    "review_snippet": "Cozmo lifted a cube and then fell from the table at high speed",
+    "failure_type": "fall_from_table",
+    "source_url": "https://mia-cat.com/en/pet-robot/cozmo-mia-comparison/",
+    "near_miss": true
+  },
+  {
+    "product": "Youpet Dog Camera Robot",
+    "family": "companion_robot",
+    "review_snippet": "within a month, it stop working... can't traveling straight... replaced one stopped moving again within a month",
+    "failure_type": "stopped_working",
+    "source_url": "https://www.amazon.com/dp/B0BRXMPTZS/ref=cm_sw_r_as_gl_api_gl_i_Z3SS67DZJPGFCHXDZMTJ",
+    "near_miss": false
+  },
+  {
+    "product": "Robo Pets Robot Dog",
+    "family": "companion_robot",
+    "review_snippet": "buttons are extremely hard to press, and most of the time they get stuck on the inside",
+    "failure_type": "stuck_controls",
+    "source_url": "https://www.amazon.com/dp/B07W9G6WCR",
+    "near_miss": false
+  },
+  {
+    "product": "Unitree Go2 X",
+    "family": "robot_dog",
+    "review_snippet": "Obstacle avoidance must be manually enabled",
+    "failure_type": "supervision_design_risk",
+    "source_url": "https://www.amazon.com/dp/B07TTRQ42F/ref=as_li_ss_tl",
+    "near_miss": true
+  },
+  {
+    "product": "Unitree Go2 X",
+    "family": "robot_dog",
+    "review_snippet": "Warning: Not waterproof. Avoid rain or water",
+    "failure_type": "environmental_limitation",
+    "source_url": "https://www.amazon.com/dp/B07TTRQ42F/ref=as_li_ss_tl",
+    "near_miss": false
+  }
+]
