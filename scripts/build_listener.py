@@ -40,13 +40,13 @@ page=f'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><m
 <label>כמעט־תקלה<select id="rf-near"><option value="">הכול</option><option value="1">רק כמעט־תקלות</option></select></label>
 </div><p class="req-meta" id="rcount"></p></div>
 <script>
-const FT={fire_smoke:"אש/עשן",stuck:"היתקעות",fall_stairs:"נפילה/מדרגות",hit_pet_child:"פגיעה/ילד/חיה",escape_boundary:"בריחה מגבול",broke_stopped:"שבירה",service:"שירות לקוחות",expectation:"ציפיות",supervision_burden:"עומס פיקוח",other:"אחר"};
+const FT={{fire_smoke:"אש/עשן",stuck:"היתקעות",fall_stairs:"נפילה/מדרגות",hit_pet_child:"פגיעה/ילד/חיה",escape_boundary:"בריחה מגבול",broke_stopped:"שבירה",service:"שירות לקוחות",expectation:"ציפיות",supervision_burden:"עומס פיקוח",other:"אחר"}};
 const cards=[...document.querySelectorAll(".review-card")];
 const ftSel=document.querySelector("#rf-ft");
-[...new Set(cards.map(c=>c.dataset.ft))].forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=FT[v]||v;ftSel.append(o);});
-function applyR(){const q=document.querySelector("#rq").value.toLowerCase();let n=0;
-cards.forEach(c=>{const ok=(!ftSel.value||c.dataset.ft===ftSel.value)&&(!document.querySelector("#rf-src").value||c.dataset.src===document.querySelector("#rf-src").value)&&(!document.querySelector("#rf-hed").value||c.dataset.hed===document.querySelector("#rf-hed").value)&&(!document.querySelector("#rf-perf").value||c.dataset.perf===document.querySelector("#rf-perf").value)&&(!document.querySelector("#rf-near").value||c.dataset.near==="1")&&(!q||c.textContent.toLowerCase().includes(q));c.style.display=ok?"":"none";if(ok)n++;});
-document.querySelector("#rcount").textContent=n+" ביקורות מוצגות";}
+[...new Set(cards.map(c=>c.dataset.ft))].forEach(v=>{{const o=document.createElement("option");o.value=v;o.textContent=FT[v]||v;ftSel.append(o);}});
+function applyR(){{const q=document.querySelector("#rq").value.toLowerCase();let n=0;
+cards.forEach(c=>{{const ok=(!ftSel.value||c.dataset.ft===ftSel.value)&&(!document.querySelector("#rf-src").value||c.dataset.src===document.querySelector("#rf-src").value)&&(!document.querySelector("#rf-hed").value||c.dataset.hed===document.querySelector("#rf-hed").value)&&(!document.querySelector("#rf-perf").value||c.dataset.perf===document.querySelector("#rf-perf").value)&&(!document.querySelector("#rf-near").value||c.dataset.near==="1")&&(!q||c.textContent.toLowerCase().includes(q));c.style.display=ok?"":"none";if(ok)n++;}});
+document.querySelector("#rcount").textContent=n+" ביקורות מוצגות";}}
 document.querySelectorAll(".controls input,.controls select").forEach(el=>el.addEventListener("input",applyR));applyR();
 </script>
 {sections}
